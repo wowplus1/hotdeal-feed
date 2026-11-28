@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-28T21:03:00.014+09:00",
+ "updated": "2026-11-28T21:04:27.120+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4801319489",
+   "mall": "쿠팡",
+   "title": "도브 바디 스크럽 금목서향, 298g, 10,800원",
+   "price": 10800,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/29/9/1/53b19b17-531d-43b8-be87-2ff5d71892d3.jpg",
+   "sentAt": "2026-11-28T21:04:26.571+09:00",
+   "saving": 32,
+   "baseline": 15890,
+   "baselineNote": "최근 한 달 시세 · 102곳",
+   "unit": {
+    "label": "100g당",
+    "value": 3624
+   },
+   "check": {
+    "market": 15890,
+    "malls": 102
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 102곳",
+     "price": 15890
+    }
+   ],
+   "link": "https://link.coupang.com/a/i2ZGyYeyDA"
+  },
   {
    "uid": "3142387701",
    "mall": "지마켓",
@@ -1839,132 +1865,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iVBx7cuJTU"
-  },
-  {
-   "uid": "9432917479",
-   "mall": "토스쇼핑",
-   "title": "제스파 국내생산 전기 온열 찜질기, SHP6751, 그레이 스트라이프, 1개",
-   "price": 26460,
-   "image": "https://shopping.toss.im/live/temp/2026-11-05/3c13ae26-9db4-4a30-b8b6-e6388c4e6759.jpeg",
-   "sentAt": "2026-11-24T10:02:36.418+09:00",
-   "saving": 29,
-   "baseline": 37220,
-   "baselineNote": "166곳 중 최저",
-   "check": {
-    "market": 37220,
-    "malls": 166
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 29900
-   },
-   "review": {
-    "score": 4.5,
-    "count": 352,
-    "low": 2
-   },
-   "comps": [
-    {
-     "name": "166곳 중 최저",
-     "price": 37220
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 38300
-    },
-    {
-     "m": "26-01",
-     "p": 37800
-    },
-    {
-     "m": "26-02",
-     "p": 36800
-    },
-    {
-     "m": "26-03",
-     "p": 29900
-    },
-    {
-     "m": "26-04",
-     "p": 37700
-    },
-    {
-     "m": "26-05",
-     "p": 34110
-    },
-    {
-     "m": "26-06",
-     "p": 37700
-    },
-    {
-     "m": "26-07",
-     "p": 37900
-    },
-    {
-     "m": "26-08",
-     "p": 36900
-    },
-    {
-     "m": "26-09",
-     "p": 39800
-    },
-    {
-     "m": "26-10",
-     "p": 41900
-    },
-    {
-     "m": "26-11",
-     "p": 41690
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "9764495268",
-     "price": 37220,
-     "ship": 3000
-    },
-    {
-     "mall": "롯데ON",
-     "code": "EE309",
-     "id": "LO2822908447",
-     "price": 37230,
-     "ship": 3000
-    },
-    {
-     "mall": "GS SHOP",
-     "code": "ED908",
-     "id": "35426206",
-     "price": 42900,
-     "ship": 0
-    },
-    {
-     "mall": "옥션",
-     "code": "EE715",
-     "id": "F693199058",
-     "price": 44870,
-     "ship": 0
-    },
-    {
-     "mall": "G마켓",
-     "code": "EE128",
-     "id": "3503294316",
-     "price": 47420,
-     "ship": 0
-    },
-    {
-     "mall": "TTA1B",
-     "code": "TTA1B",
-     "id": "13472212249",
-     "price": 98400,
-     "ship": 0
-    }
-   ],
-   "link": "https://toss.shopping/_m/ntJD9m28"
   }
  ]
 }
