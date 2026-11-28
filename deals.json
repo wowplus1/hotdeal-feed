@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-28T21:04:27.120+09:00",
+ "updated": "2026-11-29T08:37:32.965+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8663192606",
+   "mall": "지마켓",
+   "title": "밀카 타블렛 초콜릿 12개 맛선택",
+   "price": 26500,
+   "image": "https://gdimg.gmarket.co.kr/2770963215/goodsimage",
+   "sentAt": "2026-11-29T08:37:32.195+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2208
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=2770963215"
+  },
   {
    "uid": "4801319489",
    "mall": "쿠팡",
@@ -1843,28 +1856,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=3317208509"
-  },
-  {
-   "uid": "5210470935",
-   "mall": "쿠팡",
-   "title": "해태제과 계란 과자 45g 5개",
-   "price": 3780,
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3897887030244373-136f30c9-eba0-44e3-8f60-25c2122f1ec6.jpg",
-   "sentAt": "2026-11-24T10:13:12.949+09:00",
-   "saving": 40,
-   "baseline": 6310,
-   "baselineNote": "다른 곳 최저",
-   "unit": {
-    "label": "개당",
-    "value": 756
-   },
-   "comps": [
-    {
-     "name": "다른 곳 최저",
-     "price": 6310
-    }
-   ],
-   "link": "https://link.coupang.com/a/iVBx7cuJTU"
   }
  ]
 }
