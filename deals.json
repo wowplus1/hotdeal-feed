@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-28T20:03:04.503+09:00",
+ "updated": "2026-11-28T21:03:00.014+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3142387701",
+   "mall": "지마켓",
+   "title": "국내산 2026년 햇 곱창김 100장 400g 내외",
+   "price": 19230,
+   "image": "https://gdimg.gmarket.co.kr/4566339757/goodsimage",
+   "sentAt": "2026-11-28T21:02:58.919+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 192
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4566339757"
+  },
   {
    "uid": "7320312496",
    "mall": "롯데온",
@@ -1952,28 +1965,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/ntJD9m28"
-  },
-  {
-   "uid": "6005173593",
-   "mall": "지마켓",
-   "title": "니트릴 라텍스 요리용장갑 200매",
-   "price": 9900,
-   "image": "https://gdimg.gmarket.co.kr/4047940691/goodsimage",
-   "sentAt": "2026-11-24T10:01:43.894+09:00",
-   "saving": 35,
-   "baseline": 15240,
-   "baselineNote": "판매글 5곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 50
-   },
-   "comps": [
-    {
-     "name": "판매글 5곳 최저가",
-     "price": 15240
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4047940691"
   }
  ]
 }
