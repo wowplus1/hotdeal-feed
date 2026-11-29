@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-29T17:01:03.504+09:00",
+ "updated": "2026-11-29T18:03:05.639+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5234273294",
+   "mall": "지마켓",
+   "title": "카파 중량 웰론 패딩",
+   "price": 50900,
+   "image": "https://gdimg.gmarket.co.kr/4914620434/goodsimage",
+   "sentAt": "2026-11-29T18:03:04.766+09:00",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4914620434"
+  },
   {
    "uid": "2547969866",
    "mall": "롯데온",
@@ -1798,24 +1807,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iWl4rODX2W"
-  },
-  {
-   "uid": "1941617641",
-   "mall": "롯데온",
-   "title": "이기춘명인 문배술 헤리티지 40도 500ml",
-   "price": 19850,
-   "image": "https://contents.lotteon.com/itemimage/20261123113518/LO/26/39/26/21/00/_2/63/92/62/10/1/LO2639262100_2639262101_1.jpg",
-   "sentAt": "2026-11-24T20:46:26.332+09:00",
-   "saving": 22,
-   "baseline": 25410,
-   "baselineNote": "판매글 7곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 7곳 최저가",
-     "price": 25410
-    }
-   ],
-   "link": "http://app.ac/yEwXpNS63"
   }
  ]
 }
