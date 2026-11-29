@@ -1,7 +1,84 @@
 {
- "updated": "2026-11-29T18:03:05.639+09:00",
+ "updated": "2026-11-29T18:11:33.916+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3543116123",
+   "mall": "토스쇼핑",
+   "title": "더클래스 얼티밋 세라믹 컴파운드, 기스제거, 흠집제거, 200ml, 1개",
+   "price": 12386,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/YmYzYTg5/ZjhCeDBQMFZJZjUvZ0QvNjF5Qy90dmdGNnc1QWI5VjdCdjc0MWVFTmtrRT0.png",
+   "sentAt": "2026-11-29T18:11:33.039+09:00",
+   "saving": 31,
+   "baseline": 17910,
+   "baselineNote": "33곳 중 최저",
+   "check": {
+    "market": 17910,
+    "malls": 33
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 15550
+   },
+   "comps": [
+    {
+     "name": "33곳 중 최저",
+     "price": 17910
+    }
+   ],
+   "trend": [
+    {
+     "m": "25-12",
+     "p": 19900
+    },
+    {
+     "m": "26-01",
+     "p": 19900
+    },
+    {
+     "m": "26-02",
+     "p": 19900
+    },
+    {
+     "m": "26-03",
+     "p": 15550
+    },
+    {
+     "m": "26-04",
+     "p": 19900
+    },
+    {
+     "m": "26-05",
+     "p": 19900
+    },
+    {
+     "m": "26-06",
+     "p": 19900
+    },
+    {
+     "m": "26-07",
+     "p": 19900
+    },
+    {
+     "m": "26-08",
+     "p": 19900
+    },
+    {
+     "m": "26-09",
+     "p": 15750
+    },
+    {
+     "m": "26-10",
+     "p": 17910
+    },
+    {
+     "m": "26-11",
+     "p": 17910
+    }
+   ],
+   "link": "https://toss.shopping/_m/VzNiOD19"
+  },
   {
    "uid": "5234273294",
    "mall": "지마켓",
@@ -1789,24 +1866,6 @@
     }
    ],
    "link": "http://app.ac/ntVczGM33"
-  },
-  {
-   "uid": "5549088790",
-   "mall": "쿠팡",
-   "title": "한샘 클리어 올스텐304 설거지통 10L 10,300원",
-   "price": 10300,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/jm6rurtr/48d312c4dad64e938c37a62a5ddb5b37.jpg",
-   "sentAt": "2026-11-24T21:04:10.219+09:00",
-   "saving": 54,
-   "baseline": 22220,
-   "baselineNote": "판매글 40곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 40곳 최저가",
-     "price": 22220
-    }
-   ],
-   "link": "https://link.coupang.com/a/iWl4rODX2W"
   }
  ]
 }
