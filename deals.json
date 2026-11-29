@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-29T10:12:04.473+09:00",
+ "updated": "2026-11-29T10:17:24.420+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9561522587",
+   "mall": "지마켓",
+   "title": "한우 투뿔 국거리 600g",
+   "price": 17900,
+   "image": "https://gdimg.gmarket.co.kr/4380479947/goodsimage",
+   "sentAt": "2026-11-29T10:17:23.539+09:00",
+   "saving": 29,
+   "baseline": 25110,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 2983
+   },
+   "check": {
+    "market": 25110,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 25110
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4380479947"
+  },
   {
    "uid": "7009627595",
    "mall": "쿠팡",
@@ -1779,28 +1805,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/h9ZFXAF9nE"
-  },
-  {
-   "uid": "8612574249",
-   "mall": "롯데온",
-   "title": "트리오 대용량 주방세제 14kg",
-   "price": 12480,
-   "image": "https://contents.lotteon.com/itemimage/20261012174953/LO/25/45/30/68/42/_2/54/53/06/84/3/LO2545306842_2545306843_1.jpg",
-   "sentAt": "2026-11-24T16:18:25.847+09:00",
-   "saving": 47,
-   "baseline": 23500,
-   "baselineNote": "판매글 21곳 최저가",
-   "unit": {
-    "label": "100g당",
-    "value": 89
-   },
-   "comps": [
-    {
-     "name": "판매글 21곳 최저가",
-     "price": 23500
-    }
-   ],
-   "link": "http://app.ac/lAGSFA543"
   }
  ]
 }
