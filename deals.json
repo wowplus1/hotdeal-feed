@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-29T15:01:27.183+09:00",
+ "updated": "2026-11-29T16:02:31.764+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7199196799",
+   "mall": "쿠팡",
+   "title": "씨그램 플레인 무라벨, 350ml, 24개",
+   "price": 10040,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/aa73/0f03968019312357931878718c21b2c5725b43bc6c128c8bfefc9b981f12.jpg",
+   "sentAt": "2026-11-29T16:02:30.982+09:00",
+   "saving": 33,
+   "baseline": 15030,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 418
+   },
+   "check": {
+    "market": 15030,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 15030
+    }
+   ],
+   "link": "https://link.coupang.com/a/hURQ5pOzDg"
+  },
   {
    "uid": "2311294477",
    "mall": "롯데온",
@@ -1799,28 +1825,6 @@
     }
    ],
    "link": "http://app.ac/oAVPpj523"
-  },
-  {
-   "uid": "8787257425",
-   "mall": "지마켓",
-   "title": "국내산 당일손질 냉장 닭 절단육 1kg2팩",
-   "price": 10920,
-   "image": "https://gdimg.gmarket.co.kr/4379427366/goodsimage",
-   "sentAt": "2026-11-24T18:47:47.495+09:00",
-   "saving": 41,
-   "baseline": 18500,
-   "baselineNote": "판매글 7곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 5460
-   },
-   "comps": [
-    {
-     "name": "판매글 7곳 최저가",
-     "price": 18500
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4379427366"
   }
  ]
 }
