@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-29T12:04:39.221+09:00",
+ "updated": "2026-11-29T13:28:21.546+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3637057029",
+   "mall": "11번가",
+   "title": "햄가득부대찌개 의정부식 사골부대찌개 3가지햄 신선야채 밀키트",
+   "price": 6180,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/9/2/1/8/8/9/Nmbxh/2825921889_238667072.webp",
+   "sentAt": "2026-11-29T13:28:20.640+09:00",
+   "link": "http://app.ac/GqnuSV283"
+  },
   {
    "uid": "5502561389",
    "mall": "쿠팡",
@@ -1833,32 +1842,6 @@
     "where": "230곳 중 최저"
    },
    "link": "https://link.coupang.com/a/iTZ6Zv9xcG"
-  },
-  {
-   "uid": "9892826940",
-   "mall": "지마켓",
-   "title": "바른생활 아트컬렉션 초극세모 칫솔 24입",
-   "price": 6910,
-   "image": "https://gdimg.gmarket.co.kr/2562073413/goodsimage",
-   "sentAt": "2026-11-24T17:13:21.100+09:00",
-   "saving": 30,
-   "baseline": 9920,
-   "baselineNote": "28곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 288
-   },
-   "check": {
-    "market": 9920,
-    "malls": 28
-   },
-   "comps": [
-    {
-     "name": "28곳 중 최저",
-     "price": 9920
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=2562073413"
   }
  ]
 }
