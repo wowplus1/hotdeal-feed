@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-29T09:12:29.655+09:00",
+ "updated": "2026-11-29T09:48:01.717+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7428520789",
+   "mall": "롯데온",
+   "title": "필라델피아 치즈케익 28OZ 794g",
+   "price": 17860,
+   "image": "https://contents.lotteon.com/itemimage/20260805111120/LO/20/49/79/00/89/_2/04/97/90/09/4/LO2049790089_2049790094_1.jpg",
+   "sentAt": "2026-11-29T09:48:00.980+09:00",
+   "saving": 27,
+   "baseline": 24590,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 2249
+   },
+   "check": {
+    "market": 24590,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 24590
+    }
+   ],
+   "link": "http://app.ac/KAGKIq543"
+  },
   {
    "uid": "3458577830",
    "mall": "지마켓",
@@ -1707,28 +1733,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hNfMYm7vmC"
-  },
-  {
-   "uid": "5079216827",
-   "mall": "11번가",
-   "title": "롯데웰푸드 월드콘 바닐라 160ml, 24개",
-   "price": 19900,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8428472949/B.webp?168350625",
-   "sentAt": "2026-11-24T13:42:14.108+09:00",
-   "saving": 24,
-   "baseline": 26250,
-   "baselineNote": "판매글 23곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 829
-   },
-   "comps": [
-    {
-     "name": "판매글 23곳 최저가",
-     "price": 26250
-    }
-   ],
-   "link": "http://app.ac/E3MPpCJ23"
   }
  ]
 }
