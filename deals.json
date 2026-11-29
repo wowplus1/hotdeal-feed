@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-29T18:38:14.956+09:00",
+ "updated": "2026-11-29T19:03:17.646+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1428785980",
+   "mall": "지마켓",
+   "title": "훈제 메추리알 15g 40개입",
+   "price": 19960,
+   "image": "https://gdimg.gmarket.co.kr/4717154401/goodsimage",
+   "sentAt": "2026-11-29T19:03:16.763+09:00",
+   "saving": 23,
+   "baseline": 25840,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 499
+   },
+   "check": {
+    "market": 25840,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 25840
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4717154401"
+  },
   {
    "uid": "9949066763",
    "mall": "쿠팡",
@@ -1840,23 +1866,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gdK8EaGrNk"
-  },
-  {
-   "uid": "3003511862",
-   "mall": "쿠팡",
-   "title": "파워에이드 제로, 600ml, 20개",
-   "price": 14890,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/d77e/88d466dc26c13c045b856ce57de86fc3f5d4cd73918872e45715916b167b.jpg",
-   "sentAt": "2026-11-25T07:18:36.296+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 745
-   },
-   "alt": {
-    "price": 16850,
-    "where": "393곳 중 최저"
-   },
-   "link": "https://link.coupang.com/a/f9zlPT8PnM"
   }
  ]
 }
