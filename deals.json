@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-29T19:03:17.646+09:00",
+ "updated": "2026-11-29T20:12:48.002+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5637263934",
+   "mall": "11번가",
+   "title": "2026 첫 노지조생 감귤 2S/S/M/L 5kg",
+   "price": 5980,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/7/7/2/1/2/3/JSPJm/9607772123_240979525.webp",
+   "sentAt": "2026-11-29T20:12:47.217+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 120
+   },
+   "link": "http://app.ac/nbpxknl13"
+  },
   {
    "uid": "1428785980",
    "mall": "지마켓",
@@ -1840,32 +1853,6 @@
     "value": 807
    },
    "link": "https://link.coupang.com/a/iW7KFMIOZw"
-  },
-  {
-   "uid": "2532065394",
-   "mall": "쿠팡",
-   "title": "조지아 크래프트 아메리카노, 470ml, 24개",
-   "price": 17070,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/dc59/c285f278b0cdb26409faab083be330ad387c5314ebeeae7d438dfae382ef.jpg",
-   "sentAt": "2026-11-25T07:21:20.541+09:00",
-   "saving": 41,
-   "baseline": 29000,
-   "baselineNote": "39곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 711
-   },
-   "check": {
-    "market": 29000,
-    "malls": 39
-   },
-   "comps": [
-    {
-     "name": "39곳 중 최저",
-     "price": 29000
-    }
-   ],
-   "link": "https://link.coupang.com/a/gdK8EaGrNk"
   }
  ]
 }
