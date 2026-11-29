@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-29T10:17:24.420+09:00",
+ "updated": "2026-11-29T11:01:15.433+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1651245814",
+   "mall": "11번가",
+   "title": "제주 순살고등어 6~7팩 99.9%가시제거",
+   "price": 19730,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9261634903/B.webp?899201575",
+   "sentAt": "2026-11-29T11:01:14.688+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2819
+   },
+   "link": "http://app.ac/Ebpuocl63"
+  },
   {
    "uid": "9561522587",
    "mall": "지마켓",
@@ -1783,28 +1796,6 @@
     }
    ],
    "link": "http://app.ac/03CiXkJ53"
-  },
-  {
-   "uid": "9918494116",
-   "mall": "쿠팡",
-   "title": "스탠리 이지 캐리 쿨러 아이스박스 15.1L 로즈 쿼츠",
-   "price": 44840,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/96406349647890-18f6a03e-03e1-45aa-bcdf-7ca2f09697b9.png",
-   "sentAt": "2026-11-24T17:04:34.621+09:00",
-   "saving": 46,
-   "baseline": 83440,
-   "baselineNote": "7곳 중 최저",
-   "check": {
-    "market": 83440,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "7곳 중 최저",
-     "price": 83440
-    }
-   ],
-   "link": "https://link.coupang.com/a/h9ZFXAF9nE"
   }
  ]
 }
