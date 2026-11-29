@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-29T14:13:26.953+09:00",
+ "updated": "2026-11-29T15:01:27.183+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2311294477",
+   "mall": "롯데온",
+   "title": "1++등급 한우채끝살 300g+300g",
+   "price": 66500,
+   "image": "https://contents.lotteon.com/itemimage/20260831212403/LO/26/05/81/95/13/_2/60/58/19/51/4/LO2605819513_2605819514_1.png",
+   "sentAt": "2026-11-29T15:01:26.261+09:00",
+   "link": "http://app.ac/dqnwWz233"
+  },
   {
    "uid": "4103018333",
    "mall": "쿠팡",
@@ -1812,32 +1821,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4379427366"
-  },
-  {
-   "uid": "6155498511",
-   "mall": "쿠팡",
-   "title": "켈로그 단백질바K, 450g, 1개",
-   "price": 7870,
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/03/24/13/5/3c620f77-a0a6-417b-9ecf-3f2299276831.jpg",
-   "sentAt": "2026-11-24T18:26:30.895+09:00",
-   "saving": 39,
-   "baseline": 12900,
-   "baselineNote": "12곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 1749
-   },
-   "check": {
-    "market": 12900,
-    "malls": 12
-   },
-   "comps": [
-    {
-     "name": "12곳 중 최저",
-     "price": 12900
-    }
-   ],
-   "link": "https://link.coupang.com/a/iWaNjfMoHk"
   }
  ]
 }
