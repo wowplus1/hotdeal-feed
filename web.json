@@ -1,7 +1,34 @@
 {
- "updated": "2026-11-29T23:58:05.797+09:00",
+ "updated": "2026-11-30T00:03:31.957+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "3918349689",
+   "mall": "지마켓",
+   "title": "고창 호풍미 고구마 특상 5kg",
+   "price": 11880,
+   "image": "https://gdimg.gmarket.co.kr/1668263057/goodsimage",
+   "sentAt": "2026-11-30T00:03:31.957+09:00",
+   "saving": 30,
+   "baseline": 16910,
+   "baselineNote": "같은 상품 8곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 238
+   },
+   "check": {
+    "market": 16910,
+    "malls": 8
+   },
+   "comps": [
+    {
+     "name": "같은 상품 8곳 중 최저",
+     "price": 16910
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=1668263057",
+   "web": true
+  },
   {
    "uid": "9388553570",
    "mall": "쿠팡",
@@ -12822,25 +12849,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/izXrvBGD4S",
-   "web": true
-  },
-  {
-   "uid": "5297923661",
-   "mall": "지마켓",
-   "title": "서린공식 Apacer DDR5-6000 CL38 NOX BLACK 패키지 (32GB(16...",
-   "price": 574740,
-   "image": "https://gdimg.gmarket.co.kr/4598271556/goodsimage",
-   "sentAt": "2026-11-11T08:43:04.783+09:00",
-   "saving": 24,
-   "baseline": 760000,
-   "baselineNote": "판매글 40곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 40곳 최저가",
-     "price": 760000
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4598271556",
    "web": true
   }
  ]
