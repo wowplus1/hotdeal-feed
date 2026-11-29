@@ -1,7 +1,88 @@
 {
- "updated": "2026-11-29T09:48:01.717+09:00",
+ "updated": "2026-11-29T10:06:42.652+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2605768939",
+   "mall": "쿠팡",
+   "title": "코카콜라 제로제로, 350ml, 24개* 2세트구매시,",
+   "price": 15990,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/76227677833552-feae0a48-4e94-4932-9f8a-612194c626e8.jpg",
+   "sentAt": "2026-11-29T10:06:42.121+09:00",
+   "saving": 22,
+   "baseline": 20450,
+   "baselineNote": "72곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 666
+   },
+   "check": {
+    "market": 20450,
+    "malls": 72
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 16110
+   },
+   "comps": [
+    {
+     "name": "72곳 중 최저",
+     "price": 20450
+    }
+   ],
+   "trend": [
+    {
+     "m": "25-12",
+     "p": 20560
+    },
+    {
+     "m": "26-01",
+     "p": 20560
+    },
+    {
+     "m": "26-02",
+     "p": 20560
+    },
+    {
+     "m": "26-03",
+     "p": 34220
+    },
+    {
+     "m": "26-04",
+     "p": 16110
+    },
+    {
+     "m": "26-05",
+     "p": 19640
+    },
+    {
+     "m": "26-06",
+     "p": 19550
+    },
+    {
+     "m": "26-07",
+     "p": 18400
+    },
+    {
+     "m": "26-08",
+     "p": 17980
+    },
+    {
+     "m": "26-09",
+     "p": 18490
+    },
+    {
+     "m": "26-10",
+     "p": 19430
+    },
+    {
+     "m": "26-11",
+     "p": 19840
+    }
+   ],
+   "link": "https://hotdeal.best/2605768939?utm_source=kakao"
+  },
   {
    "uid": "7428520789",
    "mall": "롯데온",
@@ -1707,32 +1788,6 @@
     "value": 199
    },
    "link": "http://app.ac/jEwaEnS23"
-  },
-  {
-   "uid": "3780629168",
-   "mall": "쿠팡",
-   "title": "몰티져스 밀크초콜렛 버켓, 465g, 1개",
-   "price": 10890,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1135901514571423-2c95bffa-1bf8-4e50-9193-f0b9e1b046bc.jpg",
-   "sentAt": "2026-11-24T13:48:34.011+09:00",
-   "saving": 29,
-   "baseline": 15300,
-   "baselineNote": "243곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 2342
-   },
-   "check": {
-    "market": 15300,
-    "malls": 243
-   },
-   "comps": [
-    {
-     "name": "243곳 중 최저",
-     "price": 15300
-    }
-   ],
-   "link": "https://link.coupang.com/a/hNfMYm7vmC"
   }
  ]
 }
