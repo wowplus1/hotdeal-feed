@@ -1,7 +1,97 @@
 {
- "updated": "2026-11-30T08:22:56.477+09:00",
+ "updated": "2026-11-30T08:56:38.636+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7111027735",
+   "mall": "쿠팡",
+   "title": "파워에이드 마운틴 블라스트, 600ml, 20개",
+   "price": 16630,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/36145048252261-5d1ae7f2-d59b-4194-baef-461793e3195b.jpg",
+   "sentAt": "2026-11-30T08:56:38.034+09:00",
+   "saving": 20,
+   "baseline": 20760,
+   "baselineNote": "891곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 832
+   },
+   "check": {
+    "market": 20760,
+    "malls": 891
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 17670
+   },
+   "comps": [
+    {
+     "name": "891곳 중 최저",
+     "price": 20760
+    }
+   ],
+   "trend": [
+    {
+     "m": "25-12",
+     "p": 19020
+    },
+    {
+     "m": "26-01",
+     "p": 19410
+    },
+    {
+     "m": "26-02",
+     "p": 21230
+    },
+    {
+     "m": "26-03",
+     "p": 18330
+    },
+    {
+     "m": "26-04",
+     "p": 21170
+    },
+    {
+     "m": "26-05",
+     "p": 21150
+    },
+    {
+     "m": "26-06",
+     "p": 20630
+    },
+    {
+     "m": "26-07",
+     "p": 20870
+    },
+    {
+     "m": "26-08",
+     "p": 21930
+    },
+    {
+     "m": "26-09",
+     "p": 19840
+    },
+    {
+     "m": "26-10",
+     "p": 22050
+    },
+    {
+     "m": "26-11",
+     "p": 17670
+    }
+   ],
+   "link": "https://link.coupang.com/a/gdTGAtLnJk"
+  },
+  {
+   "uid": "3852945908",
+   "mall": "쿠팡",
+   "title": "홍영의 붉은대게 백간장, 1.5L, 1개",
+   "price": 14930,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/172812595128413-f1dc48cb-af14-4c59-a372-38f31a3dee9e.jpg",
+   "sentAt": "2026-11-30T08:56:38.034+09:00",
+   "link": "https://link.coupang.com/a/i5tuAmdq1c"
+  },
   {
    "uid": "1186065204",
    "mall": "쿠팡",
@@ -1801,41 +1891,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4785160436"
-  },
-  {
-   "uid": "5525558635",
-   "mall": "쿠팡",
-   "title": "홍영의 금참치액, 480ml, 1개",
-   "price": 6650,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/172813169066104-25fc18af-84e9-41c1-8b94-80eb2bc989b4.jpg",
-   "sentAt": "2026-11-25T10:41:42.585+09:00",
-   "saving": 53,
-   "baseline": 14160,
-   "baselineNote": "판매글 12곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 12곳 최저가",
-     "price": 14160
-    }
-   ],
-   "link": "https://link.coupang.com/a/iXisYZzx5U"
-  },
-  {
-   "uid": "4172879015",
-   "mall": "지마켓",
-   "title": "비타500 100ml 50병 골라담기",
-   "price": 21090,
-   "image": "https://gdimg.gmarket.co.kr/3028584124/goodsimage",
-   "sentAt": "2026-11-25T10:12:38.193+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 422
-   },
-   "alt": {
-    "price": 24458,
-    "where": "401곳 중 최저"
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=3028584124"
   }
  ]
 }
