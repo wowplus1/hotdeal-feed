@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-01T00:38:30.324+09:00",
+ "updated": "2026-12-01T01:21:59.005+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "9564423641",
+   "mall": "쿠팡",
+   "title": "몰티져스 다크 버켓, 465g, 2개",
+   "price": 14680,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/100846464572999-ff654f98-af9f-4d03-9343-2490265b6118.jpg",
+   "sentAt": "2026-12-01T01:21:59.005+09:00",
+   "saving": 54,
+   "baseline": 31620,
+   "baselineNote": "23곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 7340
+   },
+   "check": {
+    "market": 31620,
+    "malls": 23
+   },
+   "comps": [
+    {
+     "name": "23곳 중 최저",
+     "price": 31620
+    }
+   ],
+   "link": "https://link.coupang.com/a/i6BVSyY1VA",
+   "web": true
+  },
   {
    "uid": "9174210668",
    "mall": "지마켓",
@@ -12128,148 +12155,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2326180646",
-   "web": true
-  },
-  {
-   "uid": "2943320765",
-   "mall": "11번가",
-   "title": "대림바스 IPX7 연속온수 노필터 방수비데 DDS-S1700",
-   "price": 138210,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/4/4/5/0/0/8/HHGgO/6857445008_236875912.jpg",
-   "sentAt": "2026-11-11T16:39:33.652+09:00",
-   "saving": 22,
-   "baseline": 178190,
-   "baselineNote": "33곳 중 최저 · 무료배송",
-   "check": {
-    "market": 178190,
-    "malls": 33,
-    "ship": 0
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 140060
-   },
-   "review": {
-    "score": 4.6,
-    "count": 253,
-    "low": 6
-   },
-   "comps": [
-    {
-     "name": "33곳 중 최저 · 무료배송",
-     "price": 178190
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 147530
-    },
-    {
-     "m": "26-01",
-     "p": 140970
-    },
-    {
-     "m": "26-02",
-     "p": 148850
-    },
-    {
-     "m": "26-03",
-     "p": 152070
-    },
-    {
-     "m": "26-04",
-     "p": 154850
-    },
-    {
-     "m": "26-05",
-     "p": 140060
-    },
-    {
-     "m": "26-06",
-     "p": 159000
-    },
-    {
-     "m": "26-07",
-     "p": 142880
-    },
-    {
-     "m": "26-08",
-     "p": 156420
-    },
-    {
-     "m": "26-09",
-     "p": 162360
-    },
-    {
-     "m": "26-10",
-     "p": 162360
-    },
-    {
-     "m": "26-11",
-     "p": 154250
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "6857445008",
-     "price": 178190,
-     "ship": 0
-    },
-    {
-     "mall": "G마켓",
-     "code": "EE128",
-     "id": "4885427009",
-     "price": 178200,
-     "ship": 0
-    },
-    {
-     "mall": "옥션",
-     "code": "EE715",
-     "id": "F560761021",
-     "price": 185000,
-     "ship": 0
-    },
-    {
-     "mall": "롯데ON",
-     "code": "EE309",
-     "id": "LH0021388479",
-     "price": 190080,
-     "ship": 0
-    },
-    {
-     "mall": "GS SHOP",
-     "code": "ED908",
-     "id": "1049588937",
-     "price": 190230,
-     "ship": 0
-    },
-    {
-     "mall": "롯데백화점",
-     "code": "TLC16",
-     "id": "LE1220782146",
-     "price": 192060,
-     "ship": 0
-    },
-    {
-     "mall": "홈&amp;쇼핑",
-     "code": "TLB17",
-     "id": "79050735",
-     "price": 194040,
-     "ship": 0
-    },
-    {
-     "mall": "SK스토아",
-     "code": "TSB275",
-     "id": "57877235",
-     "price": 194040,
-     "ship": 0
-    }
-   ],
-   "link": "http://app.ac/H3Cl2WJ43",
    "web": true
   }
  ]
