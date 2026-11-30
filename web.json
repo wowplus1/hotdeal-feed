@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-01T01:21:59.005+09:00",
+ "updated": "2026-12-01T02:01:44.985+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "2839630124",
+   "mall": "쿠팡",
+   "title": "삼양 볶음 간짬뽕 140g, 10개",
+   "price": 8040,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4694941984578-fd33d5bc-1608-49cf-a743-0b5b14c96d98.png",
+   "sentAt": "2026-12-01T02:01:44.985+09:00",
+   "saving": 20,
+   "baseline": 10080,
+   "baselineNote": "최근 한 달 시세 · 99곳",
+   "unit": {
+    "label": "개당",
+    "value": 804
+   },
+   "check": {
+    "market": 10080,
+    "malls": 99
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9530
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 99곳",
+     "price": 10080
+    }
+   ],
+   "trend": [
+    {
+     "m": "25-12",
+     "p": 10170
+    },
+    {
+     "m": "26-01",
+     "p": 10110
+    },
+    {
+     "m": "26-02",
+     "p": 10050
+    },
+    {
+     "m": "26-03",
+     "p": 9530
+    },
+    {
+     "m": "26-04",
+     "p": 9830
+    },
+    {
+     "m": "26-05",
+     "p": 9830
+    },
+    {
+     "m": "26-06",
+     "p": 9850
+    },
+    {
+     "m": "26-07",
+     "p": 9810
+    },
+    {
+     "m": "26-08",
+     "p": 10080
+    },
+    {
+     "m": "26-09",
+     "p": 10040
+    },
+    {
+     "m": "26-10",
+     "p": 10020
+    },
+    {
+     "m": "26-11",
+     "p": 9960
+    }
+   ],
+   "link": "https://link.coupang.com/a/i6EI3S2EhM",
+   "web": true
+  },
   {
    "uid": "9564423641",
    "mall": "쿠팡",
@@ -12132,29 +12214,6 @@
     }
    ],
    "link": "http://app.ac/EjpK0va63",
-   "web": true
-  },
-  {
-   "uid": "3504612195",
-   "mall": "지마켓",
-   "title": "비플레인 녹두 약산성 클렌징폼 160ml 2개 진정마스크 1매",
-   "price": 22610,
-   "image": "https://gdimg.gmarket.co.kr/2326180646/goodsimage",
-   "sentAt": "2026-11-11T19:58:42.087+09:00",
-   "saving": 15,
-   "baseline": 26530,
-   "baselineNote": "판매글 12곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 11305
-   },
-   "comps": [
-    {
-     "name": "판매글 12곳 최저가",
-     "price": 26530
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2326180646",
    "web": true
   }
  ]
