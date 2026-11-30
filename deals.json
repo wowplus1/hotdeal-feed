@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-30T08:56:38.636+09:00",
+ "updated": "2026-11-30T09:03:09.895+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2135647708",
+   "mall": "쿠팡",
+   "title": "얼라이브 원스데일리 포 맨 멀티비타민 60정 1개",
+   "price": 17630,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/328811082474465-74aa84b0-6bc4-45bb-ad99-8db1dee02f74.jpg",
+   "sentAt": "2026-11-30T09:03:09.341+09:00",
+   "link": "https://link.coupang.com/a/i5tYdbvpdc"
+  },
   {
    "uid": "7111027735",
    "mall": "쿠팡",
@@ -1869,28 +1878,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/x1ARrZgB"
-  },
-  {
-   "uid": "9880283326",
-   "mall": "지마켓",
-   "title": "전복죽200g 3팩",
-   "price": 18960,
-   "image": "https://gdimg.gmarket.co.kr/4785160436/goodsimage",
-   "sentAt": "2026-11-25T11:16:22.633+09:00",
-   "saving": 34,
-   "baseline": 28920,
-   "baselineNote": "판매글 13곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 6320
-   },
-   "comps": [
-    {
-     "name": "판매글 13곳 최저가",
-     "price": 28920
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4785160436"
   }
  ]
 }
