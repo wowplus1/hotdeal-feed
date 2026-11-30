@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-30T17:52:50.354+09:00",
+ "updated": "2026-11-30T18:01:36.555+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8698226649",
+   "mall": "11번가",
+   "title": "오리온 베스트파이콤보 24입, 2개",
+   "price": 13210,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8521119579/B.webp?505253734",
+   "sentAt": "2026-11-30T18:01:35.840+09:00",
+   "link": "http://app.ac/Kjwwg9a13"
+  },
   {
    "uid": "1265954800",
    "mall": "지마켓",
@@ -1810,32 +1819,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iZpJwD4orA"
-  },
-  {
-   "uid": "4183615862",
-   "mall": "지마켓",
-   "title": "국내산 동치미 5kg",
-   "price": 8890,
-   "image": "https://gdimg.gmarket.co.kr/4910591868/goodsimage",
-   "sentAt": "2026-11-26T13:58:02.672+09:00",
-   "saving": 41,
-   "baseline": 15180,
-   "baselineNote": "90곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 178
-   },
-   "check": {
-    "market": 15180,
-    "malls": 90
-   },
-   "comps": [
-    {
-     "name": "90곳 중 최저",
-     "price": 15180
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4910591868"
   }
  ]
 }
