@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-30T09:03:09.895+09:00",
+ "updated": "2026-11-30T10:03:12.664+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8353307639",
+   "mall": "토스쇼핑",
+   "title": "쟌슨빌 오리지널 부대찌개 플러스, 965g, 2팩 + 라면사리, 2팩, 1세트",
+   "price": 14007,
+   "image": "https://shopping.toss.im/live/taca/ai/MzhlOWJi/TnNrczNIc2t4MEppY2ttUTAybnFtODhpSlZvRklreWlQTEx5aC9EUzJKST0.png",
+   "sentAt": "2026-11-30T10:03:11.893+09:00",
+   "link": "https://toss.shopping/_m/fhOvdbxv"
+  },
   {
    "uid": "2135647708",
    "mall": "쿠팡",
@@ -1856,28 +1865,6 @@
     }
    ],
    "link": "http://app.ac/KqD64R233"
-  },
-  {
-   "uid": "2534351097",
-   "mall": "토스쇼핑",
-   "title": "국산 영천 깐마늘, 중, 3kg, 1팩",
-   "price": 19890,
-   "image": "https://shopping.toss.im/live/taca/ai/NmRhZTA2/UVMwNDJFOW4xYXh5UGpKcWpUSzNYcmFaWGRDUk1BUXRpZDVzM1FwV3dIST0.png",
-   "sentAt": "2026-11-25T11:27:30.007+09:00",
-   "saving": 48,
-   "baseline": 38160,
-   "baselineNote": "판매글 5곳 최저가",
-   "unit": {
-    "label": "100g당",
-    "value": 663
-   },
-   "comps": [
-    {
-     "name": "판매글 5곳 최저가",
-     "price": 38160
-    }
-   ],
-   "link": "https://toss.shopping/_m/x1ARrZgB"
   }
  ]
 }
