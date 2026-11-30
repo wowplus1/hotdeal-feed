@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-30T10:11:12.530+09:00",
+ "updated": "2026-11-30T11:04:33.247+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3311695881",
+   "mall": "쿠팡",
+   "title": "마더케이 아기 지퍼백 4종 세트 S + M + L + XL 11,110원",
+   "price": 11110,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/217366144424295-0448a8a6-0a17-43f8-8044-1f23ceac4571.jpg",
+   "sentAt": "2026-11-30T11:04:32.512+09:00",
+   "link": "https://link.coupang.com/a/i5CCtJJgHY"
+  },
   {
    "uid": "9609645721",
    "mall": "GS SHOP",
@@ -1851,28 +1860,6 @@
     }
    ],
    "link": "http://app.ac/fqnn7n253"
-  },
-  {
-   "uid": "4200103756",
-   "mall": "쿠팡",
-   "title": "웅진 유기농 순한작두콩차 200ml 24개 10,800원",
-   "price": 10800,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/fc57/0773b555ef24a4d5920ab2c49c4268d4756ec3b02d4c935acb2ffcfc7373.jpg",
-   "sentAt": "2026-11-25T14:04:14.252+09:00",
-   "saving": 35,
-   "baseline": 16500,
-   "baselineNote": "판매글 3곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 450
-   },
-   "comps": [
-    {
-     "name": "판매글 3곳 최저가",
-     "price": 16500
-    }
-   ],
-   "link": "https://link.coupang.com/a/iXwXwDIPiS"
   }
  ]
 }
