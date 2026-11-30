@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-30T15:04:29.374+09:00",
+ "updated": "2026-11-30T15:58:17.456+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1918535629",
+   "mall": "쿠팡",
+   "title": "펩시 제로슈거 피치향 48개 355ml",
+   "price": 23630,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/039c4988-b687-4da1-b38c-1be5f70c80f4729229405806525818.png",
+   "sentAt": "2026-11-30T15:58:16.536+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 492
+   },
+   "link": "https://link.coupang.com/a/i5XDnCx5G0"
+  },
   {
    "uid": "3832296546",
    "mall": "쿠팡",
@@ -1782,28 +1795,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/TEzReuR2"
-  },
-  {
-   "uid": "6791421739",
-   "mall": "지마켓",
-   "title": "국산콩 100% 시골집 청국장 180g x 6개",
-   "price": 12800,
-   "image": "https://gdimg.gmarket.co.kr/4318086821/goodsimage",
-   "sentAt": "2026-11-25T16:31:18.056+09:00",
-   "saving": 34,
-   "baseline": 19380,
-   "baselineNote": "판매글 3곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 2133
-   },
-   "comps": [
-    {
-     "name": "판매글 3곳 최저가",
-     "price": 19380
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4318086821"
   }
  ]
 }
