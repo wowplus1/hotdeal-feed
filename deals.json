@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-30T19:01:51.479+09:00",
+ "updated": "2026-11-30T20:02:02.564+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5752797564",
+   "mall": "롯데온",
+   "title": "공용 클리프 에센셜 빅로고 맨투맨 OUTRM3112",
+   "price": 6900,
+   "image": "https://contents.lotteon.com/itemimage/20261103174314/LE/12/15/43/49/51/_1/28/95/05/06/4/LE1215434951_1289505064_1.jpg",
+   "sentAt": "2026-11-30T20:02:01.843+09:00",
+   "link": "http://app.ac/yjpAKMa13"
+  },
   {
    "uid": "8829888861",
    "mall": "지마켓",
@@ -1698,59 +1707,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/h8OPKsW2x2"
-  },
-  {
-   "uid": "9447353994",
-   "mall": "쿠팡",
-   "title": "오리온 미쯔 황치즈 6p 222g 2개",
-   "price": 4100,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4f1a94ee-e9ab-4e85-bf80-6c4cb58b39b78163685498903593492.png",
-   "sentAt": "2026-11-26T19:11:53.001+09:00",
-   "saving": 63,
-   "baseline": 11080,
-   "baselineNote": "최근 한 달 시세 · 51곳",
-   "unit": {
-    "label": "개당",
-    "value": 2050
-   },
-   "check": {
-    "market": 11080,
-    "malls": 51
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 11080
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 51곳",
-     "price": 11080
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-07",
-     "p": 11610
-    },
-    {
-     "m": "26-08",
-     "p": 11080
-    },
-    {
-     "m": "26-09",
-     "p": 11150
-    },
-    {
-     "m": "26-10",
-     "p": 11210
-    },
-    {
-     "m": "26-11",
-     "p": 11080
-    }
-   ],
-   "link": "https://link.coupang.com/a/hpiBScsju0"
   }
  ]
 }
