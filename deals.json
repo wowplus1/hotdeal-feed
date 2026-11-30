@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-30T18:01:36.555+09:00",
+ "updated": "2026-11-30T18:13:04.198+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1070495191",
+   "mall": "지마켓",
+   "title": "골목식당 포방터쭈꾸미 밀키트 500g X 3팩",
+   "price": 24890,
+   "image": "https://gdimg.gmarket.co.kr/2402464505/goodsimage",
+   "sentAt": "2026-11-30T18:13:03.603+09:00",
+   "saving": 38,
+   "baseline": 39900,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 8297
+   },
+   "check": {
+    "market": 39900,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 39900
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=2402464505"
+  },
   {
    "uid": "8698226649",
    "mall": "11번가",
@@ -1793,32 +1819,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iZuJmwf2tw"
-  },
-  {
-   "uid": "4897317626",
-   "mall": "쿠팡",
-   "title": "오리온 오감자 감자그라탕맛 95g 3개",
-   "price": 3950,
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/340491695397345-665fbbdc-9dcf-4563-8a96-9e6d7ae9bc83.jpg",
-   "sentAt": "2026-11-26T17:18:18.325+09:00",
-   "saving": 58,
-   "baseline": 9340,
-   "baselineNote": "22곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1317
-   },
-   "check": {
-    "market": 9340,
-    "malls": 22
-   },
-   "comps": [
-    {
-     "name": "22곳 중 최저",
-     "price": 9340
-    }
-   ],
-   "link": "https://link.coupang.com/a/iZpJwD4orA"
   }
  ]
 }
