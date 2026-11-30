@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-30T14:11:41.591+09:00",
+ "updated": "2026-11-30T15:04:29.374+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3832296546",
+   "mall": "쿠팡",
+   "title": "마녀공장 비피다 바이옴 앰플 토너 210ml 2개 11,800원",
+   "price": 11800,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/420193139498639-c057198b-7ce5-492a-abed-5ee08c5ea935.jpg",
+   "sentAt": "2026-11-30T15:04:28.779+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 5900
+   },
+   "link": "https://link.coupang.com/a/i5TLB2eebs"
+  },
   {
    "uid": "9217562296",
    "mall": "지마켓",
@@ -1791,28 +1804,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4318086821"
-  },
-  {
-   "uid": "1875683727",
-   "mall": "롯데온",
-   "title": "전라도 해남 절임배추 20kg",
-   "price": 24150,
-   "image": "https://contents.lotteon.com/itemimage/20261125155044/LO/28/14/87/95/71/_2/81/48/79/58/2/LO2814879571_2814879582_1.jpg",
-   "sentAt": "2026-11-25T16:08:32.516+09:00",
-   "saving": 22,
-   "baseline": 31110,
-   "baselineNote": "판매글 15곳 최저가",
-   "unit": {
-    "label": "100g당",
-    "value": 121
-   },
-   "comps": [
-    {
-     "name": "판매글 15곳 최저가",
-     "price": 31110
-    }
-   ],
-   "link": "http://app.ac/CEwXFqS33"
   }
  ]
 }
