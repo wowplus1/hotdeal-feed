@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-30T13:04:27.975+09:00",
+ "updated": "2026-11-30T14:11:41.591+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9217562296",
+   "mall": "지마켓",
+   "title": "블랙야크 공식 바람막이 스포츠티셔츠 아우터 모음",
+   "price": 69420,
+   "image": "https://gdimg.gmarket.co.kr/3972499161/goodsimage",
+   "sentAt": "2026-11-30T14:11:40.791+09:00",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=3972499161"
+  },
   {
    "uid": "1492796022",
    "mall": "쿠팡",
@@ -1804,28 +1813,6 @@
     }
    ],
    "link": "http://app.ac/CEwXFqS33"
-  },
-  {
-   "uid": "3545911130",
-   "mall": "쿠팡",
-   "title": "오레오오즈 시리얼, 450g, 2개",
-   "price": 10310,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/239114803017380-dc4ab663-350c-4501-b274-3b2970c32128.jpg",
-   "sentAt": "2026-11-25T15:36:38.071+09:00",
-   "saving": 48,
-   "baseline": 19950,
-   "baselineNote": "판매글 5곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 5155
-   },
-   "comps": [
-    {
-     "name": "판매글 5곳 최저가",
-     "price": 19950
-    }
-   ],
-   "link": "https://link.coupang.com/a/gK2hKKhp3Q"
   }
  ]
 }
