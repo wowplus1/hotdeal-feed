@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-30T15:58:17.456+09:00",
+ "updated": "2026-11-30T16:02:26.295+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1500709705",
+   "mall": "지마켓",
+   "title": "신세계푸드 한우 양해장국/사태곰탕 450g 5팩 중앙해장",
+   "price": 24230,
+   "image": "https://gdimg.gmarket.co.kr/4605177186/goodsimage",
+   "sentAt": "2026-11-30T16:02:25.757+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4846
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4605177186"
+  },
   {
    "uid": "1918535629",
    "mall": "쿠팡",
@@ -1777,24 +1790,6 @@
     }
    ],
    "link": "http://app.ac/8jpj35a83"
-  },
-  {
-   "uid": "3504600435",
-   "mall": "토스쇼핑",
-   "title": "켈로그 콘푸로스트, 600g, 1개 + 첵스초코, 570g, 1개",
-   "price": 9980,
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MTdkYTMy/QUxXeGx2S1kxTW42bmhITXM4eTBPUHp4K0l0U1BvUnl5MlQ4cGZRN1JsNEw.png",
-   "sentAt": "2026-11-25T17:44:41.713+09:00",
-   "saving": 32,
-   "baseline": 14690,
-   "baselineNote": "판매글 3곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 3곳 최저가",
-     "price": 14690
-    }
-   ],
-   "link": "https://toss.shopping/_m/TEzReuR2"
   }
  ]
 }
