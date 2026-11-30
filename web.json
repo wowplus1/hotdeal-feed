@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-01T00:07:17.666+09:00",
+ "updated": "2026-12-01T00:12:48.847+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "3882997840",
+   "mall": "지마켓",
+   "title": "26년 통영산 생굴 2kg",
+   "price": 19900,
+   "image": "https://gdimg.gmarket.co.kr/3472423899/goodsimage",
+   "sentAt": "2026-12-01T00:12:48.847+09:00",
+   "saving": 31,
+   "baseline": 28710,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 995
+   },
+   "check": {
+    "market": 28710,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 28710
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=3472423899",
+   "web": true
+  },
   {
    "uid": "6293239187",
    "mall": "지마켓",
@@ -12307,25 +12334,6 @@
     }
    ],
    "link": "http://app.ac/H3Cl2WJ43",
-   "web": true
-  },
-  {
-   "uid": "8487787256",
-   "mall": "11번가",
-   "title": "LG G5 25G523B 62cm 게이밍 모니터 IPS 200Hz 1ms HDR지원 3면슬림베젤",
-   "price": 179980,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9423184897/B.webp?789680992",
-   "sentAt": "2026-11-11T15:20:04.488+09:00",
-   "saving": 24,
-   "baseline": 236480,
-   "baselineNote": "판매글 9곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 9곳 최저가",
-     "price": 236480
-    }
-   ],
-   "link": "http://app.ac/oAVeu2563",
    "web": true
   }
  ]
