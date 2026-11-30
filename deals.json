@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-01T07:11:35.163+09:00",
+ "updated": "2026-12-01T08:06:24.222+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6385165958",
+   "mall": "지마켓",
+   "title": "수육 보쌈 400g 2팩 + 소스",
+   "price": 14380,
+   "image": "https://gdimg.gmarket.co.kr/2686732487/goodsimage",
+   "sentAt": "2026-12-01T08:06:23.623+09:00",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=2686732487"
+  },
   {
    "uid": "1847422081",
    "mall": "쿠팡",
@@ -1514,63 +1523,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4885267032"
-  },
-  {
-   "uid": "2945153045",
-   "mall": "쿠팡",
-   "title": "이클립스 페퍼민트향 캔디, 34g, 10개",
-   "price": 12600,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/ab88/56778d66958976ef08714f7cccc201e00cc1bc185f9ef063743ced4750f0.jpg",
-   "sentAt": "2026-11-27T10:53:03.302+09:00",
-   "saving": 33,
-   "baseline": 18680,
-   "baselineNote": "40곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1260
-   },
-   "check": {
-    "market": 18680,
-    "malls": 40
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 18900
-   },
-   "comps": [
-    {
-     "name": "40곳 중 최저",
-     "price": 18680
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 27150
-    },
-    {
-     "m": "26-01",
-     "p": 27760
-    },
-    {
-     "m": "26-04",
-     "p": 19600
-    },
-    {
-     "m": "26-05",
-     "p": 19440
-    },
-    {
-     "m": "26-10",
-     "p": 20650
-    },
-    {
-     "m": "26-11",
-     "p": 18900
-    }
-   ],
-   "link": "https://link.coupang.com/a/g1NOr20SYu"
   }
  ]
 }
