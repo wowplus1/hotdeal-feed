@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-30T17:11:27.386+09:00",
+ "updated": "2026-11-30T17:52:50.354+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1265954800",
+   "mall": "지마켓",
+   "title": "국내산 골드키위 3kg 실속",
+   "price": 13950,
+   "image": "https://gdimg.gmarket.co.kr/4857007190/goodsimage",
+   "sentAt": "2026-11-30T17:52:49.744+09:00",
+   "saving": 30,
+   "baseline": 19900,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 465
+   },
+   "check": {
+    "market": 19900,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 19900
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4857007190"
+  },
   {
    "uid": "1433783089",
    "mall": "지마켓",
@@ -1810,32 +1836,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4910591868"
-  },
-  {
-   "uid": "7726261756",
-   "mall": "쿠팡",
-   "title": "탐스제로 탄산음료 사과, 355ml, 48개",
-   "price": 20210,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/8c571a20-51a4-4f66-87a7-389157515b823700061183402753951.png",
-   "sentAt": "2026-11-25T21:17:18.159+09:00",
-   "saving": 35,
-   "baseline": 31320,
-   "baselineNote": "49곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 421
-   },
-   "check": {
-    "market": 31320,
-    "malls": 49
-   },
-   "comps": [
-    {
-     "name": "49곳 중 최저",
-     "price": 31320
-    }
-   ],
-   "link": "https://link.coupang.com/a/iX1Uz38p7k"
   }
  ]
 }
