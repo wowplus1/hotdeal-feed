@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-30T11:04:33.247+09:00",
+ "updated": "2026-11-30T12:22:01.215+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9827867272",
+   "mall": "11번가",
+   "title": "삼성공식파트너 하만카돈 LUNA 포터블 블루투스 스피커 루나",
+   "price": 88940,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/6/1/1/8/1/2/doOzu/6480611812_237744467.webp",
+   "sentAt": "2026-11-30T12:22:00.441+09:00",
+   "link": "http://app.ac/NECcpYS83"
+  },
   {
    "uid": "3311695881",
    "mall": "쿠팡",
@@ -1834,32 +1843,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iXCQwH7uF2"
-  },
-  {
-   "uid": "5159987104",
-   "mall": "롯데온",
-   "title": "플레이보이 패키지 드로즈 10매입 세트",
-   "price": 20270,
-   "image": "https://contents.lotteon.com/itemimage/20260408113107/LO/26/52/83/10/24/_2/65/28/31/02/5/LO2652831024_2652831025_1.jpg",
-   "sentAt": "2026-11-25T14:57:22.353+09:00",
-   "saving": 32,
-   "baseline": 29930,
-   "baselineNote": "14곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2027
-   },
-   "check": {
-    "market": 29930,
-    "malls": 14
-   },
-   "comps": [
-    {
-     "name": "14곳 중 최저",
-     "price": 29930
-    }
-   ],
-   "link": "http://app.ac/fqnn7n253"
   }
  ]
 }
