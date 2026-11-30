@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-30T20:02:02.564+09:00",
+ "updated": "2026-11-30T21:01:31.814+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4785298095",
+   "mall": "지마켓",
+   "title": "제주 감귤 노지귤 5kg L사이즈이상",
+   "price": 9820,
+   "image": "https://gdimg.gmarket.co.kr/4914322018/goodsimage",
+   "sentAt": "2026-11-30T21:01:31.016+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 196
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4914322018"
+  },
   {
    "uid": "5752797564",
    "mall": "롯데온",
@@ -1626,87 +1639,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iZGnP9EP7s"
-  },
-  {
-   "uid": "4944879534",
-   "mall": "쿠팡",
-   "title": "이클립스 피치, 34g, 8개",
-   "price": 10090,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/155740836159107-f9985969-50e9-4a40-bac7-6e3fd3d62958.jpg",
-   "sentAt": "2026-11-26T21:02:38.140+09:00",
-   "saving": 21,
-   "baseline": 12700,
-   "baselineNote": "705곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1261
-   },
-   "check": {
-    "market": 12700,
-    "malls": 705
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": false,
-    "low": 10000
-   },
-   "comps": [
-    {
-     "name": "705곳 중 최저",
-     "price": 12700
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 10000
-    },
-    {
-     "m": "26-01",
-     "p": 11200
-    },
-    {
-     "m": "26-02",
-     "p": 11200
-    },
-    {
-     "m": "26-03",
-     "p": 12400
-    },
-    {
-     "m": "26-04",
-     "p": 12400
-    },
-    {
-     "m": "26-05",
-     "p": 12320
-    },
-    {
-     "m": "26-06",
-     "p": 13230
-    },
-    {
-     "m": "26-07",
-     "p": 12780
-    },
-    {
-     "m": "26-08",
-     "p": 12230
-    },
-    {
-     "m": "26-09",
-     "p": 11890
-    },
-    {
-     "m": "26-10",
-     "p": 12510
-    },
-    {
-     "m": "26-11",
-     "p": 12700
-    }
-   ],
-   "link": "https://link.coupang.com/a/h8OPKsW2x2"
   }
  ]
 }
