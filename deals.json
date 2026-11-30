@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-30T12:22:01.215+09:00",
+ "updated": "2026-11-30T13:04:27.975+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1492796022",
+   "mall": "쿠팡",
+   "title": "만전김 곱창김 캔, 30g, 1개 2,540원",
+   "price": 2540,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/16/16/3/a401f8e6-fb30-43f6-9473-284af7abae86.jpg",
+   "sentAt": "2026-11-30T13:04:27.267+09:00",
+   "link": "https://link.coupang.com/a/i5LbXxVbEG"
+  },
   {
    "uid": "9827867272",
    "mall": "11번가",
@@ -1817,32 +1826,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gK2hKKhp3Q"
-  },
-  {
-   "uid": "8080120195",
-   "mall": "쿠팡",
-   "title": "해태제과 맛동산, 90g, 10개",
-   "price": 10480,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/411233890095199-0889751e-2786-427e-b38c-c1e4edeb277a.jpg",
-   "sentAt": "2026-11-25T15:27:50.910+09:00",
-   "saving": 22,
-   "baseline": 13470,
-   "baselineNote": "57곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1048
-   },
-   "check": {
-    "market": 13470,
-    "malls": 57
-   },
-   "comps": [
-    {
-     "name": "57곳 중 최저",
-     "price": 13470
-    }
-   ],
-   "link": "https://link.coupang.com/a/iXCQwH7uF2"
   }
  ]
 }
