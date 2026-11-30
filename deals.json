@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-30T10:03:12.664+09:00",
+ "updated": "2026-11-30T10:11:12.530+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9609645721",
+   "mall": "GS SHOP",
+   "title": "쟁여먹는 오리훈제 슬라이스 800g",
+   "price": 9900,
+   "image": "https://asset.m-gs.kr/prod/1134313434/1/280",
+   "sentAt": "2026-11-30T10:11:11.981+09:00",
+   "saving": 32,
+   "baseline": 14540,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 1238
+   },
+   "check": {
+    "market": 14540,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 14540
+    }
+   ],
+   "link": "http://app.ac/MjwO6Aa43"
+  },
   {
    "uid": "8353307639",
    "mall": "토스쇼핑",
@@ -1847,24 +1873,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iXwXwDIPiS"
-  },
-  {
-   "uid": "8037661588",
-   "mall": "GS SHOP",
-   "title": "네이처 센시티브 아기물티슈 70매 캡 10팩",
-   "price": 12900,
-   "image": "https://asset.m-gs.kr/prod/1037220347/1/550",
-   "sentAt": "2026-11-25T12:21:22.109+09:00",
-   "saving": 52,
-   "baseline": 26900,
-   "baselineNote": "판매글 4곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 4곳 최저가",
-     "price": 26900
-    }
-   ],
-   "link": "http://app.ac/KqD64R233"
   }
  ]
 }
