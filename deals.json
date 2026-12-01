@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T09:19:35.231+09:00",
+ "updated": "2026-12-01T10:01:36.352+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2423568757",
+   "mall": "지마켓",
+   "title": "농협안심한우 1등급 등심 200g x 4팩",
+   "price": 52980,
+   "image": "https://gdimg.gmarket.co.kr/4782754702/goodsimage",
+   "sentAt": "2026-12-01T10:01:35.527+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 13245
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4782754702"
+  },
   {
    "uid": "8820153418",
    "mall": "쿠팡",
@@ -1331,87 +1344,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4757782164"
-  },
-  {
-   "uid": "1404646289",
-   "mall": "쿠팡",
-   "title": "뻥이요 허니 50g 10개",
-   "price": 7900,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7fb8371d-1793-4f03-a3ba-08b8557ec621953279410090059432.png",
-   "sentAt": "2026-11-27T16:13:03.617+09:00",
-   "saving": 26,
-   "baseline": 10700,
-   "baselineNote": "45곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 790
-   },
-   "check": {
-    "market": 10700,
-    "malls": 45
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 9710
-   },
-   "comps": [
-    {
-     "name": "45곳 중 최저",
-     "price": 10700
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 9710
-    },
-    {
-     "m": "26-01",
-     "p": 10140
-    },
-    {
-     "m": "26-02",
-     "p": 10320
-    },
-    {
-     "m": "26-03",
-     "p": 10020
-    },
-    {
-     "m": "26-04",
-     "p": 10490
-    },
-    {
-     "m": "26-05",
-     "p": 10460
-    },
-    {
-     "m": "26-06",
-     "p": 10470
-    },
-    {
-     "m": "26-07",
-     "p": 10320
-    },
-    {
-     "m": "26-08",
-     "p": 10760
-    },
-    {
-     "m": "26-09",
-     "p": 10720
-    },
-    {
-     "m": "26-10",
-     "p": 10440
-    },
-    {
-     "m": "26-11",
-     "p": 10630
-    }
-   ],
-   "link": "https://link.coupang.com/a/i0ZZikRYSi"
   }
  ]
 }
