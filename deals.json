@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T13:03:01.067+09:00",
+ "updated": "2026-12-01T14:01:15.663+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5013475921",
+   "mall": "지마켓",
+   "title": "황제 삼겹살 항정살 반반세트 프리미엄 구이용 2kg",
+   "price": 34020,
+   "image": "https://gdimg.gmarket.co.kr/4788177013/goodsimage",
+   "sentAt": "2026-12-01T14:01:14.790+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1701
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4788177013"
+  },
   {
    "uid": "5721290683",
    "mall": "지마켓",
@@ -1236,19 +1249,6 @@
     "value": 291
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4780838614"
-  },
-  {
-   "uid": "7764588266",
-   "mall": "롯데온",
-   "title": "국내산 대패 냉동 돈삼겹살 1kg",
-   "price": 13610,
-   "image": "https://contents.lotteon.com/itemimage/20261128170050/LO/28/14/03/45/71/_2/81/40/34/57/2/LO2814034571_2814034572_1.jpg",
-   "sentAt": "2026-11-28T18:02:15.434+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1361
-   },
-   "link": "http://app.ac/LEwISoS23"
   }
  ]
 }
