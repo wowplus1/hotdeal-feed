@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-01T20:02:31.587+09:00",
+ "updated": "2026-12-01T20:03:38.032+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4991146267",
+   "mall": "지마켓",
+   "title": "닥터스베스트 MSM 옵티MSM 함유 1500mg 120정 3개",
+   "price": 33270,
+   "image": "https://gdimg.gmarket.co.kr/2904299207/goodsimage",
+   "sentAt": "2026-12-01T20:03:37.317+09:00",
+   "saving": 22,
+   "baseline": 42810,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 11090
+   },
+   "check": {
+    "market": 42810,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 42810
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=2904299207"
+  },
   {
    "uid": "3605096685",
    "mall": "지마켓",
@@ -1196,19 +1222,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4717154401"
-  },
-  {
-   "uid": "9949066763",
-   "mall": "쿠팡",
-   "title": "오리온 초코칩쿠키 말차라떼맛, 104g, 2개",
-   "price": 2880,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/bc0d0446-dfb3-4248-9b93-a050c875ca703618964286666109448.png",
-   "sentAt": "2026-11-29T18:38:14.027+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1440
-   },
-   "link": "https://link.coupang.com/a/i4arfaQ1GC"
   }
  ]
 }
