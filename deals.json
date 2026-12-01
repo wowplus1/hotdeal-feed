@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T12:05:12.066+09:00",
+ "updated": "2026-12-01T13:03:01.067+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5721290683",
+   "mall": "지마켓",
+   "title": "라인바싸 플레인 40개",
+   "price": 13990,
+   "image": "https://gdimg.gmarket.co.kr/4316912964/goodsimage",
+   "sentAt": "2026-12-01T13:03:00.274+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 350
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4316912964"
+  },
   {
    "uid": "7808861834",
    "mall": "쿠팡",
@@ -1236,15 +1249,6 @@
     "value": 1361
    },
    "link": "http://app.ac/LEwISoS23"
-  },
-  {
-   "uid": "6220739994",
-   "mall": "지마켓",
-   "title": "세븐에이트 새치 염색약 2개+염색도구+샴푸5매",
-   "price": 9900,
-   "image": "https://gdimg.gmarket.co.kr/122773099/goodsimage",
-   "sentAt": "2026-11-28T17:01:17.637+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=122773099"
   }
  ]
 }
