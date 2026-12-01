@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-01T10:01:36.352+09:00",
+ "updated": "2026-12-01T10:43:20.404+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9991414184",
+   "mall": "쿠팡",
+   "title": "오뚜기 오뚜기밥 오곡 210g 18개",
+   "price": 19760,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/923e/dae74a89df08b6c54b01b950ce7bb4f672d8a049caecfa78b3b610b7a705.jpg",
+   "sentAt": "2026-12-01T10:43:19.615+09:00",
+   "saving": 20,
+   "baseline": 24620,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1098
+   },
+   "check": {
+    "market": 24620,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 24620
+    }
+   ],
+   "link": "https://link.coupang.com/a/i7f1u1Az1g"
+  },
   {
    "uid": "2423568757",
    "mall": "지마켓",
@@ -1291,59 +1317,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261125171431/LO/28/23/69/97/78/_2/82/36/99/77/9/LO2823699778_2823699779_1.jpg",
    "sentAt": "2026-11-28T12:46:34.509+09:00",
    "link": "http://app.ac/WtnM7lM43"
-  },
-  {
-   "uid": "2703409498",
-   "mall": "지마켓",
-   "title": "삼성 갤럭시 버즈4 프로 SM-R640 블루투스 무선 관부가세 포함",
-   "price": 208500,
-   "image": "https://gdimg.gmarket.co.kr/4757782164/goodsimage",
-   "sentAt": "2026-11-27T21:58:10.576+09:00",
-   "saving": 31,
-   "baseline": 301330,
-   "baselineNote": "최근 한 달 시세 · 217곳",
-   "check": {
-    "market": 301330,
-    "malls": 217
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 223000
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 217곳",
-     "price": 301330
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-06",
-     "p": 223000
-    },
-    {
-     "m": "26-07",
-     "p": 310770
-    },
-    {
-     "m": "26-08",
-     "p": 317990
-    },
-    {
-     "m": "26-09",
-     "p": 309880
-    },
-    {
-     "m": "26-10",
-     "p": 298830
-    },
-    {
-     "m": "26-11",
-     "p": 298620
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4757782164"
   }
  ]
 }
