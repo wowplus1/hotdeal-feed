@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-01T18:28:28.260+09:00",
+ "updated": "2026-12-01T18:38:24.588+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7824804198",
+   "mall": "지마켓",
+   "title": "크라운제과 크림블 순크림 300g 4개",
+   "price": 11350,
+   "image": "https://gdimg.gmarket.co.kr/4834761693/goodsimage",
+   "sentAt": "2026-12-01T18:38:23.803+09:00",
+   "saving": 21,
+   "baseline": 14330,
+   "baselineNote": "최근 한 달 시세 · 34곳",
+   "unit": {
+    "label": "개당",
+    "value": 2838
+   },
+   "check": {
+    "market": 14330,
+    "malls": 34
+   },
+   "hist": {
+    "months": 1,
+    "cheaper": true,
+    "low": 11940
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 34곳",
+     "price": 14330
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-09",
+     "p": 16910
+    },
+    {
+     "m": "26-10",
+     "p": 16320
+    },
+    {
+     "m": "26-11",
+     "p": 11940
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4834761693"
+  },
   {
    "uid": "2716184537",
    "mall": "지마켓",
@@ -1224,15 +1269,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hURQ5pOzDg"
-  },
-  {
-   "uid": "2311294477",
-   "mall": "롯데온",
-   "title": "1++등급 한우채끝살 300g+300g",
-   "price": 66500,
-   "image": "https://contents.lotteon.com/itemimage/20260831212403/LO/26/05/81/95/13/_2/60/58/19/51/4/LO2605819513_2605819514_1.png",
-   "sentAt": "2026-11-29T15:01:26.261+09:00",
-   "link": "http://app.ac/dqnwWz233"
   }
  ]
 }
