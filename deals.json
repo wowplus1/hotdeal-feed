@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-01T17:01:04.382+09:00",
+ "updated": "2026-12-01T17:07:00.336+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2044860197",
+   "mall": "지마켓",
+   "title": "오리온 썬 대파크림치즈 80g 12개입",
+   "price": 11650,
+   "image": "https://gdimg.gmarket.co.kr/4832612634/goodsimage",
+   "sentAt": "2026-12-01T17:06:59.758+09:00",
+   "saving": 38,
+   "baseline": 18670,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 971
+   },
+   "check": {
+    "market": 18670,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 18670
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4832612634"
+  },
   {
    "uid": "4793903835",
    "mall": "지마켓",
@@ -1236,19 +1262,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/i31Z52x820"
-  },
-  {
-   "uid": "1651245814",
-   "mall": "11번가",
-   "title": "제주 순살고등어 6~7팩 99.9%가시제거",
-   "price": 19730,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9261634903/B.webp?899201575",
-   "sentAt": "2026-11-29T11:01:14.688+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2819
-   },
-   "link": "http://app.ac/Ebpuocl63"
   }
  ]
 }
