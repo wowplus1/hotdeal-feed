@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-01T17:21:36.037+09:00",
+ "updated": "2026-12-01T18:02:22.977+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7000564373",
+   "mall": "지마켓",
+   "title": "제주감귤 노지 중대과 9kg",
+   "price": 9300,
+   "image": "https://gdimg.gmarket.co.kr/4917980883/goodsimage",
+   "sentAt": "2026-12-01T18:02:22.165+09:00",
+   "saving": 23,
+   "baseline": 12030,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 103
+   },
+   "check": {
+    "market": 12030,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 12030
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4917980883"
+  },
   {
    "uid": "4744254457",
    "mall": "지마켓",
@@ -1194,15 +1220,6 @@
     "value": 1416
    },
    "link": "https://link.coupang.com/a/gus1IT5hlY"
-  },
-  {
-   "uid": "3637057029",
-   "mall": "11번가",
-   "title": "햄가득부대찌개 의정부식 사골부대찌개 3가지햄 신선야채 밀키트",
-   "price": 6180,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/9/2/1/8/8/9/Nmbxh/2825921889_238667072.webp",
-   "sentAt": "2026-11-29T13:28:20.640+09:00",
-   "link": "http://app.ac/GqnuSV283"
   }
  ]
 }
