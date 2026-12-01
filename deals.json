@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T16:07:13.002+09:00",
+ "updated": "2026-12-01T16:48:07.579+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9922568462",
+   "mall": "지마켓",
+   "title": "정품 햇 부사사과 대과 5kg 15 20과 내외",
+   "price": 15000,
+   "image": "https://gdimg.gmarket.co.kr/4919854144/goodsimage",
+   "sentAt": "2026-12-01T16:48:06.980+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 300
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4919854144"
+  },
   {
    "uid": "8534785568",
    "mall": "지마켓",
@@ -1249,32 +1262,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4380479947"
-  },
-  {
-   "uid": "7009627595",
-   "mall": "쿠팡",
-   "title": "웅진 생차 호지차, 500ml, 20개",
-   "price": 10930,
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/07/11/8/3db23ebd-56a9-4993-aff3-4f7c1d56e00d.jpg",
-   "sentAt": "2026-11-29T10:12:03.899+09:00",
-   "saving": 26,
-   "baseline": 14790,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 547
-   },
-   "check": {
-    "market": 14790,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 14790
-    }
-   ],
-   "link": "https://link.coupang.com/a/i3TXanOJzw"
   }
  ]
 }
