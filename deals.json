@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-01T09:03:12.748+09:00",
+ "updated": "2026-12-01T09:19:35.231+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8820153418",
+   "mall": "쿠팡",
+   "title": "토레타 무라벨 이온음료, 340ml, 20개",
+   "price": 11850,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/60e2/371236cf8f80dafb32d5de8e9c0b451aafaac9ec374992cfa978595cc77e.png",
+   "sentAt": "2026-12-01T09:19:34.431+09:00",
+   "saving": 27,
+   "baseline": 16200,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 593
+   },
+   "check": {
+    "market": 16200,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 16200
+    }
+   ],
+   "link": "https://link.coupang.com/a/giLIMNKeMS"
+  },
   {
    "uid": "5948425151",
    "mall": "토스쇼핑",
@@ -1386,87 +1412,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/i0ZZikRYSi"
-  },
-  {
-   "uid": "3492264027",
-   "mall": "GS SHOP",
-   "title": "제주 삼다수 무라벨 2L X 6병",
-   "price": 3800,
-   "image": "https://asset.m-gs.kr/prod/65430051/1/550",
-   "sentAt": "2026-11-27T15:17:40.779+09:00",
-   "saving": 27,
-   "baseline": 5210,
-   "baselineNote": "356곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 633
-   },
-   "check": {
-    "market": 5210,
-    "malls": 356
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": false,
-    "low": 2480
-   },
-   "comps": [
-    {
-     "name": "356곳 중 최저",
-     "price": 5210
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 2480
-    },
-    {
-     "m": "26-01",
-     "p": 2480
-    },
-    {
-     "m": "26-02",
-     "p": 2480
-    },
-    {
-     "m": "26-03",
-     "p": 2480
-    },
-    {
-     "m": "26-04",
-     "p": 2480
-    },
-    {
-     "m": "26-05",
-     "p": 3410
-    },
-    {
-     "m": "26-06",
-     "p": 3430
-    },
-    {
-     "m": "26-07",
-     "p": 3590
-    },
-    {
-     "m": "26-08",
-     "p": 3880
-    },
-    {
-     "m": "26-09",
-     "p": 3980
-    },
-    {
-     "m": "26-10",
-     "p": 5330
-    },
-    {
-     "m": "26-11",
-     "p": 5200
-    }
-   ],
-   "link": "http://app.ac/lbGriml33"
   }
  ]
 }
