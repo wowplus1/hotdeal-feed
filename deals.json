@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-01T18:38:24.588+09:00",
+ "updated": "2026-12-01T18:42:46.686+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8607641719",
+   "mall": "지마켓",
+   "title": "신의주찹쌀순대 순대국 오리지널맛 600g 5팩",
+   "price": 20290,
+   "image": "https://gdimg.gmarket.co.kr/4695684330/goodsimage",
+   "sentAt": "2026-12-01T18:42:46.138+09:00",
+   "saving": 21,
+   "baseline": 25670,
+   "baselineNote": "같은 상품 8곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4058
+   },
+   "check": {
+    "market": 25670,
+    "malls": 8
+   },
+   "comps": [
+    {
+     "name": "같은 상품 8곳 중 최저",
+     "price": 25670
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4695684330"
+  },
   {
    "uid": "7824804198",
    "mall": "지마켓",
@@ -1243,32 +1269,6 @@
    "image": "https://contents.lotteon.com/itemimage/20260930160848/LO/27/83/42/76/36/_2/78/34/27/63/7/LO2783427636_2783427637_1.jpg",
    "sentAt": "2026-11-29T17:01:02.931+09:00",
    "link": "http://app.ac/vbG6wml83"
-  },
-  {
-   "uid": "7199196799",
-   "mall": "쿠팡",
-   "title": "씨그램 플레인 무라벨, 350ml, 24개",
-   "price": 10040,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/aa73/0f03968019312357931878718c21b2c5725b43bc6c128c8bfefc9b981f12.jpg",
-   "sentAt": "2026-11-29T16:02:30.982+09:00",
-   "saving": 33,
-   "baseline": 15030,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 418
-   },
-   "check": {
-    "market": 15030,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 15030
-    }
-   ],
-   "link": "https://link.coupang.com/a/hURQ5pOzDg"
   }
  ]
 }
