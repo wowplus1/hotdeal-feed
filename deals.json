@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-01T14:17:28.486+09:00",
+ "updated": "2026-12-01T14:47:28.790+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5814839827",
+   "mall": "쿠팡",
+   "title": "파워에이드 제로 라임향 무라벨, 355ml, 20개",
+   "price": 14400,
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/03/12/18/6/f9316b84-a0f4-4d94-aca0-d9512231b9e0.jpg",
+   "sentAt": "2026-12-01T14:47:28.216+09:00",
+   "saving": 25,
+   "baseline": 19120,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 720
+   },
+   "check": {
+    "market": 19120,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 19120
+    }
+   ],
+   "link": "https://link.coupang.com/a/gEnA3JXdaS"
+  },
   {
    "uid": "1987102973",
    "mall": "11번가",
@@ -1253,15 +1279,6 @@
     "value": 192
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4566339757"
-  },
-  {
-   "uid": "7320312496",
-   "mall": "롯데온",
-   "title": "데일리 치노 팬츠",
-   "price": 21910,
-   "image": "https://contents.lotteon.com/itemimage/20261022111753/LE/12/22/74/51/74/_1/33/83/37/93/7/LE1222745174_1338337937_1.jpg",
-   "sentAt": "2026-11-28T20:03:03.723+09:00",
-   "link": "http://app.ac/1tnMQZM23"
   }
  ]
 }
