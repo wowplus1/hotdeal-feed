@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-01T18:02:22.977+09:00",
+ "updated": "2026-12-01T18:28:28.260+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2716184537",
+   "mall": "지마켓",
+   "title": "홍대쭈꾸미 500g 4팩 구성",
+   "price": 35880,
+   "image": "https://gdimg.gmarket.co.kr/2248529955/goodsimage",
+   "sentAt": "2026-12-01T18:28:27.526+09:00",
+   "saving": 26,
+   "baseline": 48330,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 8970
+   },
+   "check": {
+    "market": 48330,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 48330
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=2248529955"
+  },
   {
    "uid": "7000564373",
    "mall": "지마켓",
@@ -1207,19 +1233,6 @@
    "image": "https://contents.lotteon.com/itemimage/20260831212403/LO/26/05/81/95/13/_2/60/58/19/51/4/LO2605819513_2605819514_1.png",
    "sentAt": "2026-11-29T15:01:26.261+09:00",
    "link": "http://app.ac/dqnwWz233"
-  },
-  {
-   "uid": "4103018333",
-   "mall": "쿠팡",
-   "title": "이클립스 캔디 포도향, 34g, 8개",
-   "price": 11330,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/08/9/7/0890b3af-fcd7-4fe2-9d17-f2208237162f.jpg",
-   "sentAt": "2026-11-29T14:13:26.373+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1416
-   },
-   "link": "https://link.coupang.com/a/gus1IT5hlY"
   }
  ]
 }
