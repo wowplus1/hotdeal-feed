@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-02T07:38:20.196+09:00",
+ "updated": "2026-12-02T08:17:10.643+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3152173826",
+   "mall": "쿠팡",
+   "title": "가그린 제로 구강청결제 750ml 2개",
+   "price": 6390,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/117456210649321-be965565-57f8-4cf2-b1c1-42f454468c61.jpg",
+   "sentAt": "2026-12-02T08:17:09.901+09:00",
+   "saving": 40,
+   "baseline": 10600,
+   "baselineNote": "76곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 3195
+   },
+   "check": {
+    "market": 10600,
+    "malls": 76
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9600
+   },
+   "comps": [
+    {
+     "name": "76곳 중 최저",
+     "price": 10600
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 9970
+    },
+    {
+     "m": "26-02",
+     "p": 9770
+    },
+    {
+     "m": "26-03",
+     "p": 9870
+    },
+    {
+     "m": "26-04",
+     "p": 9770
+    },
+    {
+     "m": "26-05",
+     "p": 9870
+    },
+    {
+     "m": "26-06",
+     "p": 9970
+    },
+    {
+     "m": "26-07",
+     "p": 10290
+    },
+    {
+     "m": "26-08",
+     "p": 10170
+    },
+    {
+     "m": "26-09",
+     "p": 9600
+    },
+    {
+     "m": "26-10",
+     "p": 10180
+    },
+    {
+     "m": "26-11",
+     "p": 10410
+    },
+    {
+     "m": "26-12",
+     "p": 11040
+    }
+   ],
+   "link": "https://link.coupang.com/a/i8KuBRok5Q"
+  },
   {
    "uid": "2511538858",
    "mall": "쿠팡",
@@ -1345,19 +1426,6 @@
    "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/172812595128413-f1dc48cb-af14-4c59-a372-38f31a3dee9e.jpg",
    "sentAt": "2026-11-30T08:56:38.034+09:00",
    "link": "https://link.coupang.com/a/i5tuAmdq1c"
-  },
-  {
-   "uid": "1186065204",
-   "mall": "쿠팡",
-   "title": "치큐 스팀 닭가슴살 100g 오리지널 30개",
-   "price": 31620,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f83a/b1569afd891f2f886edb4b5b2fbd4b8de7dbe04a2f4ea52443e7affcdb3f.jpg",
-   "sentAt": "2026-11-30T08:22:55.716+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1054
-   },
-   "link": "https://link.coupang.com/a/i5q2RXecyy"
   }
  ]
 }
