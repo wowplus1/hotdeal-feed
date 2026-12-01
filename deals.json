@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-01T17:07:00.336+09:00",
+ "updated": "2026-12-01T17:21:36.037+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4744254457",
+   "mall": "지마켓",
+   "title": "스팸 25%라이트 340g 3개 + 클래식 340g 3개",
+   "price": 19900,
+   "image": "https://gdimg.gmarket.co.kr/4645750193/goodsimage",
+   "sentAt": "2026-12-01T17:21:35.418+09:00",
+   "saving": 36,
+   "baseline": 31330,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 31330,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 31330
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4645750193"
+  },
   {
    "uid": "2044860197",
    "mall": "지마켓",
@@ -1181,87 +1203,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/9/2/1/8/8/9/Nmbxh/2825921889_238667072.webp",
    "sentAt": "2026-11-29T13:28:20.640+09:00",
    "link": "http://app.ac/GqnuSV283"
-  },
-  {
-   "uid": "5502561389",
-   "mall": "쿠팡",
-   "title": "프렌치카페 로스터리 카페오레, 200ml, 20개 14,050원",
-   "price": 14050,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/45639900829677-a4949fde-c96b-4f47-afa4-2206ff2c27b5.png",
-   "sentAt": "2026-11-29T12:04:38.490+09:00",
-   "saving": 38,
-   "baseline": 22680,
-   "baselineNote": "최근 한 달 시세 · 26곳",
-   "unit": {
-    "label": "개당",
-    "value": 703
-   },
-   "check": {
-    "market": 22680,
-    "malls": 26
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 18700
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 26곳",
-     "price": 22680
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 19550
-    },
-    {
-     "m": "26-01",
-     "p": 19550
-    },
-    {
-     "m": "26-02",
-     "p": 22880
-    },
-    {
-     "m": "26-03",
-     "p": 27100
-    },
-    {
-     "m": "26-04",
-     "p": 23400
-    },
-    {
-     "m": "26-05",
-     "p": 19810
-    },
-    {
-     "m": "26-06",
-     "p": 18700
-    },
-    {
-     "m": "26-07",
-     "p": 19900
-    },
-    {
-     "m": "26-08",
-     "p": 19900
-    },
-    {
-     "m": "26-09",
-     "p": 22000
-    },
-    {
-     "m": "26-10",
-     "p": 21760
-    },
-    {
-     "m": "26-11",
-     "p": 22680
-    }
-   ],
-   "link": "https://link.coupang.com/a/i31Z52x820"
   }
  ]
 }
