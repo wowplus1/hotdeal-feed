@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T16:48:07.579+09:00",
+ "updated": "2026-12-01T17:01:04.382+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4793903835",
+   "mall": "지마켓",
+   "title": "12브릭스 고당도 스위트 유라 실생 감귤 로얄과 4kg",
+   "price": 12950,
+   "image": "https://gdimg.gmarket.co.kr/4650545364/goodsimage",
+   "sentAt": "2026-12-01T17:01:03.461+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 324
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4650545364"
+  },
   {
    "uid": "9922568462",
    "mall": "지마켓",
@@ -1236,32 +1249,6 @@
     "value": 2819
    },
    "link": "http://app.ac/Ebpuocl63"
-  },
-  {
-   "uid": "9561522587",
-   "mall": "지마켓",
-   "title": "한우 투뿔 국거리 600g",
-   "price": 17900,
-   "image": "https://gdimg.gmarket.co.kr/4380479947/goodsimage",
-   "sentAt": "2026-11-29T10:17:23.539+09:00",
-   "saving": 29,
-   "baseline": 25110,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 2983
-   },
-   "check": {
-    "market": 25110,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 25110
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4380479947"
   }
  ]
 }
