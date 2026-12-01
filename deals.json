@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-01T14:48:39.347+09:00",
+ "updated": "2026-12-01T15:03:25.044+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8140892738",
+   "mall": "11번가",
+   "title": "당일손질 1++ 투뿔 한우 등심400g/스테이크용",
+   "price": 29670,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/1/8/4/9/7/5/hGKaJ/9398184975_B.webp",
+   "sentAt": "2026-12-01T15:03:24.409+09:00",
+   "link": "http://app.ac/NtnwEiM43"
+  },
   {
    "uid": "7478635592",
    "mall": "11번가",
@@ -1321,32 +1330,6 @@
     "value": 2208
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=2770963215"
-  },
-  {
-   "uid": "4801319489",
-   "mall": "쿠팡",
-   "title": "도브 바디 스크럽 금목서향, 298g, 10,800원",
-   "price": 10800,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/29/9/1/53b19b17-531d-43b8-be87-2ff5d71892d3.jpg",
-   "sentAt": "2026-11-28T21:04:26.571+09:00",
-   "saving": 32,
-   "baseline": 15890,
-   "baselineNote": "최근 한 달 시세 · 102곳",
-   "unit": {
-    "label": "100g당",
-    "value": 3624
-   },
-   "check": {
-    "market": 15890,
-    "malls": 102
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 102곳",
-     "price": 15890
-    }
-   ],
-   "link": "https://link.coupang.com/a/i2ZGyYeyDA"
   }
  ]
 }
