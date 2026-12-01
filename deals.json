@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-01T20:03:38.032+09:00",
+ "updated": "2026-12-01T20:23:03.765+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6496037776",
+   "mall": "11번가",
+   "title": "앙블랑 아기물티슈 그랜드 네이비 캡형 70매X20팩",
+   "price": 22870,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/7407909161/B.webp",
+   "sentAt": "2026-12-01T20:23:02.882+09:00",
+   "saving": 31,
+   "baseline": 33310,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 33310,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 33310
+    }
+   ],
+   "link": "http://app.ac/5AGKnn583"
+  },
   {
    "uid": "4991146267",
    "mall": "지마켓",
@@ -1196,32 +1218,6 @@
     "value": 120
    },
    "link": "http://app.ac/nbpxknl13"
-  },
-  {
-   "uid": "1428785980",
-   "mall": "지마켓",
-   "title": "훈제 메추리알 15g 40개입",
-   "price": 19960,
-   "image": "https://gdimg.gmarket.co.kr/4717154401/goodsimage",
-   "sentAt": "2026-11-29T19:03:16.763+09:00",
-   "saving": 23,
-   "baseline": 25840,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 499
-   },
-   "check": {
-    "market": 25840,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 25840
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4717154401"
   }
  ]
 }
