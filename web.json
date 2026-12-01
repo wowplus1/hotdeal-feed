@@ -1,7 +1,77 @@
 {
- "updated": "2026-12-01T17:41:24.768+09:00",
+ "updated": "2026-12-01T17:43:26.465+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "1374942078",
+   "mall": "11번가",
+   "title": "ASRock 스틸레전드 SL-850G 80PLUS플래티넘 풀모듈러 ATX3.1",
+   "price": 138910,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/2/8/6/6/2/5/cLZVJ/9782286625_B.webp",
+   "sentAt": "2026-12-01T17:43:26.465+09:00",
+   "saving": 17,
+   "baseline": 167700,
+   "baselineNote": "최근 한 달 시세 · 75곳",
+   "unit": {
+    "label": "100g당",
+    "value": 16342
+   },
+   "check": {
+    "market": 167700,
+    "malls": 75
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 152150
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 75곳",
+     "price": 167700
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-03",
+     "p": 152150
+    },
+    {
+     "m": "26-04",
+     "p": 178990
+    },
+    {
+     "m": "26-05",
+     "p": 170140
+    },
+    {
+     "m": "26-06",
+     "p": 167210
+    },
+    {
+     "m": "26-07",
+     "p": 172960
+    },
+    {
+     "m": "26-08",
+     "p": 173000
+    },
+    {
+     "m": "26-09",
+     "p": 161100
+    },
+    {
+     "m": "26-10",
+     "p": 162853
+    },
+    {
+     "m": "26-11",
+     "p": 162850
+    }
+   ],
+   "link": "http://app.ac/5Ew6WeS93",
+   "web": true
+  },
   {
    "uid": "4973269101",
    "mall": "11번가",
@@ -12242,29 +12312,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/8/5/2/4/1/2/nPYMC/7700852412_B.webp",
    "sentAt": "2026-11-11T22:12:55.442+09:00",
    "link": "http://app.ac/LAVeY6573",
-   "web": true
-  },
-  {
-   "uid": "3203384598",
-   "mall": "쿠팡",
-   "title": "애경바세린 데일리 모이스처 바디로션 450ml 2,780원",
-   "price": 2780,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/179937400568482-7cd760b4-b1d5-4d68-a828-e63dcbc2bf65.png",
-   "sentAt": "2026-11-11T22:01:33.043+09:00",
-   "saving": 29,
-   "baseline": 3920,
-   "baselineNote": "343곳 중 최저",
-   "check": {
-    "market": 3920,
-    "malls": 343
-   },
-   "comps": [
-    {
-     "name": "343곳 중 최저",
-     "price": 3920
-    }
-   ],
-   "link": "https://link.coupang.com/a/iAQBQEOf48",
    "web": true
   }
  ]
