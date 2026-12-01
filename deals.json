@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T19:02:07.878+09:00",
+ "updated": "2026-12-01T19:07:19.916+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8743561652",
+   "mall": "토스쇼핑",
+   "title": "제주감귤, 10kg, 1개",
+   "price": 8900,
+   "image": "https://shopping.toss.im/live/temp/2026-11-20/83d14602-f070-4307-b2a1-b5c35c986372.png",
+   "sentAt": "2026-12-01T19:07:19.318+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 89
+   },
+   "link": "https://toss.shopping/_m/FDUPUvOx"
+  },
   {
    "uid": "5863507086",
    "mall": "롯데온",
@@ -1264,15 +1277,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/VzNiOD19"
-  },
-  {
-   "uid": "5234273294",
-   "mall": "지마켓",
-   "title": "카파 중량 웰론 패딩",
-   "price": 50900,
-   "image": "https://gdimg.gmarket.co.kr/4914620434/goodsimage",
-   "sentAt": "2026-11-29T18:03:04.766+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4914620434"
   }
  ]
 }
