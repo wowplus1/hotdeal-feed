@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T15:03:25.044+09:00",
+ "updated": "2026-12-01T15:53:25.514+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4353012036",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 쌀로별 고소한맛, 78g, 4개",
+   "price": 3480,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/91ccc5b8-405a-4619-a84e-652f3d5f6f5910327742567048698605.png",
+   "sentAt": "2026-12-01T15:53:24.750+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 870
+   },
+   "link": "https://link.coupang.com/a/gQaDSD29i8"
+  },
   {
    "uid": "8140892738",
    "mall": "11번가",
@@ -1317,19 +1330,6 @@
    "image": "https://gdimg.gmarket.co.kr/4607203611/goodsimage",
    "sentAt": "2026-11-29T09:12:29.065+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=4607203611"
-  },
-  {
-   "uid": "8663192606",
-   "mall": "지마켓",
-   "title": "밀카 타블렛 초콜릿 12개 맛선택",
-   "price": 26500,
-   "image": "https://gdimg.gmarket.co.kr/2770963215/goodsimage",
-   "sentAt": "2026-11-29T08:37:32.195+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2208
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=2770963215"
   }
  ]
 }
