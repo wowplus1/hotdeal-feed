@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-01T11:02:44.424+09:00",
+ "updated": "2026-12-01T11:23:06.221+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7886235444",
+   "mall": "지마켓",
+   "title": "베르데 엑스트라 버진 핸드피킹 올리브오일 1000ml",
+   "price": 19900,
+   "image": "https://gdimg.gmarket.co.kr/4580267746/goodsimage",
+   "sentAt": "2026-12-01T11:23:05.627+09:00",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4580267746"
+  },
   {
    "uid": "3122579087",
    "mall": "토스쇼핑",
@@ -1308,15 +1317,6 @@
     "value": 13255
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4157511492"
-  },
-  {
-   "uid": "6974036363",
-   "mall": "지마켓",
-   "title": "한입삼겹살 500g x 4팩 총 2kg",
-   "price": 18810,
-   "image": "https://gdimg.gmarket.co.kr/4808106255/goodsimage",
-   "sentAt": "2026-11-28T13:02:13.268+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4808106255"
   }
  ]
 }
