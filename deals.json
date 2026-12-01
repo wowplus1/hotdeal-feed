@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T11:56:26.288+09:00",
+ "updated": "2026-12-01T12:05:12.066+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7808861834",
+   "mall": "쿠팡",
+   "title": "일리 볼드 로스트 인텐소 캡슐커피 6.7g*21개입*1개",
+   "price": 10990,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/43903717961606-a77261af-97df-4b32-8f79-b8fb1957807c.jpg",
+   "sentAt": "2026-12-01T12:05:11.476+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 523
+   },
+   "link": "https://link.coupang.com/a/g4SJ6uYMa4"
+  },
   {
    "uid": "6664536222",
    "mall": "토스쇼핑",
@@ -1232,87 +1245,6 @@
    "image": "https://gdimg.gmarket.co.kr/122773099/goodsimage",
    "sentAt": "2026-11-28T17:01:17.637+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=122773099"
-  },
-  {
-   "uid": "1561604362",
-   "mall": "쿠팡",
-   "title": "몰티져스 펀사이즈 믹스팩 600g 1개",
-   "price": 12500,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/1c34/d178d5bedde2f92f42ffc83d0f30120bf085a91f09a9a8d56010b5064477.jpg",
-   "sentAt": "2026-11-28T16:04:37.795+09:00",
-   "saving": 36,
-   "baseline": 19460,
-   "baselineNote": "37곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 2083
-   },
-   "check": {
-    "market": 19460,
-    "malls": 37
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 16520
-   },
-   "comps": [
-    {
-     "name": "37곳 중 최저",
-     "price": 19460
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 17730
-    },
-    {
-     "m": "26-01",
-     "p": 17510
-    },
-    {
-     "m": "26-02",
-     "p": 17580
-    },
-    {
-     "m": "26-03",
-     "p": 18320
-    },
-    {
-     "m": "26-04",
-     "p": 18320
-    },
-    {
-     "m": "26-05",
-     "p": 16520
-    },
-    {
-     "m": "26-06",
-     "p": 16520
-    },
-    {
-     "m": "26-07",
-     "p": 19460
-    },
-    {
-     "m": "26-08",
-     "p": 19460
-    },
-    {
-     "m": "26-09",
-     "p": 18150
-    },
-    {
-     "m": "26-10",
-     "p": 18540
-    },
-    {
-     "m": "26-11",
-     "p": 19100
-    }
-   ],
-   "link": "https://link.coupang.com/a/ibdXMVhriu"
   }
  ]
 }
