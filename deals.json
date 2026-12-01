@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-01T21:02:26.525+09:00",
+ "updated": "2026-12-02T07:11:04.244+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6804614650",
+   "mall": "지마켓",
+   "title": "기가바이트 RX9070 XT 겜오씨",
+   "price": 784350,
+   "image": "https://gdimg.gmarket.co.kr/4716768980/goodsimage",
+   "sentAt": "2026-12-02T07:11:03.481+09:00",
+   "saving": 41,
+   "baseline": 1340000,
+   "baselineNote": "86곳 중 최저",
+   "check": {
+    "market": 1340000,
+    "malls": 86
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 842210
+   },
+   "comps": [
+    {
+     "name": "86곳 중 최저",
+     "price": 1340000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 978870
+    },
+    {
+     "m": "26-02",
+     "p": 1045000
+    },
+    {
+     "m": "26-03",
+     "p": 1094890
+    },
+    {
+     "m": "26-04",
+     "p": 1030000
+    },
+    {
+     "m": "26-05",
+     "p": 979000
+    },
+    {
+     "m": "26-06",
+     "p": 1125300
+    },
+    {
+     "m": "26-07",
+     "p": 979200
+    },
+    {
+     "m": "26-08",
+     "p": 842210
+    },
+    {
+     "m": "26-09",
+     "p": 842210
+    },
+    {
+     "m": "26-10",
+     "p": 1300000
+    },
+    {
+     "m": "26-11",
+     "p": 1340000
+    },
+    {
+     "m": "26-12",
+     "p": 1340000
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4716768980"
+  },
   {
    "uid": "3176821524",
    "mall": "11번가",
@@ -1209,15 +1286,6 @@
    "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/02/24/15/2/e4b67a2d-3a58-4ae1-8012-479631edb40d.png",
    "sentAt": "2026-11-30T07:07:17.736+09:00",
    "link": "https://link.coupang.com/a/f9ALcfjmhw"
-  },
-  {
-   "uid": "8056799521",
-   "mall": "지마켓",
-   "title": "DKNY 어반 블룸 콜렉션 브라팬티 2종",
-   "price": 9900,
-   "image": "https://gdimg.gmarket.co.kr/4908743073/goodsimage",
-   "sentAt": "2026-11-29T21:01:17.189+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4908743073"
   }
  ]
 }
