@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T18:42:46.686+09:00",
+ "updated": "2026-12-01T19:02:07.878+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5863507086",
+   "mall": "롯데온",
+   "title": "국내산 옛날 찹쌀떡 1.8kg",
+   "price": 8930,
+   "image": "https://contents.lotteon.com/itemimage/20260902174956/LO/25/34/88/02/62/_2/53/48/80/26/5/LO2534880262_2534880265_1.jpg",
+   "sentAt": "2026-12-01T19:02:06.864+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 496
+   },
+   "link": "http://app.ac/4qnp9N233"
+  },
   {
    "uid": "8607641719",
    "mall": "지마켓",
@@ -1260,15 +1273,6 @@
    "image": "https://gdimg.gmarket.co.kr/4914620434/goodsimage",
    "sentAt": "2026-11-29T18:03:04.766+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=4914620434"
-  },
-  {
-   "uid": "2547969866",
-   "mall": "롯데온",
-   "title": "국내산 최고급 팥과 천일염/신동진쌀로 만든 망개떡 1팩",
-   "price": 8650,
-   "image": "https://contents.lotteon.com/itemimage/20260930160848/LO/27/83/42/76/36/_2/78/34/27/63/7/LO2783427636_2783427637_1.jpg",
-   "sentAt": "2026-11-29T17:01:02.931+09:00",
-   "link": "http://app.ac/vbG6wml83"
   }
  ]
 }
