@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T11:23:06.221+09:00",
+ "updated": "2026-12-01T11:42:52.049+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5330079814",
+   "mall": "지마켓",
+   "title": "하이뮨 울트라 49g 블랙초코 400ml4개",
+   "price": 7900,
+   "image": "https://gdimg.gmarket.co.kr/4907817873/goodsimage",
+   "sentAt": "2026-12-01T11:42:50.977+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1975
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4907817873"
+  },
   {
    "uid": "7886235444",
    "mall": "지마켓",
@@ -1304,19 +1317,6 @@
     "value": 7344
    },
    "link": "http://app.ac/yqDgxK283"
-  },
-  {
-   "uid": "1372671171",
-   "mall": "지마켓",
-   "title": "크리넥스 3겹 데코앤소프트 화이트 25MX30롤 2팩",
-   "price": 26510,
-   "image": "https://gdimg.gmarket.co.kr/4157511492/goodsimage",
-   "sentAt": "2026-11-28T14:01:05.614+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 13255
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4157511492"
   }
  ]
 }
