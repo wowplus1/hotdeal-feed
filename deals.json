@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-01T15:53:25.514+09:00",
+ "updated": "2026-12-01T15:58:13.286+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5220021575",
+   "mall": "롯데온",
+   "title": "치킨 가라아게 1kg 3팩",
+   "price": 19900,
+   "image": "https://contents.lotteon.com/itemimage/20260813112019/LO/26/00/67/98/19/_2/60/06/79/82/0/LO2600679819_2600679820_1.png",
+   "sentAt": "2026-12-01T15:58:12.720+09:00",
+   "saving": 36,
+   "baseline": 31210,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 6633
+   },
+   "check": {
+    "market": 31210,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 31210
+    }
+   ],
+   "link": "http://app.ac/bjwKwqa43"
+  },
   {
    "uid": "4353012036",
    "mall": "쿠팡",
@@ -1321,15 +1347,6 @@
     }
    ],
    "link": "http://app.ac/KAGKIq543"
-  },
-  {
-   "uid": "3458577830",
-   "mall": "지마켓",
-   "title": "더 진한 코인 육수 65정+65정",
-   "price": 13990,
-   "image": "https://gdimg.gmarket.co.kr/4607203611/goodsimage",
-   "sentAt": "2026-11-29T09:12:29.065+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4607203611"
   }
  ]
 }
