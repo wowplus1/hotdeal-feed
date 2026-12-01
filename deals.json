@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-01T15:58:13.286+09:00",
+ "updated": "2026-12-01T16:06:20.187+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9862739492",
+   "mall": "롯데온",
+   "title": "이뮨 멀티비타민 30회분x2박스",
+   "price": 139180,
+   "image": "https://contents.lotteon.com/itemimage/20261030114246/LO/27/76/72/59/33/_2/77/67/25/93/4/LO2776725933_2776725934_1.jpg",
+   "sentAt": "2026-12-01T16:06:19.427+09:00",
+   "link": "http://app.ac/wqDlcE263"
+  },
   {
    "uid": "5220021575",
    "mall": "롯데온",
@@ -1321,32 +1330,6 @@
     }
    ],
    "link": "https://hotdeal.best/2605768939?utm_source=kakao"
-  },
-  {
-   "uid": "7428520789",
-   "mall": "롯데온",
-   "title": "필라델피아 치즈케익 28OZ 794g",
-   "price": 17860,
-   "image": "https://contents.lotteon.com/itemimage/20260805111120/LO/20/49/79/00/89/_2/04/97/90/09/4/LO2049790089_2049790094_1.jpg",
-   "sentAt": "2026-11-29T09:48:00.980+09:00",
-   "saving": 27,
-   "baseline": 24590,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 2249
-   },
-   "check": {
-    "market": 24590,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 24590
-    }
-   ],
-   "link": "http://app.ac/KAGKIq543"
   }
  ]
 }
