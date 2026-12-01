@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-01T10:43:20.404+09:00",
+ "updated": "2026-12-01T11:02:44.424+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3122579087",
+   "mall": "토스쇼핑",
+   "title": "날씬이 탄수화물컷, 60정, 1박스",
+   "price": 9600,
+   "image": "https://shopping.toss.im/live/temp/2026-07-24/d770be89-c2cb-4fb2-a383-6022a8a4cbd4.png",
+   "sentAt": "2026-12-01T11:02:42.601+09:00",
+   "link": "https://toss.shopping/_m/3vRTcYr1"
+  },
   {
    "uid": "9991414184",
    "mall": "쿠팡",
@@ -1308,15 +1317,6 @@
    "image": "https://gdimg.gmarket.co.kr/4808106255/goodsimage",
    "sentAt": "2026-11-28T13:02:13.268+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=4808106255"
-  },
-  {
-   "uid": "7740634547",
-   "mall": "롯데온",
-   "title": "난각번호1번 HACCP 무항생제 당일산란 유정란 20구/40구 자연방목",
-   "price": 8990,
-   "image": "https://contents.lotteon.com/itemimage/20261125171431/LO/28/23/69/97/78/_2/82/36/99/77/9/LO2823699778_2823699779_1.jpg",
-   "sentAt": "2026-11-28T12:46:34.509+09:00",
-   "link": "http://app.ac/WtnM7lM43"
   }
  ]
 }
