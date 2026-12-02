@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-02T19:03:06.955+09:00",
+ "updated": "2026-12-02T19:07:06.382+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1196266749",
+   "mall": "11번가",
+   "title": "국내산 냉장 다진마늘 1kg x 2팩",
+   "price": 10800,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/1/1/0/7/7/0/uByOc/9382110770_239136346.jpg",
+   "sentAt": "2026-12-02T19:07:05.829+09:00",
+   "saving": 20,
+   "baseline": 13460,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 5400
+   },
+   "check": {
+    "market": 13460,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 13460
+    }
+   ],
+   "link": "http://app.ac/HtVvXQM73"
+  },
   {
    "uid": "9770242927",
    "mall": "지마켓",
@@ -1561,15 +1587,6 @@
    "image": "https://gdimg.gmarket.co.kr/2686732487/goodsimage",
    "sentAt": "2026-12-01T08:06:23.623+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=2686732487"
-  },
-  {
-   "uid": "1847422081",
-   "mall": "쿠팡",
-   "title": "크리넥스 데코 앤 소프트 화장지 3겹 37m*24개입*2개",
-   "price": 16910,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/13789712057405-770e1401-e586-4850-94d8-6f710733f232.png",
-   "sentAt": "2026-12-01T07:11:34.307+09:00",
-   "link": "https://link.coupang.com/a/ik572LwN2W"
   }
  ]
 }
