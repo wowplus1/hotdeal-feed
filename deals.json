@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02T08:17:10.643+09:00",
+ "updated": "2026-12-02T09:03:08.180+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2890029684",
+   "mall": "지마켓",
+   "title": "원앙닭발 뼈없는 S라인 불닭발 230g X 4팩",
+   "price": 22260,
+   "image": "https://gdimg.gmarket.co.kr/3525647667/goodsimage",
+   "sentAt": "2026-12-02T09:03:07.558+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 5565
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=3525647667"
+  },
   {
    "uid": "3152173826",
    "mall": "쿠팡",
@@ -1417,15 +1430,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gdTGAtLnJk"
-  },
-  {
-   "uid": "3852945908",
-   "mall": "쿠팡",
-   "title": "홍영의 붉은대게 백간장, 1.5L, 1개",
-   "price": 14930,
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/172812595128413-f1dc48cb-af14-4c59-a372-38f31a3dee9e.jpg",
-   "sentAt": "2026-11-30T08:56:38.034+09:00",
-   "link": "https://link.coupang.com/a/i5tuAmdq1c"
   }
  ]
 }
