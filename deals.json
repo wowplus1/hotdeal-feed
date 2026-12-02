@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-02T09:22:20.335+09:00",
+ "updated": "2026-12-02T10:02:15.438+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3337012311",
+   "mall": "11번가",
+   "title": "팬트리 수납 정리 속옷 양말 소품 심플 화이트 정리함",
+   "price": 9290,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/6/3/7/0/4/0/lRXXF/9730637040_B.webp",
+   "sentAt": "2026-12-02T10:02:14.857+09:00",
+   "link": "http://app.ac/NAVwmj593"
+  },
   {
    "uid": "6013848611",
    "mall": "11번가",
@@ -1353,15 +1362,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MzhlOWJi/TnNrczNIc2t4MEppY2ttUTAybnFtODhpSlZvRklreWlQTEx5aC9EUzJKST0.png",
    "sentAt": "2026-11-30T10:03:11.893+09:00",
    "link": "https://toss.shopping/_m/fhOvdbxv"
-  },
-  {
-   "uid": "2135647708",
-   "mall": "쿠팡",
-   "title": "얼라이브 원스데일리 포 맨 멀티비타민 60정 1개",
-   "price": 17630,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/328811082474465-74aa84b0-6bc4-45bb-ad99-8db1dee02f74.jpg",
-   "sentAt": "2026-11-30T09:03:09.341+09:00",
-   "link": "https://link.coupang.com/a/i5tYdbvpdc"
   }
  ]
 }
