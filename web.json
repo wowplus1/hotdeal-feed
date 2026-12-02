@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-02T23:41:23.267+09:00",
+ "updated": "2026-12-03T00:06:51.617+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6797457249",
+   "mall": "지마켓",
+   "title": "그레인랩 고소한 99.9 무가당두유 40팩 1박스,",
+   "price": 13500,
+   "image": "https://gdimg.gmarket.co.kr/4503348010/goodsimage",
+   "sentAt": "2026-12-03T00:06:51.617+09:00",
+   "saving": 20,
+   "baseline": 16980,
+   "baselineNote": "같은 상품 8곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 338
+   },
+   "check": {
+    "market": 16980,
+    "malls": 8
+   },
+   "comps": [
+    {
+     "name": "같은 상품 8곳 중 최저",
+     "price": 16980
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4503348010",
+   "web": true
+  },
   {
    "uid": "4781197027",
    "mall": "쿠팡",
@@ -4394,29 +4421,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iRBWi0XqkC",
-   "web": true
-  },
-  {
-   "uid": "6797457249",
-   "mall": "지마켓",
-   "title": "그레인랩 고소한 99.9 무가당두유 40팩 1박스,",
-   "price": 13600,
-   "image": "https://gdimg.gmarket.co.kr/4503348010/goodsimage",
-   "sentAt": "2026-11-22T00:07:05.888+09:00",
-   "saving": 20,
-   "baseline": 17000,
-   "baselineNote": "판매글 13곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 340
-   },
-   "comps": [
-    {
-     "name": "판매글 13곳 최저가",
-     "price": 17000
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4503348010",
    "web": true
   },
   {
