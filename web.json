@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-02T00:06:40.088+09:00",
+ "updated": "2026-12-02T23:33:08.813+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "4193043778",
+   "mall": "11번가",
+   "title": "오리온 통크 초코, 45g, 12개",
+   "price": 8380,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/4018336872/B.webp?204246383",
+   "sentAt": "2026-12-02T23:33:08.813+09:00",
+   "saving": 20,
+   "baseline": 10500,
+   "baselineNote": "36곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 698
+   },
+   "check": {
+    "market": 10500,
+    "malls": 36
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9900
+   },
+   "comps": [
+    {
+     "name": "36곳 중 최저",
+     "price": 10500
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 11900
+    },
+    {
+     "m": "26-02",
+     "p": 14280
+    },
+    {
+     "m": "26-03",
+     "p": 10900
+    },
+    {
+     "m": "26-04",
+     "p": 10900
+    },
+    {
+     "m": "26-05",
+     "p": 9900
+    },
+    {
+     "m": "26-06",
+     "p": 10900
+    },
+    {
+     "m": "26-07",
+     "p": 10900
+    },
+    {
+     "m": "26-08",
+     "p": 10900
+    },
+    {
+     "m": "26-09",
+     "p": 9900
+    },
+    {
+     "m": "26-10",
+     "p": 9900
+    },
+    {
+     "m": "26-11",
+     "p": 9900
+    },
+    {
+     "m": "26-12",
+     "p": 10500
+    }
+   ],
+   "link": "http://app.ac/obpOlwl43",
+   "web": true
+  },
   {
    "uid": "2649227788",
    "mall": "지마켓",
@@ -12361,29 +12443,6 @@
     "where": "55곳 중 최저"
    },
    "link": "https://link.coupang.com/a/iAYkk5gEyy",
-   "web": true
-  },
-  {
-   "uid": "8330707637",
-   "mall": "쿠팡",
-   "title": "롯데칠성음료 히야 제로 사과, 200ml, 24개",
-   "price": 6230,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/05/11/7/a1d3416b-2fe8-4e13-acbb-c852d39d134b.png",
-   "sentAt": "2026-11-11T23:30:00.714+09:00",
-   "saving": 37,
-   "baseline": 9900,
-   "baselineNote": "판매글 12곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 260
-   },
-   "comps": [
-    {
-     "name": "판매글 12곳 최저가",
-     "price": 9900
-    }
-   ],
-   "link": "https://link.coupang.com/a/hwEsJzDK8G",
    "web": true
   }
  ]
