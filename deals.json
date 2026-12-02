@@ -1,7 +1,56 @@
 {
- "updated": "2026-12-02T21:01:22.320+09:00",
+ "updated": "2026-12-02T21:46:37.319+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1065313636",
+   "mall": "롯데온",
+   "title": "ACG 루퍼스 뮬 블랙 FV2923-001",
+   "price": 63800,
+   "image": "https://contents.lotteon.com/itemimage/20260930121211/LO/25/82/82/35/75/bndl_img/LO2582823575_1.jpg",
+   "sentAt": "2026-12-02T21:46:36.008+09:00",
+   "saving": 39,
+   "baseline": 103990,
+   "baselineNote": "최근 한 달 시세 · 795곳",
+   "check": {
+    "market": 103990,
+    "malls": 795
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 98750
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 795곳",
+     "price": 103990
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-08",
+     "p": 109560
+    },
+    {
+     "m": "26-09",
+     "p": 108000
+    },
+    {
+     "m": "26-10",
+     "p": 103990
+    },
+    {
+     "m": "26-11",
+     "p": 98750
+    },
+    {
+     "m": "26-12",
+     "p": 110930
+    }
+   ],
+   "link": "http://app.ac/jECvUdS33"
+  },
   {
    "uid": "2229221987",
    "mall": "지마켓",
@@ -1502,19 +1551,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/giLIMNKeMS"
-  },
-  {
-   "uid": "5948425151",
-   "mall": "토스쇼핑",
-   "title": "흑돼지 일품삼겹 구이용, 3kg, 1팩",
-   "price": 26035,
-   "image": "https://shopping.toss.im/live/temp/2026-07-20/7b04afd4-2cee-48aa-b2ff-242c7f95039b.png",
-   "sentAt": "2026-12-01T09:03:12.071+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 868
-   },
-   "link": "https://toss.shopping/_m/XvS5h2Mj"
   }
  ]
 }
