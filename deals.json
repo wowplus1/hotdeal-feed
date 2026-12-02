@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-02T20:18:54.772+09:00",
+ "updated": "2026-12-02T21:01:22.320+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2229221987",
+   "mall": "지마켓",
+   "title": "NEPA 에센셜 슈퍼롱 다운자켓 남녀공용 7MF2085",
+   "price": 134850,
+   "image": "https://gdimg.gmarket.co.kr/3141827084/goodsimage",
+   "sentAt": "2026-12-02T21:01:21.677+09:00",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=3141827084"
+  },
   {
    "uid": "9926275083",
    "mall": "11번가",
@@ -1506,87 +1515,6 @@
     "value": 868
    },
    "link": "https://toss.shopping/_m/XvS5h2Mj"
-  },
-  {
-   "uid": "2521827444",
-   "mall": "쿠팡",
-   "title": "파워에이드 퍼플스톰, 600ml, 20개",
-   "price": 13800,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5392629616744-370c312d-9587-4e93-8cc4-572119bb16fc.jpg",
-   "sentAt": "2026-12-01T08:11:47.422+09:00",
-   "saving": 24,
-   "baseline": 18040,
-   "baselineNote": "393곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 690
-   },
-   "check": {
-    "market": 18040,
-    "malls": 393
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 17520
-   },
-   "comps": [
-    {
-     "name": "393곳 중 최저",
-     "price": 18040
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 17740
-    },
-    {
-     "m": "26-01",
-     "p": 17770
-    },
-    {
-     "m": "26-02",
-     "p": 18120
-    },
-    {
-     "m": "26-03",
-     "p": 19040
-    },
-    {
-     "m": "26-04",
-     "p": 18320
-    },
-    {
-     "m": "26-05",
-     "p": 18260
-    },
-    {
-     "m": "26-06",
-     "p": 18340
-    },
-    {
-     "m": "26-07",
-     "p": 18650
-    },
-    {
-     "m": "26-08",
-     "p": 18550
-    },
-    {
-     "m": "26-09",
-     "p": 17520
-    },
-    {
-     "m": "26-10",
-     "p": 18080
-    },
-    {
-     "m": "26-11",
-     "p": 18730
-    }
-   ],
-   "link": "https://link.coupang.com/a/ghbuynx9ki"
   }
  ]
 }
