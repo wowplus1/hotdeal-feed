@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-02T12:57:52.384+09:00",
+ "updated": "2026-12-02T13:18:35.211+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3553468224",
+   "mall": "지마켓",
+   "title": "MSI MAG 272QP QD-OLED X24 WQHD 240",
+   "price": 459970,
+   "image": "https://gdimg.gmarket.co.kr/4634041433/goodsimage",
+   "sentAt": "2026-12-02T13:18:34.462+09:00",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4634041433"
+  },
   {
    "uid": "8388733543",
    "mall": "11번가",
@@ -1525,19 +1534,6 @@
     "value": 492
    },
    "link": "https://link.coupang.com/a/i5XDnCx5G0"
-  },
-  {
-   "uid": "3832296546",
-   "mall": "쿠팡",
-   "title": "마녀공장 비피다 바이옴 앰플 토너 210ml 2개 11,800원",
-   "price": 11800,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/420193139498639-c057198b-7ce5-492a-abed-5ee08c5ea935.jpg",
-   "sentAt": "2026-11-30T15:04:28.779+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 5900
-   },
-   "link": "https://link.coupang.com/a/i5TLB2eebs"
   }
  ]
 }
