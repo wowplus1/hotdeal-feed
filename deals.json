@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02T18:23:10.268+09:00",
+ "updated": "2026-12-02T19:03:06.955+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9770242927",
+   "mall": "지마켓",
+   "title": "부대찌개 600g 5개",
+   "price": 20250,
+   "image": "https://gdimg.gmarket.co.kr/4885509860/goodsimage",
+   "sentAt": "2026-12-02T19:03:06.190+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4050
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4885509860"
+  },
   {
    "uid": "6287470433",
    "mall": "롯데온",
@@ -1557,19 +1570,6 @@
    "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/13789712057405-770e1401-e586-4850-94d8-6f710733f232.png",
    "sentAt": "2026-12-01T07:11:34.307+09:00",
    "link": "https://link.coupang.com/a/ik572LwN2W"
-  },
-  {
-   "uid": "4785298095",
-   "mall": "지마켓",
-   "title": "제주 감귤 노지귤 5kg L사이즈이상",
-   "price": 9820,
-   "image": "https://gdimg.gmarket.co.kr/4914322018/goodsimage",
-   "sentAt": "2026-11-30T21:01:31.016+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 196
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4914322018"
   }
  ]
 }
