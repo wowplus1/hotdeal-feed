@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-02T11:03:28.965+09:00",
+ "updated": "2026-12-02T11:12:16.378+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9623174367",
+   "mall": "지마켓",
+   "title": "크리넥스 3겹 울트라 클린 화이트 25m x 60롤 2팩 삼카결제",
+   "price": 27860,
+   "image": "https://gdimg.gmarket.co.kr/1769391092/goodsimage",
+   "sentAt": "2026-12-02T11:12:15.669+09:00",
+   "saving": 54,
+   "baseline": 61120,
+   "baselineNote": "21곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 13930
+   },
+   "check": {
+    "market": 61120,
+    "malls": 21
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 57710
+   },
+   "comps": [
+    {
+     "name": "21곳 중 최저",
+     "price": 61120
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 74670
+    },
+    {
+     "m": "26-02",
+     "p": 73640
+    },
+    {
+     "m": "26-03",
+     "p": 74130
+    },
+    {
+     "m": "26-04",
+     "p": 69830
+    },
+    {
+     "m": "26-05",
+     "p": 68320
+    },
+    {
+     "m": "26-06",
+     "p": 70330
+    },
+    {
+     "m": "26-07",
+     "p": 64900
+    },
+    {
+     "m": "26-08",
+     "p": 61110
+    },
+    {
+     "m": "26-09",
+     "p": 57710
+    },
+    {
+     "m": "26-10",
+     "p": 62900
+    },
+    {
+     "m": "26-11",
+     "p": 63140
+    },
+    {
+     "m": "26-12",
+     "p": 61120
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=1769391092"
+  },
   {
    "uid": "2234264531",
    "mall": "지마켓",
@@ -1408,15 +1489,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/6/1/1/8/1/2/doOzu/6480611812_237744467.webp",
    "sentAt": "2026-11-30T12:22:00.441+09:00",
    "link": "http://app.ac/NECcpYS83"
-  },
-  {
-   "uid": "3311695881",
-   "mall": "쿠팡",
-   "title": "마더케이 아기 지퍼백 4종 세트 S + M + L + XL 11,110원",
-   "price": 11110,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/217366144424295-0448a8a6-0a17-43f8-8044-1f23ceac4571.jpg",
-   "sentAt": "2026-11-30T11:04:32.512+09:00",
-   "link": "https://link.coupang.com/a/i5CCtJJgHY"
   }
  ]
 }
