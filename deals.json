@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-02T19:07:06.382+09:00",
+ "updated": "2026-12-02T20:18:54.772+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9926275083",
+   "mall": "11번가",
+   "title": "GAP 보니 스웨이드 부츠",
+   "price": 26900,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/2/9/6/2/8/9/rmmgA/9783296289_B.webp",
+   "sentAt": "2026-12-02T20:18:53.910+09:00",
+   "link": "http://app.ac/ojpCI1a83"
+  },
   {
    "uid": "1196266749",
    "mall": "11번가",
@@ -1578,15 +1587,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/ghbuynx9ki"
-  },
-  {
-   "uid": "6385165958",
-   "mall": "지마켓",
-   "title": "수육 보쌈 400g 2팩 + 소스",
-   "price": 14380,
-   "image": "https://gdimg.gmarket.co.kr/2686732487/goodsimage",
-   "sentAt": "2026-12-01T08:06:23.623+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=2686732487"
   }
  ]
 }
