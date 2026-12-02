@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-02T11:27:30.689+09:00",
+ "updated": "2026-12-02T12:04:08.576+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5238391594",
+   "mall": "지마켓",
+   "title": "하기스 네이처메이드 기저귀 3박스 체감가 133,910원",
+   "price": 133969,
+   "image": "https://gdimg.gmarket.co.kr/4540791469/goodsimage",
+   "sentAt": "2026-12-02T12:04:07.798+09:00",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4540791469"
+  },
   {
    "uid": "8426620124",
    "mall": "토스쇼핑",
@@ -1493,15 +1502,6 @@
    "image": "https://gdimg.gmarket.co.kr/3972499161/goodsimage",
    "sentAt": "2026-11-30T14:11:40.791+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=3972499161"
-  },
-  {
-   "uid": "1492796022",
-   "mall": "쿠팡",
-   "title": "만전김 곱창김 캔, 30g, 1개 2,540원",
-   "price": 2540,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/16/16/3/a401f8e6-fb30-43f6-9473-284af7abae86.jpg",
-   "sentAt": "2026-11-30T13:04:27.267+09:00",
-   "link": "https://link.coupang.com/a/i5LbXxVbEG"
   }
  ]
 }
