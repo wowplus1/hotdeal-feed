@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-02T18:12:33.107+09:00",
+ "updated": "2026-12-02T18:22:06.242+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3406026973",
+   "mall": "지마켓",
+   "title": "국내산 생물 갑오징어 2kg",
+   "price": 14330,
+   "image": "https://gdimg.gmarket.co.kr/4870912978/goodsimage",
+   "sentAt": "2026-12-02T18:22:05.646+09:00",
+   "saving": 27,
+   "baseline": 19600,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 717
+   },
+   "check": {
+    "market": 19600,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 19600
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4870912978"
+  },
   {
    "uid": "6497029621",
    "mall": "11번가",
@@ -1504,19 +1530,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261103174314/LE/12/15/43/49/51/_1/28/95/05/06/4/LE1215434951_1289505064_1.jpg",
    "sentAt": "2026-11-30T20:02:01.843+09:00",
    "link": "http://app.ac/yjpAKMa13"
-  },
-  {
-   "uid": "8829888861",
-   "mall": "지마켓",
-   "title": "제주 고당도 황금향 가정용 혼합 9kg",
-   "price": 17990,
-   "image": "https://gdimg.gmarket.co.kr/3177006429/goodsimage",
-   "sentAt": "2026-11-30T19:01:50.654+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 200
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=3177006429"
   }
  ]
 }
