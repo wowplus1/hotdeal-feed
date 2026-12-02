@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-02T14:37:29.122+09:00",
+ "updated": "2026-12-02T15:01:20.239+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7434141833",
+   "mall": "쿠팡",
+   "title": "폴라도레 1+1 인체공학 경추베개",
+   "price": 19900,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/21c8/b27d18ae9ab8da01a70f83634986b17dba19542f2310ef036154d6319cd4.jpg",
+   "sentAt": "2026-12-02T15:01:19.163+09:00",
+   "link": "https://link.coupang.com/a/i9dmXXOcpM"
+  },
   {
    "uid": "1143461634",
    "mall": "쿠팡",
@@ -1589,15 +1598,6 @@
     }
    ],
    "link": "http://app.ac/CEwXFqS33"
-  },
-  {
-   "uid": "2106627939",
-   "mall": "지마켓",
-   "title": "요거프레소 컵커피 라떼모카 200ml 20컵",
-   "price": 15520,
-   "image": "https://gdimg.gmarket.co.kr/4726475403/goodsimage",
-   "sentAt": "2026-11-30T17:00:59.996+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4726475403"
   }
  ]
 }
