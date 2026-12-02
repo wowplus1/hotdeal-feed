@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-02T12:04:08.576+09:00",
+ "updated": "2026-12-02T12:57:52.384+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8388733543",
+   "mall": "11번가",
+   "title": "리벤스 라벤더 바이올렛 순수 물티슈 캡형 100매 * 20팩",
+   "price": 9700,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/1/5/1/5/7/3/NicBg/8824151573_244627450.webp",
+   "sentAt": "2026-12-02T12:57:51.748+09:00",
+   "saving": 26,
+   "baseline": 13160,
+   "baselineNote": "최근 한 달 시세 · 62곳",
+   "check": {
+    "market": 13160,
+    "malls": 62
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 12740
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 62곳",
+     "price": 13160
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-09",
+     "p": 13547
+    },
+    {
+     "m": "26-10",
+     "p": 13120
+    },
+    {
+     "m": "26-11",
+     "p": 12740
+    },
+    {
+     "m": "26-12",
+     "p": 13410
+    }
+   ],
+   "link": "http://app.ac/VqDGj8293"
+  },
   {
    "uid": "5238391594",
    "mall": "지마켓",
@@ -1493,15 +1538,6 @@
     "value": 5900
    },
    "link": "https://link.coupang.com/a/i5TLB2eebs"
-  },
-  {
-   "uid": "9217562296",
-   "mall": "지마켓",
-   "title": "블랙야크 공식 바람막이 스포츠티셔츠 아우터 모음",
-   "price": 69420,
-   "image": "https://gdimg.gmarket.co.kr/3972499161/goodsimage",
-   "sentAt": "2026-11-30T14:11:40.791+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=3972499161"
   }
  ]
 }
