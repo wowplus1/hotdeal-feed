@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-02T23:33:08.813+09:00",
+ "updated": "2026-12-02T23:41:23.267+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "4781197027",
+   "mall": "쿠팡",
+   "title": "오리온 무뚝뚝 고구마칩, 56g, 14개",
+   "price": 13860,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/fb14158a-70d6-4fb6-9646-62afb7812f7d6765018303129785475.png",
+   "sentAt": "2026-12-02T23:41:23.267+09:00",
+   "saving": 25,
+   "baseline": 18520,
+   "baselineNote": "최근 한 달 시세 · 303곳",
+   "unit": {
+    "label": "개당",
+    "value": 990
+   },
+   "check": {
+    "market": 18520,
+    "malls": 303
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 15530
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 303곳",
+     "price": 18520
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 17250
+    },
+    {
+     "m": "26-02",
+     "p": 18330
+    },
+    {
+     "m": "26-03",
+     "p": 18020
+    },
+    {
+     "m": "26-04",
+     "p": 18100
+    },
+    {
+     "m": "26-05",
+     "p": 17620
+    },
+    {
+     "m": "26-06",
+     "p": 18790
+    },
+    {
+     "m": "26-07",
+     "p": 18170
+    },
+    {
+     "m": "26-08",
+     "p": 15530
+    },
+    {
+     "m": "26-09",
+     "p": 17080
+    },
+    {
+     "m": "26-10",
+     "p": 17400
+    },
+    {
+     "m": "26-11",
+     "p": 17550
+    },
+    {
+     "m": "26-12",
+     "p": 18780
+    }
+   ],
+   "link": "https://link.coupang.com/a/i9OwWEtRFk",
+   "web": true
+  },
   {
    "uid": "4193043778",
    "mall": "11번가",
@@ -12425,24 +12507,6 @@
     }
    ],
    "link": "http://app.ac/rAVedO583",
-   "web": true
-  },
-  {
-   "uid": "6905199623",
-   "mall": "쿠팡",
-   "title": "비비고 왕교자 1.05kg 1개",
-   "price": 7930,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7688001523475-8c22055f-0b8f-44a1-af43-0c1b321cf70d.JPG",
-   "sentAt": "2026-11-11T23:48:53.889+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 755
-   },
-   "alt": {
-    "price": 9000,
-    "where": "55곳 중 최저"
-   },
-   "link": "https://link.coupang.com/a/iAYkk5gEyy",
    "web": true
   }
  ]
