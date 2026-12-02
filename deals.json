@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T07:07:33.058+09:00",
+ "updated": "2026-12-03T08:16:09.175+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5954821081",
+   "mall": "지마켓",
+   "title": "연평도 양념게장 1kg",
+   "price": 18130,
+   "image": "https://gdimg.gmarket.co.kr/4576219386/goodsimage",
+   "sentAt": "2026-12-03T08:16:08.395+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1813
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4576219386"
+  },
   {
    "uid": "2015101611",
    "mall": "쿠팡",
@@ -1525,19 +1538,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/i7f1u1Az1g"
-  },
-  {
-   "uid": "2423568757",
-   "mall": "지마켓",
-   "title": "농협안심한우 1등급 등심 200g x 4팩",
-   "price": 52980,
-   "image": "https://gdimg.gmarket.co.kr/4782754702/goodsimage",
-   "sentAt": "2026-12-01T10:01:35.527+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 13245
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4782754702"
   }
  ]
 }
