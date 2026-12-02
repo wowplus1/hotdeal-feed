@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02T09:03:08.180+09:00",
+ "updated": "2026-12-02T09:22:20.335+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6013848611",
+   "mall": "11번가",
+   "title": "삼다수 무/유라벨 랜덤 2L, 24개",
+   "price": 18300,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/1/2/8/7/2/8/dIwwT/9553128728_B.webp",
+   "sentAt": "2026-12-02T09:22:19.505+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 763
+   },
+   "link": "http://app.ac/cbpiGIl23"
+  },
   {
    "uid": "2890029684",
    "mall": "지마켓",
@@ -1349,87 +1362,6 @@
    "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/328811082474465-74aa84b0-6bc4-45bb-ad99-8db1dee02f74.jpg",
    "sentAt": "2026-11-30T09:03:09.341+09:00",
    "link": "https://link.coupang.com/a/i5tYdbvpdc"
-  },
-  {
-   "uid": "7111027735",
-   "mall": "쿠팡",
-   "title": "파워에이드 마운틴 블라스트, 600ml, 20개",
-   "price": 16630,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/36145048252261-5d1ae7f2-d59b-4194-baef-461793e3195b.jpg",
-   "sentAt": "2026-11-30T08:56:38.034+09:00",
-   "saving": 20,
-   "baseline": 20760,
-   "baselineNote": "891곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 832
-   },
-   "check": {
-    "market": 20760,
-    "malls": 891
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 17670
-   },
-   "comps": [
-    {
-     "name": "891곳 중 최저",
-     "price": 20760
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 19020
-    },
-    {
-     "m": "26-01",
-     "p": 19410
-    },
-    {
-     "m": "26-02",
-     "p": 21230
-    },
-    {
-     "m": "26-03",
-     "p": 18330
-    },
-    {
-     "m": "26-04",
-     "p": 21170
-    },
-    {
-     "m": "26-05",
-     "p": 21150
-    },
-    {
-     "m": "26-06",
-     "p": 20630
-    },
-    {
-     "m": "26-07",
-     "p": 20870
-    },
-    {
-     "m": "26-08",
-     "p": 21930
-    },
-    {
-     "m": "26-09",
-     "p": 19840
-    },
-    {
-     "m": "26-10",
-     "p": 22050
-    },
-    {
-     "m": "26-11",
-     "p": 17670
-    }
-   ],
-   "link": "https://link.coupang.com/a/gdTGAtLnJk"
   }
  ]
 }
