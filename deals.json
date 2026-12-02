@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02T21:46:37.319+09:00",
+ "updated": "2026-12-03T07:07:33.058+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2015101611",
+   "mall": "쿠팡",
+   "title": "미닛메이드 자몽에이드 탄산, 355ml, 24개",
+   "price": 10670,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c39b/1ef49ea4a9591821ae81e0ad44915f3975a1cc9df44707e5875085422f09.jpg",
+   "sentAt": "2026-12-03T07:07:32.283+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 445
+   },
+   "link": "https://link.coupang.com/a/gkKxunRYNo"
+  },
   {
    "uid": "1065313636",
    "mall": "롯데온",
@@ -1525,32 +1538,6 @@
     "value": 13245
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4782754702"
-  },
-  {
-   "uid": "8820153418",
-   "mall": "쿠팡",
-   "title": "토레타 무라벨 이온음료, 340ml, 20개",
-   "price": 11850,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/60e2/371236cf8f80dafb32d5de8e9c0b451aafaac9ec374992cfa978595cc77e.png",
-   "sentAt": "2026-12-01T09:19:34.431+09:00",
-   "saving": 27,
-   "baseline": 16200,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 593
-   },
-   "check": {
-    "market": 16200,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 16200
-    }
-   ],
-   "link": "https://link.coupang.com/a/giLIMNKeMS"
   }
  ]
 }
