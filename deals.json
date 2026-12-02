@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02T17:31:19.826+09:00",
+ "updated": "2026-12-02T18:01:09.882+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5885798297",
+   "mall": "지마켓",
+   "title": "미라클 하이브리드 자동차 와이퍼 총4개입",
+   "price": 9600,
+   "image": "https://gdimg.gmarket.co.kr/2906524921/goodsimage",
+   "sentAt": "2026-12-02T18:01:09.088+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2400
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=2906524921"
+  },
   {
    "uid": "5529326580",
    "mall": "지마켓",
@@ -1504,15 +1517,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=2402464505"
-  },
-  {
-   "uid": "8698226649",
-   "mall": "11번가",
-   "title": "오리온 베스트파이콤보 24입, 2개",
-   "price": 13210,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8521119579/B.webp?505253734",
-   "sentAt": "2026-11-30T18:01:35.840+09:00",
-   "link": "http://app.ac/Kjwwg9a13"
   }
  ]
 }
