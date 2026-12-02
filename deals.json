@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-02T10:02:15.438+09:00",
+ "updated": "2026-12-02T10:42:25.173+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4715475855",
+   "mall": "토스쇼핑",
+   "title": "아이엠듀 차량용 퍼퓸 디퓨저, 일랑일랑, 80ml, 2개입",
+   "price": 7300,
+   "image": "https://shopping.toss.im/live/taca/ai/YjA3NjQx/Y3piTzJhekp6N0twMURObVpNbk5uTjYyelozVkl6ZHJ1bHpiMHJwVXExUT0.png",
+   "sentAt": "2026-12-02T10:42:24.246+09:00",
+   "saving": 26,
+   "baseline": 9900,
+   "baselineNote": "27곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 3650
+   },
+   "check": {
+    "market": 9900,
+    "malls": 27
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 8190
+   },
+   "comps": [
+    {
+     "name": "27곳 중 최저",
+     "price": 9900
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 9040
+    },
+    {
+     "m": "26-02",
+     "p": 9040
+    },
+    {
+     "m": "26-03",
+     "p": 8750
+    },
+    {
+     "m": "26-04",
+     "p": 9950
+    },
+    {
+     "m": "26-05",
+     "p": 9950
+    },
+    {
+     "m": "26-06",
+     "p": 9950
+    },
+    {
+     "m": "26-07",
+     "p": 9950
+    },
+    {
+     "m": "26-08",
+     "p": 9950
+    },
+    {
+     "m": "26-09",
+     "p": 8190
+    },
+    {
+     "m": "26-10",
+     "p": 8190
+    },
+    {
+     "m": "26-11",
+     "p": 9900
+    },
+    {
+     "m": "26-12",
+     "p": 9900
+    }
+   ],
+   "link": "https://toss.shopping/_m/7fQMpRfy"
+  },
   {
    "uid": "3337012311",
    "mall": "11번가",
@@ -1353,15 +1434,6 @@
     }
    ],
    "link": "http://app.ac/MjwO6Aa43"
-  },
-  {
-   "uid": "8353307639",
-   "mall": "토스쇼핑",
-   "title": "쟌슨빌 오리지널 부대찌개 플러스, 965g, 2팩 + 라면사리, 2팩, 1세트",
-   "price": 14007,
-   "image": "https://shopping.toss.im/live/taca/ai/MzhlOWJi/TnNrczNIc2t4MEppY2ttUTAybnFtODhpSlZvRklreWlQTEx5aC9EUzJKST0.png",
-   "sentAt": "2026-11-30T10:03:11.893+09:00",
-   "link": "https://toss.shopping/_m/fhOvdbxv"
   }
  ]
 }
