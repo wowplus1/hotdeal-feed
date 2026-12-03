@@ -1,7 +1,169 @@
 {
- "updated": "2026-12-03T10:01:35.121+09:00",
+ "updated": "2026-12-03T11:04:48.306+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3378204500",
+   "mall": "쿠팡",
+   "title": "쿤달 허니 앤 마카다미아 네이처 샴푸 베이비파우더향, 1.058L, 2개 14,020원",
+   "price": 14020,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/548996451531046-5bdad846-a2f8-49af-a71e-61817ccfd823.jpg",
+   "sentAt": "2026-12-03T11:04:47.436+09:00",
+   "saving": 51,
+   "baseline": 28500,
+   "baselineNote": "58곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 7010
+   },
+   "check": {
+    "market": 28500,
+    "malls": 58
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 21720
+   },
+   "comps": [
+    {
+     "name": "58곳 중 최저",
+     "price": 28500
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 25500
+    },
+    {
+     "m": "26-02",
+     "p": 25500
+    },
+    {
+     "m": "26-03",
+     "p": 25500
+    },
+    {
+     "m": "26-04",
+     "p": 25500
+    },
+    {
+     "m": "26-05",
+     "p": 21720
+    },
+    {
+     "m": "26-06",
+     "p": 25500
+    },
+    {
+     "m": "26-07",
+     "p": 26770
+    },
+    {
+     "m": "26-08",
+     "p": 25900
+    },
+    {
+     "m": "26-09",
+     "p": 25650
+    },
+    {
+     "m": "26-10",
+     "p": 25750
+    },
+    {
+     "m": "26-11",
+     "p": 28500
+    },
+    {
+     "m": "26-12",
+     "p": 28500
+    }
+   ],
+   "link": "https://link.coupang.com/a/jaBlzoz908"
+  },
+  {
+   "uid": "5008973110",
+   "mall": "쿠팡",
+   "title": "상하목장 유기농 주스 사과블루베리케일, 125ml, 48개 23,560원",
+   "price": 23560,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/85153023628298-3e2ed400-0573-444f-ba2d-3859dc1efa6e.jpg",
+   "sentAt": "2026-12-03T11:04:47.436+09:00",
+   "saving": 32,
+   "baseline": 34440,
+   "baselineNote": "108곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 491
+   },
+   "check": {
+    "market": 34440,
+    "malls": 108
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 27240
+   },
+   "comps": [
+    {
+     "name": "108곳 중 최저",
+     "price": 34440
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 34061
+    },
+    {
+     "m": "26-02",
+     "p": 34980
+    },
+    {
+     "m": "26-03",
+     "p": 27240
+    },
+    {
+     "m": "26-04",
+     "p": 34890
+    },
+    {
+     "m": "26-05",
+     "p": 32120
+    },
+    {
+     "m": "26-06",
+     "p": 32120
+    },
+    {
+     "m": "26-07",
+     "p": 32920
+    },
+    {
+     "m": "26-08",
+     "p": 32920
+    },
+    {
+     "m": "26-09",
+     "p": 32800
+    },
+    {
+     "m": "26-10",
+     "p": 31260
+    },
+    {
+     "m": "26-11",
+     "p": 32980
+    },
+    {
+     "m": "26-12",
+     "p": 34440
+    }
+   ],
+   "link": "https://link.coupang.com/a/jaBkKTgGse"
+  },
   {
    "uid": "7338608593",
    "mall": "지마켓",
@@ -1665,45 +1827,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gEnA3JXdaS"
-  },
-  {
-   "uid": "1987102973",
-   "mall": "11번가",
-   "title": "윤서의달밤 30g 30봉 / 간식 안주 달콤한 맛밤",
-   "price": 13950,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/6/6/8/7/1/7/GkMnI/9541668717_B.webp",
-   "sentAt": "2026-12-01T14:17:27.695+09:00",
-   "saving": 34,
-   "baseline": 21190,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 465
-   },
-   "check": {
-    "market": 21190,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 21190
-    }
-   ],
-   "link": "http://app.ac/jEw37dS63"
-  },
-  {
-   "uid": "5013475921",
-   "mall": "지마켓",
-   "title": "황제 삼겹살 항정살 반반세트 프리미엄 구이용 2kg",
-   "price": 34020,
-   "image": "https://gdimg.gmarket.co.kr/4788177013/goodsimage",
-   "sentAt": "2026-12-01T14:01:14.790+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1701
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4788177013"
   }
  ]
 }
