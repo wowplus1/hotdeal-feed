@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-03T11:07:36.805+09:00",
+ "updated": "2026-12-03T20:26:35.110+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "3884495199",
+   "mall": "롯데온",
+   "title": "캐치웰 소형 무선 청소기 텀블러 THC1000",
+   "price": 26530,
+   "image": "https://contents.lotteon.com/itemimage/20261202092123/LO/28/29/60/36/69/_2/82/96/03/67/0/LO2829603669_2829603670_1.jpg",
+   "sentAt": "2026-12-03T20:26:35.110+09:00",
+   "saving": 34,
+   "baseline": 39900,
+   "baselineNote": "38곳 중 최저",
+   "check": {
+    "market": 39900,
+    "malls": 38
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 28700
+   },
+   "comps": [
+    {
+     "name": "38곳 중 최저",
+     "price": 39900
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 39900
+    },
+    {
+     "m": "26-02",
+     "p": 39000
+    },
+    {
+     "m": "26-03",
+     "p": 39000
+    },
+    {
+     "m": "26-04",
+     "p": 39000
+    },
+    {
+     "m": "26-05",
+     "p": 39000
+    },
+    {
+     "m": "26-06",
+     "p": 39000
+    },
+    {
+     "m": "26-07",
+     "p": 39000
+    },
+    {
+     "m": "26-08",
+     "p": 39000
+    },
+    {
+     "m": "26-09",
+     "p": 28700
+    },
+    {
+     "m": "26-10",
+     "p": 39000
+    },
+    {
+     "m": "26-11",
+     "p": 39900
+    },
+    {
+     "m": "26-12",
+     "p": 39900
+    }
+   ],
+   "link": "http://app.ac/qbGp8Cl53",
+   "web": true
+  },
   {
    "uid": "2963386504",
    "mall": "롯데온",
@@ -12429,29 +12507,6 @@
     }
    ],
    "link": "http://app.ac/fbpiRnl23",
-   "web": true
-  },
-  {
-   "uid": "9337126169",
-   "mall": "쿠팡",
-   "title": "피지오겔 콜라겐 에센스 수딩 마스크팩 10개",
-   "price": 9900,
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/06/16/18/2/e025c3f3-8fa1-4e50-8aac-eeb5aa738533.jpg",
-   "sentAt": "2026-11-12T00:11:12.730+09:00",
-   "saving": 39,
-   "baseline": 16100,
-   "baselineNote": "다른 곳 최저",
-   "unit": {
-    "label": "개당",
-    "value": 990
-   },
-   "comps": [
-    {
-     "name": "다른 곳 최저",
-     "price": 16100
-    }
-   ],
-   "link": "https://link.coupang.com/a/iAZPiKoNdA",
    "web": true
   }
  ]
