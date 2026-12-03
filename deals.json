@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-03T19:04:08.670+09:00",
+ "updated": "2026-12-03T19:18:40.605+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6876088979",
+   "mall": "롯데온",
+   "title": "약선푸드 천안삼거리 한돈 왕구이 1kg 1팩 군장병급식 납품제품",
+   "price": 12770,
+   "image": "https://contents.lotteon.com/itemimage/20261130150543/LO/28/28/13/67/64/bndl_img/LO2828136764_1.jpg",
+   "sentAt": "2026-12-03T19:18:40.062+09:00",
+   "saving": 38,
+   "baseline": 20690,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 1277
+   },
+   "check": {
+    "market": 20690,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 20690
+    }
+   ],
+   "link": "http://app.ac/O3CMbNJ13"
+  },
   {
    "uid": "9276357161",
    "mall": "지마켓",
@@ -2023,19 +2049,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4716768980"
-  },
-  {
-   "uid": "3176821524",
-   "mall": "11번가",
-   "title": "경북 햇 부사 빨간사과 가정용 2kg 외",
-   "price": 9730,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9725394797/B.webp?256367170",
-   "sentAt": "2026-12-01T21:02:25.688+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 487
-   },
-   "link": "http://app.ac/kAVISG543"
   }
  ]
 }
