@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-04T08:02:46.679+09:00",
+ "updated": "2026-12-04T08:56:50.929+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3782514359",
+   "mall": "쿠팡",
+   "title": "오뚜기딸기 500g 2개",
+   "price": 7780,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/220231132209610-cf4ddac2-55cb-4ef6-86d6-5d3b33a49996.jpg",
+   "sentAt": "2026-12-04T08:56:50.357+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3890
+   },
+   "link": "https://link.coupang.com/a/iguxHs65L2"
+  },
   {
    "uid": "8091693730",
    "mall": "토스쇼핑",
@@ -1790,87 +1803,6 @@
    "image": "https://gdimg.gmarket.co.kr/4908147693/goodsimage",
    "sentAt": "2026-12-02T11:03:28.410+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=4908147693"
-  },
-  {
-   "uid": "4715475855",
-   "mall": "토스쇼핑",
-   "title": "아이엠듀 차량용 퍼퓸 디퓨저, 일랑일랑, 80ml, 2개입",
-   "price": 7300,
-   "image": "https://shopping.toss.im/live/taca/ai/YjA3NjQx/Y3piTzJhekp6N0twMURObVpNbk5uTjYyelozVkl6ZHJ1bHpiMHJwVXExUT0.png",
-   "sentAt": "2026-12-02T10:42:24.246+09:00",
-   "saving": 26,
-   "baseline": 9900,
-   "baselineNote": "27곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 3650
-   },
-   "check": {
-    "market": 9900,
-    "malls": 27
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 8190
-   },
-   "comps": [
-    {
-     "name": "27곳 중 최저",
-     "price": 9900
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 9040
-    },
-    {
-     "m": "26-02",
-     "p": 9040
-    },
-    {
-     "m": "26-03",
-     "p": 8750
-    },
-    {
-     "m": "26-04",
-     "p": 9950
-    },
-    {
-     "m": "26-05",
-     "p": 9950
-    },
-    {
-     "m": "26-06",
-     "p": 9950
-    },
-    {
-     "m": "26-07",
-     "p": 9950
-    },
-    {
-     "m": "26-08",
-     "p": 9950
-    },
-    {
-     "m": "26-09",
-     "p": 8190
-    },
-    {
-     "m": "26-10",
-     "p": 8190
-    },
-    {
-     "m": "26-11",
-     "p": 9900
-    },
-    {
-     "m": "26-12",
-     "p": 9900
-    }
-   ],
-   "link": "https://toss.shopping/_m/7fQMpRfy"
   }
  ]
 }
