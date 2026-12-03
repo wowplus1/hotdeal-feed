@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-03T23:18:02.473+09:00",
+ "updated": "2026-12-04T00:01:06.289+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6137099354",
+   "mall": "쿠팡",
+   "title": "WD BLACK SN8100 2TB 로켓짓구",
+   "price": 511920,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c1ea/35ad334abea6d306f8bbd5a6ebc3b9cd6b05fb102d40fe565a83266de60e.png",
+   "sentAt": "2026-12-04T00:01:06.289+09:00",
+   "saving": 34,
+   "baseline": 770000,
+   "baselineNote": "41곳 중 최저",
+   "check": {
+    "market": 770000,
+    "malls": 41
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 539940
+   },
+   "comps": [
+    {
+     "name": "41곳 중 최저",
+     "price": 770000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 539940
+    },
+    {
+     "m": "26-02",
+     "p": 998510
+    },
+    {
+     "m": "26-03",
+     "p": 760880
+    },
+    {
+     "m": "26-04",
+     "p": 702970
+    },
+    {
+     "m": "26-05",
+     "p": 671590
+    },
+    {
+     "m": "26-06",
+     "p": 656280
+    },
+    {
+     "m": "26-07",
+     "p": 650780
+    },
+    {
+     "m": "26-08",
+     "p": 693370
+    },
+    {
+     "m": "26-09",
+     "p": 670000
+    },
+    {
+     "m": "26-10",
+     "p": 670000
+    },
+    {
+     "m": "26-11",
+     "p": 632680
+    },
+    {
+     "m": "26-12",
+     "p": 770000
+    }
+   ],
+   "link": "https://link.coupang.com/a/hIm9DIQxQi",
+   "web": true
+  },
   {
    "uid": "2701822371",
    "mall": "롯데온",
@@ -12492,25 +12570,6 @@
     }
    ],
    "link": "http://app.ac/iAVLqr553",
-   "web": true
-  },
-  {
-   "uid": "4697941924",
-   "mall": "지마켓",
-   "title": "바이타믹스 E310 초고속 블렌더 믹서기 1.4L 블랙",
-   "price": 391100,
-   "image": "https://gdimg.gmarket.co.kr/4736856286/goodsimage",
-   "sentAt": "2026-11-12T11:00:18.268+09:00",
-   "saving": 36,
-   "baseline": 613280,
-   "baselineNote": "판매글 7곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 7곳 최저가",
-     "price": 613280
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4736856286",
    "web": true
   }
  ]
