@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-03T16:12:23.978+09:00",
+ "updated": "2026-12-03T16:58:21.755+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9397204627",
+   "mall": "지마켓",
+   "title": "vt 스킨팩 100매",
+   "price": 9950,
+   "image": "https://gdimg.gmarket.co.kr/4273845971/goodsimage",
+   "sentAt": "2026-12-03T16:58:20.571+09:00",
+   "saving": 23,
+   "baseline": 12900,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 100
+   },
+   "check": {
+    "market": 12900,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 12900
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4273845971"
+  },
   {
    "uid": "4604716712",
    "mall": "쿠팡",
@@ -1955,32 +1981,6 @@
     "value": 496
    },
    "link": "http://app.ac/4qnp9N233"
-  },
-  {
-   "uid": "8607641719",
-   "mall": "지마켓",
-   "title": "신의주찹쌀순대 순대국 오리지널맛 600g 5팩",
-   "price": 20290,
-   "image": "https://gdimg.gmarket.co.kr/4695684330/goodsimage",
-   "sentAt": "2026-12-01T18:42:46.138+09:00",
-   "saving": 21,
-   "baseline": 25670,
-   "baselineNote": "같은 상품 8곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 4058
-   },
-   "check": {
-    "market": 25670,
-    "malls": 8
-   },
-   "comps": [
-    {
-     "name": "같은 상품 8곳 중 최저",
-     "price": 25670
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4695684330"
   }
  ]
 }
