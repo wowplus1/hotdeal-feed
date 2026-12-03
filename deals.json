@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-03T08:32:05.634+09:00",
+ "updated": "2026-12-03T09:02:58.202+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6974036363",
+   "mall": "지마켓",
+   "title": "한입삼겹살 500g x 4팩 총 2kg",
+   "price": 16800,
+   "image": "https://gdimg.gmarket.co.kr/4808106255/goodsimage",
+   "sentAt": "2026-12-03T09:02:57.653+09:00",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4808106255"
+  },
   {
    "uid": "5707075217",
    "mall": "쿠팡",
@@ -1584,15 +1593,6 @@
    "image": "https://gdimg.gmarket.co.kr/4580267746/goodsimage",
    "sentAt": "2026-12-01T11:23:05.627+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=4580267746"
-  },
-  {
-   "uid": "3122579087",
-   "mall": "토스쇼핑",
-   "title": "날씬이 탄수화물컷, 60정, 1박스",
-   "price": 9600,
-   "image": "https://shopping.toss.im/live/temp/2026-07-24/d770be89-c2cb-4fb2-a383-6022a8a4cbd4.png",
-   "sentAt": "2026-12-01T11:02:42.601+09:00",
-   "link": "https://toss.shopping/_m/3vRTcYr1"
   }
  ]
 }
