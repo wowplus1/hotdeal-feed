@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-03T20:26:35.110+09:00",
+ "updated": "2026-12-03T23:18:02.473+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "2701822371",
+   "mall": "롯데온",
+   "title": "슈어비타 비타민B 최대함량 이뮨샷 30개입 1박스 30일분",
+   "price": 23750,
+   "image": "https://contents.lotteon.com/itemimage/20261116112307/LO/26/58/28/35/40/bndl_img/LO2658283540_1.jpg",
+   "sentAt": "2026-12-03T23:18:02.473+09:00",
+   "saving": 26,
+   "baseline": 32120,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 792
+   },
+   "check": {
+    "market": 32120,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 32120
+    }
+   ],
+   "link": "http://app.ac/Xtnid1M73",
+   "web": true
+  },
   {
    "uid": "3884495199",
    "mall": "롯데온",
@@ -12484,29 +12511,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4736856286",
-   "web": true
-  },
-  {
-   "uid": "2443530680",
-   "mall": "11번가",
-   "title": "그릴보이 보일링씨푸드 1450g 미국 해물찜",
-   "price": 24360,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/9/0/7/9/0/1/ZRkfY/9419907901_237617103.webp",
-   "sentAt": "2026-11-12T09:48:10.500+09:00",
-   "saving": 17,
-   "baseline": 29360,
-   "baselineNote": "판매글 3곳 최저가",
-   "unit": {
-    "label": "100g당",
-    "value": 1680
-   },
-   "comps": [
-    {
-     "name": "판매글 3곳 최저가",
-     "price": 29360
-    }
-   ],
-   "link": "http://app.ac/fbpiRnl23",
    "web": true
   }
  ]
