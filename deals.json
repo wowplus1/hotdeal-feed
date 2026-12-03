@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T12:41:55.899+09:00",
+ "updated": "2026-12-03T13:08:09.551+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6021633320",
+   "mall": "지마켓",
+   "title": "감자수제비 518g 3봉 스프포함",
+   "price": 6900,
+   "image": "https://gdimg.gmarket.co.kr/2295430255/goodsimage",
+   "sentAt": "2026-12-03T13:08:08.808+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2300
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2295430255"
+  },
   {
    "uid": "8218294121",
    "mall": "쿠팡",
@@ -1814,32 +1827,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261030114246/LO/27/76/72/59/33/_2/77/67/25/93/4/LO2776725933_2776725934_1.jpg",
    "sentAt": "2026-12-01T16:06:19.427+09:00",
    "link": "http://app.ac/wqDlcE263"
-  },
-  {
-   "uid": "5220021575",
-   "mall": "롯데온",
-   "title": "치킨 가라아게 1kg 3팩",
-   "price": 19900,
-   "image": "https://contents.lotteon.com/itemimage/20260813112019/LO/26/00/67/98/19/_2/60/06/79/82/0/LO2600679819_2600679820_1.png",
-   "sentAt": "2026-12-01T15:58:12.720+09:00",
-   "saving": 36,
-   "baseline": 31210,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 6633
-   },
-   "check": {
-    "market": 31210,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 31210
-    }
-   ],
-   "link": "http://app.ac/bjwKwqa43"
   }
  ]
 }
