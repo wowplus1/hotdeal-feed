@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-03T15:07:13.610+09:00",
+ "updated": "2026-12-03T15:47:58.758+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4719186878",
+   "mall": "11번가",
+   "title": "오렌지망고 200ml, 40개",
+   "price": 16530,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9621030934/B.webp?701727496",
+   "sentAt": "2026-12-03T15:47:58.052+09:00",
+   "saving": 25,
+   "baseline": 22170,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 413
+   },
+   "check": {
+    "market": 22170,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 22170
+    }
+   ],
+   "link": "http://app.ac/LtVyHUM63"
+  },
   {
    "uid": "7822101312",
    "mall": "쿠팡",
@@ -1945,28 +1971,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4917980883"
-  },
-  {
-   "uid": "4744254457",
-   "mall": "지마켓",
-   "title": "스팸 25%라이트 340g 3개 + 클래식 340g 3개",
-   "price": 19900,
-   "image": "https://gdimg.gmarket.co.kr/4645750193/goodsimage",
-   "sentAt": "2026-12-01T17:21:35.418+09:00",
-   "saving": 36,
-   "baseline": 31330,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "check": {
-    "market": 31330,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 31330
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4645750193"
   }
  ]
 }
