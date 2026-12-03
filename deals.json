@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T13:46:40.185+09:00",
+ "updated": "2026-12-03T14:01:35.744+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1064613863",
+   "mall": "지마켓",
+   "title": "소문난오부자 재래도시락김5g 54봉",
+   "price": 15140,
+   "image": "https://gdimg.gmarket.co.kr/1579120887/goodsimage",
+   "sentAt": "2026-12-03T14:01:34.925+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 280
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1579120887"
+  },
   {
    "uid": "6538419766",
    "mall": "지마켓",
@@ -1818,32 +1831,6 @@
     "value": 300
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4919854144"
-  },
-  {
-   "uid": "8534785568",
-   "mall": "지마켓",
-   "title": "염경환 돼지국밥 600g 5팩",
-   "price": 16980,
-   "image": "https://gdimg.gmarket.co.kr/4850785651/goodsimage",
-   "sentAt": "2026-12-01T16:07:12.199+09:00",
-   "saving": 21,
-   "baseline": 21510,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 3396
-   },
-   "check": {
-    "market": 21510,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 21510
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4850785651"
   }
  ]
 }
