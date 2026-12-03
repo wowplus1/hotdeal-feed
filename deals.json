@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-04T07:01:53.232+09:00",
+ "updated": "2026-12-04T08:02:46.679+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8091693730",
+   "mall": "토스쇼핑",
+   "title": "백옥콘 강냉이, 1.4kg, 1개",
+   "price": 7754,
+   "image": "https://shopping.toss.im/live/taca/ai/YTAxMDhk/QUoyRVBNVWFwMHFqd3FMUm1OV2N3SzJDTElNdGswTWt4MVJpNC8valBYSU4.png",
+   "sentAt": "2026-12-04T08:02:45.899+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 554
+   },
+   "link": "https://toss.im/_m/psptNQbg"
+  },
   {
    "uid": "6616218672",
    "mall": "토스쇼핑",
@@ -1858,15 +1871,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/7fQMpRfy"
-  },
-  {
-   "uid": "3337012311",
-   "mall": "11번가",
-   "title": "팬트리 수납 정리 속옷 양말 소품 심플 화이트 정리함",
-   "price": 9290,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/6/3/7/0/4/0/lRXXF/9730637040_B.webp",
-   "sentAt": "2026-12-02T10:02:14.857+09:00",
-   "link": "http://app.ac/NAVwmj593"
   }
  ]
 }
