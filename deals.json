@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-03T11:04:48.306+09:00",
+ "updated": "2026-12-03T11:05:29.112+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1360277266",
+   "mall": "지마켓",
+   "title": "제주삼다수 무라벨 2L 24병",
+   "price": 19500,
+   "image": "https://gdimg.gmarket.co.kr/4789745013/goodsimage",
+   "sentAt": "2026-12-03T11:05:28.616+09:00",
+   "saving": 22,
+   "baseline": 24990,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 813
+   },
+   "check": {
+    "market": 24990,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 24990
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4789745013"
+  },
   {
    "uid": "3378204500",
    "mall": "쿠팡",
@@ -1801,32 +1827,6 @@
     }
    ],
    "link": "http://app.ac/gjp6F8a53"
-  },
-  {
-   "uid": "5814839827",
-   "mall": "쿠팡",
-   "title": "파워에이드 제로 라임향 무라벨, 355ml, 20개",
-   "price": 14400,
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/03/12/18/6/f9316b84-a0f4-4d94-aca0-d9512231b9e0.jpg",
-   "sentAt": "2026-12-01T14:47:28.216+09:00",
-   "saving": 25,
-   "baseline": 19120,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 720
-   },
-   "check": {
-    "market": 19120,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 19120
-    }
-   ],
-   "link": "https://link.coupang.com/a/gEnA3JXdaS"
   }
  ]
 }
