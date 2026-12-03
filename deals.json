@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-03T21:00:59.718+09:00",
+ "updated": "2026-12-03T21:02:20.277+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1407485469",
+   "mall": "지마켓",
+   "title": "아우라 고농축 섬유유연제 블루 브리즈 2L 3개",
+   "price": 12000,
+   "image": "https://gdimg.gmarket.co.kr/4572123938/goodsimage",
+   "sentAt": "2026-12-03T21:02:19.305+09:00",
+   "saving": 25,
+   "baseline": 15900,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4000
+   },
+   "check": {
+    "market": 15900,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 15900
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4572123938"
+  },
   {
    "uid": "8417337511",
    "mall": "롯데온",
@@ -1841,19 +1867,6 @@
     "value": 763
    },
    "link": "http://app.ac/cbpiGIl23"
-  },
-  {
-   "uid": "2890029684",
-   "mall": "지마켓",
-   "title": "원앙닭발 뼈없는 S라인 불닭발 230g X 4팩",
-   "price": 22260,
-   "image": "https://gdimg.gmarket.co.kr/3525647667/goodsimage",
-   "sentAt": "2026-12-02T09:03:07.558+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 5565
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=3525647667"
   }
  ]
 }
