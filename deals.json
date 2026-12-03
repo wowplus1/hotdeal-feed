@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T16:04:06.387+09:00",
+ "updated": "2026-12-03T16:12:23.978+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4604716712",
+   "mall": "쿠팡",
+   "title": "오뚜기 참깨 돈까스 소스, 470g, 2개",
+   "price": 4350,
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/51606102513892-5edda5fc-6fae-4e23-a723-587640c3090b.png",
+   "sentAt": "2026-12-03T16:12:23.274+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2175
+   },
+   "link": "https://link.coupang.com/a/jaXlhsowFw"
+  },
   {
    "uid": "9642533767",
    "mall": "쿠팡",
@@ -1968,51 +1981,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4695684330"
-  },
-  {
-   "uid": "7824804198",
-   "mall": "지마켓",
-   "title": "크라운제과 크림블 순크림 300g 4개",
-   "price": 11350,
-   "image": "https://gdimg.gmarket.co.kr/4834761693/goodsimage",
-   "sentAt": "2026-12-01T18:38:23.803+09:00",
-   "saving": 21,
-   "baseline": 14330,
-   "baselineNote": "최근 한 달 시세 · 34곳",
-   "unit": {
-    "label": "개당",
-    "value": 2838
-   },
-   "check": {
-    "market": 14330,
-    "malls": 34
-   },
-   "hist": {
-    "months": 1,
-    "cheaper": true,
-    "low": 11940
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 34곳",
-     "price": 14330
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-09",
-     "p": 16910
-    },
-    {
-     "m": "26-10",
-     "p": 16320
-    },
-    {
-     "m": "26-11",
-     "p": 11940
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4834761693"
   }
  ]
 }
