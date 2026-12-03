@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-03T15:02:01.979+09:00",
+ "updated": "2026-12-03T15:07:13.610+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7822101312",
+   "mall": "쿠팡",
+   "title": "삼양 까르보불닭소스, 2개, 200g",
+   "price": 5860,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/139927820795237-98c4fb20-236a-4004-a190-6cb022e6579a.jpg",
+   "sentAt": "2026-12-03T15:07:13.035+09:00",
+   "saving": 29,
+   "baseline": 8240,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2930
+   },
+   "check": {
+    "market": 8240,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 8240
+    }
+   ],
+   "link": "https://link.coupang.com/a/jaSHK1iIk8"
+  },
   {
    "uid": "4042869530",
    "mall": "쿠팡",
@@ -1941,32 +1967,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4645750193"
-  },
-  {
-   "uid": "2044860197",
-   "mall": "지마켓",
-   "title": "오리온 썬 대파크림치즈 80g 12개입",
-   "price": 11650,
-   "image": "https://gdimg.gmarket.co.kr/4832612634/goodsimage",
-   "sentAt": "2026-12-01T17:06:59.758+09:00",
-   "saving": 38,
-   "baseline": 18670,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 971
-   },
-   "check": {
-    "market": 18670,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 18670
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4832612634"
   }
  ]
 }
