@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-03T09:46:23.790+09:00",
+ "updated": "2026-12-03T09:56:32.199+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3238628339",
+   "mall": "지마켓",
+   "title": "국산 볶음김치 1kg",
+   "price": 6800,
+   "image": "https://gdimg.gmarket.co.kr/4814833610/goodsimage",
+   "sentAt": "2026-12-03T09:56:31.590+09:00",
+   "saving": 20,
+   "baseline": 8540,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 680
+   },
+   "check": {
+    "market": 8540,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 8540
+    }
+   ],
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4814833610"
+  },
   {
    "uid": "4861936691",
    "mall": "11번가",
@@ -1678,19 +1704,6 @@
     "value": 350
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4316912964"
-  },
-  {
-   "uid": "7808861834",
-   "mall": "쿠팡",
-   "title": "일리 볼드 로스트 인텐소 캡슐커피 6.7g*21개입*1개",
-   "price": 10990,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/43903717961606-a77261af-97df-4b32-8f79-b8fb1957807c.jpg",
-   "sentAt": "2026-12-01T12:05:11.476+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 523
-   },
-   "link": "https://link.coupang.com/a/g4SJ6uYMa4"
   }
  ]
 }
