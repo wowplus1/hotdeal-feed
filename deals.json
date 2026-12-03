@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T21:02:20.277+09:00",
+ "updated": "2026-12-04T07:01:53.232+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6616218672",
+   "mall": "토스쇼핑",
+   "title": "코리아푸드 마카로니 대롱과자, 1kg, 1개",
+   "price": 7954,
+   "image": "https://shopping.toss.im/live/taca/ai/NzBjMTg4/QUxtSFhLUU5mQ2hYUWRwNUV2c1NGN09YQXQ4Syt5azNXN0xTeVhiSWRxb3E.png",
+   "sentAt": "2026-12-04T07:01:52.438+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 795
+   },
+   "link": "https://toss.im/_m/FsUKgNBn"
+  },
   {
    "uid": "1407485469",
    "mall": "지마켓",
@@ -1854,19 +1867,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/6/3/7/0/4/0/lRXXF/9730637040_B.webp",
    "sentAt": "2026-12-02T10:02:14.857+09:00",
    "link": "http://app.ac/NAVwmj593"
-  },
-  {
-   "uid": "6013848611",
-   "mall": "11번가",
-   "title": "삼다수 무/유라벨 랜덤 2L, 24개",
-   "price": 18300,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/1/2/8/7/2/8/dIwwT/9553128728_B.webp",
-   "sentAt": "2026-12-02T09:22:19.505+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 763
-   },
-   "link": "http://app.ac/cbpiGIl23"
   }
  ]
 }
