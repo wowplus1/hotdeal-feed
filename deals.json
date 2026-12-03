@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-03T17:18:36.990+09:00",
+ "updated": "2026-12-03T18:04:23.907+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3021817748",
+   "mall": "쿠팡",
+   "title": "네스틱 미니플레이트 유아식판 3p 2세트 22,430원",
+   "price": 22430,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7d13e6bf-edde-43c4-8ee7-92ac4497255c8711205864489686124.png",
+   "sentAt": "2026-12-03T18:04:23.099+09:00",
+   "link": "https://link.coupang.com/a/ja5lwdzFkW"
+  },
   {
    "uid": "9501109398",
    "mall": "쿠팡",
@@ -2036,32 +2045,6 @@
     }
    ],
    "link": "http://app.ac/5AGKnn583"
-  },
-  {
-   "uid": "4991146267",
-   "mall": "지마켓",
-   "title": "닥터스베스트 MSM 옵티MSM 함유 1500mg 120정 3개",
-   "price": 33270,
-   "image": "https://gdimg.gmarket.co.kr/2904299207/goodsimage",
-   "sentAt": "2026-12-01T20:03:37.317+09:00",
-   "saving": 22,
-   "baseline": 42810,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 11090
-   },
-   "check": {
-    "market": 42810,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 42810
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=2904299207"
   }
  ]
 }
