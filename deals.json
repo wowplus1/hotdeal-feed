@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T09:56:32.199+09:00",
+ "updated": "2026-12-03T10:01:35.121+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7338608593",
+   "mall": "지마켓",
+   "title": "핫팩 90g 중형 포켓형 60매",
+   "price": 18230,
+   "image": "https://gdimg.gmarket.co.kr/4533432069/goodsimage",
+   "sentAt": "2026-12-03T10:01:34.517+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 304
+   },
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4533432069"
+  },
   {
    "uid": "3238628339",
    "mall": "지마켓",
@@ -1691,19 +1704,6 @@
     "value": 1701
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4788177013"
-  },
-  {
-   "uid": "5721290683",
-   "mall": "지마켓",
-   "title": "라인바싸 플레인 40개",
-   "price": 13990,
-   "image": "https://gdimg.gmarket.co.kr/4316912964/goodsimage",
-   "sentAt": "2026-12-01T13:03:00.274+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 350
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4316912964"
   }
  ]
 }
