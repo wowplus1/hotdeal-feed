@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-03T09:37:42.064+09:00",
+ "updated": "2026-12-03T09:46:23.790+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4861936691",
+   "mall": "11번가",
+   "title": "오리온 비쵸비 125g, 3개 +통크 초코 45g,10개",
+   "price": 12610,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/3/4/1/3/2/8/aRMqT/9161341328_B.webp",
+   "sentAt": "2026-12-03T09:46:23.094+09:00",
+   "saving": 30,
+   "baseline": 18070,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "check": {
+    "market": 18070,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 18070
+    }
+   ],
+   "link": "http://app.ac/3jwvcUa23"
+  },
   {
    "uid": "7523583430",
    "mall": "쿠팡",
@@ -1669,15 +1691,6 @@
     "value": 523
    },
    "link": "https://link.coupang.com/a/g4SJ6uYMa4"
-  },
-  {
-   "uid": "6664536222",
-   "mall": "토스쇼핑",
-   "title": "클리어 팝업 뽑아쓰는 미용티슈, 2겹, 250매, 6팩",
-   "price": 6900,
-   "image": "https://shopping.toss.im/live/temp/2026-09-02/049cd123-6f98-4e0f-9159-3135a8b39355.jpeg",
-   "sentAt": "2026-12-01T11:56:25.674+09:00",
-   "link": "https://toss.shopping/_m/Ztes9RfC"
   }
  ]
 }
