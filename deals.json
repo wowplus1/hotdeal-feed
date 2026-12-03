@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-03T16:58:21.755+09:00",
+ "updated": "2026-12-03T17:03:50.534+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3130271154",
+   "mall": "11번가",
+   "title": "해피바스 스마일 바디워시 자몽오렌지 900g + 생귤 비타민C 750g + 유채꽃 비타민E 750g 각1개",
+   "price": 9230,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8210022216/B.webp?422914916",
+   "sentAt": "2026-12-03T17:03:49.791+09:00",
+   "link": "http://app.ac/2EwMQ6S83"
+  },
   {
    "uid": "9397204627",
    "mall": "지마켓",
@@ -1968,19 +1977,6 @@
     "value": 89
    },
    "link": "https://toss.shopping/_m/FDUPUvOx"
-  },
-  {
-   "uid": "5863507086",
-   "mall": "롯데온",
-   "title": "국내산 옛날 찹쌀떡 1.8kg",
-   "price": 8930,
-   "image": "https://contents.lotteon.com/itemimage/20260902174956/LO/25/34/88/02/62/_2/53/48/80/26/5/LO2534880262_2534880265_1.jpg",
-   "sentAt": "2026-12-01T19:02:06.864+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 496
-   },
-   "link": "http://app.ac/4qnp9N233"
   }
  ]
 }
