@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-04T00:01:06.289+09:00",
+ "updated": "2026-12-04T00:06:28.631+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "2908447315",
+   "mall": "지마켓",
+   "title": "코디 블루 3겹 데코 화장지 30롤3팩",
+   "price": 22160,
+   "image": "https://gdimg.gmarket.co.kr/2263344906/goodsimage",
+   "sentAt": "2026-12-04T00:06:28.631+09:00",
+   "saving": 22,
+   "baseline": 28310,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 7387
+   },
+   "check": {
+    "market": 28310,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 28310
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2263344906",
+   "web": true
+  },
   {
    "uid": "6137099354",
    "mall": "쿠팡",
@@ -12082,29 +12109,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1894144268",
-   "web": true
-  },
-  {
-   "uid": "2908447315",
-   "mall": "지마켓",
-   "title": "코디 블루 3겹 데코 화장지 30롤3팩",
-   "price": 21790,
-   "image": "https://gdimg.gmarket.co.kr/2263344906/goodsimage",
-   "sentAt": "2026-11-12T17:26:58.967+09:00",
-   "saving": 15,
-   "baseline": 25640,
-   "baselineNote": "판매글 22곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 7263
-   },
-   "comps": [
-    {
-     "name": "판매글 22곳 최저가",
-     "price": 25640
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2263344906",
    "web": true
   },
   {
