@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-03T09:08:33.361+09:00",
+ "updated": "2026-12-03T09:37:42.064+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7523583430",
+   "mall": "쿠팡",
+   "title": "오리온 핫 고래밥 매콤양념맛, 56g, 6개",
+   "price": 4480,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/21713284425888-9f6b2d88-6de1-4dca-b866-e28a4ee5fe88.jpg",
+   "sentAt": "2026-12-03T09:37:41.320+09:00",
+   "saving": 41,
+   "baseline": 7640,
+   "baselineNote": "최근 한 달 시세 · 44곳",
+   "unit": {
+    "label": "개당",
+    "value": 747
+   },
+   "check": {
+    "market": 7640,
+    "malls": 44
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 6520
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 44곳",
+     "price": 7640
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 7490
+    },
+    {
+     "m": "26-02",
+     "p": 7650
+    },
+    {
+     "m": "26-03",
+     "p": 6740
+    },
+    {
+     "m": "26-04",
+     "p": 6600
+    },
+    {
+     "m": "26-05",
+     "p": 6880
+    },
+    {
+     "m": "26-06",
+     "p": 6520
+    },
+    {
+     "m": "26-07",
+     "p": 7280
+    },
+    {
+     "m": "26-08",
+     "p": 7650
+    },
+    {
+     "m": "26-09",
+     "p": 7120
+    },
+    {
+     "m": "26-10",
+     "p": 7200
+    },
+    {
+     "m": "26-11",
+     "p": 6800
+    },
+    {
+     "m": "26-12",
+     "p": 7800
+    }
+   ],
+   "link": "https://link.coupang.com/a/hX61RGtQu4"
+  },
   {
    "uid": "4429133177",
    "mall": "지마켓",
@@ -1597,19 +1678,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-09-02/049cd123-6f98-4e0f-9159-3135a8b39355.jpeg",
    "sentAt": "2026-12-01T11:56:25.674+09:00",
    "link": "https://toss.shopping/_m/Ztes9RfC"
-  },
-  {
-   "uid": "5330079814",
-   "mall": "지마켓",
-   "title": "하이뮨 울트라 49g 블랙초코 400ml4개",
-   "price": 7900,
-   "image": "https://gdimg.gmarket.co.kr/4907817873/goodsimage",
-   "sentAt": "2026-12-01T11:42:50.977+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1975
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4907817873"
   }
  ]
 }
