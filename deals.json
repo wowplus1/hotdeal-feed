@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-03T14:01:35.744+09:00",
+ "updated": "2026-12-03T14:04:07.464+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2040816399",
+   "mall": "쿠팡",
+   "title": "오뚜기 경양식 돈까스 소스, 455g, 2개 5,080원",
+   "price": 5080,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/63542713190872-2639f6f9-2a48-40d7-8ec9-3f1e7e37cdfd.jpg",
+   "sentAt": "2026-12-03T14:04:06.950+09:00",
+   "saving": 42,
+   "baseline": 8820,
+   "baselineNote": "288곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2540
+   },
+   "check": {
+    "market": 8820,
+    "malls": 288
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 7020
+   },
+   "comps": [
+    {
+     "name": "288곳 중 최저",
+     "price": 8820
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 9000
+    },
+    {
+     "m": "26-02",
+     "p": 9000
+    },
+    {
+     "m": "26-03",
+     "p": 7020
+    },
+    {
+     "m": "26-04",
+     "p": 8150
+    },
+    {
+     "m": "26-05",
+     "p": 8440
+    },
+    {
+     "m": "26-06",
+     "p": 8440
+    },
+    {
+     "m": "26-07",
+     "p": 8730
+    },
+    {
+     "m": "26-08",
+     "p": 8730
+    },
+    {
+     "m": "26-09",
+     "p": 8730
+    },
+    {
+     "m": "26-10",
+     "p": 8660
+    },
+    {
+     "m": "26-11",
+     "p": 8820
+    },
+    {
+     "m": "26-12",
+     "p": 8820
+    }
+   ],
+   "link": "https://link.coupang.com/a/jaOctXrX8m"
+  },
   {
    "uid": "1064613863",
    "mall": "지마켓",
@@ -1818,19 +1899,6 @@
     "value": 324
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4650545364"
-  },
-  {
-   "uid": "9922568462",
-   "mall": "지마켓",
-   "title": "정품 햇 부사사과 대과 5kg 15 20과 내외",
-   "price": 15000,
-   "image": "https://gdimg.gmarket.co.kr/4919854144/goodsimage",
-   "sentAt": "2026-12-01T16:48:06.980+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 300
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4919854144"
   }
  ]
 }
