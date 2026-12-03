@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-03T11:37:34.510+09:00",
+ "updated": "2026-12-03T12:03:12.692+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4428551807",
+   "mall": "지마켓",
+   "title": "안성탕면10입 +너구리5입+짜파게티5입",
+   "price": 12990,
+   "image": "https://gdimg.gmarket.co.kr/4666212581/goodsimage",
+   "sentAt": "2026-12-03T12:03:11.946+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4666212581"
+  },
   {
    "uid": "7691871257",
    "mall": "지마켓",
@@ -1763,15 +1772,6 @@
     "value": 870
    },
    "link": "https://link.coupang.com/a/gQaDSD29i8"
-  },
-  {
-   "uid": "8140892738",
-   "mall": "11번가",
-   "title": "당일손질 1++ 투뿔 한우 등심400g/스테이크용",
-   "price": 29670,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/1/8/4/9/7/5/hGKaJ/9398184975_B.webp",
-   "sentAt": "2026-12-01T15:03:24.409+09:00",
-   "link": "http://app.ac/NtnwEiM43"
   }
  ]
 }
