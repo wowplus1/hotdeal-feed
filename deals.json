@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T15:47:58.758+09:00",
+ "updated": "2026-12-03T16:01:07.929+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6492538663",
+   "mall": "쿠팡",
+   "title": "오뚜기 참깨 돈까스 소스, 470g, 3개",
+   "price": 6520,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2119196201742698-307a01e3-8709-4f68-a68e-ed417348fa3a.jpg",
+   "sentAt": "2026-12-03T16:01:07.165+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2173
+   },
+   "link": "https://link.coupang.com/a/jaWyO6EXZY"
+  },
   {
    "uid": "4719186878",
    "mall": "11번가",
@@ -1945,32 +1958,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=2248529955"
-  },
-  {
-   "uid": "7000564373",
-   "mall": "지마켓",
-   "title": "제주감귤 노지 중대과 9kg",
-   "price": 9300,
-   "image": "https://gdimg.gmarket.co.kr/4917980883/goodsimage",
-   "sentAt": "2026-12-01T18:02:22.165+09:00",
-   "saving": 23,
-   "baseline": 12030,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 103
-   },
-   "check": {
-    "market": 12030,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 12030
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4917980883"
   }
  ]
 }
