@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-03T20:03:38.005+09:00",
+ "updated": "2026-12-03T20:58:12.874+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7428520789",
+   "mall": "롯데온",
+   "title": "필라델피아 치즈케익 28OZ 794g",
+   "price": 19530,
+   "image": "https://contents.lotteon.com/itemimage/20260805111120/LO/20/49/79/00/89/_2/04/97/90/09/4/LO2049790089_2049790094_1.jpg",
+   "sentAt": "2026-12-03T20:58:12.278+09:00",
+   "saving": 22,
+   "baseline": 24910,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 2460
+   },
+   "check": {
+    "market": 24910,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 24910
+    }
+   ],
+   "link": "http://app.ac/KAGKIq543"
+  },
   {
    "uid": "7928120892",
    "mall": "롯데온",
@@ -1900,87 +1926,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/i8KuBRok5Q"
-  },
-  {
-   "uid": "2511538858",
-   "mall": "쿠팡",
-   "title": "토레타 제로 이온음료, 500ml, 24개",
-   "price": 11990,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/531156914724635-1634eb00-f21e-4a0f-b1f7-159ee8f76e76.jpg",
-   "sentAt": "2026-12-02T07:38:19.509+09:00",
-   "saving": 27,
-   "baseline": 16520,
-   "baselineNote": "977곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 500
-   },
-   "check": {
-    "market": 16520,
-    "malls": 977
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": false,
-    "low": 11640
-   },
-   "comps": [
-    {
-     "name": "977곳 중 최저",
-     "price": 16520
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 15420
-    },
-    {
-     "m": "26-02",
-     "p": 15420
-    },
-    {
-     "m": "26-03",
-     "p": 11640
-    },
-    {
-     "m": "26-04",
-     "p": 15600
-    },
-    {
-     "m": "26-05",
-     "p": 15390
-    },
-    {
-     "m": "26-06",
-     "p": 15390
-    },
-    {
-     "m": "26-07",
-     "p": 15710
-    },
-    {
-     "m": "26-08",
-     "p": 16000
-    },
-    {
-     "m": "26-09",
-     "p": 16000
-    },
-    {
-     "m": "26-10",
-     "p": 16090
-    },
-    {
-     "m": "26-11",
-     "p": 16160
-    },
-    {
-     "m": "26-12",
-     "p": 16520
-    }
-   ],
-   "link": "https://link.coupang.com/a/f9Aqrmqpk4"
   }
  ]
 }
