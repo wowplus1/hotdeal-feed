@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-03T16:01:07.929+09:00",
+ "updated": "2026-12-03T16:04:06.387+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9642533767",
+   "mall": "쿠팡",
+   "title": "복음자리 바로 짜먹는 사과버터잼, 100g, 3개 3,870원",
+   "price": 3870,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/123912041547198-91e8fd69-c80f-410a-be1a-6614189b9abd.jpg",
+   "sentAt": "2026-12-03T16:04:05.842+09:00",
+   "saving": 53,
+   "baseline": 8280,
+   "baselineNote": "24곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1290
+   },
+   "check": {
+    "market": 8280,
+    "malls": 24
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 7800
+   },
+   "comps": [
+    {
+     "name": "24곳 중 최저",
+     "price": 8280
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 8330
+    },
+    {
+     "m": "26-02",
+     "p": 8220
+    },
+    {
+     "m": "26-03",
+     "p": 7810
+    },
+    {
+     "m": "26-04",
+     "p": 8370
+    },
+    {
+     "m": "26-05",
+     "p": 8080
+    },
+    {
+     "m": "26-06",
+     "p": 8180
+    },
+    {
+     "m": "26-07",
+     "p": 8180
+    },
+    {
+     "m": "26-08",
+     "p": 8270
+    },
+    {
+     "m": "26-09",
+     "p": 8270
+    },
+    {
+     "m": "26-10",
+     "p": 8270
+    },
+    {
+     "m": "26-11",
+     "p": 7800
+    },
+    {
+     "m": "26-12",
+     "p": 8280
+    }
+   ],
+   "link": "https://link.coupang.com/a/jaWMvLA6c8"
+  },
   {
    "uid": "6492538663",
    "mall": "쿠팡",
@@ -1932,32 +2013,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4834761693"
-  },
-  {
-   "uid": "2716184537",
-   "mall": "지마켓",
-   "title": "홍대쭈꾸미 500g 4팩 구성",
-   "price": 35880,
-   "image": "https://gdimg.gmarket.co.kr/2248529955/goodsimage",
-   "sentAt": "2026-12-01T18:28:27.526+09:00",
-   "saving": 26,
-   "baseline": 48330,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 8970
-   },
-   "check": {
-    "market": 48330,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 48330
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=2248529955"
   }
  ]
 }
