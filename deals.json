@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T18:04:23.907+09:00",
+ "updated": "2026-12-03T19:04:08.670+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9276357161",
+   "mall": "지마켓",
+   "title": "원앙닭발 송이 불닭발 280g 4팩 21,510원",
+   "price": 21390,
+   "image": "https://gdimg.gmarket.co.kr/3525647695/goodsimage",
+   "sentAt": "2026-12-03T19:04:07.587+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 5348
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=3525647695"
+  },
   {
    "uid": "3021817748",
    "mall": "쿠팡",
@@ -2023,28 +2036,6 @@
     "value": 487
    },
    "link": "http://app.ac/kAVISG543"
-  },
-  {
-   "uid": "6496037776",
-   "mall": "11번가",
-   "title": "앙블랑 아기물티슈 그랜드 네이비 캡형 70매X20팩",
-   "price": 22870,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/7407909161/B.webp",
-   "sentAt": "2026-12-01T20:23:02.882+09:00",
-   "saving": 31,
-   "baseline": 33310,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "check": {
-    "market": 33310,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 33310
-    }
-   ],
-   "link": "http://app.ac/5AGKnn583"
   }
  ]
 }
