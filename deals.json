@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-04T08:56:50.929+09:00",
+ "updated": "2026-12-04T09:01:09.857+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8190549684",
+   "mall": "11번가",
+   "title": "뿌링클+콜라1.25L",
+   "price": 19200,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/5/2/6/0/3/8/kIcLM/9762526038_244477163.webp",
+   "sentAt": "2026-12-04T09:01:09.318+09:00",
+   "link": "http://app.ac/5jpw2sa83"
+  },
   {
    "uid": "3782514359",
    "mall": "쿠팡",
@@ -1794,15 +1803,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=1769391092"
-  },
-  {
-   "uid": "2234264531",
-   "mall": "지마켓",
-   "title": "김정문알로에 큐어 안티에이징 크림 50ml 큐어 플러스 크림 80g",
-   "price": 16900,
-   "image": "https://gdimg.gmarket.co.kr/4908147693/goodsimage",
-   "sentAt": "2026-12-02T11:03:28.410+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4908147693"
   }
  ]
 }
