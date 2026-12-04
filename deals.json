@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-04T20:27:06.652+09:00",
+ "updated": "2026-12-04T20:32:01.024+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4283128734",
+   "mall": "쿠팡",
+   "title": "풀무원 진한사골곰탕 ,500g,4개,",
+   "price": 3360,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/255529106486835-59b322d0-4524-480a-ab7d-fd90bf803e3a.png",
+   "sentAt": "2026-12-04T20:31:59.890+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 840
+   },
+   "link": "https://link.coupang.com/a/jcUPelRolg"
+  },
   {
    "uid": "5940395314",
    "mall": "쿠팡",
@@ -1648,87 +1661,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jaBlzoz908"
-  },
-  {
-   "uid": "5008973110",
-   "mall": "쿠팡",
-   "title": "상하목장 유기농 주스 사과블루베리케일, 125ml, 48개 23,560원",
-   "price": 23560,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/85153023628298-3e2ed400-0573-444f-ba2d-3859dc1efa6e.jpg",
-   "sentAt": "2026-12-03T11:04:47.436+09:00",
-   "saving": 32,
-   "baseline": 34440,
-   "baselineNote": "108곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 491
-   },
-   "check": {
-    "market": 34440,
-    "malls": 108
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 27240
-   },
-   "comps": [
-    {
-     "name": "108곳 중 최저",
-     "price": 34440
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 34061
-    },
-    {
-     "m": "26-02",
-     "p": 34980
-    },
-    {
-     "m": "26-03",
-     "p": 27240
-    },
-    {
-     "m": "26-04",
-     "p": 34890
-    },
-    {
-     "m": "26-05",
-     "p": 32120
-    },
-    {
-     "m": "26-06",
-     "p": 32120
-    },
-    {
-     "m": "26-07",
-     "p": 32920
-    },
-    {
-     "m": "26-08",
-     "p": 32920
-    },
-    {
-     "m": "26-09",
-     "p": 32800
-    },
-    {
-     "m": "26-10",
-     "p": 31260
-    },
-    {
-     "m": "26-11",
-     "p": 32980
-    },
-    {
-     "m": "26-12",
-     "p": 34440
-    }
-   ],
-   "link": "https://link.coupang.com/a/jaBkKTgGse"
   }
  ]
 }
