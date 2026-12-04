@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-04T14:01:47.453+09:00",
+ "updated": "2026-12-04T14:28:44.310+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8418876905",
+   "mall": "롯데온",
+   "title": "웅진식품 캐치티니핑 어린이음료 200ml x 24페트",
+   "price": 12570,
+   "image": "https://contents.lotteon.com/itemimage/20260826112631/LO/26/67/23/30/83/_2/66/72/33/08/5/LO2667233083_2667233085_1.jpg",
+   "sentAt": "2026-12-04T14:28:43.689+09:00",
+   "saving": 24,
+   "baseline": 16490,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "check": {
+    "market": 16490,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 16490
+    }
+   ],
+   "link": "http://app.ac/hbpIzJl33"
+  },
   {
    "uid": "1728650137",
    "mall": "11번가",
@@ -1682,19 +1704,6 @@
     }
    ],
    "link": "http://app.ac/HtVvXQM73"
-  },
-  {
-   "uid": "9770242927",
-   "mall": "지마켓",
-   "title": "부대찌개 600g 5개",
-   "price": 20250,
-   "image": "https://gdimg.gmarket.co.kr/4885509860/goodsimage",
-   "sentAt": "2026-12-02T19:03:06.190+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4050
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4885509860"
   }
  ]
 }
