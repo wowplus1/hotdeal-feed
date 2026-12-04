@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T11:04:17.789+09:00",
+ "updated": "2026-12-04T11:06:18.298+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1757847655",
+   "mall": "토스쇼핑",
+   "title": "G7 퓨어블랙 커피, 2g, 200개입, 1개",
+   "price": 26900,
+   "image": "https://shopping.toss.im/live/taca/ai/NTc1ZThl/QUpsaHJSdGs4OWpHZTA0MlBKNDB3YkhnOFI1TFB4dHB0TFZPbHNuQ3NHbFc.png",
+   "sentAt": "2026-12-04T11:06:17.746+09:00",
+   "saving": 20,
+   "baseline": 33790,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 135
+   },
+   "check": {
+    "market": 33790,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 33790
+    }
+   ],
+   "link": "https://toss.shopping/_m/9kx7kPbB"
+  },
   {
    "uid": "3994358490",
    "mall": "쿠팡",
@@ -1696,87 +1722,6 @@
    "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/21c8/b27d18ae9ab8da01a70f83634986b17dba19542f2310ef036154d6319cd4.jpg",
    "sentAt": "2026-12-02T15:01:19.163+09:00",
    "link": "https://link.coupang.com/a/i9dmXXOcpM"
-  },
-  {
-   "uid": "1143461634",
-   "mall": "쿠팡",
-   "title": "몽베스트 무라벨 2L 12개",
-   "price": 5700,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/869652116750459-a439c95e-a3c2-45fa-9f61-b78d7da5617a.jpg",
-   "sentAt": "2026-12-02T14:37:27.883+09:00",
-   "saving": 37,
-   "baseline": 9100,
-   "baselineNote": "115곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 475
-   },
-   "check": {
-    "market": 9100,
-    "malls": 115
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 6220
-   },
-   "comps": [
-    {
-     "name": "115곳 중 최저",
-     "price": 9100
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 6220
-    },
-    {
-     "m": "26-02",
-     "p": 6239
-    },
-    {
-     "m": "26-03",
-     "p": 6239
-    },
-    {
-     "m": "26-04",
-     "p": 7300
-    },
-    {
-     "m": "26-05",
-     "p": 7400
-    },
-    {
-     "m": "26-06",
-     "p": 8188
-    },
-    {
-     "m": "26-07",
-     "p": 6490
-    },
-    {
-     "m": "26-08",
-     "p": 8188
-    },
-    {
-     "m": "26-09",
-     "p": 8188
-    },
-    {
-     "m": "26-10",
-     "p": 9090
-    },
-    {
-     "m": "26-11",
-     "p": 9090
-    },
-    {
-     "m": "26-12",
-     "p": 9100
-    }
-   ],
-   "link": "https://link.coupang.com/a/i9bEqMflFA"
   }
  ]
 }
