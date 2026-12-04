@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-04T21:16:07.810+09:00",
+ "updated": "2026-12-05T08:51:07.828+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3523505326",
+   "mall": "롯데온",
+   "title": "리큐 얼룩제거 올인원 세탁세제 용기 2.7L + 리필 2.1L 2개 +허브마리 유연제증정",
+   "price": 14790,
+   "image": "https://contents.lotteon.com/itemimage/20251203002431/LO/25/08/65/92/65/_2/50/86/59/26/6/LO2508659265_2508659266_1.png",
+   "sentAt": "2026-12-05T08:51:07.019+09:00",
+   "link": "http://app.ac/Cqn5W1263"
+  },
   {
    "uid": "6467707049",
    "mall": "11번가",
@@ -1563,32 +1572,6 @@
    "image": "https://gdimg.gmarket.co.kr/4666212581/goodsimage",
    "sentAt": "2026-12-03T12:03:11.946+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4666212581"
-  },
-  {
-   "uid": "7691871257",
-   "mall": "지마켓",
-   "title": "황금홀릭 반마리 410G 3개",
-   "price": 18900,
-   "image": "https://gdimg.gmarket.co.kr/4780480227/goodsimage",
-   "sentAt": "2026-12-03T11:37:33.921+09:00",
-   "saving": 36,
-   "baseline": 29610,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 6300
-   },
-   "check": {
-    "market": 29610,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 29610
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4780480227"
   }
  ]
 }
