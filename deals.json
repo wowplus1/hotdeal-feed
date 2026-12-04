@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-04T16:04:03.091+09:00",
+ "updated": "2026-12-04T17:03:58.296+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7726943116",
+   "mall": "지마켓",
+   "title": "한미 17곡 고칼슘 두유 2종세트 64팩 15,690원",
+   "price": 15690,
+   "image": "https://gdimg.gmarket.co.kr/4694518365/goodsimage",
+   "sentAt": "2026-12-04T17:03:57.469+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 245
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4694518365"
+  },
   {
    "uid": "9623549174",
    "mall": "쿠팡",
@@ -1740,55 +1753,6 @@
     "value": 445
    },
    "link": "https://link.coupang.com/a/gkKxunRYNo"
-  },
-  {
-   "uid": "1065313636",
-   "mall": "롯데온",
-   "title": "ACG 루퍼스 뮬 블랙 FV2923-001",
-   "price": 63800,
-   "image": "https://contents.lotteon.com/itemimage/20260930121211/LO/25/82/82/35/75/bndl_img/LO2582823575_1.jpg",
-   "sentAt": "2026-12-02T21:46:36.008+09:00",
-   "saving": 39,
-   "baseline": 103990,
-   "baselineNote": "최근 한 달 시세 · 795곳",
-   "check": {
-    "market": 103990,
-    "malls": 795
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 98750
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 795곳",
-     "price": 103990
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-08",
-     "p": 109560
-    },
-    {
-     "m": "26-09",
-     "p": 108000
-    },
-    {
-     "m": "26-10",
-     "p": 103990
-    },
-    {
-     "m": "26-11",
-     "p": 98750
-    },
-    {
-     "m": "26-12",
-     "p": 110930
-    }
-   ],
-   "link": "http://app.ac/jECvUdS33"
   }
  ]
 }
