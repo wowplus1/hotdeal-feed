@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-04T15:01:54.074+09:00",
+ "updated": "2026-12-04T15:09:22.124+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3338695872",
+   "mall": "지마켓",
+   "title": "건국우유 멸균우유 200ml 24팩 X 2개",
+   "price": 21870,
+   "image": "https://gdimg.gmarket.co.kr/2953974508/goodsimage",
+   "sentAt": "2026-12-04T15:09:21.493+09:00",
+   "saving": 29,
+   "baseline": 30690,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 30690,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 30690
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2953974508"
+  },
   {
    "uid": "5017455877",
    "mall": "쿠팡",
@@ -1750,15 +1772,6 @@
    "image": "https://gdimg.gmarket.co.kr/3141827084/goodsimage",
    "sentAt": "2026-12-02T21:01:21.677+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=3141827084"
-  },
-  {
-   "uid": "9926275083",
-   "mall": "11번가",
-   "title": "GAP 보니 스웨이드 부츠",
-   "price": 26900,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/2/9/6/2/8/9/rmmgA/9783296289_B.webp",
-   "sentAt": "2026-12-02T20:18:53.910+09:00",
-   "link": "http://app.ac/ojpCI1a83"
   }
  ]
 }
