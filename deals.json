@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-04T17:07:58.992+09:00",
+ "updated": "2026-12-04T18:01:37.405+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1369536086",
+   "mall": "지마켓",
+   "title": "푸마 히트 동내의 상하의 2종세트",
+   "price": 15500,
+   "image": "https://gdimg.gmarket.co.kr/4885319994/goodsimage",
+   "sentAt": "2026-12-04T18:01:36.412+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4885319994"
+  },
   {
    "uid": "9848462016",
    "mall": "지마켓",
@@ -1753,19 +1762,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jaqpHh8Z52"
-  },
-  {
-   "uid": "5954821081",
-   "mall": "지마켓",
-   "title": "연평도 양념게장 1kg",
-   "price": 18130,
-   "image": "https://gdimg.gmarket.co.kr/4576219386/goodsimage",
-   "sentAt": "2026-12-03T08:16:08.395+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1813
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4576219386"
   }
  ]
 }
