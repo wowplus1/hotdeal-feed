@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T13:01:05.586+09:00",
+ "updated": "2026-12-04T13:47:24.185+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9784029409",
+   "mall": "지마켓",
+   "title": "지오클린 레몬 주방세제 4L x 2개",
+   "price": 8900,
+   "image": "https://gdimg.gmarket.co.kr/4810230461/goodsimage",
+   "sentAt": "2026-12-04T13:47:23.401+09:00",
+   "saving": 23,
+   "baseline": 11600,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4450
+   },
+   "check": {
+    "market": 11600,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 11600
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4810230461"
+  },
   {
    "uid": "2855705423",
    "mall": "지마켓",
@@ -1696,32 +1722,6 @@
     }
    ],
    "link": "http://app.ac/YjpCcfa53"
-  },
-  {
-   "uid": "3406026973",
-   "mall": "지마켓",
-   "title": "국내산 생물 갑오징어 2kg",
-   "price": 14330,
-   "image": "https://gdimg.gmarket.co.kr/4870912978/goodsimage",
-   "sentAt": "2026-12-02T18:22:05.646+09:00",
-   "saving": 27,
-   "baseline": 19600,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 717
-   },
-   "check": {
-    "market": 19600,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 19600
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4870912978"
   }
  ]
 }
