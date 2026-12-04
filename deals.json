@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-04T09:45:57.156+09:00",
+ "updated": "2026-12-04T10:03:12.477+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6414243934",
+   "mall": "롯데온",
+   "title": "케라시스 클리닉 샴푸 980ml 3개 골라담기 + 180ml 미니어처 증정",
+   "price": 11790,
+   "image": "https://contents.lotteon.com/itemimage/20261109090344/LO/28/11/93/33/89/_2/81/19/33/39/0/LO2811933389_2811933390_1.jpg",
+   "sentAt": "2026-12-04T10:03:11.737+09:00",
+   "link": "http://app.ac/Itn5BVM83"
+  },
   {
    "uid": "7761606290",
    "mall": "지마켓",
@@ -1730,15 +1739,6 @@
     }
    ],
    "link": "http://app.ac/VqDGj8293"
-  },
-  {
-   "uid": "5238391594",
-   "mall": "지마켓",
-   "title": "하기스 네이처메이드 기저귀 3박스 체감가 133,910원",
-   "price": 133969,
-   "image": "https://gdimg.gmarket.co.kr/4540791469/goodsimage",
-   "sentAt": "2026-12-02T12:04:07.798+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4540791469"
   }
  ]
 }
