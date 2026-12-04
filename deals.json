@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-04T13:47:24.185+09:00",
+ "updated": "2026-12-04T14:01:47.453+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1728650137",
+   "mall": "11번가",
+   "title": "베르블랑 아기 섬유유연제 본품/리필 1L 6개+이염방지시트 100매 증정",
+   "price": 47900,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/7794089168/B.webp",
+   "sentAt": "2026-12-04T14:01:46.924+09:00",
+   "saving": 32,
+   "baseline": 70020,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 70020,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 70020
+    }
+   ],
+   "link": "http://app.ac/hqneuC273"
+  },
   {
    "uid": "9784029409",
    "mall": "지마켓",
@@ -1673,55 +1695,6 @@
     "value": 4050
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4885509860"
-  },
-  {
-   "uid": "6287470433",
-   "mall": "롯데온",
-   "title": "JBL Tune 780NC ANC 오버이어 무선 헤드폰 4컬러",
-   "price": 78900,
-   "image": "https://contents.lotteon.com/itemimage/20261202092711/LO/28/24/70/94/64/_2/82/47/09/46/5/LO2824709464_2824709465_1.png",
-   "sentAt": "2026-12-02T18:23:09.699+09:00",
-   "saving": 56,
-   "baseline": 179520,
-   "baselineNote": "160곳 중 최저",
-   "check": {
-    "market": 179520,
-    "malls": 160
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 173931
-   },
-   "comps": [
-    {
-     "name": "160곳 중 최저",
-     "price": 179520
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-08",
-     "p": 208560
-    },
-    {
-     "m": "26-09",
-     "p": 207360
-    },
-    {
-     "m": "26-10",
-     "p": 173931
-    },
-    {
-     "m": "26-11",
-     "p": 173931
-    },
-    {
-     "m": "26-12",
-     "p": 179520
-    }
-   ],
-   "link": "http://app.ac/YjpCcfa53"
   }
  ]
 }
