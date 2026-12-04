@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T21:01:04.646+09:00",
+ "updated": "2026-12-04T21:16:07.810+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6467707049",
+   "mall": "11번가",
+   "title": "바르온 도가니탕 500g x 5팩",
+   "price": 11900,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/9/8/9/9/5/3/wkBWe/8462989953_B.webp",
+   "sentAt": "2026-12-04T21:16:07.262+09:00",
+   "saving": 27,
+   "baseline": 16290,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2380
+   },
+   "check": {
+    "market": 16290,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 16290
+    }
+   ],
+   "link": "http://app.ac/vtnnlxM23"
+  },
   {
    "uid": "3470677556",
    "mall": "롯데온",
@@ -1563,32 +1589,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4780480227"
-  },
-  {
-   "uid": "1360277266",
-   "mall": "지마켓",
-   "title": "제주삼다수 무라벨 2L 24병",
-   "price": 19500,
-   "image": "https://gdimg.gmarket.co.kr/4789745013/goodsimage",
-   "sentAt": "2026-12-03T11:05:28.616+09:00",
-   "saving": 22,
-   "baseline": 24990,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 813
-   },
-   "check": {
-    "market": 24990,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 24990
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4789745013"
   }
  ]
 }
