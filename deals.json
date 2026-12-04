@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-04T20:02:22.319+09:00",
+ "updated": "2026-12-04T20:27:06.652+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5940395314",
+   "mall": "쿠팡",
+   "title": "이클립스 워터멜론향 캔디, 30g, 8개",
+   "price": 9220,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/33725236650462-d41df694-e6ed-4c53-8aa3-bcc87279f723.jpg",
+   "sentAt": "2026-12-04T20:27:06.054+09:00",
+   "saving": 30,
+   "baseline": 13230,
+   "baselineNote": "최근 한 달 시세 · 245곳",
+   "unit": {
+    "label": "개당",
+    "value": 1153
+   },
+   "check": {
+    "market": 13230,
+    "malls": 245
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 11870
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 245곳",
+     "price": 13230
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 12890
+    },
+    {
+     "m": "26-02",
+     "p": 12880
+    },
+    {
+     "m": "26-03",
+     "p": 11870
+    },
+    {
+     "m": "26-04",
+     "p": 12880
+    },
+    {
+     "m": "26-05",
+     "p": 13230
+    },
+    {
+     "m": "26-06",
+     "p": 13230
+    },
+    {
+     "m": "26-07",
+     "p": 12870
+    },
+    {
+     "m": "26-08",
+     "p": 13520
+    },
+    {
+     "m": "26-09",
+     "p": 13660
+    },
+    {
+     "m": "26-10",
+     "p": 13070
+    },
+    {
+     "m": "26-11",
+     "p": 13230
+    },
+    {
+     "m": "26-12",
+     "p": 13410
+    }
+   ],
+   "link": "https://link.coupang.com/a/iDzLEb2YSW"
+  },
   {
    "uid": "5351723892",
    "mall": "11번가",
@@ -1648,19 +1729,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jaBkKTgGse"
-  },
-  {
-   "uid": "7338608593",
-   "mall": "지마켓",
-   "title": "핫팩 90g 중형 포켓형 60매",
-   "price": 18230,
-   "image": "https://gdimg.gmarket.co.kr/4533432069/goodsimage",
-   "sentAt": "2026-12-03T10:01:34.517+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 304
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4533432069"
   }
  ]
 }
