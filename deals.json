@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T11:06:18.298+09:00",
+ "updated": "2026-12-04T11:13:48.534+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4382260725",
+   "mall": "지마켓",
+   "title": "신의주찹쌀순대 순대국 담백한맛 600g 5팩",
+   "price": 20830,
+   "image": "https://gdimg.gmarket.co.kr/4695678945/goodsimage",
+   "sentAt": "2026-12-04T11:13:47.959+09:00",
+   "saving": 32,
+   "baseline": 30500,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4166
+   },
+   "check": {
+    "market": 30500,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 30500
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4695678945"
+  },
   {
    "uid": "1757847655",
    "mall": "토스쇼핑",
@@ -1713,15 +1739,6 @@
    "image": "https://contents.lotteon.com/itemimage/20260812183350/LO/25/72/15/59/75/bndl_img/LO2572155975_1.jpg",
    "sentAt": "2026-12-02T16:02:04.513+09:00",
    "link": "http://app.ac/MtVeOwM33"
-  },
-  {
-   "uid": "7434141833",
-   "mall": "쿠팡",
-   "title": "폴라도레 1+1 인체공학 경추베개",
-   "price": 19900,
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/21c8/b27d18ae9ab8da01a70f83634986b17dba19542f2310ef036154d6319cd4.jpg",
-   "sentAt": "2026-12-02T15:01:19.163+09:00",
-   "link": "https://link.coupang.com/a/i9dmXXOcpM"
   }
  ]
 }
