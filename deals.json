@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T09:35:56.754+09:00",
+ "updated": "2026-12-04T09:45:57.156+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7761606290",
+   "mall": "지마켓",
+   "title": "26년햅쌀 땅끝 메뚜기쌀 10kg",
+   "price": 25710,
+   "image": "https://gdimg.gmarket.co.kr/4905245215/goodsimage",
+   "sentAt": "2026-12-04T09:45:56.529+09:00",
+   "saving": 32,
+   "baseline": 37900,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 257
+   },
+   "check": {
+    "market": 37900,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 37900
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4905245215"
+  },
   {
    "uid": "6133059981",
    "mall": "토스쇼핑",
@@ -1713,28 +1739,6 @@
    "image": "https://gdimg.gmarket.co.kr/4540791469/goodsimage",
    "sentAt": "2026-12-02T12:04:07.798+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=4540791469"
-  },
-  {
-   "uid": "8426620124",
-   "mall": "토스쇼핑",
-   "title": "대상 루테인 플러스, 30캡슐, 6박스",
-   "price": 13900,
-   "image": "https://shopping.toss.im/live/taca/ai/NDNmNWNk/UG5HOGN1elorUG1aTStzeEUzT2E4ZEM1TUhraHNXTytKOUNuOXRwSm5BND0.png",
-   "sentAt": "2026-12-02T11:27:29.758+09:00",
-   "saving": 26,
-   "baseline": 18720,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "check": {
-    "market": 18720,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 18720
-    }
-   ],
-   "link": "https://toss.im/_m/nyQ0J8p8"
   }
  ]
 }
