@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-04T12:43:46.947+09:00",
+ "updated": "2026-12-04T13:01:05.586+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2855705423",
+   "mall": "지마켓",
+   "title": "페파피그 어드벤트 캘린더",
+   "price": 18900,
+   "image": "https://gdimg.gmarket.co.kr/1716508890/goodsimage",
+   "sentAt": "2026-12-04T13:01:05.032+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1716508890"
+  },
   {
    "uid": "4145969620",
    "mall": "쿠팡",
@@ -1713,32 +1722,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4870912978"
-  },
-  {
-   "uid": "6497029621",
-   "mall": "11번가",
-   "title": "송병장 대용량핫팩 150G 30개",
-   "price": 11790,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/7/2/8/8/0/1/gnkOY/9767728801_B.webp",
-   "sentAt": "2026-12-02T18:12:32.444+09:00",
-   "saving": 38,
-   "baseline": 19000,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 393
-   },
-   "check": {
-    "market": 19000,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 19000
-    }
-   ],
-   "link": "http://app.ac/lAVXIj513"
   }
  ]
 }
