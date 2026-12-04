@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-04T12:42:41.167+09:00",
+ "updated": "2026-12-04T12:43:46.947+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4145969620",
+   "mall": "쿠팡",
+   "title": "농협100 국산콩 통째로 검은콩 17곡 두유 190ml 16개",
+   "price": 7300,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2022/10/12/17/1/27d48b8d-4456-4fc7-983d-cfffec37c0e6.jpg",
+   "sentAt": "2026-12-04T12:43:46.411+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 456
+   },
+   "link": "https://link.coupang.com/a/jcneVar3mK"
+  },
   {
    "uid": "7179178832",
    "mall": "지마켓",
@@ -1726,19 +1739,6 @@
     }
    ],
    "link": "http://app.ac/lAVXIj513"
-  },
-  {
-   "uid": "5885798297",
-   "mall": "지마켓",
-   "title": "미라클 하이브리드 자동차 와이퍼 총4개입",
-   "price": 9600,
-   "image": "https://gdimg.gmarket.co.kr/2906524921/goodsimage",
-   "sentAt": "2026-12-02T18:01:09.088+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2400
-   },
-   "link": "https://item.gmarket.co.kr/Item?goodscode=2906524921"
   }
  ]
 }
