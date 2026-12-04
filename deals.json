@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T10:03:12.477+09:00",
+ "updated": "2026-12-04T10:27:08.278+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5694256190",
+   "mall": "지마켓",
+   "title": "스테비아 대추 방울 토망고 500gX4팩",
+   "price": 9360,
+   "image": "https://gdimg.gmarket.co.kr/2127990668/goodsimage",
+   "sentAt": "2026-12-04T10:27:07.739+09:00",
+   "saving": 21,
+   "baseline": 11900,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2340
+   },
+   "check": {
+    "market": 11900,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 11900
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2127990668"
+  },
   {
    "uid": "6414243934",
    "mall": "롯데온",
@@ -1694,51 +1720,6 @@
    "image": "https://gdimg.gmarket.co.kr/4634041433/goodsimage",
    "sentAt": "2026-12-02T13:18:34.462+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=4634041433"
-  },
-  {
-   "uid": "8388733543",
-   "mall": "11번가",
-   "title": "리벤스 라벤더 바이올렛 순수 물티슈 캡형 100매 * 20팩",
-   "price": 9700,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/1/5/1/5/7/3/NicBg/8824151573_244627450.webp",
-   "sentAt": "2026-12-02T12:57:51.748+09:00",
-   "saving": 26,
-   "baseline": 13160,
-   "baselineNote": "최근 한 달 시세 · 62곳",
-   "check": {
-    "market": 13160,
-    "malls": 62
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 12740
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 62곳",
-     "price": 13160
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-09",
-     "p": 13547
-    },
-    {
-     "m": "26-10",
-     "p": 13120
-    },
-    {
-     "m": "26-11",
-     "p": 12740
-    },
-    {
-     "m": "26-12",
-     "p": 13410
-    }
-   ],
-   "link": "http://app.ac/VqDGj8293"
   }
  ]
 }
