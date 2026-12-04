@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T15:09:22.124+09:00",
+ "updated": "2026-12-04T16:04:03.091+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9623549174",
+   "mall": "쿠팡",
+   "title": "서울우유 자두나무 과일주스, 150ml, 24개 6,400원",
+   "price": 6400,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1236945877682508-f93cfe0f-d34f-4b20-8141-b27d04380dd9.jpg",
+   "sentAt": "2026-12-04T16:04:02.324+09:00",
+   "saving": 37,
+   "baseline": 10110,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 267
+   },
+   "check": {
+    "market": 10110,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 10110
+    }
+   ],
+   "link": "https://link.coupang.com/a/jcBFIbi2Eu"
+  },
   {
    "uid": "3338695872",
    "mall": "지마켓",
@@ -1763,15 +1789,6 @@
     }
    ],
    "link": "http://app.ac/jECvUdS33"
-  },
-  {
-   "uid": "2229221987",
-   "mall": "지마켓",
-   "title": "NEPA 에센셜 슈퍼롱 다운자켓 남녀공용 7MF2085",
-   "price": 134850,
-   "image": "https://gdimg.gmarket.co.kr/3141827084/goodsimage",
-   "sentAt": "2026-12-02T21:01:21.677+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=3141827084"
   }
  ]
 }
