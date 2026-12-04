@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-04T18:01:37.405+09:00",
+ "updated": "2026-12-04T18:04:13.798+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4972191837",
+   "mall": "지마켓",
+   "title": "설성목장 한우 진 사골곰탕 스틱 10개입x5개",
+   "price": 17360,
+   "image": "https://gdimg.gmarket.co.kr/4569279047/goodsimage",
+   "sentAt": "2026-12-04T18:04:13.072+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4569279047"
+  },
   {
    "uid": "1369536086",
    "mall": "지마켓",
@@ -1681,87 +1690,6 @@
    "image": "https://gdimg.gmarket.co.kr/4808106255/goodsimage",
    "sentAt": "2026-12-03T09:02:57.653+09:00",
    "link": "https://item.gmarket.co.kr/Item?goodscode=4808106255"
-  },
-  {
-   "uid": "5707075217",
-   "mall": "쿠팡",
-   "title": "배스킨라빈스 쿠키앤크림 우유, 190ml, 24개",
-   "price": 11900,
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/12980939219281-d992a24a-6787-49c5-93f5-188277a9389b.png",
-   "sentAt": "2026-12-03T08:32:05.067+09:00",
-   "saving": 24,
-   "baseline": 15690,
-   "baselineNote": "최근 한 달 시세 · 135곳",
-   "unit": {
-    "label": "개당",
-    "value": 496
-   },
-   "check": {
-    "market": 15690,
-    "malls": 135
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 14840
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 135곳",
-     "price": 15690
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 16330
-    },
-    {
-     "m": "26-02",
-     "p": 16060
-    },
-    {
-     "m": "26-03",
-     "p": 16130
-    },
-    {
-     "m": "26-04",
-     "p": 15750
-    },
-    {
-     "m": "26-05",
-     "p": 15990
-    },
-    {
-     "m": "26-06",
-     "p": 16200
-    },
-    {
-     "m": "26-07",
-     "p": 16900
-    },
-    {
-     "m": "26-08",
-     "p": 16680
-    },
-    {
-     "m": "26-09",
-     "p": 16580
-    },
-    {
-     "m": "26-10",
-     "p": 16800
-    },
-    {
-     "m": "26-11",
-     "p": 14840
-    },
-    {
-     "m": "26-12",
-     "p": 14840
-    }
-   ],
-   "link": "https://link.coupang.com/a/jaqpHh8Z52"
   }
  ]
 }
