@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T10:27:08.278+09:00",
+ "updated": "2026-12-04T10:57:13.854+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7098196948",
+   "mall": "지마켓",
+   "title": "한우선지해장국 500g 5팩",
+   "price": 14780,
+   "image": "https://gdimg.gmarket.co.kr/4883766347/goodsimage",
+   "sentAt": "2026-12-04T10:57:13.093+09:00",
+   "saving": 32,
+   "baseline": 21790,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2956
+   },
+   "check": {
+    "market": 21790,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 21790
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4883766347"
+  },
   {
    "uid": "5694256190",
    "mall": "지마켓",
@@ -1711,15 +1737,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/6/0/2/0/0/6/jPrpE/4277602006_244217464.webp",
    "sentAt": "2026-12-02T14:03:39.340+09:00",
    "link": "http://app.ac/xEwf7kS73"
-  },
-  {
-   "uid": "3553468224",
-   "mall": "지마켓",
-   "title": "MSI MAG 272QP QD-OLED X24 WQHD 240",
-   "price": 459970,
-   "image": "https://gdimg.gmarket.co.kr/4634041433/goodsimage",
-   "sentAt": "2026-12-02T13:18:34.462+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4634041433"
   }
  ]
 }
