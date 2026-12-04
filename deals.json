@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T18:04:13.798+09:00",
+ "updated": "2026-12-04T18:53:29.172+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2828849231",
+   "mall": "11번가",
+   "title": "펩시콜라 355ml, 24개입",
+   "price": 13140,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/6740169057/B.webp?409792461",
+   "sentAt": "2026-12-04T18:53:28.422+09:00",
+   "saving": 35,
+   "baseline": 20190,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 548
+   },
+   "check": {
+    "market": 20190,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 20190
+    }
+   ],
+   "link": "http://app.ac/NEwCsUS53"
+  },
   {
    "uid": "4972191837",
    "mall": "지마켓",
@@ -1681,15 +1707,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=2152613812"
-  },
-  {
-   "uid": "6974036363",
-   "mall": "지마켓",
-   "title": "한입삼겹살 500g x 4팩 총 2kg",
-   "price": 16800,
-   "image": "https://gdimg.gmarket.co.kr/4808106255/goodsimage",
-   "sentAt": "2026-12-03T09:02:57.653+09:00",
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4808106255"
   }
  ]
 }
