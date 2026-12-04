@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-04T19:36:27.126+09:00",
+ "updated": "2026-12-04T20:02:22.319+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5351723892",
+   "mall": "11번가",
+   "title": "빙그레 바 20 + 20 골라담기 / 메로나 바나나 망고 / 비비빅 / 쿠앤크 말차 티라미수 / 카페오레 / 요맘때 / 생귤탱귤 제로 / 캔디바 메론소다",
+   "price": 18800,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/4/2/7/8/7/7/nljyI/7201427877_238367786.webp",
+   "sentAt": "2026-12-04T20:02:21.724+09:00",
+   "link": "http://app.ac/CAGGAh503"
+  },
   {
    "uid": "1798825059",
    "mall": "쿠팡",
@@ -1652,32 +1661,6 @@
     "value": 304
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4533432069"
-  },
-  {
-   "uid": "3238628339",
-   "mall": "지마켓",
-   "title": "국산 볶음김치 1kg",
-   "price": 6800,
-   "image": "https://gdimg.gmarket.co.kr/4814833610/goodsimage",
-   "sentAt": "2026-12-03T09:56:31.590+09:00",
-   "saving": 20,
-   "baseline": 8540,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 680
-   },
-   "check": {
-    "market": 8540,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 8540
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4814833610"
   }
  ]
 }
