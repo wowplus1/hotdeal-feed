@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T18:53:29.172+09:00",
+ "updated": "2026-12-04T18:58:02.549+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2500596919",
+   "mall": "지마켓",
+   "title": "립톤 제로슈거 아이스티 스틱 복숭아 5g 60개입 1개",
+   "price": 12720,
+   "image": "https://gdimg.gmarket.co.kr/4919874801/goodsimage",
+   "sentAt": "2026-12-04T18:58:01.995+09:00",
+   "saving": 24,
+   "baseline": 16830,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 212
+   },
+   "check": {
+    "market": 16830,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 16830
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4919874801"
+  },
   {
    "uid": "2828849231",
    "mall": "11번가",
@@ -1681,32 +1707,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hX61RGtQu4"
-  },
-  {
-   "uid": "4429133177",
-   "mall": "지마켓",
-   "title": "국내산재료 동치미 5kg",
-   "price": 7970,
-   "image": "https://gdimg.gmarket.co.kr/2152613812/goodsimage",
-   "sentAt": "2026-12-03T09:08:32.377+09:00",
-   "saving": 35,
-   "baseline": 12176,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 159
-   },
-   "check": {
-    "market": 12176,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 12176
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=2152613812"
   }
  ]
 }
