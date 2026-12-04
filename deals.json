@@ -1,7 +1,56 @@
 {
- "updated": "2026-12-04T10:57:13.854+09:00",
+ "updated": "2026-12-04T11:04:17.789+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3994358490",
+   "mall": "쿠팡",
+   "title": "이니스프리 그린티 세라마이드 밀크 크림 4종 세트, 2세트 21,100원",
+   "price": 21100,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/54055732326637-dc49f226-94b0-47bb-a862-fa0827e7fe6a.jpg",
+   "sentAt": "2026-12-04T11:04:17.173+09:00",
+   "saving": 39,
+   "baseline": 34390,
+   "baselineNote": "최근 한 달 시세 · 64곳",
+   "check": {
+    "market": 34390,
+    "malls": 64
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 34200
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 64곳",
+     "price": 34390
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-08",
+     "p": 39860
+    },
+    {
+     "m": "26-09",
+     "p": 39860
+    },
+    {
+     "m": "26-10",
+     "p": 37453
+    },
+    {
+     "m": "26-11",
+     "p": 34200
+    },
+    {
+     "m": "26-12",
+     "p": 39860
+    }
+   ],
+   "link": "https://link.coupang.com/a/jcgfEm4LTg"
+  },
   {
    "uid": "7098196948",
    "mall": "지마켓",
@@ -1728,15 +1777,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/i9bEqMflFA"
-  },
-  {
-   "uid": "7076139747",
-   "mall": "11번가",
-   "title": "8가지 재료, 소문난 원팩 마라탕 보통맛 1팩+1팩",
-   "price": 11900,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/6/0/2/0/0/6/jPrpE/4277602006_244217464.webp",
-   "sentAt": "2026-12-02T14:03:39.340+09:00",
-   "link": "http://app.ac/xEwf7kS73"
   }
  ]
 }
