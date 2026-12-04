@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T17:03:58.296+09:00",
+ "updated": "2026-12-04T17:07:58.992+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9848462016",
+   "mall": "지마켓",
+   "title": "항공직송 프리미엄 슈페리어 생연어 1kg",
+   "price": 29500,
+   "image": "https://gdimg.gmarket.co.kr/4645926105/goodsimage",
+   "sentAt": "2026-12-04T17:07:58.455+09:00",
+   "saving": 34,
+   "baseline": 44820,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 2950
+   },
+   "check": {
+    "market": 44820,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 44820
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4645926105"
+  },
   {
    "uid": "7726943116",
    "mall": "지마켓",
@@ -1740,19 +1766,6 @@
     "value": 1813
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=4576219386"
-  },
-  {
-   "uid": "2015101611",
-   "mall": "쿠팡",
-   "title": "미닛메이드 자몽에이드 탄산, 355ml, 24개",
-   "price": 10670,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c39b/1ef49ea4a9591821ae81e0ad44915f3975a1cc9df44707e5875085422f09.jpg",
-   "sentAt": "2026-12-03T07:07:32.283+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 445
-   },
-   "link": "https://link.coupang.com/a/gkKxunRYNo"
   }
  ]
 }
