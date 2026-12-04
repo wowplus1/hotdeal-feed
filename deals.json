@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-04T12:12:55.855+09:00",
+ "updated": "2026-12-04T12:42:41.167+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7179178832",
+   "mall": "지마켓",
+   "title": "스너글 섬유유연제 허거블 코튼 4L + 2.6L",
+   "price": 22110,
+   "image": "https://gdimg.gmarket.co.kr/1871026404/goodsimage",
+   "sentAt": "2026-12-04T12:42:40.360+09:00",
+   "saving": 27,
+   "baseline": 30270,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "check": {
+    "market": 30270,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 30270
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1871026404"
+  },
   {
    "uid": "3789642296",
    "mall": "쿠팡",
@@ -1717,32 +1739,6 @@
     "value": 2400
    },
    "link": "https://item.gmarket.co.kr/Item?goodscode=2906524921"
-  },
-  {
-   "uid": "5529326580",
-   "mall": "지마켓",
-   "title": "무가당 식물성 고단백 병아리콩 간식 20g 20개입",
-   "price": 8470,
-   "image": "https://gdimg.gmarket.co.kr/4912588932/goodsimage",
-   "sentAt": "2026-12-02T17:31:19.047+09:00",
-   "saving": 20,
-   "baseline": 10530,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 424
-   },
-   "check": {
-    "market": 10530,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 10530
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=4912588932"
   }
  ]
 }
