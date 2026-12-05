@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05T21:01:28.152+09:00",
+ "updated": "2026-12-06T07:56:59.433+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9119111914",
+   "mall": "쿠팡",
+   "title": "샘표 토장 1 9kg 1개",
+   "price": 8780,
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f77b/b62d1048138ebec348f9a0e10c5083e96ae9c536ca8d7a831fd19bb7dcd8.jpg",
+   "sentAt": "2026-12-06T07:56:58.533+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 98
+   },
+   "link": "https://link.coupang.com/a/iatRRBwxpI"
+  },
   {
    "uid": "4529413221",
    "mall": "지마켓",
@@ -1245,19 +1258,6 @@
     "value": 3890
    },
    "link": "https://link.coupang.com/a/iguxHs65L2"
-  },
-  {
-   "uid": "8091693730",
-   "mall": "토스쇼핑",
-   "title": "백옥콘 강냉이, 1.4kg, 1개",
-   "price": 7754,
-   "image": "https://shopping.toss.im/live/taca/ai/YTAxMDhk/QUoyRVBNVWFwMHFqd3FMUm1OV2N3SzJDTElNdGswTWt4MVJpNC8valBYSU4.png",
-   "sentAt": "2026-12-04T08:02:45.899+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 554
-   },
-   "link": "https://toss.im/_m/psptNQbg"
   }
  ]
 }
