@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-05T16:43:12.207+09:00",
+ "updated": "2026-12-05T17:21:03.458+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6438244047",
+   "mall": "지마켓",
+   "title": "Qi2 3in1 맥세이프 고속 무선 충전기",
+   "price": 24900,
+   "image": "https://gdimg.gmarket.co.kr/4714255642/goodsimage",
+   "sentAt": "2026-12-05T17:21:02.769+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4714255642"
+  },
   {
    "uid": "9305968885",
    "mall": "롯데온",
@@ -1262,32 +1271,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261203151833/LO/28/24/68/66/80/_2/82/46/86/68/1/LO2824686680_2824686681_1.jpg",
    "sentAt": "2026-12-03T20:03:37.130+09:00",
    "link": "http://app.ac/6EwClcS73"
-  },
-  {
-   "uid": "6876088979",
-   "mall": "롯데온",
-   "title": "약선푸드 천안삼거리 한돈 왕구이 1kg 1팩 군장병급식 납품제품",
-   "price": 12770,
-   "image": "https://contents.lotteon.com/itemimage/20261130150543/LO/28/28/13/67/64/bndl_img/LO2828136764_1.jpg",
-   "sentAt": "2026-12-03T19:18:40.062+09:00",
-   "saving": 38,
-   "baseline": 20690,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 1277
-   },
-   "check": {
-    "market": 20690,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 20690
-    }
-   ],
-   "link": "http://app.ac/O3CMbNJ13"
   }
  ]
 }
