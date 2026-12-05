@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-06T00:06:04.574+09:00",
+ "updated": "2026-12-06T00:13:27.416+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "3335009893",
+   "mall": "롯데온",
+   "title": "두다x강다니엘 에디션 베베앙 물티슈 캡형 75평량 70매 총20팩",
+   "price": 16530,
+   "image": "https://contents.lotteon.com/itemimage/20260911144103/LO/25/54/81/24/84/_2/55/48/12/48/5/LO2554812484_2554812485_1.jpg",
+   "sentAt": "2026-12-06T00:13:27.416+09:00",
+   "link": "http://app.ac/lECV8bS63",
+   "web": true
+  },
   {
    "uid": "6947277034",
    "mall": "지마켓",
@@ -12586,29 +12596,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gu2JupdNfw",
-   "web": true
-  },
-  {
-   "uid": "1108675353",
-   "mall": "지마켓",
-   "title": "호아비 베트남 야생화꿀 2kg 2개",
-   "price": 19500,
-   "image": "https://gdimg.gmarket.co.kr/4565654632/goodsimage",
-   "sentAt": "2026-11-12T12:05:18.620+09:00",
-   "saving": 19,
-   "baseline": 24030,
-   "baselineNote": "판매글 5곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 9750
-   },
-   "comps": [
-    {
-     "name": "판매글 5곳 최저가",
-     "price": 24030
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4565654632",
    "web": true
   }
  ]
