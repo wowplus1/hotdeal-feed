@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05T12:01:33.849+09:00",
+ "updated": "2026-12-05T13:01:45.784+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8046209251",
+   "mall": "지마켓",
+   "title": "설향 딸기 총 800g 이상 특품 24~35입",
+   "price": 25990,
+   "image": "https://gdimg.gmarket.co.kr/4914254508/goodsimage",
+   "sentAt": "2026-12-05T13:01:44.927+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 743
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4914254508"
+  },
   {
    "uid": "8038117599",
    "mall": "롯데온",
@@ -1347,19 +1360,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4273845971"
-  },
-  {
-   "uid": "4604716712",
-   "mall": "쿠팡",
-   "title": "오뚜기 참깨 돈까스 소스, 470g, 2개",
-   "price": 4350,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/51606102513892-5edda5fc-6fae-4e23-a723-587640c3090b.png",
-   "sentAt": "2026-12-03T16:12:23.274+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2175
-   },
-   "link": "https://link.coupang.com/a/jaXlhsowFw"
   }
  ]
 }
