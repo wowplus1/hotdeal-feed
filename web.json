@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-04T15:28:06.659+09:00",
+ "updated": "2026-12-06T00:06:04.574+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6947277034",
+   "mall": "지마켓",
+   "title": "칸쵸 54g x 10개",
+   "price": 8250,
+   "image": "https://gdimg.gmarket.co.kr/4628815005/goodsimage",
+   "sentAt": "2026-12-06T00:06:04.574+09:00",
+   "saving": 27,
+   "baseline": 11250,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 825
+   },
+   "check": {
+    "market": 11250,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 11250
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4628815005",
+   "web": true
+  },
   {
    "uid": "5835652450",
    "mall": "지마켓",
@@ -12582,25 +12609,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4565654632",
-   "web": true
-  },
-  {
-   "uid": "1684652646",
-   "mall": "지마켓",
-   "title": "아이깨끗해 핸드워시 대용량 리필 2.45L 1개",
-   "price": 14900,
-   "image": "https://gdimg.gmarket.co.kr/4685937719/goodsimage",
-   "sentAt": "2026-11-12T12:05:18.620+09:00",
-   "saving": 17,
-   "baseline": 17910,
-   "baselineNote": "판매글 15곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 15곳 최저가",
-     "price": 17910
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4685937719",
    "web": true
   }
  ]
