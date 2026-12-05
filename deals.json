@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05T19:56:53.621+09:00",
+ "updated": "2026-12-05T20:16:30.387+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2852536998",
+   "mall": "지마켓",
+   "title": "대추방울토마토 소과 2kg",
+   "price": 5980,
+   "image": "https://gdimg.gmarket.co.kr/4780838614/goodsimage",
+   "sentAt": "2026-12-05T20:16:29.678+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 299
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4780838614"
+  },
   {
    "uid": "4432630853",
    "mall": "지마켓",
@@ -1245,32 +1258,6 @@
     "value": 795
    },
    "link": "https://toss.im/_m/FsUKgNBn"
-  },
-  {
-   "uid": "1407485469",
-   "mall": "지마켓",
-   "title": "아우라 고농축 섬유유연제 블루 브리즈 2L 3개",
-   "price": 12000,
-   "image": "https://gdimg.gmarket.co.kr/4572123938/goodsimage",
-   "sentAt": "2026-12-03T21:02:19.305+09:00",
-   "saving": 25,
-   "baseline": 15900,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 4000
-   },
-   "check": {
-    "market": 15900,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 15900
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4572123938"
   }
  ]
 }
