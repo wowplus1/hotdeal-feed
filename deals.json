@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05T08:51:07.828+09:00",
+ "updated": "2026-12-05T09:04:38.297+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6465058685",
+   "mall": "쿠팡",
+   "title": "고로고로 마루용 테이프 크리너 리필 3개입,",
+   "price": 6760,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/6526/d61d806aa6302b961313d59c43a1af3b7b502cce23ae111805e5c70d645e.jpg",
+   "sentAt": "2026-12-05T09:04:37.729+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2253
+   },
+   "link": "https://link.coupang.com/a/hDIHGYoIkC"
+  },
   {
    "uid": "3523505326",
    "mall": "롯데온",
@@ -1563,15 +1576,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jaIkRmiev6"
-  },
-  {
-   "uid": "4428551807",
-   "mall": "지마켓",
-   "title": "안성탕면10입 +너구리5입+짜파게티5입",
-   "price": 12990,
-   "image": "https://gdimg.gmarket.co.kr/4666212581/goodsimage",
-   "sentAt": "2026-12-03T12:03:11.946+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4666212581"
   }
  ]
 }
