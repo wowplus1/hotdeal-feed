@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-05T09:22:16.174+09:00",
+ "updated": "2026-12-05T09:26:46.229+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3904479028",
+   "mall": "쿠팡",
+   "title": "파워에이드 제로 무라벨, 355ml, 20개",
+   "price": 13670,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/62562615374585-94c86397-4ada-4f29-bf8d-07c23f63bf4c.jpg",
+   "sentAt": "2026-12-05T09:26:45.632+09:00",
+   "saving": 28,
+   "baseline": 19050,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 684
+   },
+   "check": {
+    "market": 19050,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 19050
+    }
+   ],
+   "link": "https://link.coupang.com/a/gcbMAOZfEa"
+  },
   {
    "uid": "3545911130",
    "mall": "쿠팡",
@@ -1508,19 +1534,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jaOctXrX8m"
-  },
-  {
-   "uid": "1064613863",
-   "mall": "지마켓",
-   "title": "소문난오부자 재래도시락김5g 54봉",
-   "price": 15140,
-   "image": "https://gdimg.gmarket.co.kr/1579120887/goodsimage",
-   "sentAt": "2026-12-03T14:01:34.925+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 280
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1579120887"
   }
  ]
 }
