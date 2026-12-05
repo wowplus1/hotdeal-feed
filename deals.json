@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-06T08:37:30.013+09:00",
+ "updated": "2026-12-06T08:41:57.894+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1930238860",
+   "mall": "쿠팡",
+   "title": "씨그램 레몬 무라벨, 350ml, 24개",
+   "price": 9970,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/33455254882561-69061bdf-a29e-415b-84ca-43765250d974.jpg",
+   "sentAt": "2026-12-06T08:41:57.277+09:00",
+   "saving": 21,
+   "baseline": 12600,
+   "baselineNote": "444곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 415
+   },
+   "check": {
+    "market": 12600,
+    "malls": 444
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 11220
+   },
+   "comps": [
+    {
+     "name": "444곳 중 최저",
+     "price": 12600
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 11543
+    },
+    {
+     "m": "26-02",
+     "p": 12240
+    },
+    {
+     "m": "26-03",
+     "p": 12155
+    },
+    {
+     "m": "26-04",
+     "p": 12240
+    },
+    {
+     "m": "26-05",
+     "p": 11240
+    },
+    {
+     "m": "26-06",
+     "p": 11900
+    },
+    {
+     "m": "26-07",
+     "p": 12150
+    },
+    {
+     "m": "26-08",
+     "p": 12600
+    },
+    {
+     "m": "26-09",
+     "p": 11220
+    },
+    {
+     "m": "26-10",
+     "p": 12600
+    },
+    {
+     "m": "26-11",
+     "p": 12600
+    },
+    {
+     "m": "26-12",
+     "p": 12600
+    }
+   ],
+   "link": "https://link.coupang.com/a/hgURMD1Aom"
+  },
   {
    "uid": "5380699071",
    "mall": "쿠팡",
@@ -1258,15 +1339,6 @@
     "value": 1825
    },
    "link": "https://toss.shopping/_m/hhveNsDb"
-  },
-  {
-   "uid": "8190549684",
-   "mall": "11번가",
-   "title": "뿌링클+콜라1.25L",
-   "price": 19200,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/5/2/6/0/3/8/kIcLM/9762526038_244477163.webp",
-   "sentAt": "2026-12-04T09:01:09.318+09:00",
-   "link": "http://app.ac/5jpw2sa83"
   }
  ]
 }
