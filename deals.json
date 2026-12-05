@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-05T11:03:41.248+09:00",
+ "updated": "2026-12-05T11:16:25.239+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8427171261",
+   "mall": "토스쇼핑",
+   "title": "칭따오 논알콜릭, 330ml, 24캔",
+   "price": 16060,
+   "image": "https://static.toss.im/disposables/static/19_thumbnail.png",
+   "sentAt": "2026-12-05T11:16:24.681+09:00",
+   "saving": 21,
+   "baseline": 20240,
+   "baselineNote": "88곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 669
+   },
+   "check": {
+    "market": 20240,
+    "malls": 88
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 15280
+   },
+   "comps": [
+    {
+     "name": "88곳 중 최저",
+     "price": 20240
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 17600
+    },
+    {
+     "m": "26-02",
+     "p": 15600
+    },
+    {
+     "m": "26-03",
+     "p": 16910
+    },
+    {
+     "m": "26-04",
+     "p": 16830
+    },
+    {
+     "m": "26-05",
+     "p": 16150
+    },
+    {
+     "m": "26-06",
+     "p": 16920
+    },
+    {
+     "m": "26-07",
+     "p": 15280
+    },
+    {
+     "m": "26-08",
+     "p": 16230
+    },
+    {
+     "m": "26-09",
+     "p": 15280
+    },
+    {
+     "m": "26-10",
+     "p": 17600
+    },
+    {
+     "m": "26-11",
+     "p": 16810
+    },
+    {
+     "m": "26-12",
+     "p": 17820
+    }
+   ],
+   "link": "https://toss.shopping/_m/XMsbv341"
+  },
   {
    "uid": "5498691876",
    "mall": "GS SHOP",
@@ -1351,19 +1432,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jaWMvLA6c8"
-  },
-  {
-   "uid": "6492538663",
-   "mall": "쿠팡",
-   "title": "오뚜기 참깨 돈까스 소스, 470g, 3개",
-   "price": 6520,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2119196201742698-307a01e3-8709-4f68-a68e-ed417348fa3a.jpg",
-   "sentAt": "2026-12-03T16:01:07.165+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2173
-   },
-   "link": "https://link.coupang.com/a/jaWyO6EXZY"
   }
  ]
 }
