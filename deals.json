@@ -1,7 +1,46 @@
 {
- "updated": "2026-12-05T09:18:05.779+09:00",
+ "updated": "2026-12-05T09:22:16.174+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3545911130",
+   "mall": "쿠팡",
+   "title": "오레오오즈 시리얼, 450g, 2개",
+   "price": 9920,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/239114803017380-dc4ab663-350c-4501-b274-3b2970c32128.jpg",
+   "sentAt": "2026-12-05T09:22:15.603+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4960
+   },
+   "link": "https://link.coupang.com/a/gK2hKKhp3Q"
+  },
+  {
+   "uid": "1397715505",
+   "mall": "쿠팡",
+   "title": "갈아만든배, 238ml, 24개",
+   "price": 9600,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/0fc6/2d1a507274ec6e48a123eff52f70a857f0123b9499bae4746548ee397a76.jpg",
+   "sentAt": "2026-12-05T09:22:15.602+09:00",
+   "saving": 39,
+   "baseline": 15610,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 400
+   },
+   "check": {
+    "market": 15610,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 15610
+    }
+   ],
+   "link": "https://link.coupang.com/a/gmrEhSBrps"
+  },
   {
    "uid": "6796762978",
    "mall": "토스쇼핑",
@@ -1482,45 +1521,6 @@
     "value": 280
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1579120887"
-  },
-  {
-   "uid": "6538419766",
-   "mall": "지마켓",
-   "title": "베트남 라만트 퓨어 블랙 커피 90g x 2개",
-   "price": 13000,
-   "image": "https://gdimg.gmarket.co.kr/3168732089/goodsimage",
-   "sentAt": "2026-12-03T13:46:39.617+09:00",
-   "saving": 31,
-   "baseline": 18840,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 6500
-   },
-   "check": {
-    "market": 18840,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 18840
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3168732089"
-  },
-  {
-   "uid": "6021633320",
-   "mall": "지마켓",
-   "title": "감자수제비 518g 3봉 스프포함",
-   "price": 6900,
-   "image": "https://gdimg.gmarket.co.kr/2295430255/goodsimage",
-   "sentAt": "2026-12-03T13:08:08.808+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2300
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2295430255"
   }
  ]
 }
