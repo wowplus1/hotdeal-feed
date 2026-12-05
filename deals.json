@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-05T09:04:38.297+09:00",
+ "updated": "2026-12-05T09:18:05.779+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6796762978",
+   "mall": "토스쇼핑",
+   "title": "천연사이다 제로, 250ml, 30개",
+   "price": 9600,
+   "image": "https://shopping.toss.im/live/taca/ai/MDBmM2Vm/QUs0VUxjNzI2MDVuUE1abHZzRzdrbUhqdDU1eE5IbHB5NnRVRmk2N1ZKWng.png",
+   "sentAt": "2026-12-05T09:18:05.239+09:00",
+   "saving": 38,
+   "baseline": 15580,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 320
+   },
+   "check": {
+    "market": 15580,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 15580
+    }
+   ],
+   "link": "https://toss.im/_m/HtOtmrM9"
+  },
   {
    "uid": "6465058685",
    "mall": "쿠팡",
@@ -1495,87 +1521,6 @@
     "value": 2300
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2295430255"
-  },
-  {
-   "uid": "8218294121",
-   "mall": "쿠팡",
-   "title": "비비고 썰은배추김치 1.8kg 2개",
-   "price": 17800,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/658398470457495-8f5afbc9-6255-4bb0-8132-291982fce6e0.jpg",
-   "sentAt": "2026-12-03T12:41:55.159+09:00",
-   "saving": 47,
-   "baseline": 33750,
-   "baselineNote": "55곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 8900
-   },
-   "check": {
-    "market": 33750,
-    "malls": 55
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 31450
-   },
-   "comps": [
-    {
-     "name": "55곳 중 최저",
-     "price": 33750
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 32750
-    },
-    {
-     "m": "26-02",
-     "p": 32880
-    },
-    {
-     "m": "26-03",
-     "p": 31450
-    },
-    {
-     "m": "26-04",
-     "p": 33100
-    },
-    {
-     "m": "26-05",
-     "p": 33650
-    },
-    {
-     "m": "26-06",
-     "p": 33650
-    },
-    {
-     "m": "26-07",
-     "p": 34500
-    },
-    {
-     "m": "26-08",
-     "p": 33750
-    },
-    {
-     "m": "26-09",
-     "p": 34500
-    },
-    {
-     "m": "26-10",
-     "p": 33140
-    },
-    {
-     "m": "26-11",
-     "p": 32750
-    },
-    {
-     "m": "26-12",
-     "p": 33750
-    }
-   ],
-   "link": "https://link.coupang.com/a/jaIkRmiev6"
   }
  ]
 }
