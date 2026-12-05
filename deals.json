@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-05T15:03:02.142+09:00",
+ "updated": "2026-12-05T15:04:39.189+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7009229735",
+   "mall": "쿠팡",
+   "title": "피지 모락셀라 냄새제거 부스터 캡슐 뽀송한 코튼향 26개입 12,850원",
+   "price": 12850,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/394305698218449-c15c92e9-c0eb-47ac-862c-b069a5b688da.jpg",
+   "sentAt": "2026-12-05T15:04:38.567+09:00",
+   "saving": 31,
+   "baseline": 18570,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 494
+   },
+   "check": {
+    "market": 18570,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 18570
+    }
+   ],
+   "link": "https://link.coupang.com/a/jecjkgXQ3U"
+  },
   {
    "uid": "3018927007",
    "mall": "롯데온",
@@ -1253,32 +1279,6 @@
    "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7d13e6bf-edde-43c4-8ee7-92ac4497255c8711205864489686124.png",
    "sentAt": "2026-12-03T18:04:23.099+09:00",
    "link": "https://link.coupang.com/a/ja5lwdzFkW"
-  },
-  {
-   "uid": "9501109398",
-   "mall": "쿠팡",
-   "title": "오리온 도도한 나쵸 샤워크림 어니언 92g, 12개",
-   "price": 10720,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5061709653066101-84f5d453-b507-4f37-b41a-97719fbaf879.jpg",
-   "sentAt": "2026-12-03T17:18:36.431+09:00",
-   "saving": 33,
-   "baseline": 16020,
-   "baselineNote": "같은 상품 8곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 893
-   },
-   "check": {
-    "market": 16020,
-    "malls": 8
-   },
-   "comps": [
-    {
-     "name": "같은 상품 8곳 중 최저",
-     "price": 16020
-    }
-   ],
-   "link": "https://link.coupang.com/a/iJ8nEvR18S"
   }
  ]
 }
