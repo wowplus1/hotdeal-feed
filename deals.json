@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-05T15:04:39.189+09:00",
+ "updated": "2026-12-05T15:36:06.558+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9602401284",
+   "mall": "롯데온",
+   "title": "산지직송 제주 서귀포 귤 조생귤 감귤 노지감귤 조생감귤 5kg 10kg",
+   "price": 8280,
+   "image": "https://contents.lotteon.com/itemimage/20261201090715/LO/28/23/92/98/25/_2/82/39/29/82/6/LO2823929825_2823929826_3.jpg",
+   "sentAt": "2026-12-05T15:36:05.979+09:00",
+   "saving": 38,
+   "baseline": 13450,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 13450,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 13450
+    }
+   ],
+   "link": "http://app.ac/OqDDxG213"
+  },
   {
    "uid": "7009229735",
    "mall": "쿠팡",
@@ -1270,15 +1292,6 @@
     "value": 5348
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=3525647695"
-  },
-  {
-   "uid": "3021817748",
-   "mall": "쿠팡",
-   "title": "네스틱 미니플레이트 유아식판 3p 2세트 22,430원",
-   "price": 22430,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7d13e6bf-edde-43c4-8ee7-92ac4497255c8711205864489686124.png",
-   "sentAt": "2026-12-03T18:04:23.099+09:00",
-   "link": "https://link.coupang.com/a/ja5lwdzFkW"
   }
  ]
 }
