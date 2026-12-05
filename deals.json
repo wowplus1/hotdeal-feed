@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-06T07:56:59.433+09:00",
+ "updated": "2026-12-06T08:37:30.013+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5380699071",
+   "mall": "쿠팡",
+   "title": "세타필 모이스춰라이징 로션, 591ml, 1개",
+   "price": 9360,
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
+   "sentAt": "2026-12-06T08:37:29.448+09:00",
+   "saving": 24,
+   "baseline": 12360,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "check": {
+    "market": 12360,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 12360
+    }
+   ],
+   "link": "https://link.coupang.com/a/hr6HuCo0Ye"
+  },
   {
    "uid": "9119111914",
    "mall": "쿠팡",
@@ -1245,19 +1267,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/5/2/6/0/3/8/kIcLM/9762526038_244477163.webp",
    "sentAt": "2026-12-04T09:01:09.318+09:00",
    "link": "http://app.ac/5jpw2sa83"
-  },
-  {
-   "uid": "3782514359",
-   "mall": "쿠팡",
-   "title": "오뚜기딸기 500g 2개",
-   "price": 7780,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/220231132209610-cf4ddac2-55cb-4ef6-86d6-5d3b33a49996.jpg",
-   "sentAt": "2026-12-04T08:56:50.357+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3890
-   },
-   "link": "https://link.coupang.com/a/iguxHs65L2"
   }
  ]
 }
