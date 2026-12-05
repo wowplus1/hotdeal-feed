@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05T20:16:30.387+09:00",
+ "updated": "2026-12-05T21:01:28.152+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4529413221",
+   "mall": "지마켓",
+   "title": "만능 양념파장 300g 2통",
+   "price": 9370,
+   "image": "https://gdimg.gmarket.co.kr/4562693419/goodsimage",
+   "sentAt": "2026-12-05T21:01:27.602+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 3123
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4562693419"
+  },
   {
    "uid": "2852536998",
    "mall": "지마켓",
@@ -1245,19 +1258,6 @@
     "value": 554
    },
    "link": "https://toss.im/_m/psptNQbg"
-  },
-  {
-   "uid": "6616218672",
-   "mall": "토스쇼핑",
-   "title": "코리아푸드 마카로니 대롱과자, 1kg, 1개",
-   "price": 7954,
-   "image": "https://shopping.toss.im/live/taca/ai/NzBjMTg4/QUxtSFhLUU5mQ2hYUWRwNUV2c1NGN09YQXQ4Syt5azNXN0xTeVhiSWRxb3E.png",
-   "sentAt": "2026-12-04T07:01:52.438+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 795
-   },
-   "link": "https://toss.im/_m/FsUKgNBn"
   }
  ]
 }
