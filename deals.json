@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05T18:04:10.849+09:00",
+ "updated": "2026-12-05T19:03:33.196+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4334695617",
+   "mall": "쿠팡",
+   "title": "온종일화롯불 화롯불 포켓형 핫팩 100g 30개",
+   "price": 7190,
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1828d8e0-1868-48d4-af1b-b334f25276f814864261511470968766.png",
+   "sentAt": "2026-12-05T19:03:32.421+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 240
+   },
+   "link": "https://link.coupang.com/a/jetnjIAXjE"
+  },
   {
    "uid": "1417513797",
    "mall": "쿠팡",
@@ -1245,32 +1258,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261013151915/LO/25/62/18/85/23/_2/56/21/88/52/9/LO2562188523_2562188529_1.png",
    "sentAt": "2026-12-03T21:00:58.921+09:00",
    "link": "http://app.ac/uECBDvS43"
-  },
-  {
-   "uid": "7428520789",
-   "mall": "롯데온",
-   "title": "필라델피아 치즈케익 28OZ 794g",
-   "price": 19530,
-   "image": "https://contents.lotteon.com/itemimage/20260805111120/LO/20/49/79/00/89/_2/04/97/90/09/4/LO2049790089_2049790094_1.jpg",
-   "sentAt": "2026-12-03T20:58:12.278+09:00",
-   "saving": 22,
-   "baseline": 24910,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 2460
-   },
-   "check": {
-    "market": 24910,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 24910
-    }
-   ],
-   "link": "http://app.ac/KAGKIq543"
   }
  ]
 }
