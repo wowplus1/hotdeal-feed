@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05T14:01:35.606+09:00",
+ "updated": "2026-12-05T14:11:39.058+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1116863223",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 에이비씨 초콜릿, 72g, 3개",
+   "price": 5390,
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/372543930787764-e821c6f2-a968-4645-bf69-f246c3789307.png",
+   "sentAt": "2026-12-05T14:11:38.455+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1797
+   },
+   "link": "https://link.coupang.com/a/jd8xpxTG4i"
+  },
   {
    "uid": "9886228085",
    "mall": "롯데온",
@@ -1338,15 +1351,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iIvozyfapM"
-  },
-  {
-   "uid": "3130271154",
-   "mall": "11번가",
-   "title": "해피바스 스마일 바디워시 자몽오렌지 900g + 생귤 비타민C 750g + 유채꽃 비타민E 750g 각1개",
-   "price": 9230,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8210022216/B.webp?422914916",
-   "sentAt": "2026-12-03T17:03:49.791+09:00",
-   "link": "http://app.ac/2EwMQ6S83"
   }
  ]
 }
