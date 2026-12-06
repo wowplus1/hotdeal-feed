@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-06T11:12:07.408+09:00",
+ "updated": "2026-12-06T11:42:30.100+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5066129151",
+   "mall": "토스쇼핑",
+   "title": "반야월할매 당면만두, 420g, 4개",
+   "price": 10900,
+   "image": "https://shopping.toss.im/live/taca/ai/MzI1Yjk1/SjVxekV1RVNOell5Wk1XNjVadVhFOVNTVmxwelp0SENSS2xqcERnN2Z4Yz0.png",
+   "sentAt": "2026-12-06T11:42:29.328+09:00",
+   "saving": 28,
+   "baseline": 15230,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2725
+   },
+   "check": {
+    "market": 15230,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 15230
+    }
+   ],
+   "link": "https://toss.im/_m/Vdq4vM9h"
+  },
   {
    "uid": "1314362678",
    "mall": "토스쇼핑",
@@ -1260,19 +1286,6 @@
     "value": 5990
    },
    "link": "https://link.coupang.com/a/gGmDooAFuC"
-  },
-  {
-   "uid": "4085661397",
-   "mall": "토스쇼핑",
-   "title": "내추럴 코코넛 그래놀라, 600g, 2개",
-   "price": 13580,
-   "image": "https://shopping.toss.im/live/temp/2026-10-20/5e668176-5c34-41de-a80c-dfe75f283483.jpeg",
-   "sentAt": "2026-12-04T12:01:40.136+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 6790
-   },
-   "link": "https://toss.shopping/_m/nsaRDvru"
   }
  ]
 }
