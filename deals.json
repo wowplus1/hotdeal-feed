@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T13:23:34.142+09:00",
+ "updated": "2026-12-06T14:02:08.048+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4884311976",
+   "mall": "11번가",
+   "title": "몽키핸즈 알카라인 고성능 건전지 AA / AAA 48개입",
+   "price": 12590,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9639556484/B.webp?629366894",
+   "sentAt": "2026-12-06T14:02:06.980+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 262
+   },
+   "link": "http://app.ac/3jp36pa43"
+  },
   {
    "uid": "6305990565",
    "mall": "쿠팡",
@@ -1281,15 +1294,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4810230461"
-  },
-  {
-   "uid": "2855705423",
-   "mall": "지마켓",
-   "title": "페파피그 어드벤트 캘린더",
-   "price": 18900,
-   "image": "https://gdimg.gmarket.co.kr/1716508890/goodsimage",
-   "sentAt": "2026-12-04T13:01:05.032+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1716508890"
   }
  ]
 }
