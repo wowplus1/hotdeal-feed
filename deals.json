@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-06T15:46:53.774+09:00",
+ "updated": "2026-12-06T15:51:36.730+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2494229029",
+   "mall": "지마켓",
+   "title": "하림 양푼김치찌개 8입+훌라면 4입+닭칼국수 4입",
+   "price": 11880,
+   "image": "https://gdimg.gmarket.co.kr/4672937495/goodsimage",
+   "sentAt": "2026-12-06T15:51:36.235+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4672937495"
+  },
   {
    "uid": "3413616431",
    "mall": "지마켓",
@@ -1250,28 +1259,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jcxe9xmkTc"
-  },
-  {
-   "uid": "8418876905",
-   "mall": "롯데온",
-   "title": "웅진식품 캐치티니핑 어린이음료 200ml x 24페트",
-   "price": 12570,
-   "image": "https://contents.lotteon.com/itemimage/20260826112631/LO/26/67/23/30/83/_2/66/72/33/08/5/LO2667233083_2667233085_1.jpg",
-   "sentAt": "2026-12-04T14:28:43.689+09:00",
-   "saving": 24,
-   "baseline": 16490,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "check": {
-    "market": 16490,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 16490
-    }
-   ],
-   "link": "http://app.ac/hbpIzJl33"
   }
  ]
 }
