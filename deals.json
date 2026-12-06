@@ -1,7 +1,76 @@
 {
- "updated": "2026-12-07T08:26:22.624+09:00",
+ "updated": "2026-12-07T08:30:57.413+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6547126800",
+   "mall": "쿠팡",
+   "title": "웅진빅토리아 더빅토리아 애플망고 탄산음료, 500ml, 20개",
+   "price": 8930,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/3084/0f08c7f8b0ce4569733c0ae1fd9e9095e7b0d598e733505558434d919fd1.jpg",
+   "sentAt": "2026-12-07T08:30:56.905+09:00",
+   "saving": 24,
+   "baseline": 11700,
+   "baselineNote": "23곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 447
+   },
+   "check": {
+    "market": 11700,
+    "malls": 23
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 10710
+   },
+   "comps": [
+    {
+     "name": "23곳 중 최저",
+     "price": 11700
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-04",
+     "p": 10710
+    },
+    {
+     "m": "26-05",
+     "p": 12400
+    },
+    {
+     "m": "26-06",
+     "p": 13520
+    },
+    {
+     "m": "26-07",
+     "p": 11610
+    },
+    {
+     "m": "26-08",
+     "p": 11860
+    },
+    {
+     "m": "26-09",
+     "p": 11860
+    },
+    {
+     "m": "26-10",
+     "p": 11670
+    },
+    {
+     "m": "26-11",
+     "p": 11690
+    },
+    {
+     "m": "26-12",
+     "p": 10900
+    }
+   ],
+   "link": "https://link.coupang.com/a/jg31bnjHnU"
+  },
   {
    "uid": "9444075229",
    "mall": "쿠팡",
@@ -1342,15 +1411,6 @@
     }
    ],
    "link": "http://app.ac/vtnnlxM23"
-  },
-  {
-   "uid": "3470677556",
-   "mall": "롯데온",
-   "title": "올레길감귤 제주 서귀포 감귤 대과 새콤달콤 귤 제주직송",
-   "price": 7920,
-   "image": "https://contents.lotteon.com/itemimage/20261203164859/LO/25/69/52/25/74/_2/56/95/22/57/6/LO2569522574_2569522576_2.jpg",
-   "sentAt": "2026-12-04T21:01:03.848+09:00",
-   "link": "http://app.ac/pqDDlE273"
   }
  ]
 }
