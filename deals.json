@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-06T17:06:24.796+09:00",
+ "updated": "2026-12-06T17:18:58.353+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4079765383",
+   "mall": "롯데온",
+   "title": "풀무원 샘물 생수 500mL X 60병",
+   "price": 10710,
+   "image": "https://contents.lotteon.com/itemimage/20261109152210/LO/26/54/55/33/56/_2/65/45/53/35/7/LO2654553356_2654553357_1.jpg",
+   "sentAt": "2026-12-06T17:18:57.745+09:00",
+   "saving": 24,
+   "baseline": 14120,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 179
+   },
+   "check": {
+    "market": 14120,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 14120
+    }
+   ],
+   "link": "http://app.ac/O3CqJMJ13"
+  },
   {
    "uid": "1094158026",
    "mall": "쿠팡",
@@ -1237,32 +1263,6 @@
     "value": 245
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4694518365"
-  },
-  {
-   "uid": "9623549174",
-   "mall": "쿠팡",
-   "title": "서울우유 자두나무 과일주스, 150ml, 24개 6,400원",
-   "price": 6400,
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1236945877682508-f93cfe0f-d34f-4b20-8141-b27d04380dd9.jpg",
-   "sentAt": "2026-12-04T16:04:02.324+09:00",
-   "saving": 37,
-   "baseline": 10110,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 267
-   },
-   "check": {
-    "market": 10110,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 10110
-    }
-   ],
-   "link": "https://link.coupang.com/a/jcBFIbi2Eu"
   }
  ]
 }
