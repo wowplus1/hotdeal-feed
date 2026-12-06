@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T11:42:30.100+09:00",
+ "updated": "2026-12-06T12:06:24.280+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7078557236",
+   "mall": "지마켓",
+   "title": "구이용 듀록 꽃삼겹 500g x 4팩",
+   "price": 17800,
+   "image": "https://gdimg.gmarket.co.kr/4713236112/goodsimage",
+   "sentAt": "2026-12-06T12:06:23.704+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4450
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4713236112"
+  },
   {
    "uid": "5066129151",
    "mall": "토스쇼핑",
@@ -1273,19 +1286,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1871026404"
-  },
-  {
-   "uid": "3789642296",
-   "mall": "쿠팡",
-   "title": "풀무원 얄피꽉찬 쌀 물만두 , 1kg, 2개",
-   "price": 11980,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/878123044725723-83f8b2eb-935b-487d-968a-9d88a9bc51cb.jpg",
-   "sentAt": "2026-12-04T12:12:55.283+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 5990
-   },
-   "link": "https://link.coupang.com/a/gGmDooAFuC"
   }
  ]
 }
