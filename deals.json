@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-06T20:01:01.897+09:00",
+ "updated": "2026-12-06T21:04:03.906+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7614461122",
+   "mall": "쿠팡",
+   "title": "오뚜기 매콤달콤 비빔장, 500g, 2개 5,280원",
+   "price": 5280,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/60399861873652-c6fc3253-97de-43a3-aa20-bcca6146637f.jpg",
+   "sentAt": "2026-12-06T21:04:03.160+09:00",
+   "saving": 52,
+   "baseline": 10890,
+   "baselineNote": "141곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2640
+   },
+   "check": {
+    "market": 10890,
+    "malls": 141
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 8372
+   },
+   "comps": [
+    {
+     "name": "141곳 중 최저",
+     "price": 10890
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 11060
+    },
+    {
+     "m": "26-02",
+     "p": 10520
+    },
+    {
+     "m": "26-03",
+     "p": 10440
+    },
+    {
+     "m": "26-04",
+     "p": 8372
+    },
+    {
+     "m": "26-05",
+     "p": 10810
+    },
+    {
+     "m": "26-06",
+     "p": 10940
+    },
+    {
+     "m": "26-07",
+     "p": 10940
+    },
+    {
+     "m": "26-08",
+     "p": 11070
+    },
+    {
+     "m": "26-09",
+     "p": 11150
+    },
+    {
+     "m": "26-10",
+     "p": 10640
+    },
+    {
+     "m": "26-11",
+     "p": 10640
+    },
+    {
+     "m": "26-12",
+     "p": 10890
+    }
+   ],
+   "link": "https://link.coupang.com/a/jggUWLThca"
+  },
   {
    "uid": "4949965264",
    "mall": "롯데온",
@@ -1347,32 +1428,6 @@
     "value": 1893
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4778495955"
-  },
-  {
-   "uid": "2500596919",
-   "mall": "지마켓",
-   "title": "립톤 제로슈거 아이스티 스틱 복숭아 5g 60개입 1개",
-   "price": 12720,
-   "image": "https://gdimg.gmarket.co.kr/4919874801/goodsimage",
-   "sentAt": "2026-12-04T18:58:01.995+09:00",
-   "saving": 24,
-   "baseline": 16830,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 212
-   },
-   "check": {
-    "market": 16830,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 16830
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4919874801"
   }
  ]
 }
