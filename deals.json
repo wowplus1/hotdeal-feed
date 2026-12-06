@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-07T08:16:02.987+09:00",
+ "updated": "2026-12-07T08:26:22.624+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9444075229",
+   "mall": "쿠팡",
+   "title": "환타 제로 오렌지 탄산음료, 190ml, 30개",
+   "price": 12710,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/16/16/9/8c5a99f8-f51e-4970-88c8-cca7be94af3b.jpg",
+   "sentAt": "2026-12-07T08:26:22.085+09:00",
+   "saving": 21,
+   "baseline": 16160,
+   "baselineNote": "같은 상품 8곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 424
+   },
+   "check": {
+    "market": 16160,
+    "malls": 8
+   },
+   "comps": [
+    {
+     "name": "같은 상품 8곳 중 최저",
+     "price": 16160
+    }
+   ],
+   "link": "https://link.coupang.com/a/iEOegRaWjI"
+  },
   {
    "uid": "4674428406",
    "mall": "쿠팡",
@@ -1325,19 +1351,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261203164859/LO/25/69/52/25/74/_2/56/95/22/57/6/LO2569522574_2569522576_2.jpg",
    "sentAt": "2026-12-04T21:01:03.848+09:00",
    "link": "http://app.ac/pqDDlE273"
-  },
-  {
-   "uid": "4283128734",
-   "mall": "쿠팡",
-   "title": "풀무원 진한사골곰탕 ,500g,4개,",
-   "price": 3360,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/255529106486835-59b322d0-4524-480a-ab7d-fd90bf803e3a.png",
-   "sentAt": "2026-12-04T20:31:59.890+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 840
-   },
-   "link": "https://link.coupang.com/a/jcUPelRolg"
   }
  ]
 }
