@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-06T11:04:13.280+09:00",
+ "updated": "2026-12-06T11:12:07.408+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1314362678",
+   "mall": "토스쇼핑",
+   "title": "로마나 달콤바삭 황금 고구마칩, 320g, 6개",
+   "price": 15900,
+   "image": "https://shopping.toss.im/live/taca/ai/ODc3NzYw/VnVPalJ2RldYTjVhbkpvV09GYVhWT1phWXBHaDBwbGswMURXbTV5MEtTMD0.png",
+   "sentAt": "2026-12-06T11:12:06.874+09:00",
+   "saving": 38,
+   "baseline": 25730,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2650
+   },
+   "check": {
+    "market": 25730,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 25730
+    }
+   ],
+   "link": "https://toss.shopping/_m/H3h6oa2m"
+  },
   {
    "uid": "8343855704",
    "mall": "쿠팡",
@@ -1247,32 +1273,6 @@
     "value": 6790
    },
    "link": "https://toss.shopping/_m/nsaRDvru"
-  },
-  {
-   "uid": "4382260725",
-   "mall": "지마켓",
-   "title": "신의주찹쌀순대 순대국 담백한맛 600g 5팩",
-   "price": 20830,
-   "image": "https://gdimg.gmarket.co.kr/4695678945/goodsimage",
-   "sentAt": "2026-12-04T11:13:47.959+09:00",
-   "saving": 32,
-   "baseline": 30500,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 4166
-   },
-   "check": {
-    "market": 30500,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 30500
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4695678945"
   }
  ]
 }
