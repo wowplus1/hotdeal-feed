@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T12:06:24.280+09:00",
+ "updated": "2026-12-06T13:07:02.496+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1867226867",
+   "mall": "쿠팡",
+   "title": "비비드키친 저당 볶음고추장소스 325g 1개",
+   "price": 5530,
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/04/24/9/2/4630c1c7-8c16-404d-a8ff-3fc2beabfc71.jpg",
+   "sentAt": "2026-12-06T13:07:01.728+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1702
+   },
+   "link": "https://link.coupang.com/a/jfIP0kblgi"
+  },
   {
    "uid": "7078557236",
    "mall": "지마켓",
@@ -1264,28 +1277,6 @@
     "value": 456
    },
    "link": "https://link.coupang.com/a/jcneVar3mK"
-  },
-  {
-   "uid": "7179178832",
-   "mall": "지마켓",
-   "title": "스너글 섬유유연제 허거블 코튼 4L + 2.6L",
-   "price": 22110,
-   "image": "https://gdimg.gmarket.co.kr/1871026404/goodsimage",
-   "sentAt": "2026-12-04T12:42:40.360+09:00",
-   "saving": 27,
-   "baseline": 30270,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "check": {
-    "market": 30270,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 30270
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1871026404"
   }
  ]
 }
