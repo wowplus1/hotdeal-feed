@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T21:04:03.906+09:00",
+ "updated": "2026-12-07T07:06:57.335+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4643933815",
+   "mall": "쿠팡",
+   "title": "포카칩 오리지널, 137g, 3개",
+   "price": 6080,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/938272025602797-cc194b67-440e-4f03-9c5e-52042cea1d8d.jpg",
+   "sentAt": "2026-12-07T07:06:56.462+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2027
+   },
+   "link": "https://link.coupang.com/a/jgX0Kn2al2"
+  },
   {
    "uid": "7614461122",
    "mall": "쿠팡",
@@ -1415,19 +1428,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/guskJedX5M"
-  },
-  {
-   "uid": "8770194274",
-   "mall": "지마켓",
-   "title": "두바이 쫀득 쿠키 45g 10개",
-   "price": 18930,
-   "image": "https://gdimg.gmarket.co.kr/4778495955/goodsimage",
-   "sentAt": "2026-12-04T19:01:42.933+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1893
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4778495955"
   }
  ]
 }
