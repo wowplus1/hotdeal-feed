@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T14:02:08.048+09:00",
+ "updated": "2026-12-06T14:16:43.536+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3558191503",
+   "mall": "토스쇼핑",
+   "title": "제주 감귤, 로얄과, 10kg, 1개",
+   "price": 12900,
+   "image": "https://shopping.toss.im/live/temp/2026-11-20/ce3185ef-d578-4d7c-999a-32298b239e51.png",
+   "sentAt": "2026-12-06T14:16:42.769+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 129
+   },
+   "link": "https://toss.shopping/_m/F1nDDt0x"
+  },
   {
    "uid": "4884311976",
    "mall": "11번가",
@@ -1268,32 +1281,6 @@
     }
    ],
    "link": "http://app.ac/hqneuC273"
-  },
-  {
-   "uid": "9784029409",
-   "mall": "지마켓",
-   "title": "지오클린 레몬 주방세제 4L x 2개",
-   "price": 8900,
-   "image": "https://gdimg.gmarket.co.kr/4810230461/goodsimage",
-   "sentAt": "2026-12-04T13:47:23.401+09:00",
-   "saving": 23,
-   "baseline": 11600,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 4450
-   },
-   "check": {
-    "market": 11600,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 11600
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4810230461"
   }
  ]
 }
