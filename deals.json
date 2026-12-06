@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-06T09:56:41.246+09:00",
+ "updated": "2026-12-06T10:04:24.462+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7188233989",
+   "mall": "쿠팡",
+   "title": "마이비데 키즈 화장실용 물티슈 캡형, 40매, 9개",
+   "price": 9990,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/bd6f/9ab7097a5e836828032d9c5f9f9282e66b1c6384cd7143911b7858e2e6fa.PNG",
+   "sentAt": "2026-12-06T10:04:23.923+09:00",
+   "link": "https://link.coupang.com/a/gZS6qgBcqq"
+  },
   {
    "uid": "6293239187",
    "mall": "지마켓",
@@ -1313,32 +1322,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jcgfEm4LTg"
-  },
-  {
-   "uid": "7098196948",
-   "mall": "지마켓",
-   "title": "한우선지해장국 500g 5팩",
-   "price": 14780,
-   "image": "https://gdimg.gmarket.co.kr/4883766347/goodsimage",
-   "sentAt": "2026-12-04T10:57:13.093+09:00",
-   "saving": 32,
-   "baseline": 21790,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2956
-   },
-   "check": {
-    "market": 21790,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 21790
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4883766347"
   }
  ]
 }
