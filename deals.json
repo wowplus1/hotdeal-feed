@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-07T08:03:21.880+09:00",
+ "updated": "2026-12-07T08:11:06.610+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5640942735",
+   "mall": "쿠팡",
+   "title": "코카콜라 오리지널, 490ml, 24개",
+   "price": 20780,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2918734753703087-096f0cda-b353-4cae-b267-5146a90df5ba.jpg",
+   "sentAt": "2026-12-07T08:11:05.870+09:00",
+   "saving": 31,
+   "baseline": 29910,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 866
+   },
+   "check": {
+    "market": 29910,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 29910
+    }
+   ],
+   "link": "https://link.coupang.com/a/iLsyrVzII0"
+  },
   {
    "uid": "4059456033",
    "mall": "11번가",
@@ -1367,15 +1393,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iDzLEb2YSW"
-  },
-  {
-   "uid": "5351723892",
-   "mall": "11번가",
-   "title": "빙그레 바 20 + 20 골라담기 / 메로나 바나나 망고 / 비비빅 / 쿠앤크 말차 티라미수 / 카페오레 / 요맘때 / 생귤탱귤 제로 / 캔디바 메론소다",
-   "price": 18800,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/4/2/7/8/7/7/nljyI/7201427877_238367786.webp",
-   "sentAt": "2026-12-04T20:02:21.724+09:00",
-   "link": "http://app.ac/CAGGAh503"
   }
  ]
 }
