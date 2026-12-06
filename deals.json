@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-07T07:06:57.335+09:00",
+ "updated": "2026-12-07T08:03:21.880+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4059456033",
+   "mall": "11번가",
+   "title": "헤드앤숄더 클리니컬 스트랭스 샴푸 400ml 2개세트 미국발송",
+   "price": 32000,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8724369895/B.webp?439967926",
+   "sentAt": "2026-12-07T08:03:21.336+09:00",
+   "link": "http://app.ac/AAGf4s583"
+  },
   {
    "uid": "4643933815",
    "mall": "쿠팡",
@@ -1367,67 +1376,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/4/2/7/8/7/7/nljyI/7201427877_238367786.webp",
    "sentAt": "2026-12-04T20:02:21.724+09:00",
    "link": "http://app.ac/CAGGAh503"
-  },
-  {
-   "uid": "1798825059",
-   "mall": "쿠팡",
-   "title": "스프라이트 제로 사이다 with TEA 350ml 24개",
-   "price": 12710,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/05/19/18/1/b5de012e-d332-49ab-9be4-5e6b00896427.jpg",
-   "sentAt": "2026-12-04T19:36:26.274+09:00",
-   "saving": 21,
-   "baseline": 16150,
-   "baselineNote": "36곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 530
-   },
-   "check": {
-    "market": 16150,
-    "malls": 36
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 13110
-   },
-   "comps": [
-    {
-     "name": "36곳 중 최저",
-     "price": 16150
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-06",
-     "p": 17840
-    },
-    {
-     "m": "26-07",
-     "p": 13720
-    },
-    {
-     "m": "26-08",
-     "p": 18770
-    },
-    {
-     "m": "26-09",
-     "p": 18770
-    },
-    {
-     "m": "26-10",
-     "p": 13110
-    },
-    {
-     "m": "26-11",
-     "p": 15810
-    },
-    {
-     "m": "26-12",
-     "p": 16150
-    }
-   ],
-   "link": "https://link.coupang.com/a/guskJedX5M"
   }
  ]
 }
