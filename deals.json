@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-06T18:38:13.202+09:00",
+ "updated": "2026-12-06T19:03:32.167+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6968758100",
+   "mall": "롯데온",
+   "title": "남여 베른 덕다운 후디 점퍼 OWDHO8108,OMDHO4111",
+   "price": 68310,
+   "image": "https://contents.lotteon.com/itemimage/20261206180723/LE/12/21/81/84/29/_1/33/21/65/92/4/LE1221818429_1332165924_1.jpg",
+   "sentAt": "2026-12-06T19:03:31.434+09:00",
+   "link": "http://app.ac/53CwMLJ83"
+  },
   {
    "uid": "5721899689",
    "mall": "쿠팡",
@@ -1309,15 +1318,6 @@
    "image": "https://gdimg.gmarket.co.kr/4569279047/goodsimage",
    "sentAt": "2026-12-04T18:04:13.072+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4569279047"
-  },
-  {
-   "uid": "1369536086",
-   "mall": "지마켓",
-   "title": "푸마 히트 동내의 상하의 2종세트",
-   "price": 15500,
-   "image": "https://gdimg.gmarket.co.kr/4885319994/goodsimage",
-   "sentAt": "2026-12-04T18:01:36.412+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4885319994"
   }
  ]
 }
