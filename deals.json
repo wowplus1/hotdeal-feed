@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-06T16:04:22.487+09:00",
+ "updated": "2026-12-06T17:06:24.796+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1094158026",
+   "mall": "쿠팡",
+   "title": "수제 두부과자 80g 10팩",
+   "price": 10030,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f386/d033041eadd57f88f1c27199739af7582a22a198d754e3155cac268825c1.jpg",
+   "sentAt": "2026-12-06T17:06:24.071+09:00",
+   "saving": 31,
+   "baseline": 14580,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1003
+   },
+   "check": {
+    "market": 14580,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 14580
+    }
+   ],
+   "link": "https://link.coupang.com/a/jfZULCQKcK"
+  },
   {
    "uid": "9606007014",
    "mall": "쿠팡",
@@ -1237,28 +1263,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jcBFIbi2Eu"
-  },
-  {
-   "uid": "3338695872",
-   "mall": "지마켓",
-   "title": "건국우유 멸균우유 200ml 24팩 X 2개",
-   "price": 21870,
-   "image": "https://gdimg.gmarket.co.kr/2953974508/goodsimage",
-   "sentAt": "2026-12-04T15:09:21.493+09:00",
-   "saving": 29,
-   "baseline": 30690,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "check": {
-    "market": 30690,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 30690
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2953974508"
   }
  ]
 }
