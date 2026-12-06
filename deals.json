@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-06T18:01:01.593+09:00",
+ "updated": "2026-12-06T18:38:13.202+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5721899689",
+   "mall": "쿠팡",
+   "title": "오뚜기 경양식 돈까스 소스, 455g, 2개",
+   "price": 5080,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/63542713190872-2639f6f9-2a48-40d7-8ec9-3f1e7e37cdfd.jpg",
+   "sentAt": "2026-12-06T18:38:12.479+09:00",
+   "saving": 42,
+   "baseline": 8820,
+   "baselineNote": "288곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2540
+   },
+   "check": {
+    "market": 8820,
+    "malls": 288
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 7020
+   },
+   "comps": [
+    {
+     "name": "288곳 중 최저",
+     "price": 8820
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 9000
+    },
+    {
+     "m": "26-02",
+     "p": 9000
+    },
+    {
+     "m": "26-03",
+     "p": 7020
+    },
+    {
+     "m": "26-04",
+     "p": 8150
+    },
+    {
+     "m": "26-05",
+     "p": 8440
+    },
+    {
+     "m": "26-06",
+     "p": 8440
+    },
+    {
+     "m": "26-07",
+     "p": 8730
+    },
+    {
+     "m": "26-08",
+     "p": 8730
+    },
+    {
+     "m": "26-09",
+     "p": 8730
+    },
+    {
+     "m": "26-10",
+     "p": 8660
+    },
+    {
+     "m": "26-11",
+     "p": 8820
+    },
+    {
+     "m": "26-12",
+     "p": 8820
+    }
+   ],
+   "link": "https://link.coupang.com/a/jf6vf5tX4u"
+  },
   {
    "uid": "3545258598",
    "mall": "지마켓",
@@ -1237,32 +1318,6 @@
    "image": "https://gdimg.gmarket.co.kr/4885319994/goodsimage",
    "sentAt": "2026-12-04T18:01:36.412+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4885319994"
-  },
-  {
-   "uid": "9848462016",
-   "mall": "지마켓",
-   "title": "항공직송 프리미엄 슈페리어 생연어 1kg",
-   "price": 29500,
-   "image": "https://gdimg.gmarket.co.kr/4645926105/goodsimage",
-   "sentAt": "2026-12-04T17:07:58.455+09:00",
-   "saving": 34,
-   "baseline": 44820,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 2950
-   },
-   "check": {
-    "market": 44820,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 44820
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4645926105"
   }
  ]
 }
