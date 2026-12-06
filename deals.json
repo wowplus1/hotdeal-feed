@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T17:18:58.353+09:00",
+ "updated": "2026-12-06T18:01:01.593+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3545258598",
+   "mall": "지마켓",
+   "title": "제주 귤 타이벡 감귤 고당도 대과 9kg",
+   "price": 9010,
+   "image": "https://gdimg.gmarket.co.kr/4606887906/goodsimage",
+   "sentAt": "2026-12-06T18:01:01.028+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 100
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4606887906"
+  },
   {
    "uid": "4079765383",
    "mall": "롯데온",
@@ -1250,19 +1263,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4645926105"
-  },
-  {
-   "uid": "7726943116",
-   "mall": "지마켓",
-   "title": "한미 17곡 고칼슘 두유 2종세트 64팩 15,690원",
-   "price": 15690,
-   "image": "https://gdimg.gmarket.co.kr/4694518365/goodsimage",
-   "sentAt": "2026-12-04T17:03:57.469+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 245
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4694518365"
   }
  ]
 }
