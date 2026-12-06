@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-06T18:56:10.197+09:00",
+ "updated": "2026-12-06T22:01:21.909+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "7693371004",
+   "mall": "롯데온",
+   "title": "등갈비가 듬뿍 자글자글 양푼이 등갈비 김치찜 500G + 500G 구성",
+   "price": 12900,
+   "image": "https://contents.lotteon.com/itemimage/20261203171922/LO/26/56/73/26/68/_2/65/67/32/66/9/LO2656732668_2656732669_1.jpg",
+   "sentAt": "2026-12-06T22:01:21.909+09:00",
+   "saving": 38,
+   "baseline": 20690,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 20690,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 20690
+    }
+   ],
+   "link": "http://app.ac/yjpGR9a13",
+   "web": true
+  },
   {
    "uid": "9903571794",
    "mall": "롯데온",
@@ -12565,25 +12588,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4530689951",
-   "web": true
-  },
-  {
-   "uid": "5433100401",
-   "mall": "지마켓",
-   "title": "밀크앤허니 모닝빵 생지 2520g + 크로아상 생지 2250g",
-   "price": 18870,
-   "image": "https://gdimg.gmarket.co.kr/3389690785/goodsimage",
-   "sentAt": "2026-11-12T15:24:13.366+09:00",
-   "saving": 24,
-   "baseline": 24920,
-   "baselineNote": "판매글 5곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 5곳 최저가",
-     "price": 24920
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3389690785",
    "web": true
   }
  ]
