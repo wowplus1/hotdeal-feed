@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T09:06:16.112+09:00",
+ "updated": "2026-12-06T09:43:23.739+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5479804863",
+   "mall": "11번가",
+   "title": "오리온 크림치즈 샌드 나 77g, 10개",
+   "price": 8280,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9167438816/B.webp?27694510",
+   "sentAt": "2026-12-06T09:43:23.114+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 828
+   },
+   "link": "http://app.ac/UAGrCF523"
+  },
   {
    "uid": "9595964852",
    "mall": "롯데온",
@@ -1313,32 +1326,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261109090344/LO/28/11/93/33/89/_2/81/19/33/39/0/LO2811933389_2811933390_1.jpg",
    "sentAt": "2026-12-04T10:03:11.737+09:00",
    "link": "http://app.ac/Itn5BVM83"
-  },
-  {
-   "uid": "7761606290",
-   "mall": "지마켓",
-   "title": "26년햅쌀 땅끝 메뚜기쌀 10kg",
-   "price": 25710,
-   "image": "https://gdimg.gmarket.co.kr/4905245215/goodsimage",
-   "sentAt": "2026-12-04T09:45:56.529+09:00",
-   "saving": 32,
-   "baseline": 37900,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 257
-   },
-   "check": {
-    "market": 37900,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 37900
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4905245215"
   }
  ]
 }
