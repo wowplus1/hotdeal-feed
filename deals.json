@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-07T08:11:06.610+09:00",
+ "updated": "2026-12-07T08:16:02.987+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4674428406",
+   "mall": "쿠팡",
+   "title": "오뚜기 진짬뽕 130g, 12개",
+   "price": 11180,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/7d9f/988b66be50e399a3e4785d9ab86092f14ed8269dcc4b74490ff699114c08.jpg",
+   "sentAt": "2026-12-07T08:16:02.477+09:00",
+   "saving": 29,
+   "baseline": 15750,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 932
+   },
+   "check": {
+    "market": 15750,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 15750
+    }
+   ],
+   "link": "https://link.coupang.com/a/jg2WL3UWCy"
+  },
   {
    "uid": "5640942735",
    "mall": "쿠팡",
@@ -1312,87 +1338,6 @@
     "value": 840
    },
    "link": "https://link.coupang.com/a/jcUPelRolg"
-  },
-  {
-   "uid": "5940395314",
-   "mall": "쿠팡",
-   "title": "이클립스 워터멜론향 캔디, 30g, 8개",
-   "price": 9220,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/33725236650462-d41df694-e6ed-4c53-8aa3-bcc87279f723.jpg",
-   "sentAt": "2026-12-04T20:27:06.054+09:00",
-   "saving": 30,
-   "baseline": 13230,
-   "baselineNote": "최근 한 달 시세 · 245곳",
-   "unit": {
-    "label": "개당",
-    "value": 1153
-   },
-   "check": {
-    "market": 13230,
-    "malls": 245
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 11870
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 245곳",
-     "price": 13230
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 12890
-    },
-    {
-     "m": "26-02",
-     "p": 12880
-    },
-    {
-     "m": "26-03",
-     "p": 11870
-    },
-    {
-     "m": "26-04",
-     "p": 12880
-    },
-    {
-     "m": "26-05",
-     "p": 13230
-    },
-    {
-     "m": "26-06",
-     "p": 13230
-    },
-    {
-     "m": "26-07",
-     "p": 12870
-    },
-    {
-     "m": "26-08",
-     "p": 13520
-    },
-    {
-     "m": "26-09",
-     "p": 13660
-    },
-    {
-     "m": "26-10",
-     "p": 13070
-    },
-    {
-     "m": "26-11",
-     "p": 13230
-    },
-    {
-     "m": "26-12",
-     "p": 13410
-    }
-   ],
-   "link": "https://link.coupang.com/a/iDzLEb2YSW"
   }
  ]
 }
