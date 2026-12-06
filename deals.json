@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-06T09:43:23.739+09:00",
+ "updated": "2026-12-06T09:47:11.309+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2424147130",
+   "mall": "쿠팡",
+   "title": "치토스 매콤달콤 82g 12봉",
+   "price": 11000,
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/149890672296350-3502a148-2f4a-4eae-b09d-6d25dc5dc720.jpg",
+   "sentAt": "2026-12-06T09:47:10.644+09:00",
+   "saving": 23,
+   "baseline": 14200,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 917
+   },
+   "check": {
+    "market": 14200,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 14200
+    }
+   ],
+   "link": "https://link.coupang.com/a/gSdPsaW5T2"
+  },
   {
    "uid": "5479804863",
    "mall": "11번가",
@@ -1317,15 +1343,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2127990668"
-  },
-  {
-   "uid": "6414243934",
-   "mall": "롯데온",
-   "title": "케라시스 클리닉 샴푸 980ml 3개 골라담기 + 180ml 미니어처 증정",
-   "price": 11790,
-   "image": "https://contents.lotteon.com/itemimage/20261109090344/LO/28/11/93/33/89/_2/81/19/33/39/0/LO2811933389_2811933390_1.jpg",
-   "sentAt": "2026-12-04T10:03:11.737+09:00",
-   "link": "http://app.ac/Itn5BVM83"
   }
  ]
 }
