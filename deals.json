@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T10:41:01.169+09:00",
+ "updated": "2026-12-06T11:04:13.280+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8343855704",
+   "mall": "쿠팡",
+   "title": "구름목욕시간 유아 입욕제 유칼립투스향, 500g, 1개 9,500원",
+   "price": 9500,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/420813424817220-e70e0581-3198-423e-9a20-2c056eb23ca6.jpg",
+   "sentAt": "2026-12-06T11:04:12.414+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1900
+   },
+   "link": "https://link.coupang.com/a/jfz2OLSk5A"
+  },
   {
    "uid": "3727806139",
    "mall": "쿠팡",
@@ -1260,32 +1273,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4695678945"
-  },
-  {
-   "uid": "1757847655",
-   "mall": "토스쇼핑",
-   "title": "G7 퓨어블랙 커피, 2g, 200개입, 1개",
-   "price": 26900,
-   "image": "https://shopping.toss.im/live/taca/ai/NTc1ZThl/QUpsaHJSdGs4OWpHZTA0MlBKNDB3YkhnOFI1TFB4dHB0TFZPbHNuQ3NHbFc.png",
-   "sentAt": "2026-12-04T11:06:17.746+09:00",
-   "saving": 20,
-   "baseline": 33790,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 135
-   },
-   "check": {
-    "market": 33790,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 33790
-    }
-   ],
-   "link": "https://toss.shopping/_m/9kx7kPbB"
   }
  ]
 }
