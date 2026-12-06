@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-06T13:07:02.496+09:00",
+ "updated": "2026-12-06T13:23:34.142+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6305990565",
+   "mall": "쿠팡",
+   "title": "코카콜라 제로 무라벨, 370ml, 24개",
+   "price": 15300,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/885a/5275afb0998711fbbbcf6aaf2e50daf49885f10e5c34208ec34c8e09e053.jpg",
+   "sentAt": "2026-12-06T13:23:33.503+09:00",
+   "saving": 33,
+   "baseline": 22950,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 638
+   },
+   "check": {
+    "market": 22950,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 22950
+    }
+   ],
+   "link": "https://link.coupang.com/a/gcfie4gWuy"
+  },
   {
    "uid": "1867226867",
    "mall": "쿠팡",
@@ -1264,19 +1290,6 @@
    "image": "https://gdimg.gmarket.co.kr/1716508890/goodsimage",
    "sentAt": "2026-12-04T13:01:05.032+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1716508890"
-  },
-  {
-   "uid": "4145969620",
-   "mall": "쿠팡",
-   "title": "농협100 국산콩 통째로 검은콩 17곡 두유 190ml 16개",
-   "price": 7300,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2022/10/12/17/1/27d48b8d-4456-4fc7-983d-cfffec37c0e6.jpg",
-   "sentAt": "2026-12-04T12:43:46.411+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 456
-   },
-   "link": "https://link.coupang.com/a/jcneVar3mK"
   }
  ]
 }
