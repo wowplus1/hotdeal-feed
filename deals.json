@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-06T09:47:11.309+09:00",
+ "updated": "2026-12-06T09:56:41.246+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6293239187",
+   "mall": "지마켓",
+   "title": "슈퍼대디 82g 아기 물티슈 70매 20팩",
+   "price": 22970,
+   "image": "https://gdimg.gmarket.co.kr/4092116378/goodsimage",
+   "sentAt": "2026-12-06T09:56:40.687+09:00",
+   "saving": 24,
+   "baseline": 30070,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "check": {
+    "market": 30070,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 30070
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4092116378"
+  },
   {
    "uid": "2424147130",
    "mall": "쿠팡",
@@ -1317,32 +1339,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4883766347"
-  },
-  {
-   "uid": "5694256190",
-   "mall": "지마켓",
-   "title": "스테비아 대추 방울 토망고 500gX4팩",
-   "price": 9360,
-   "image": "https://gdimg.gmarket.co.kr/2127990668/goodsimage",
-   "sentAt": "2026-12-04T10:27:07.739+09:00",
-   "saving": 21,
-   "baseline": 11900,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2340
-   },
-   "check": {
-    "market": 11900,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 11900
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2127990668"
   }
  ]
 }
