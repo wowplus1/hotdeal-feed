@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-06T19:18:10.052+09:00",
+ "updated": "2026-12-06T20:01:01.897+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4949965264",
+   "mall": "롯데온",
+   "title": "x 슈프림 에어포스 1 로우 화이트 CU9225-100",
+   "price": 169450,
+   "image": "https://contents.lotteon.com/itemimage/20261203112647/LO/19/90/77/62/10/bndl_img/LO1990776210_1.jpg",
+   "sentAt": "2026-12-06T20:01:01.133+09:00",
+   "link": "http://app.ac/f3CwwOJ43"
+  },
   {
    "uid": "6663138344",
    "mall": "쿠팡",
@@ -1364,32 +1373,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4919874801"
-  },
-  {
-   "uid": "2828849231",
-   "mall": "11번가",
-   "title": "펩시콜라 355ml, 24개입",
-   "price": 13140,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/6740169057/B.webp?409792461",
-   "sentAt": "2026-12-04T18:53:28.422+09:00",
-   "saving": 35,
-   "baseline": 20190,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 548
-   },
-   "check": {
-    "market": 20190,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 20190
-    }
-   ],
-   "link": "http://app.ac/NEwCsUS53"
   }
  ]
 }
