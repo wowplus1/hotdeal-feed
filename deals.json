@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T14:16:43.536+09:00",
+ "updated": "2026-12-06T15:46:53.774+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3413616431",
+   "mall": "지마켓",
+   "title": "노르웨이 슈페리얼 생연어 1kg",
+   "price": 30940,
+   "image": "https://gdimg.gmarket.co.kr/4921852542/goodsimage",
+   "sentAt": "2026-12-06T15:46:52.707+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 3094
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4921852542"
+  },
   {
    "uid": "3558191503",
    "mall": "토스쇼핑",
@@ -1259,28 +1272,6 @@
     }
    ],
    "link": "http://app.ac/hbpIzJl33"
-  },
-  {
-   "uid": "1728650137",
-   "mall": "11번가",
-   "title": "베르블랑 아기 섬유유연제 본품/리필 1L 6개+이염방지시트 100매 증정",
-   "price": 47900,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/7794089168/B.webp",
-   "sentAt": "2026-12-04T14:01:46.924+09:00",
-   "saving": 32,
-   "baseline": 70020,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "check": {
-    "market": 70020,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 70020
-    }
-   ],
-   "link": "http://app.ac/hqneuC273"
   }
  ]
 }
