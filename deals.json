@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-07T16:06:16.483+09:00",
+ "updated": "2026-12-07T16:12:06.426+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8147828492",
+   "mall": "쿠팡",
+   "title": "오리온 비쵸비 비스켓, 125g, 2개",
+   "price": 3790,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/32994e93-8480-45b2-afb9-b4e092d11ce917453099966086297039.png",
+   "sentAt": "2026-12-07T16:12:05.875+09:00",
+   "saving": 37,
+   "baseline": 6030,
+   "baselineNote": "194곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1895
+   },
+   "check": {
+    "market": 6030,
+    "malls": 194
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 5200
+   },
+   "comps": [
+    {
+     "name": "194곳 중 최저",
+     "price": 6030
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 5500
+    },
+    {
+     "m": "26-02",
+     "p": 7320
+    },
+    {
+     "m": "26-03",
+     "p": 5360
+    },
+    {
+     "m": "26-04",
+     "p": 6770
+    },
+    {
+     "m": "26-05",
+     "p": 6880
+    },
+    {
+     "m": "26-06",
+     "p": 6880
+    },
+    {
+     "m": "26-07",
+     "p": 6880
+    },
+    {
+     "m": "26-08",
+     "p": 5970
+    },
+    {
+     "m": "26-09",
+     "p": 5990
+    },
+    {
+     "m": "26-10",
+     "p": 6030
+    },
+    {
+     "m": "26-11",
+     "p": 5200
+    },
+    {
+     "m": "26-12",
+     "p": 6030
+    }
+   ],
+   "link": "https://link.coupang.com/a/h9UI879HBQ"
+  },
   {
    "uid": "4401537795",
    "mall": "롯데온",
@@ -1456,32 +1537,6 @@
     }
    ],
    "link": "http://app.ac/OqDDxG213"
-  },
-  {
-   "uid": "7009229735",
-   "mall": "쿠팡",
-   "title": "피지 모락셀라 냄새제거 부스터 캡슐 뽀송한 코튼향 26개입 12,850원",
-   "price": 12850,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/394305698218449-c15c92e9-c0eb-47ac-862c-b069a5b688da.jpg",
-   "sentAt": "2026-12-05T15:04:38.567+09:00",
-   "saving": 31,
-   "baseline": 18570,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 494
-   },
-   "check": {
-    "market": 18570,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 18570
-    }
-   ],
-   "link": "https://link.coupang.com/a/jecjkgXQ3U"
   }
  ]
 }
