@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-07T08:30:57.413+09:00",
+ "updated": "2026-12-07T09:01:19.860+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7711919985",
+   "mall": "지마켓",
+   "title": "신제품 오뚜기 얼큰 북엇국라면 3팩 +북엇국라면 1팩 증정 총 16팩",
+   "price": 15610,
+   "image": "https://gdimg.gmarket.co.kr/4885534118/goodsimage",
+   "sentAt": "2026-12-07T09:01:19.026+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4885534118"
+  },
   {
    "uid": "6547126800",
    "mall": "쿠팡",
@@ -1385,32 +1394,6 @@
    "image": "https://contents.lotteon.com/itemimage/20251203002431/LO/25/08/65/92/65/_2/50/86/59/26/6/LO2508659265_2508659266_1.png",
    "sentAt": "2026-12-05T08:51:07.019+09:00",
    "link": "http://app.ac/Cqn5W1263"
-  },
-  {
-   "uid": "6467707049",
-   "mall": "11번가",
-   "title": "바르온 도가니탕 500g x 5팩",
-   "price": 11900,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/9/8/9/9/5/3/wkBWe/8462989953_B.webp",
-   "sentAt": "2026-12-04T21:16:07.262+09:00",
-   "saving": 27,
-   "baseline": 16290,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2380
-   },
-   "check": {
-    "market": 16290,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 16290
-    }
-   ],
-   "link": "http://app.ac/vtnnlxM23"
   }
  ]
 }
