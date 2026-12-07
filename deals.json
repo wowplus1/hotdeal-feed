@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-07T12:04:42.249+09:00",
+ "updated": "2026-12-07T12:58:32.846+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1108675353",
+   "mall": "지마켓",
+   "title": "호아비 베트남 야생화꿀 2kg 2개",
+   "price": 19790,
+   "image": "https://gdimg.gmarket.co.kr/4565654632/goodsimage",
+   "sentAt": "2026-12-07T12:58:31.845+09:00",
+   "saving": 27,
+   "baseline": 27050,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 9895
+   },
+   "check": {
+    "market": 27050,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 27050
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4565654632"
+  },
   {
    "uid": "9724364891",
    "mall": "쿠팡",
@@ -1378,15 +1404,6 @@
     "value": 3745
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=3141910704"
-  },
-  {
-   "uid": "6121026535",
-   "mall": "지마켓",
-   "title": "K2 무브에잇 미들 구스다운 KMW25543",
-   "price": 153050,
-   "image": "https://gdimg.gmarket.co.kr/4826260366/goodsimage",
-   "sentAt": "2026-12-05T10:01:01.932+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4826260366"
   }
  ]
 }
