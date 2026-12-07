@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T20:11:07.628+09:00",
+ "updated": "2026-12-07T21:02:34.852+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5159987104",
+   "mall": "롯데온",
+   "title": "플레이보이 패키지 드로즈 10매입 세트",
+   "price": 19980,
+   "image": "https://contents.lotteon.com/itemimage/20260408113107/LO/26/52/83/10/24/_2/65/28/31/02/5/LO2652831024_2652831025_1.jpg",
+   "sentAt": "2026-12-07T21:02:34.132+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1998
+   },
+   "link": "http://app.ac/fqnn7n253"
+  },
   {
    "uid": "5092261479",
    "mall": "쿠팡",
@@ -1766,19 +1779,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hr6HuCo0Ye"
-  },
-  {
-   "uid": "9119111914",
-   "mall": "쿠팡",
-   "title": "샘표 토장 1 9kg 1개",
-   "price": 8780,
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f77b/b62d1048138ebec348f9a0e10c5083e96ae9c536ca8d7a831fd19bb7dcd8.jpg",
-   "sentAt": "2026-12-06T07:56:58.533+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 98
-   },
-   "link": "https://link.coupang.com/a/iatRRBwxpI"
   }
  ]
 }
