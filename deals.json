@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-07T15:58:41.601+09:00",
+ "updated": "2026-12-07T16:01:26.351+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4418125507",
+   "mall": "롯데온",
+   "title": "단독특가, 전국 플레이타임/챔피언/1250/블랙벨트 53개점 키즈카페 프로모션, 이용기간 최대 ~1월 31일",
+   "price": 10440,
+   "image": "https://contents.lotteon.com/itemimage/20261202113715/LO/28/29/10/10/01/_2/82/91/01/11/3/LO2829101001_2829101113_1.jpg",
+   "sentAt": "2026-12-07T16:01:25.615+09:00",
+   "link": "http://app.ac/6qDucT243"
+  },
   {
    "uid": "2385937935",
    "mall": "쿠팡",
@@ -1473,19 +1482,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261101111403/LO/28/03/71/71/50/_2/80/37/17/15/1/LO2803717150_2803717151_1.jpg",
    "sentAt": "2026-12-05T15:03:01.307+09:00",
    "link": "http://app.ac/v3CEqkJ13"
-  },
-  {
-   "uid": "1116863223",
-   "mall": "쿠팡",
-   "title": "롯데웰푸드 에이비씨 초콜릿, 72g, 3개",
-   "price": 5390,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/372543930787764-e821c6f2-a968-4645-bf69-f246c3789307.png",
-   "sentAt": "2026-12-05T14:11:38.455+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1797
-   },
-   "link": "https://link.coupang.com/a/jd8xpxTG4i"
   }
  ]
 }
