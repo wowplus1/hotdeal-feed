@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T18:21:51.475+09:00",
+ "updated": "2026-12-07T19:04:12.222+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4593242021",
+   "mall": "쿠팡",
+   "title": "몽쉘 생크림 케이크 카카오, 408g, 2개",
+   "price": 6650,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/490640339563430-0c9b92f5-f46f-4164-88b2-07f1b97a0d47.png",
+   "sentAt": "2026-12-07T19:04:11.465+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3325
+   },
+   "link": "https://link.coupang.com/a/ggB29tn01Y"
+  },
   {
    "uid": "6176940703",
    "mall": "쿠팡",
@@ -1587,15 +1600,6 @@
     "value": 240
    },
    "link": "https://link.coupang.com/a/jetnjIAXjE"
-  },
-  {
-   "uid": "1417513797",
-   "mall": "쿠팡",
-   "title": "애경바세린 모이스처 버블 핸드워시 리필 1.8L 6,990원",
-   "price": 6990,
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/09/30/11/7/8c000d19-3b95-43d2-922b-31c2f25ad6a9.jpg",
-   "sentAt": "2026-12-05T18:04:10.117+09:00",
-   "link": "https://link.coupang.com/a/jeo9IWsZWK"
   }
  ]
 }
