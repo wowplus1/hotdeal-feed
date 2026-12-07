@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-07T18:02:39.120+09:00",
+ "updated": "2026-12-07T18:21:51.475+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6176940703",
+   "mall": "쿠팡",
+   "title": "크라운 빅파이 딸기, 324g, 2개",
+   "price": 5370,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/188237959489623-dc1b0170-ace1-443e-8f01-0db07c4da00b.jpg",
+   "sentAt": "2026-12-07T18:21:50.906+09:00",
+   "saving": 26,
+   "baseline": 7260,
+   "baselineNote": "최근 한 달 시세 · 71곳",
+   "unit": {
+    "label": "개당",
+    "value": 2685
+   },
+   "check": {
+    "market": 7260,
+    "malls": 71
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 5100
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 71곳",
+     "price": 7260
+    }
+   ],
+   "trend": [
+    {
+     "m": "25-12",
+     "p": 6080
+    },
+    {
+     "m": "26-01",
+     "p": 5780
+    },
+    {
+     "m": "26-02",
+     "p": 5780
+    },
+    {
+     "m": "26-03",
+     "p": 5100
+    },
+    {
+     "m": "26-05",
+     "p": 5480
+    },
+    {
+     "m": "26-06",
+     "p": 5244
+    },
+    {
+     "m": "26-07",
+     "p": 7590
+    },
+    {
+     "m": "26-08",
+     "p": 7760
+    },
+    {
+     "m": "26-09",
+     "p": 7260
+    },
+    {
+     "m": "26-10",
+     "p": 7260
+    },
+    {
+     "m": "26-11",
+     "p": 7260
+    },
+    {
+     "m": "26-12",
+     "p": 7260
+    }
+   ],
+   "link": "https://link.coupang.com/a/jhKfulovcW"
+  },
   {
    "uid": "8574758699",
    "mall": "지마켓",
@@ -1515,15 +1596,6 @@
    "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/09/30/11/7/8c000d19-3b95-43d2-922b-31c2f25ad6a9.jpg",
    "sentAt": "2026-12-05T18:04:10.117+09:00",
    "link": "https://link.coupang.com/a/jeo9IWsZWK"
-  },
-  {
-   "uid": "6438244047",
-   "mall": "지마켓",
-   "title": "Qi2 3in1 맥세이프 고속 무선 충전기",
-   "price": 24900,
-   "image": "https://gdimg.gmarket.co.kr/4714255642/goodsimage",
-   "sentAt": "2026-12-05T17:21:02.769+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4714255642"
   }
  ]
 }
