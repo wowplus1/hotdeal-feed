@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-07T20:02:16.448+09:00",
+ "updated": "2026-12-07T20:11:07.628+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5092261479",
+   "mall": "쿠팡",
+   "title": "오리온 땅콩강정, 80g, 5개",
+   "price": 4480,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/505e/41d7b82ba038903f13e39e7bf5b4605637d1c402c433a8cf65181b77903e.jpg",
+   "sentAt": "2026-12-07T20:11:06.562+09:00",
+   "saving": 43,
+   "baseline": 7830,
+   "baselineNote": "최근 한 달 시세 · 22곳",
+   "unit": {
+    "label": "개당",
+    "value": 896
+   },
+   "check": {
+    "market": 7830,
+    "malls": 22
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 6180
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 22곳",
+     "price": 7830
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 6880
+    },
+    {
+     "m": "26-02",
+     "p": 6850
+    },
+    {
+     "m": "26-03",
+     "p": 6740
+    },
+    {
+     "m": "26-04",
+     "p": 6830
+    },
+    {
+     "m": "26-05",
+     "p": 6310
+    },
+    {
+     "m": "26-06",
+     "p": 6310
+    },
+    {
+     "m": "26-07",
+     "p": 6320
+    },
+    {
+     "m": "26-08",
+     "p": 6460
+    },
+    {
+     "m": "26-09",
+     "p": 7060
+    },
+    {
+     "m": "26-10",
+     "p": 7280
+    },
+    {
+     "m": "26-11",
+     "p": 6180
+    },
+    {
+     "m": "26-12",
+     "p": 8350
+    }
+   ],
+   "link": "https://link.coupang.com/a/jhR2UPohoG"
+  },
   {
    "uid": "9877925337",
    "mall": "쿠팡",
@@ -1698,19 +1779,6 @@
     "value": 98
    },
    "link": "https://link.coupang.com/a/iatRRBwxpI"
-  },
-  {
-   "uid": "4529413221",
-   "mall": "지마켓",
-   "title": "만능 양념파장 300g 2통",
-   "price": 9370,
-   "image": "https://gdimg.gmarket.co.kr/4562693419/goodsimage",
-   "sentAt": "2026-12-05T21:01:27.602+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 3123
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4562693419"
   }
  ]
 }
