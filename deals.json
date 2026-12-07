@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T21:02:34.852+09:00",
+ "updated": "2026-12-08T07:12:21.063+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5077280745",
+   "mall": "쿠팡",
+   "title": "첵스초코 시리얼, 1.2kg, 1개",
+   "price": 8580,
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/167223773331984-4ce7296d-5a1e-4f72-a7ab-85a2582d68c6.jpg",
+   "sentAt": "2026-12-08T07:12:18.480+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 715
+   },
+   "link": "https://link.coupang.com/a/jiDgWWLfeC"
+  },
   {
    "uid": "5159987104",
    "mall": "롯데온",
@@ -1757,28 +1770,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hgURMD1Aom"
-  },
-  {
-   "uid": "5380699071",
-   "mall": "쿠팡",
-   "title": "세타필 모이스춰라이징 로션, 591ml, 1개",
-   "price": 9360,
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
-   "sentAt": "2026-12-06T08:37:29.448+09:00",
-   "saving": 24,
-   "baseline": 12360,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "check": {
-    "market": 12360,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 12360
-    }
-   ],
-   "link": "https://link.coupang.com/a/hr6HuCo0Ye"
   }
  ]
 }
