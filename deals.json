@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T13:31:11.732+09:00",
+ "updated": "2026-12-07T14:02:46.449+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2514794038",
+   "mall": "지마켓",
+   "title": "국내산 시나노골드 4kg",
+   "price": 10930,
+   "image": "https://gdimg.gmarket.co.kr/4607097148/goodsimage",
+   "sentAt": "2026-12-07T14:02:45.860+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 273
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4607097148"
+  },
   {
    "uid": "8260757318",
    "mall": "롯데온",
@@ -1408,15 +1421,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/XMsbv341"
-  },
-  {
-   "uid": "5498691876",
-   "mall": "GS SHOP",
-   "title": "켈로그 에너지바 크런치넛 40g 6개 + 레드베리 35g 6개 12,900원",
-   "price": 12900,
-   "image": "https://static.m-gs.kr/mi09/deal/dealno/10961/202612040937297890.jpg",
-   "sentAt": "2026-12-05T11:03:40.501+09:00",
-   "link": "http://app.ac/TEwwClS63"
   }
  ]
 }
