@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-08T01:01:07.015+09:00",
+ "updated": "2026-12-08T07:18:02.890+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "9793037022",
+   "mall": "쿠팡",
+   "title": "스포츠리서치 1040mg 오메가-3 피쉬 오일 트리플 스트렝스 소프트젤, 180정, 1개",
+   "price": 45580,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/7f62/65a06ce6692195875f1f3ff8d5f7e4355e234c129e8c9f9d4abec9c9da12.jpg",
+   "sentAt": "2026-12-08T07:18:02.890+09:00",
+   "saving": 12,
+   "baseline": 52000,
+   "baselineNote": "54곳 중 최저",
+   "check": {
+    "market": 52000,
+    "malls": 54
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 48120
+   },
+   "comps": [
+    {
+     "name": "54곳 중 최저",
+     "price": 52000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 52900
+    },
+    {
+     "m": "26-02",
+     "p": 52900
+    },
+    {
+     "m": "26-03",
+     "p": 48120
+    },
+    {
+     "m": "26-04",
+     "p": 52900
+    },
+    {
+     "m": "26-05",
+     "p": 55000
+    },
+    {
+     "m": "26-06",
+     "p": 52180
+    },
+    {
+     "m": "26-07",
+     "p": 55240
+    },
+    {
+     "m": "26-08",
+     "p": 55240
+    },
+    {
+     "m": "26-09",
+     "p": 55240
+    },
+    {
+     "m": "26-10",
+     "p": 52500
+    },
+    {
+     "m": "26-11",
+     "p": 52000
+    },
+    {
+     "m": "26-12",
+     "p": 52000
+    }
+   ],
+   "link": "https://link.coupang.com/a/gH66aD6fIW",
+   "web": true
+  },
   {
    "uid": "7269329390",
    "mall": "쿠팡",
@@ -12272,20 +12350,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1917673345",
-   "web": true
-  },
-  {
-   "uid": "9438975291",
-   "mall": "쿠팡",
-   "title": "청도반시, 1.5kg",
-   "price": 5990,
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/plca9yk2/dbb9246e158b4b42b91cd6ccaf0963be.jpg",
-   "sentAt": "2026-11-13T00:01:22.639+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 399
-   },
-   "link": "https://link.coupang.com/a/iCDSHjFbqK",
    "web": true
   }
  ]
