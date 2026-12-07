@@ -1,7 +1,76 @@
 {
- "updated": "2026-12-07T19:11:15.838+09:00",
+ "updated": "2026-12-07T20:00:57.602+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1215229069",
+   "mall": "쿠팡",
+   "title": "오리온 초코칩쿠키, 256g, 2개",
+   "price": 4290,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/8d553645-6128-4f12-9d4c-efe5e34805ad6351506944400578914.png",
+   "sentAt": "2026-12-07T20:00:56.944+09:00",
+   "saving": 47,
+   "baseline": 8040,
+   "baselineNote": "최근 한 달 시세 · 31곳",
+   "unit": {
+    "label": "개당",
+    "value": 2145
+   },
+   "check": {
+    "market": 8040,
+    "malls": 31
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 7290
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 31곳",
+     "price": 8040
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-04",
+     "p": 7290
+    },
+    {
+     "m": "26-05",
+     "p": 7290
+    },
+    {
+     "m": "26-06",
+     "p": 7560
+    },
+    {
+     "m": "26-07",
+     "p": 7480
+    },
+    {
+     "m": "26-08",
+     "p": 7310
+    },
+    {
+     "m": "26-09",
+     "p": 7390
+    },
+    {
+     "m": "26-10",
+     "p": 7680
+    },
+    {
+     "m": "26-11",
+     "p": 7480
+    },
+    {
+     "m": "26-12",
+     "p": 8600
+    }
+   ],
+   "link": "https://link.coupang.com/a/jhRkxB4Tfg"
+  },
   {
    "uid": "6384587904",
    "mall": "쿠팡",
@@ -1578,28 +1647,6 @@
     "value": 299
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4780838614"
-  },
-  {
-   "uid": "4432630853",
-   "mall": "지마켓",
-   "title": "코카콜라 제로제로 190ml 60캔 + 코카콜라 미니도마",
-   "price": 29020,
-   "image": "https://gdimg.gmarket.co.kr/3559046676/goodsimage",
-   "sentAt": "2026-12-05T19:56:53.052+09:00",
-   "saving": 21,
-   "baseline": 36540,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "check": {
-    "market": 36540,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 36540
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3559046676"
   }
  ]
 }
