@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T19:04:12.222+09:00",
+ "updated": "2026-12-07T19:11:15.838+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6384587904",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 에이비씨 초콜릿, 187g, 1개",
+   "price": 3760,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/371996441453000-9badf92b-dba1-4a53-9fa2-82ce7b535b66.jpg",
+   "sentAt": "2026-12-07T19:11:15.100+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 2011
+   },
+   "link": "https://link.coupang.com/a/jhNLIa4d6O"
+  },
   {
    "uid": "4593242021",
    "mall": "쿠팡",
@@ -1587,19 +1600,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=3559046676"
-  },
-  {
-   "uid": "4334695617",
-   "mall": "쿠팡",
-   "title": "온종일화롯불 화롯불 포켓형 핫팩 100g 30개",
-   "price": 7190,
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1828d8e0-1868-48d4-af1b-b334f25276f814864261511470968766.png",
-   "sentAt": "2026-12-05T19:03:32.421+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 240
-   },
-   "link": "https://link.coupang.com/a/jetnjIAXjE"
   }
  ]
 }
