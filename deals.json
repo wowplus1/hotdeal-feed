@@ -1,7 +1,56 @@
 {
- "updated": "2026-12-07T10:12:58.404+09:00",
+ "updated": "2026-12-07T10:41:52.481+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5998569486",
+   "mall": "롯데온",
+   "title": "풀무원 샘물 생수 2L X 30병",
+   "price": 11400,
+   "image": "https://contents.lotteon.com/itemimage/20261026162721/LO/26/54/55/20/10/_2/65/45/52/01/1/LO2654552010_2654552011_1.jpg",
+   "sentAt": "2026-12-07T10:41:51.697+09:00",
+   "saving": 24,
+   "baseline": 15000,
+   "baselineNote": "90곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 380
+   },
+   "check": {
+    "market": 15000,
+    "malls": 90
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 13800
+   },
+   "comps": [
+    {
+     "name": "90곳 중 최저",
+     "price": 15000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-09",
+     "p": 14260
+    },
+    {
+     "m": "26-10",
+     "p": 14950
+    },
+    {
+     "m": "26-11",
+     "p": 13800
+    },
+    {
+     "m": "26-12",
+     "p": 15000
+    }
+   ],
+   "link": "http://app.ac/7qnjp4203"
+  },
   {
    "uid": "8662019739",
    "mall": "쿠팡",
@@ -1355,32 +1404,6 @@
     "value": 4960
    },
    "link": "https://link.coupang.com/a/gK2hKKhp3Q"
-  },
-  {
-   "uid": "1397715505",
-   "mall": "쿠팡",
-   "title": "갈아만든배, 238ml, 24개",
-   "price": 9600,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/0fc6/2d1a507274ec6e48a123eff52f70a857f0123b9499bae4746548ee397a76.jpg",
-   "sentAt": "2026-12-05T09:22:15.602+09:00",
-   "saving": 39,
-   "baseline": 15610,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 400
-   },
-   "check": {
-    "market": 15610,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 15610
-    }
-   ],
-   "link": "https://link.coupang.com/a/gmrEhSBrps"
   }
  ]
 }
