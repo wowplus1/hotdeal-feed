@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T15:01:57.770+09:00",
+ "updated": "2026-12-07T15:16:56.693+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3873437989",
+   "mall": "쿠팡",
+   "title": "꼬깔콘 고소한맛, 235g, 1개",
+   "price": 2700,
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/d203/7de719a949fa14d710bdb5f188330a00ee29ef595edc9e53510375193850.jpg",
+   "sentAt": "2026-12-07T15:16:55.679+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1149
+   },
+   "link": "https://link.coupang.com/a/jhw1HBhNds"
+  },
   {
    "uid": "4223439222",
    "mall": "쿠팡",
@@ -1412,15 +1425,6 @@
     "value": 743
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4914254508"
-  },
-  {
-   "uid": "8038117599",
-   "mall": "롯데온",
-   "title": "할머니 손맛 옛날떡볶이 전통시장 분식 간편식 2인분",
-   "price": 10770,
-   "image": "https://contents.lotteon.com/itemimage/20260428100938/LO/25/70/70/75/25/_2/57/07/07/52/6/LO2570707525_2570707526_1.jpg",
-   "sentAt": "2026-12-05T12:01:33.287+09:00",
-   "link": "http://app.ac/eECXA8S23"
   }
  ]
 }
