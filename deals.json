@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-07T20:00:57.602+09:00",
+ "updated": "2026-12-07T20:02:16.448+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9877925337",
+   "mall": "쿠팡",
+   "title": "크라운제과 참쌀 선과, 253g, 2개",
+   "price": 5810,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/dfa2/9640da7513fa9cd0789933232510f33ec7d1a54aac1b94b9662a2231efc5.jpg",
+   "sentAt": "2026-12-07T20:02:15.426+09:00",
+   "saving": 27,
+   "baseline": 7970,
+   "baselineNote": "최근 한 달 시세 · 441곳",
+   "unit": {
+    "label": "개당",
+    "value": 2905
+   },
+   "check": {
+    "market": 7970,
+    "malls": 441
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 7600
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 441곳",
+     "price": 7970
+    }
+   ],
+   "trend": [
+    {
+     "m": "25-12",
+     "p": 8890
+    },
+    {
+     "m": "26-01",
+     "p": 8650
+    },
+    {
+     "m": "26-02",
+     "p": 8650
+    },
+    {
+     "m": "26-03",
+     "p": 8070
+    },
+    {
+     "m": "26-04",
+     "p": 8960
+    },
+    {
+     "m": "26-05",
+     "p": 8360
+    },
+    {
+     "m": "26-08",
+     "p": 8270
+    },
+    {
+     "m": "26-09",
+     "p": 8830
+    },
+    {
+     "m": "26-10",
+     "p": 7600
+    },
+    {
+     "m": "26-11",
+     "p": 7880
+    },
+    {
+     "m": "26-12",
+     "p": 7990
+    }
+   ],
+   "link": "https://link.coupang.com/a/iUoKb94d1U"
+  },
   {
    "uid": "1215229069",
    "mall": "쿠팡",
@@ -1634,19 +1711,6 @@
     "value": 3123
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4562693419"
-  },
-  {
-   "uid": "2852536998",
-   "mall": "지마켓",
-   "title": "대추방울토마토 소과 2kg",
-   "price": 5980,
-   "image": "https://gdimg.gmarket.co.kr/4780838614/goodsimage",
-   "sentAt": "2026-12-05T20:16:29.678+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 299
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4780838614"
   }
  ]
 }
