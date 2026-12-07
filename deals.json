@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-08T07:36:30.710+09:00",
+ "updated": "2026-12-08T07:48:24.584+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8349343376",
+   "mall": "쿠팡",
+   "title": "위칙 소독 섬유유연제 본품 2l 2개",
+   "price": 12950,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/5028/7ea8d8c267e407eec9986436e4ae707d14bbf178ad4ad756c9f131378708.jpg",
+   "sentAt": "2026-12-08T07:48:24.044+09:00",
+   "saving": 41,
+   "baseline": 21910,
+   "baselineNote": "최근 한 달 시세 · 30곳",
+   "unit": {
+    "label": "개당",
+    "value": 6475
+   },
+   "check": {
+    "market": 21910,
+    "malls": 30
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 17400
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 30곳",
+     "price": 21910
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 23520
+    },
+    {
+     "m": "26-02",
+     "p": 22800
+    },
+    {
+     "m": "26-03",
+     "p": 22800
+    },
+    {
+     "m": "26-04",
+     "p": 20150
+    },
+    {
+     "m": "26-05",
+     "p": 25330
+    },
+    {
+     "m": "26-06",
+     "p": 25020
+    },
+    {
+     "m": "26-07",
+     "p": 24420
+    },
+    {
+     "m": "26-08",
+     "p": 21910
+    },
+    {
+     "m": "26-09",
+     "p": 17400
+    },
+    {
+     "m": "26-10",
+     "p": 20910
+    },
+    {
+     "m": "26-11",
+     "p": 21160
+    },
+    {
+     "m": "26-12",
+     "p": 21400
+    }
+   ],
+   "link": "https://link.coupang.com/a/jiFQhmmNyu"
+  },
   {
    "uid": "4610262530",
    "mall": "쿠팡",
@@ -1702,19 +1783,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gSdPsaW5T2"
-  },
-  {
-   "uid": "5479804863",
-   "mall": "11번가",
-   "title": "오리온 크림치즈 샌드 나 77g, 10개",
-   "price": 8280,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9167438816/B.webp?27694510",
-   "sentAt": "2026-12-06T09:43:23.114+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 828
-   },
-   "link": "http://app.ac/UAGrCF523"
   }
  ]
 }
