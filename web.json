@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-07T12:13:30.058+09:00",
+ "updated": "2026-12-07T22:18:50.402+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "2173632411",
+   "mall": "쿠팡",
+   "title": "매일두유 99.9 플레인, 190ml, 48개",
+   "price": 18960,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/139628153999472-06b2b2ce-03a9-4367-88a3-9f6e1d500d43.png",
+   "sentAt": "2026-12-07T22:18:50.402+09:00",
+   "saving": 29,
+   "baseline": 26750,
+   "baselineNote": "673곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 395
+   },
+   "check": {
+    "market": 26750,
+    "malls": 673
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 23900
+   },
+   "comps": [
+    {
+     "name": "673곳 중 최저",
+     "price": 26750
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 26620
+    },
+    {
+     "m": "26-02",
+     "p": 26560
+    },
+    {
+     "m": "26-03",
+     "p": 23900
+    },
+    {
+     "m": "26-04",
+     "p": 25600
+    },
+    {
+     "m": "26-05",
+     "p": 23900
+    },
+    {
+     "m": "26-06",
+     "p": 23900
+    },
+    {
+     "m": "26-07",
+     "p": 26200
+    },
+    {
+     "m": "26-08",
+     "p": 25900
+    },
+    {
+     "m": "26-09",
+     "p": 24930
+    },
+    {
+     "m": "26-10",
+     "p": 26310
+    },
+    {
+     "m": "26-11",
+     "p": 24070
+    },
+    {
+     "m": "26-12",
+     "p": 26750
+    }
+   ],
+   "link": "https://link.coupang.com/a/gQnQJhppaS",
+   "web": true
+  },
   {
    "uid": "6804614650",
    "mall": "지마켓",
@@ -12365,25 +12447,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iiuJ7oZEOW",
-   "web": true
-  },
-  {
-   "uid": "6046853239",
-   "mall": "지마켓",
-   "title": "AULA kunlun X5 독슈스 햅틱 마우스 paw3955 8k",
-   "price": 59900,
-   "image": "https://gdimg.gmarket.co.kr/4888295934/goodsimage",
-   "sentAt": "2026-11-12T21:39:04.071+09:00",
-   "saving": 29,
-   "baseline": 84510,
-   "baselineNote": "판매글 10곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 10곳 최저가",
-     "price": 84510
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4888295934",
    "web": true
   }
  ]
