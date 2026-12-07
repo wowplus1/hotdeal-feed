@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-07T15:16:56.693+09:00",
+ "updated": "2026-12-07T15:57:48.567+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1857034877",
+   "mall": "롯데온",
+   "title": "플레이보이 남성 레터링 베스트 구성 드로즈 남자 속옷 10매입 PMD2118+PMD2110",
+   "price": 19980,
+   "image": "https://contents.lotteon.com/itemimage/20260708165402/LO/26/52/83/26/59/bndl_img/LO2652832659_1.jpg",
+   "sentAt": "2026-12-07T15:57:47.906+09:00",
+   "saving": 37,
+   "baseline": 31920,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "check": {
+    "market": 31920,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 31920
+    }
+   ],
+   "link": "http://app.ac/VbpWccl63"
+  },
   {
    "uid": "3873437989",
    "mall": "쿠팡",
@@ -1412,19 +1434,6 @@
     "value": 1445
    },
    "link": "http://app.ac/7jpEi2a03"
-  },
-  {
-   "uid": "8046209251",
-   "mall": "지마켓",
-   "title": "설향 딸기 총 800g 이상 특품 24~35입",
-   "price": 25990,
-   "image": "https://gdimg.gmarket.co.kr/4914254508/goodsimage",
-   "sentAt": "2026-12-05T13:01:44.927+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 743
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4914254508"
   }
  ]
 }
