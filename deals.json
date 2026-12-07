@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-07T09:33:41.361+09:00",
+ "updated": "2026-12-07T10:02:46.907+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8236067343",
+   "mall": "지마켓",
+   "title": "2d 전용 관람권",
+   "price": 8980,
+   "image": "https://gdimg.gmarket.co.kr/4918594645/goodsimage",
+   "sentAt": "2026-12-07T10:02:46.348+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4918594645"
+  },
   {
    "uid": "4164653249",
    "mall": "쿠팡",
@@ -1385,19 +1394,6 @@
     }
    ],
    "link": "https://toss.im/_m/HtOtmrM9"
-  },
-  {
-   "uid": "6465058685",
-   "mall": "쿠팡",
-   "title": "고로고로 마루용 테이프 크리너 리필 3개입,",
-   "price": 6760,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/6526/d61d806aa6302b961313d59c43a1af3b7b502cce23ae111805e5c70d645e.jpg",
-   "sentAt": "2026-12-05T09:04:37.729+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2253
-   },
-   "link": "https://link.coupang.com/a/hDIHGYoIkC"
   }
  ]
 }
