@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T11:03:17.630+09:00",
+ "updated": "2026-12-07T12:04:42.249+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9724364891",
+   "mall": "쿠팡",
+   "title": "설향 딸기 중과 500g 8,990원",
+   "price": 8990,
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3378613400487502-d7d50459-a12d-4a36-9eb7-880069dfd644.jpg",
+   "sentAt": "2026-12-07T12:04:41.319+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1798
+   },
+   "link": "https://link.coupang.com/a/jhjfsOUdbM"
+  },
   {
    "uid": "8009291219",
    "mall": "지마켓",
@@ -1374,32 +1387,6 @@
    "image": "https://gdimg.gmarket.co.kr/4826260366/goodsimage",
    "sentAt": "2026-12-05T10:01:01.932+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4826260366"
-  },
-  {
-   "uid": "3904479028",
-   "mall": "쿠팡",
-   "title": "파워에이드 제로 무라벨, 355ml, 20개",
-   "price": 13670,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/62562615374585-94c86397-4ada-4f29-bf8d-07c23f63bf4c.jpg",
-   "sentAt": "2026-12-05T09:26:45.632+09:00",
-   "saving": 28,
-   "baseline": 19050,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 684
-   },
-   "check": {
-    "market": 19050,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 19050
-    }
-   ],
-   "link": "https://link.coupang.com/a/gcbMAOZfEa"
   }
  ]
 }
