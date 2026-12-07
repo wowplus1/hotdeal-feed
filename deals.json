@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T07:12:21.063+09:00",
+ "updated": "2026-12-08T07:31:13.981+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2827298481",
+   "mall": "쿠팡",
+   "title": "다우니 호텔 컬렉션 섬유스프레이 미스티크 향 본품, 370ml, 2개",
+   "price": 9990,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/71109553601189-53657f7e-42ca-4fcd-9ad5-35c895048126.jpg",
+   "sentAt": "2026-12-08T07:31:13.430+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4995
+   },
+   "link": "https://link.coupang.com/a/jiEDoHVSfc"
+  },
   {
    "uid": "5077280745",
    "mall": "쿠팡",
@@ -1689,87 +1702,6 @@
     "value": 25845
    },
    "link": "http://app.ac/nECqgOS83"
-  },
-  {
-   "uid": "1930238860",
-   "mall": "쿠팡",
-   "title": "씨그램 레몬 무라벨, 350ml, 24개",
-   "price": 9970,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/33455254882561-69061bdf-a29e-415b-84ca-43765250d974.jpg",
-   "sentAt": "2026-12-06T08:41:57.277+09:00",
-   "saving": 21,
-   "baseline": 12600,
-   "baselineNote": "444곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 415
-   },
-   "check": {
-    "market": 12600,
-    "malls": 444
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 11220
-   },
-   "comps": [
-    {
-     "name": "444곳 중 최저",
-     "price": 12600
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 11543
-    },
-    {
-     "m": "26-02",
-     "p": 12240
-    },
-    {
-     "m": "26-03",
-     "p": 12155
-    },
-    {
-     "m": "26-04",
-     "p": 12240
-    },
-    {
-     "m": "26-05",
-     "p": 11240
-    },
-    {
-     "m": "26-06",
-     "p": 11900
-    },
-    {
-     "m": "26-07",
-     "p": 12150
-    },
-    {
-     "m": "26-08",
-     "p": 12600
-    },
-    {
-     "m": "26-09",
-     "p": 11220
-    },
-    {
-     "m": "26-10",
-     "p": 12600
-    },
-    {
-     "m": "26-11",
-     "p": 12600
-    },
-    {
-     "m": "26-12",
-     "p": 12600
-    }
-   ],
-   "link": "https://link.coupang.com/a/hgURMD1Aom"
   }
  ]
 }
