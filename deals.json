@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-07T17:01:39.710+09:00",
+ "updated": "2026-12-07T18:02:39.120+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8574758699",
+   "mall": "지마켓",
+   "title": "콘센트 멀티탭 자동 소화패치 21p",
+   "price": 11380,
+   "image": "https://gdimg.gmarket.co.kr/4196268904/goodsimage",
+   "sentAt": "2026-12-07T18:02:38.284+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4196268904"
+  },
   {
    "uid": "8304475934",
    "mall": "쿠팡",
@@ -1515,15 +1524,6 @@
    "image": "https://gdimg.gmarket.co.kr/4714255642/goodsimage",
    "sentAt": "2026-12-05T17:21:02.769+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4714255642"
-  },
-  {
-   "uid": "9305968885",
-   "mall": "롯데온",
-   "title": "꿀 고당도 양구 엔비사과 팬시 엔비 사과 가정용",
-   "price": 14310,
-   "image": "https://contents.lotteon.com/itemimage/20261116181548/LO/28/17/48/86/62/_2/81/74/88/67/1/LO2817488662_2817488671_1.jpg",
-   "sentAt": "2026-12-05T16:43:11.374+09:00",
-   "link": "http://app.ac/kjpc3Ua43"
   }
  ]
 }
