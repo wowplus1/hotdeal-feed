@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T10:02:46.907+09:00",
+ "updated": "2026-12-07T10:12:58.404+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8662019739",
+   "mall": "쿠팡",
+   "title": "AHC 바이탈 골든 콜라겐 크림, 50g, 2개",
+   "price": 8620,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/ad85/69bfa0d8e3edb64451168ca0bc5f0604766aa807b0ed140e92254712502a.jpg",
+   "sentAt": "2026-12-07T10:12:57.761+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4310
+   },
+   "link": "https://link.coupang.com/a/hAo8rAV6zc"
+  },
   {
    "uid": "8236067343",
    "mall": "지마켓",
@@ -1368,32 +1381,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gmrEhSBrps"
-  },
-  {
-   "uid": "6796762978",
-   "mall": "토스쇼핑",
-   "title": "천연사이다 제로, 250ml, 30개",
-   "price": 9600,
-   "image": "https://shopping.toss.im/live/taca/ai/MDBmM2Vm/QUs0VUxjNzI2MDVuUE1abHZzRzdrbUhqdDU1eE5IbHB5NnRVRmk2N1ZKWng.png",
-   "sentAt": "2026-12-05T09:18:05.239+09:00",
-   "saving": 38,
-   "baseline": 15580,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 320
-   },
-   "check": {
-    "market": 15580,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 15580
-    }
-   ],
-   "link": "https://toss.im/_m/HtOtmrM9"
   }
  ]
 }
