@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-07T16:12:06.426+09:00",
+ "updated": "2026-12-07T17:01:39.710+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8304475934",
+   "mall": "쿠팡",
+   "title": "꽃모양 양면수세미12개+흡착판",
+   "price": 4980,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f6af/e2689efbeeeb9c59ed9fa9130194181c9f8198669392d5030cc59911487d.png",
+   "sentAt": "2026-12-07T17:01:38.495+09:00",
+   "link": "https://link.coupang.com/a/jhEtetwoLs"
+  },
   {
    "uid": "8147828492",
    "mall": "쿠팡",
@@ -1515,28 +1524,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261116181548/LO/28/17/48/86/62/_2/81/74/88/67/1/LO2817488662_2817488671_1.jpg",
    "sentAt": "2026-12-05T16:43:11.374+09:00",
    "link": "http://app.ac/kjpc3Ua43"
-  },
-  {
-   "uid": "9602401284",
-   "mall": "롯데온",
-   "title": "산지직송 제주 서귀포 귤 조생귤 감귤 노지감귤 조생감귤 5kg 10kg",
-   "price": 8280,
-   "image": "https://contents.lotteon.com/itemimage/20261201090715/LO/28/23/92/98/25/_2/82/39/29/82/6/LO2823929825_2823929826_3.jpg",
-   "sentAt": "2026-12-05T15:36:05.979+09:00",
-   "saving": 38,
-   "baseline": 13450,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "check": {
-    "market": 13450,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 13450
-    }
-   ],
-   "link": "http://app.ac/OqDDxG213"
   }
  ]
 }
