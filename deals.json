@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T07:31:13.981+09:00",
+ "updated": "2026-12-08T07:36:30.710+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4610262530",
+   "mall": "쿠팡",
+   "title": "지리산수 무라벨, 2L, 18개",
+   "price": 8880,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/325765575430263-80acebd5-3852-485b-9910-3c88407c8b30.jpg",
+   "sentAt": "2026-12-08T07:36:30.134+09:00",
+   "saving": 27,
+   "baseline": 12100,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 493
+   },
+   "check": {
+    "market": 12100,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 12100
+    }
+   ],
+   "link": "https://link.coupang.com/a/jiEZEX9rJA"
+  },
   {
    "uid": "2827298481",
    "mall": "쿠팡",
@@ -1689,19 +1715,6 @@
     "value": 828
    },
    "link": "http://app.ac/UAGrCF523"
-  },
-  {
-   "uid": "9595964852",
-   "mall": "롯데온",
-   "title": "바이오가이아 BioGaia 유산균 비타민D 튜브형 10ml 이지드롭 4개 / 유통기한 27년 10월",
-   "price": 103380,
-   "image": "https://contents.lotteon.com/itemimage/20260626135313/LO/25/23/45/60/22/_2/52/34/56/02/3/LO2523456022_2523456023_1.jpg",
-   "sentAt": "2026-12-06T09:06:15.080+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 25845
-   },
-   "link": "http://app.ac/nECqgOS83"
   }
  ]
 }
