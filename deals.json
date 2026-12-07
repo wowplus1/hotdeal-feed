@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T09:01:19.860+09:00",
+ "updated": "2026-12-07T09:33:41.361+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4164653249",
+   "mall": "쿠팡",
+   "title": "꼬북칩 콘스프맛 80g 5개",
+   "price": 4170,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/58335774210989-674958fe-b25d-455d-b9b8-87a2058ead3c.jpg",
+   "sentAt": "2026-12-07T09:33:40.616+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 834
+   },
+   "link": "https://link.coupang.com/a/iUr5xcFkdw"
+  },
   {
    "uid": "7711919985",
    "mall": "지마켓",
@@ -1385,15 +1398,6 @@
     "value": 2253
    },
    "link": "https://link.coupang.com/a/hDIHGYoIkC"
-  },
-  {
-   "uid": "3523505326",
-   "mall": "롯데온",
-   "title": "리큐 얼룩제거 올인원 세탁세제 용기 2.7L + 리필 2.1L 2개 +허브마리 유연제증정",
-   "price": 14790,
-   "image": "https://contents.lotteon.com/itemimage/20251203002431/LO/25/08/65/92/65/_2/50/86/59/26/6/LO2508659265_2508659266_1.png",
-   "sentAt": "2026-12-05T08:51:07.019+09:00",
-   "link": "http://app.ac/Cqn5W1263"
   }
  ]
 }
