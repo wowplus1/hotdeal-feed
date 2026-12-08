@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-08T11:04:09.407+09:00",
+ "updated": "2026-12-08T12:01:22.371+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5294715398",
+   "mall": "지마켓",
+   "title": "비비맥스 발열 이중파일 스포츠 등산양말 10켤레",
+   "price": 9710,
+   "image": "https://gdimg.gmarket.co.kr/2701868772/goodsimage",
+   "sentAt": "2026-12-08T12:01:21.490+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2701868772"
+  },
   {
    "uid": "7899230523",
    "mall": "지마켓",
@@ -1804,19 +1813,6 @@
     "value": 3094
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4921852542"
-  },
-  {
-   "uid": "3558191503",
-   "mall": "토스쇼핑",
-   "title": "제주 감귤, 로얄과, 10kg, 1개",
-   "price": 12900,
-   "image": "https://shopping.toss.im/live/temp/2026-11-20/ce3185ef-d578-4d7c-999a-32298b239e51.png",
-   "sentAt": "2026-12-06T14:16:42.769+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 129
-   },
-   "link": "https://toss.shopping/_m/F1nDDt0x"
   }
  ]
 }
