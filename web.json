@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-08T17:08:16.735+09:00",
+ "updated": "2026-12-08T23:01:03.446+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6915673498",
+   "mall": "롯데온",
+   "title": "서울우유 고칼슘 무가당 블랙9곡 두유 190ml 64팩-칼슘250mg 60Kcal 무설탕",
+   "price": 23980,
+   "image": "https://contents.lotteon.com/itemimage/20261110100728/LO/20/61/43/00/39/_2/06/14/30/04/0/LO2061430039_2061430040_1.jpg",
+   "sentAt": "2026-12-08T23:01:03.446+09:00",
+   "saving": 29,
+   "baseline": 33760,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 375
+   },
+   "check": {
+    "market": 33760,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 33760
+    }
+   ],
+   "link": "http://app.ac/mAVLr8553",
+   "web": true
+  },
   {
    "uid": "6403524740",
    "mall": "지마켓",
@@ -12350,29 +12377,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2899891255",
-   "web": true
-  },
-  {
-   "uid": "6279138220",
-   "mall": "지마켓",
-   "title": "26년 무안 황토골 국산 깐마늘 1kg",
-   "price": 7870,
-   "image": "https://gdimg.gmarket.co.kr/4476071462/goodsimage",
-   "sentAt": "2026-11-13T00:33:44.737+09:00",
-   "saving": 47,
-   "baseline": 14730,
-   "baselineNote": "판매글 5곳 최저가",
-   "unit": {
-    "label": "100g당",
-    "value": 787
-   },
-   "comps": [
-    {
-     "name": "판매글 5곳 최저가",
-     "price": 14730
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4476071462",
    "web": true
   }
  ]
