@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-08T09:26:05.819+09:00",
+ "updated": "2026-12-08T10:01:43.781+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9032338218",
+   "mall": "쿠팡",
+   "title": "이염방지 세탁시트 250매+후크",
+   "price": 4980,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/5451/11baf4c69a96d58cd1977eb80ffebac84e0eb3d22f0acae9629d09856aca.png",
+   "sentAt": "2026-12-08T10:01:43.194+09:00",
+   "link": "https://link.coupang.com/a/jiPpYDP1NY"
+  },
   {
    "uid": "7640267755",
    "mall": "쿠팡",
@@ -1812,19 +1821,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/H3h6oa2m"
-  },
-  {
-   "uid": "8343855704",
-   "mall": "쿠팡",
-   "title": "구름목욕시간 유아 입욕제 유칼립투스향, 500g, 1개 9,500원",
-   "price": 9500,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/420813424817220-e70e0581-3198-423e-9a20-2c056eb23ca6.jpg",
-   "sentAt": "2026-12-06T11:04:12.414+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1900
-   },
-   "link": "https://link.coupang.com/a/jfz2OLSk5A"
   }
  ]
 }
