@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T18:12:36.008+09:00",
+ "updated": "2026-12-08T18:31:31.967+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4432337450",
+   "mall": "지마켓",
+   "title": "이클립스 페퍼민트 34g Tin 8개",
+   "price": 11700,
+   "image": "https://gdimg.gmarket.co.kr/1769099222/goodsimage",
+   "sentAt": "2026-12-08T18:31:31.385+09:00",
+   "saving": 25,
+   "baseline": 15580,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1463
+   },
+   "check": {
+    "market": 15580,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 15580
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1769099222"
+  },
   {
    "uid": "8369622698",
    "mall": "토스쇼핑",
@@ -1593,19 +1619,6 @@
    "image": "https://gdimg.gmarket.co.kr/4918594645/goodsimage",
    "sentAt": "2026-12-07T10:02:46.348+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4918594645"
-  },
-  {
-   "uid": "4164653249",
-   "mall": "쿠팡",
-   "title": "꼬북칩 콘스프맛 80g 5개",
-   "price": 4170,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/58335774210989-674958fe-b25d-455d-b9b8-87a2058ead3c.jpg",
-   "sentAt": "2026-12-07T09:33:40.616+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 834
-   },
-   "link": "https://link.coupang.com/a/iUr5xcFkdw"
   }
  ]
 }
