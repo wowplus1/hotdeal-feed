@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-08T23:47:17.789+09:00",
+ "updated": "2026-12-09T00:18:32.316+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "4096267411",
+   "mall": "지마켓",
+   "title": "올반 정통 삼선 해물 누룽지탕 500g X 3팩",
+   "price": 17900,
+   "image": "https://gdimg.gmarket.co.kr/2498264227/goodsimage",
+   "sentAt": "2026-12-09T00:18:32.316+09:00",
+   "saving": 26,
+   "baseline": 24110,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 5967
+   },
+   "check": {
+    "market": 24110,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 24110
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2498264227",
+   "web": true
+  },
   {
    "uid": "9032810493",
    "mall": "쿠팡",
@@ -12349,25 +12376,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iDmf1x419w",
-   "web": true
-  },
-  {
-   "uid": "8374333264",
-   "mall": "지마켓",
-   "title": "두메산골 냉장 닭다리 1kg+1kg",
-   "price": 16930,
-   "image": "https://gdimg.gmarket.co.kr/4456428839/goodsimage",
-   "sentAt": "2026-11-13T08:27:29.532+09:00",
-   "saving": 18,
-   "baseline": 20750,
-   "baselineNote": "판매글 18곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 18곳 최저가",
-     "price": 20750
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4456428839",
    "web": true
   }
  ]
