@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T10:03:04.718+09:00",
+ "updated": "2026-12-08T10:04:08.678+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8094237094",
+   "mall": "쿠팡",
+   "title": "멘토스 미니 레인보우 츄잉캔디, 1kg, 1개",
+   "price": 7750,
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/5fca/f672dec06203fa4b663c35bcfbf347e9a5b53837a6dd3712fabd7bd70082.png",
+   "sentAt": "2026-12-08T10:04:08.119+09:00",
+   "saving": 39,
+   "baseline": 12730,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 775
+   },
+   "check": {
+    "market": 12730,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 12730
+    }
+   ],
+   "link": "https://link.coupang.com/a/g5ItQZ9zt6"
+  },
   {
    "uid": "5219536057",
    "mall": "11번가",
@@ -1782,32 +1808,6 @@
     "value": 4450
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4713236112"
-  },
-  {
-   "uid": "5066129151",
-   "mall": "토스쇼핑",
-   "title": "반야월할매 당면만두, 420g, 4개",
-   "price": 10900,
-   "image": "https://shopping.toss.im/live/taca/ai/MzI1Yjk1/SjVxekV1RVNOell5Wk1XNjVadVhFOVNTVmxwelp0SENSS2xqcERnN2Z4Yz0.png",
-   "sentAt": "2026-12-06T11:42:29.328+09:00",
-   "saving": 28,
-   "baseline": 15230,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2725
-   },
-   "check": {
-    "market": 15230,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 15230
-    }
-   ],
-   "link": "https://toss.im/_m/Vdq4vM9h"
   }
  ]
 }
