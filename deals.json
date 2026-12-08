@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T16:01:33.016+09:00",
+ "updated": "2026-12-08T16:36:46.921+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1235369753",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 쌀로별 고소한맛, 78g, 10개",
+   "price": 8300,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/40025784947932-7317c59d-59ab-4c9f-80c0-9a58ef80276e.png",
+   "sentAt": "2026-12-08T16:36:46.128+09:00",
+   "saving": 36,
+   "baseline": 12960,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 830
+   },
+   "check": {
+    "market": 12960,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 12960
+    }
+   ],
+   "link": "https://link.coupang.com/a/g2bYirNMoS"
+  },
   {
    "uid": "9075195773",
    "mall": "GS SHOP",
@@ -1657,15 +1683,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iLsyrVzII0"
-  },
-  {
-   "uid": "4059456033",
-   "mall": "11번가",
-   "title": "헤드앤숄더 클리니컬 스트랭스 샴푸 400ml 2개세트 미국발송",
-   "price": 32000,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8724369895/B.webp?439967926",
-   "sentAt": "2026-12-07T08:03:21.336+09:00",
-   "link": "http://app.ac/AAGf4s583"
   }
  ]
 }
