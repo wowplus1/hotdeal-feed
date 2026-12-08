@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T14:05:58.208+09:00",
+ "updated": "2026-12-08T14:31:34.641+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5626778294",
+   "mall": "쿠팡",
+   "title": "엄마의선택 베이킹소다 2kg",
+   "price": 4000,
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/917638360888997-9b63943a-be5c-46c8-89e8-7dff3abb5e2b.jpg",
+   "sentAt": "2026-12-08T14:31:33.954+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 200
+   },
+   "link": "https://link.coupang.com/a/ji8EhmayYL"
+  },
   {
    "uid": "6552512772",
    "mall": "쿠팡",
@@ -1767,15 +1780,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jf9lwTz3tc"
-  },
-  {
-   "uid": "6968758100",
-   "mall": "롯데온",
-   "title": "남여 베른 덕다운 후디 점퍼 OWDHO8108,OMDHO4111",
-   "price": 68310,
-   "image": "https://contents.lotteon.com/itemimage/20261206180723/LE/12/21/81/84/29/_1/33/21/65/92/4/LE1221818429_1332165924_1.jpg",
-   "sentAt": "2026-12-06T19:03:31.434+09:00",
-   "link": "http://app.ac/53CwMLJ83"
   }
  ]
 }
