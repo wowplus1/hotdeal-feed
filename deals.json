@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-08T18:07:03.860+09:00",
+ "updated": "2026-12-08T18:08:08.050+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4284778720",
+   "mall": "지마켓",
+   "title": "스너글 섬유탈취제 470ml 허거블코튼 3개 + 증정",
+   "price": 11930,
+   "image": "https://gdimg.gmarket.co.kr/2245621189/goodsimage",
+   "sentAt": "2026-12-08T18:08:07.530+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2245621189"
+  },
   {
    "uid": "9840111868",
    "mall": "쿠팡",
@@ -1584,75 +1593,6 @@
    "image": "https://gdimg.gmarket.co.kr/4885534118/goodsimage",
    "sentAt": "2026-12-07T09:01:19.026+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4885534118"
-  },
-  {
-   "uid": "6547126800",
-   "mall": "쿠팡",
-   "title": "웅진빅토리아 더빅토리아 애플망고 탄산음료, 500ml, 20개",
-   "price": 8930,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/3084/0f08c7f8b0ce4569733c0ae1fd9e9095e7b0d598e733505558434d919fd1.jpg",
-   "sentAt": "2026-12-07T08:30:56.905+09:00",
-   "saving": 24,
-   "baseline": 11700,
-   "baselineNote": "23곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 447
-   },
-   "check": {
-    "market": 11700,
-    "malls": 23
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 10710
-   },
-   "comps": [
-    {
-     "name": "23곳 중 최저",
-     "price": 11700
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-04",
-     "p": 10710
-    },
-    {
-     "m": "26-05",
-     "p": 12400
-    },
-    {
-     "m": "26-06",
-     "p": 13520
-    },
-    {
-     "m": "26-07",
-     "p": 11610
-    },
-    {
-     "m": "26-08",
-     "p": 11860
-    },
-    {
-     "m": "26-09",
-     "p": 11860
-    },
-    {
-     "m": "26-10",
-     "p": 11670
-    },
-    {
-     "m": "26-11",
-     "p": 11690
-    },
-    {
-     "m": "26-12",
-     "p": 10900
-    }
-   ],
-   "link": "https://link.coupang.com/a/jg31bnjHnU"
   }
  ]
 }
