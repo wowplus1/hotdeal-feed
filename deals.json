@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-08T18:08:08.050+09:00",
+ "updated": "2026-12-08T18:12:36.008+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8369622698",
+   "mall": "토스쇼핑",
+   "title": "행운드림 땡큐 베이직 화장지, 3겹, 30롤, 14m, 1팩",
+   "price": 6200,
+   "image": "https://shopping.toss.im/live/taca/ai/YjgzNDI2/ZngyVXByRFdhMHZMRC9DOGRMRUgwNXR0ZWFiR2xxWlpXVFlacHJ4cDUxcz0.png",
+   "sentAt": "2026-12-08T18:12:35.473+09:00",
+   "saving": 23,
+   "baseline": 8080,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "check": {
+    "market": 8080,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 8080
+    }
+   ],
+   "link": "https://toss.im/_m/d5IZovVl"
+  },
   {
    "uid": "4284778720",
    "mall": "지마켓",
@@ -1584,15 +1606,6 @@
     "value": 834
    },
    "link": "https://link.coupang.com/a/iUr5xcFkdw"
-  },
-  {
-   "uid": "7711919985",
-   "mall": "지마켓",
-   "title": "신제품 오뚜기 얼큰 북엇국라면 3팩 +북엇국라면 1팩 증정 총 16팩",
-   "price": 15610,
-   "image": "https://gdimg.gmarket.co.kr/4885534118/goodsimage",
-   "sentAt": "2026-12-07T09:01:19.026+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4885534118"
   }
  ]
 }
