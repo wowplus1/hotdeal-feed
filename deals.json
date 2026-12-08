@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T12:56:51.849+09:00",
+ "updated": "2026-12-08T13:06:44.403+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9658129477",
+   "mall": "쿠팡",
+   "title": "첵스초코 오곡으로 만든 시리얼, 570g, 1개",
+   "price": 4020,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/37485321608886-38d437db-0a8b-4303-8924-2def29f3269e.jpg",
+   "sentAt": "2026-12-08T13:06:43.516+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 705
+   },
+   "link": "https://link.coupang.com/a/h9tcWPqXzE"
+  },
   {
    "uid": "1859036318",
    "mall": "쿠팡",
@@ -1787,32 +1800,6 @@
     "value": 100
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4606887906"
-  },
-  {
-   "uid": "4079765383",
-   "mall": "롯데온",
-   "title": "풀무원 샘물 생수 500mL X 60병",
-   "price": 10710,
-   "image": "https://contents.lotteon.com/itemimage/20261109152210/LO/26/54/55/33/56/_2/65/45/53/35/7/LO2654553356_2654553357_1.jpg",
-   "sentAt": "2026-12-06T17:18:57.745+09:00",
-   "saving": 24,
-   "baseline": 14120,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 179
-   },
-   "check": {
-    "market": 14120,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 14120
-    }
-   ],
-   "link": "http://app.ac/O3CqJMJ13"
   }
  ]
 }
