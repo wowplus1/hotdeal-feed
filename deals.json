@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-08T17:01:14.918+09:00",
+ "updated": "2026-12-08T18:02:44.201+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7537227332",
+   "mall": "지마켓",
+   "title": "농심 하우스 바몬드 카레 골라담기 실리콘 스푼 스패출러 1개 증정",
+   "price": 14930,
+   "image": "https://gdimg.gmarket.co.kr/4827653748/goodsimage",
+   "sentAt": "2026-12-08T18:02:43.415+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4827653748"
+  },
   {
    "uid": "7071631243",
    "mall": "쿠팡",
@@ -1644,32 +1653,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iEOegRaWjI"
-  },
-  {
-   "uid": "4674428406",
-   "mall": "쿠팡",
-   "title": "오뚜기 진짬뽕 130g, 12개",
-   "price": 11180,
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/7d9f/988b66be50e399a3e4785d9ab86092f14ed8269dcc4b74490ff699114c08.jpg",
-   "sentAt": "2026-12-07T08:16:02.477+09:00",
-   "saving": 29,
-   "baseline": 15750,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 932
-   },
-   "check": {
-    "market": 15750,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 15750
-    }
-   ],
-   "link": "https://link.coupang.com/a/jg2WL3UWCy"
   }
  ]
 }
