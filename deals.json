@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T10:01:43.781+09:00",
+ "updated": "2026-12-08T10:03:04.718+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5219536057",
+   "mall": "11번가",
+   "title": "국내산 닭다리살 두메산골 양념닭갈비 300g X 3팩",
+   "price": 7920,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/0/9/7/8/3/SrQBR/3505209783_217251022.jpg",
+   "sentAt": "2026-12-08T10:03:03.888+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2640
+   },
+   "link": "http://app.ac/SqDWn1243"
+  },
   {
    "uid": "9032338218",
    "mall": "쿠팡",
@@ -1795,32 +1808,6 @@
     }
    ],
    "link": "https://toss.im/_m/Vdq4vM9h"
-  },
-  {
-   "uid": "1314362678",
-   "mall": "토스쇼핑",
-   "title": "로마나 달콤바삭 황금 고구마칩, 320g, 6개",
-   "price": 15900,
-   "image": "https://shopping.toss.im/live/taca/ai/ODc3NzYw/VnVPalJ2RldYTjVhbkpvV09GYVhWT1phWXBHaDBwbGswMURXbTV5MEtTMD0.png",
-   "sentAt": "2026-12-06T11:12:06.874+09:00",
-   "saving": 38,
-   "baseline": 25730,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2650
-   },
-   "check": {
-    "market": 25730,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 25730
-    }
-   ],
-   "link": "https://toss.shopping/_m/H3h6oa2m"
   }
  ]
 }
