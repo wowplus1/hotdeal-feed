@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T10:04:08.678+09:00",
+ "updated": "2026-12-08T10:26:37.014+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6884238141",
+   "mall": "토스쇼핑",
+   "title": "던킨 아메리카노, 400ml, 24개",
+   "price": 19580,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MzQ3NTgz/RzRkQ2o4OTQ3M2h3dzFUbnE0N3l0OVp3TFU1ZzQ5YXhtNDRwVDBSeDFyRT0.png",
+   "sentAt": "2026-12-08T10:26:36.247+09:00",
+   "saving": 28,
+   "baseline": 27360,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 816
+   },
+   "check": {
+    "market": 27360,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 27360
+    }
+   ],
+   "link": "https://toss.shopping/_m/BPtiTzvp"
+  },
   {
    "uid": "8094237094",
    "mall": "쿠팡",
@@ -1795,19 +1821,6 @@
     "value": 1702
    },
    "link": "https://link.coupang.com/a/jfIP0kblgi"
-  },
-  {
-   "uid": "7078557236",
-   "mall": "지마켓",
-   "title": "구이용 듀록 꽃삼겹 500g x 4팩",
-   "price": 17800,
-   "image": "https://gdimg.gmarket.co.kr/4713236112/goodsimage",
-   "sentAt": "2026-12-06T12:06:23.704+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4450
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4713236112"
   }
  ]
 }
