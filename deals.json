@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-08T14:47:58.821+09:00",
+ "updated": "2026-12-08T15:01:03.007+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7141523019",
+   "mall": "지마켓",
+   "title": "이디야 아메리카노 2잔 + 디저트류 2개",
+   "price": 8970,
+   "image": "https://gdimg.gmarket.co.kr/4919813662/goodsimage",
+   "sentAt": "2026-12-08T15:01:02.414+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4919813662"
+  },
   {
    "uid": "4635760650",
    "mall": "GS SHOP",
@@ -1716,15 +1725,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jggUWLThca"
-  },
-  {
-   "uid": "4949965264",
-   "mall": "롯데온",
-   "title": "x 슈프림 에어포스 1 로우 화이트 CU9225-100",
-   "price": 169450,
-   "image": "https://contents.lotteon.com/itemimage/20261203112647/LO/19/90/77/62/10/bndl_img/LO1990776210_1.jpg",
-   "sentAt": "2026-12-06T20:01:01.133+09:00",
-   "link": "http://app.ac/f3CwwOJ43"
   }
  ]
 }
