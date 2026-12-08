@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T18:31:31.967+09:00",
+ "updated": "2026-12-08T19:01:13.351+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6400628933",
+   "mall": "지마켓",
+   "title": "미쟝센 스타일 스트롱 헤어젤 500ml 3개",
+   "price": 13800,
+   "image": "https://gdimg.gmarket.co.kr/1785721995/goodsimage",
+   "sentAt": "2026-12-08T19:01:12.593+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4600
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1785721995"
+  },
   {
    "uid": "4432337450",
    "mall": "지마켓",
@@ -1610,15 +1623,6 @@
     "value": 4310
    },
    "link": "https://link.coupang.com/a/hAo8rAV6zc"
-  },
-  {
-   "uid": "8236067343",
-   "mall": "지마켓",
-   "title": "2d 전용 관람권",
-   "price": 8980,
-   "image": "https://gdimg.gmarket.co.kr/4918594645/goodsimage",
-   "sentAt": "2026-12-07T10:02:46.348+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4918594645"
   }
  ]
 }
