@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T12:33:37.776+09:00",
+ "updated": "2026-12-08T12:36:56.398+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8907837895",
+   "mall": "쿠팡",
+   "title": "클룹 제로소다 포도 250ml 48개",
+   "price": 14410,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/32043892440285-8c253e9d-17ac-4752-929e-432324667882.jpg",
+   "sentAt": "2026-12-08T12:36:55.765+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 300
+   },
+   "link": "https://link.coupang.com/a/ji0uTet5au"
+  },
   {
    "uid": "8308043174",
    "mall": "11번가",
@@ -1868,15 +1881,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gF4ZB9qAh2"
-  },
-  {
-   "uid": "2494229029",
-   "mall": "지마켓",
-   "title": "하림 양푼김치찌개 8입+훌라면 4입+닭칼국수 4입",
-   "price": 11880,
-   "image": "https://gdimg.gmarket.co.kr/4672937495/goodsimage",
-   "sentAt": "2026-12-06T15:51:36.235+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4672937495"
   }
  ]
 }
