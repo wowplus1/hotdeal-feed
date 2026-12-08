@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-09T07:06:50.915+09:00",
+ "updated": "2026-12-09T08:02:26.743+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5834251095",
+   "mall": "쿠팡",
+   "title": "코카콜라 오리지널, 300ml, 24개",
+   "price": 15320,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/product/image/vendoritem/2019/02/27/3000333188/e9f052e6-5ae6-45e6-a2b0-e60fe3dbe7ac.jpg",
+   "sentAt": "2026-12-09T08:02:25.814+09:00",
+   "saving": 28,
+   "baseline": 21410,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 638
+   },
+   "check": {
+    "market": 21410,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 21410
+    }
+   ],
+   "link": "https://link.coupang.com/a/giK9GtXE4q"
+  },
   {
    "uid": "9120996343",
    "mall": "쿠팡",
@@ -1578,19 +1604,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4565654632"
-  },
-  {
-   "uid": "9724364891",
-   "mall": "쿠팡",
-   "title": "설향 딸기 중과 500g 8,990원",
-   "price": 8990,
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3378613400487502-d7d50459-a12d-4a36-9eb7-880069dfd644.jpg",
-   "sentAt": "2026-12-07T12:04:41.319+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1798
-   },
-   "link": "https://link.coupang.com/a/jhjfsOUdbM"
   }
  ]
 }
