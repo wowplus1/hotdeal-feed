@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T19:01:13.351+09:00",
+ "updated": "2026-12-08T20:01:29.658+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7828333224",
+   "mall": "지마켓",
+   "title": "캡슐 세탁조 클리너 12개입 x2",
+   "price": 10980,
+   "image": "https://gdimg.gmarket.co.kr/1470790698/goodsimage",
+   "sentAt": "2026-12-08T20:01:28.772+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 915
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1470790698"
+  },
   {
    "uid": "6400628933",
    "mall": "지마켓",
@@ -1610,19 +1623,6 @@
     }
    ],
    "link": "http://app.ac/7qnjp4203"
-  },
-  {
-   "uid": "8662019739",
-   "mall": "쿠팡",
-   "title": "AHC 바이탈 골든 콜라겐 크림, 50g, 2개",
-   "price": 8620,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/ad85/69bfa0d8e3edb64451168ca0bc5f0604766aa807b0ed140e92254712502a.jpg",
-   "sentAt": "2026-12-07T10:12:57.761+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4310
-   },
-   "link": "https://link.coupang.com/a/hAo8rAV6zc"
   }
  ]
 }
