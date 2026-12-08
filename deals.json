@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T10:32:48.642+09:00",
+ "updated": "2026-12-08T10:33:45.480+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4380593885",
+   "mall": "지마켓",
+   "title": "국내산 생표고버섯 파지 2kg",
+   "price": 8100,
+   "image": "https://gdimg.gmarket.co.kr/4808359256/goodsimage",
+   "sentAt": "2026-12-08T10:33:44.802+09:00",
+   "saving": 20,
+   "baseline": 10120,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 405
+   },
+   "check": {
+    "market": 10120,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 10120
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4808359256"
+  },
   {
    "uid": "9820574018",
    "mall": "쿠팡",
@@ -1795,32 +1821,6 @@
     "value": 262
    },
    "link": "http://app.ac/3jp36pa43"
-  },
-  {
-   "uid": "6305990565",
-   "mall": "쿠팡",
-   "title": "코카콜라 제로 무라벨, 370ml, 24개",
-   "price": 15300,
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/885a/5275afb0998711fbbbcf6aaf2e50daf49885f10e5c34208ec34c8e09e053.jpg",
-   "sentAt": "2026-12-06T13:23:33.503+09:00",
-   "saving": 33,
-   "baseline": 22950,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 638
-   },
-   "check": {
-    "market": 22950,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 22950
-    }
-   ],
-   "link": "https://link.coupang.com/a/gcfie4gWuy"
   }
  ]
 }
