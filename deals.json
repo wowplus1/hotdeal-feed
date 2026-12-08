@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-08T15:11:12.224+09:00",
+ "updated": "2026-12-08T16:01:33.016+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9075195773",
+   "mall": "GS SHOP",
+   "title": "일본 전통 사누끼우동 10인",
+   "price": 10990,
+   "image": "https://asset.m-gs.kr/prod/1022249153/1/280",
+   "sentAt": "2026-12-08T16:01:32.407+09:00",
+   "link": "http://app.ac/HECdJBS53"
+  },
   {
    "uid": "2586302968",
    "mall": "지마켓",
@@ -1657,19 +1666,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8724369895/B.webp?439967926",
    "sentAt": "2026-12-07T08:03:21.336+09:00",
    "link": "http://app.ac/AAGf4s583"
-  },
-  {
-   "uid": "4643933815",
-   "mall": "쿠팡",
-   "title": "포카칩 오리지널, 137g, 3개",
-   "price": 6080,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/938272025602797-cc194b67-440e-4f03-9c5e-52042cea1d8d.jpg",
-   "sentAt": "2026-12-07T07:06:56.462+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2027
-   },
-   "link": "https://link.coupang.com/a/jgX0Kn2al2"
   }
  ]
 }
