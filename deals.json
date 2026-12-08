@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-08T10:33:45.480+09:00",
+ "updated": "2026-12-08T11:04:09.407+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7899230523",
+   "mall": "지마켓",
+   "title": "세타필 모이스춰라이징 크림 453g 3개 + 미니어처 크림 50g 3개",
+   "price": 33160,
+   "image": "https://gdimg.gmarket.co.kr/3108640518/goodsimage",
+   "sentAt": "2026-12-08T11:04:08.878+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=3108640518"
+  },
   {
    "uid": "4380593885",
    "mall": "지마켓",
@@ -1808,19 +1817,6 @@
     "value": 129
    },
    "link": "https://toss.shopping/_m/F1nDDt0x"
-  },
-  {
-   "uid": "4884311976",
-   "mall": "11번가",
-   "title": "몽키핸즈 알카라인 고성능 건전지 AA / AAA 48개입",
-   "price": 12590,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9639556484/B.webp?629366894",
-   "sentAt": "2026-12-06T14:02:06.980+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 262
-   },
-   "link": "http://app.ac/3jp36pa43"
   }
  ]
 }
