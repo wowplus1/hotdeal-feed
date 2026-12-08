@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T18:02:44.201+09:00",
+ "updated": "2026-12-08T18:07:03.860+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9840111868",
+   "mall": "쿠팡",
+   "title": "누들핏 김치사발면맛 37.5g, 8개",
+   "price": 7280,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1828904941554949-0d8226a1-54e1-429d-99be-890a96a31ec9.jpg",
+   "sentAt": "2026-12-08T18:07:03.215+09:00",
+   "saving": 35,
+   "baseline": 11130,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 910
+   },
+   "check": {
+    "market": 11130,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 11130
+    }
+   ],
+   "link": "https://link.coupang.com/a/jjn2Co2XsW"
+  },
   {
    "uid": "7537227332",
    "mall": "지마켓",
@@ -1627,32 +1653,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jg31bnjHnU"
-  },
-  {
-   "uid": "9444075229",
-   "mall": "쿠팡",
-   "title": "환타 제로 오렌지 탄산음료, 190ml, 30개",
-   "price": 12710,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/16/16/9/8c5a99f8-f51e-4970-88c8-cca7be94af3b.jpg",
-   "sentAt": "2026-12-07T08:26:22.085+09:00",
-   "saving": 21,
-   "baseline": 16160,
-   "baselineNote": "같은 상품 8곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 424
-   },
-   "check": {
-    "market": 16160,
-    "malls": 8
-   },
-   "comps": [
-    {
-     "name": "같은 상품 8곳 중 최저",
-     "price": 16160
-    }
-   ],
-   "link": "https://link.coupang.com/a/iEOegRaWjI"
   }
  ]
 }
