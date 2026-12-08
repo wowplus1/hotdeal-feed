@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T12:47:26.143+09:00",
+ "updated": "2026-12-08T12:56:51.849+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1859036318",
+   "mall": "쿠팡",
+   "title": "야바 그래놀라 바이트 초콜릿 바닐라, 125g, 2개",
+   "price": 4730,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/404802298527339-115d96c5-5f46-43a4-9e44-8169d0929591.jpg",
+   "sentAt": "2026-12-08T12:56:51.276+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2365
+   },
+   "link": "https://link.coupang.com/a/ji1RHZs13A"
+  },
   {
    "uid": "9423100664",
    "mall": "쿠팡",
@@ -1800,32 +1813,6 @@
     }
    ],
    "link": "http://app.ac/O3CqJMJ13"
-  },
-  {
-   "uid": "1094158026",
-   "mall": "쿠팡",
-   "title": "수제 두부과자 80g 10팩",
-   "price": 10030,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f386/d033041eadd57f88f1c27199739af7582a22a198d754e3155cac268825c1.jpg",
-   "sentAt": "2026-12-06T17:06:24.071+09:00",
-   "saving": 31,
-   "baseline": 14580,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1003
-   },
-   "check": {
-    "market": 14580,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 14580
-    }
-   ],
-   "link": "https://link.coupang.com/a/jfZULCQKcK"
   }
  ]
 }
