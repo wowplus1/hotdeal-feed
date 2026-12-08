@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T10:26:37.014+09:00",
+ "updated": "2026-12-08T10:32:48.642+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9820574018",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
+   "price": 9530,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/337794751939174-62910d40-d3a0-4576-8cdc-c8beb9b457f5.png",
+   "sentAt": "2026-12-08T10:32:48.093+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1588
+   },
+   "link": "https://link.coupang.com/a/iYSJG8fOqO"
+  },
   {
    "uid": "6884238141",
    "mall": "토스쇼핑",
@@ -1808,19 +1821,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gcfie4gWuy"
-  },
-  {
-   "uid": "1867226867",
-   "mall": "쿠팡",
-   "title": "비비드키친 저당 볶음고추장소스 325g 1개",
-   "price": 5530,
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/04/24/9/2/4630c1c7-8c16-404d-a8ff-3fc2beabfc71.jpg",
-   "sentAt": "2026-12-06T13:07:01.728+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1702
-   },
-   "link": "https://link.coupang.com/a/jfIP0kblgi"
   }
  ]
 }
