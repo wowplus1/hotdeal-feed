@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T20:01:29.658+09:00",
+ "updated": "2026-12-08T21:03:07.457+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5240021150",
+   "mall": "지마켓",
+   "title": "아트박스 후끈후끈 핫팩 140g 30개",
+   "price": 10680,
+   "image": "https://gdimg.gmarket.co.kr/4886121941/goodsimage",
+   "sentAt": "2026-12-08T21:03:06.663+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 356
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4886121941"
+  },
   {
    "uid": "7828333224",
    "mall": "지마켓",
@@ -1574,55 +1587,6 @@
    "image": "https://gdimg.gmarket.co.kr/4865245582/goodsimage",
    "sentAt": "2026-12-07T11:03:17.070+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4865245582"
-  },
-  {
-   "uid": "5998569486",
-   "mall": "롯데온",
-   "title": "풀무원 샘물 생수 2L X 30병",
-   "price": 11400,
-   "image": "https://contents.lotteon.com/itemimage/20261026162721/LO/26/54/55/20/10/_2/65/45/52/01/1/LO2654552010_2654552011_1.jpg",
-   "sentAt": "2026-12-07T10:41:51.697+09:00",
-   "saving": 24,
-   "baseline": 15000,
-   "baselineNote": "90곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 380
-   },
-   "check": {
-    "market": 15000,
-    "malls": 90
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 13800
-   },
-   "comps": [
-    {
-     "name": "90곳 중 최저",
-     "price": 15000
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-09",
-     "p": 14260
-    },
-    {
-     "m": "26-10",
-     "p": 14950
-    },
-    {
-     "m": "26-11",
-     "p": 13800
-    },
-    {
-     "m": "26-12",
-     "p": 15000
-    }
-   ],
-   "link": "http://app.ac/7qnjp4203"
   }
  ]
 }
