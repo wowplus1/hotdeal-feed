@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-08T23:01:03.446+09:00",
+ "updated": "2026-12-08T23:47:17.789+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "9032810493",
+   "mall": "쿠팡",
+   "title": "디벨라 토마토 퓨레, 680g, 4개",
+   "price": 9700,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/924634007235133-9098fd30-b4ac-499d-bc5a-56dce0315f35.jpg",
+   "sentAt": "2026-12-08T23:47:17.789+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2425
+   },
+   "link": "https://link.coupang.com/a/jjMnwppdee",
+   "web": true
+  },
   {
    "uid": "6915673498",
    "mall": "롯데온",
@@ -12354,29 +12368,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4456428839",
-   "web": true
-  },
-  {
-   "uid": "4211413471",
-   "mall": "지마켓",
-   "title": "삼다수 무라벨 500ml 40개입",
-   "price": 13960,
-   "image": "https://gdimg.gmarket.co.kr/2899891255/goodsimage",
-   "sentAt": "2026-11-13T01:32:47.748+09:00",
-   "saving": 39,
-   "baseline": 22800,
-   "baselineNote": "판매글 11곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 349
-   },
-   "comps": [
-    {
-     "name": "판매글 11곳 최저가",
-     "price": 22800
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2899891255",
    "web": true
   }
  ]
