@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-08T13:06:44.403+09:00",
+ "updated": "2026-12-08T14:01:45.093+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4167925104",
+   "mall": "지마켓",
+   "title": "강진농협 탐진강 찰진 새청무쌀 26년",
+   "price": 29960,
+   "image": "https://gdimg.gmarket.co.kr/1861675590/goodsimage",
+   "sentAt": "2026-12-08T14:01:44.317+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1861675590"
+  },
   {
    "uid": "9658129477",
    "mall": "쿠팡",
@@ -1787,19 +1796,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jf6vf5tX4u"
-  },
-  {
-   "uid": "3545258598",
-   "mall": "지마켓",
-   "title": "제주 귤 타이벡 감귤 고당도 대과 9kg",
-   "price": 9010,
-   "image": "https://gdimg.gmarket.co.kr/4606887906/goodsimage",
-   "sentAt": "2026-12-06T18:01:01.028+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 100
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4606887906"
   }
  ]
 }
