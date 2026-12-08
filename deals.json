@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T14:31:34.641+09:00",
+ "updated": "2026-12-08T14:47:58.821+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4635760650",
+   "mall": "GS SHOP",
+   "title": "제주산 양념 돼지왕구이 600g x 3팩",
+   "price": 12720,
+   "image": "https://asset.m-gs.kr/prod/1138876017/1/550",
+   "sentAt": "2026-12-08T14:47:58.183+09:00",
+   "saving": 28,
+   "baseline": 17730,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4240
+   },
+   "check": {
+    "market": 17730,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 17730
+    }
+   ],
+   "link": "http://app.ac/Yjpn3va63"
+  },
   {
    "uid": "5626778294",
    "mall": "쿠팡",
@@ -1699,87 +1725,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261203112647/LO/19/90/77/62/10/bndl_img/LO1990776210_1.jpg",
    "sentAt": "2026-12-06T20:01:01.133+09:00",
    "link": "http://app.ac/f3CwwOJ43"
-  },
-  {
-   "uid": "6663138344",
-   "mall": "쿠팡",
-   "title": "오뚜기 돈까스 소스 470g 2개",
-   "price": 3880,
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1729554526820295-bd6ac56b-b6ec-44bd-943f-4e76e937328b.jpg",
-   "sentAt": "2026-12-06T19:18:09.481+09:00",
-   "saving": 50,
-   "baseline": 7780,
-   "baselineNote": "134곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1940
-   },
-   "check": {
-    "market": 7780,
-    "malls": 134
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 5820
-   },
-   "comps": [
-    {
-     "name": "134곳 중 최저",
-     "price": 7780
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 6000
-    },
-    {
-     "m": "26-02",
-     "p": 7820
-    },
-    {
-     "m": "26-03",
-     "p": 5820
-    },
-    {
-     "m": "26-04",
-     "p": 7230
-    },
-    {
-     "m": "26-05",
-     "p": 7140
-    },
-    {
-     "m": "26-06",
-     "p": 7830
-    },
-    {
-     "m": "26-07",
-     "p": 7380
-    },
-    {
-     "m": "26-08",
-     "p": 7700
-    },
-    {
-     "m": "26-09",
-     "p": 7700
-    },
-    {
-     "m": "26-10",
-     "p": 7610
-    },
-    {
-     "m": "26-11",
-     "p": 7780
-    },
-    {
-     "m": "26-12",
-     "p": 7780
-    }
-   ],
-   "link": "https://link.coupang.com/a/jf9lwTz3tc"
   }
  ]
 }
