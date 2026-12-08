@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-08T07:18:02.890+09:00",
+ "updated": "2026-12-08T17:08:16.735+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6403524740",
+   "mall": "지마켓",
+   "title": "삼성 g3 ls24hg310 ips 144 사무용모니터",
+   "price": 123090,
+   "image": "https://gdimg.gmarket.co.kr/4878150165/goodsimage",
+   "sentAt": "2026-12-08T17:08:16.735+09:00",
+   "saving": 20,
+   "baseline": 152990,
+   "baselineNote": "최근 한 달 시세 · 30곳",
+   "check": {
+    "market": 152990,
+    "malls": 30
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 460190
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 30곳",
+     "price": 152990
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-07",
+     "p": 460190
+    },
+    {
+     "m": "26-08",
+     "p": 460770
+    },
+    {
+     "m": "26-09",
+     "p": 460770
+    },
+    {
+     "m": "26-10",
+     "p": 485000
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4878150165",
+   "web": true
+  },
   {
    "uid": "9793037022",
    "mall": "쿠팡",
@@ -12327,29 +12373,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4476071462",
-   "web": true
-  },
-  {
-   "uid": "7434824866",
-   "mall": "지마켓",
-   "title": "시크릿데이 입는오버나이트 에디션 생리대 6p 10팩",
-   "price": 24600,
-   "image": "https://gdimg.gmarket.co.kr/1917673345/goodsimage",
-   "sentAt": "2026-11-13T00:07:02.601+09:00",
-   "saving": 59,
-   "baseline": 60340,
-   "baselineNote": "판매글 4곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 2460
-   },
-   "comps": [
-    {
-     "name": "판매글 4곳 최저가",
-     "price": 60340
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1917673345",
    "web": true
   }
  ]
