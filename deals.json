@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T15:01:03.007+09:00",
+ "updated": "2026-12-08T15:11:12.224+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2586302968",
+   "mall": "지마켓",
+   "title": "해태 구운 황치즈볼 110g 4개",
+   "price": 8700,
+   "image": "https://gdimg.gmarket.co.kr/4914476573/goodsimage",
+   "sentAt": "2026-12-08T15:11:11.343+09:00",
+   "saving": 39,
+   "baseline": 14200,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2175
+   },
+   "check": {
+    "market": 14200,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 14200
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4914476573"
+  },
   {
    "uid": "7141523019",
    "mall": "지마켓",
@@ -1644,87 +1670,6 @@
     "value": 2027
    },
    "link": "https://link.coupang.com/a/jgX0Kn2al2"
-  },
-  {
-   "uid": "7614461122",
-   "mall": "쿠팡",
-   "title": "오뚜기 매콤달콤 비빔장, 500g, 2개 5,280원",
-   "price": 5280,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/60399861873652-c6fc3253-97de-43a3-aa20-bcca6146637f.jpg",
-   "sentAt": "2026-12-06T21:04:03.160+09:00",
-   "saving": 52,
-   "baseline": 10890,
-   "baselineNote": "141곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2640
-   },
-   "check": {
-    "market": 10890,
-    "malls": 141
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 8372
-   },
-   "comps": [
-    {
-     "name": "141곳 중 최저",
-     "price": 10890
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 11060
-    },
-    {
-     "m": "26-02",
-     "p": 10520
-    },
-    {
-     "m": "26-03",
-     "p": 10440
-    },
-    {
-     "m": "26-04",
-     "p": 8372
-    },
-    {
-     "m": "26-05",
-     "p": 10810
-    },
-    {
-     "m": "26-06",
-     "p": 10940
-    },
-    {
-     "m": "26-07",
-     "p": 10940
-    },
-    {
-     "m": "26-08",
-     "p": 11070
-    },
-    {
-     "m": "26-09",
-     "p": 11150
-    },
-    {
-     "m": "26-10",
-     "p": 10640
-    },
-    {
-     "m": "26-11",
-     "p": 10640
-    },
-    {
-     "m": "26-12",
-     "p": 10890
-    }
-   ],
-   "link": "https://link.coupang.com/a/jggUWLThca"
   }
  ]
 }
