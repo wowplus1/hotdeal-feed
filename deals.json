@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T12:36:56.398+09:00",
+ "updated": "2026-12-08T12:47:26.143+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9423100664",
+   "mall": "쿠팡",
+   "title": "미끄럼방지 EVA 욕실화 2개",
+   "price": 7900,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/fa6d/050cabd4e2865e21dc032d69cd292ccf96677efe60f0bd9b60f401ed4255.jpg",
+   "sentAt": "2026-12-08T12:47:25.570+09:00",
+   "saving": 26,
+   "baseline": 10620,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 3950
+   },
+   "check": {
+    "market": 10620,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 10620
+    }
+   ],
+   "link": "https://link.coupang.com/a/hYDxuhFEbs"
+  },
   {
    "uid": "8907837895",
    "mall": "쿠팡",
@@ -1800,87 +1826,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jfZULCQKcK"
-  },
-  {
-   "uid": "9606007014",
-   "mall": "쿠팡",
-   "title": "이클립스 페퍼민트향 캔디, 34g, 8개",
-   "price": 9470,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/ab88/56778d66958976ef08714f7cccc201e00cc1bc185f9ef063743ced4750f0.jpg",
-   "sentAt": "2026-12-06T16:04:21.952+09:00",
-   "saving": 26,
-   "baseline": 12880,
-   "baselineNote": "613곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1184
-   },
-   "check": {
-    "market": 12880,
-    "malls": 613
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 12070
-   },
-   "comps": [
-    {
-     "name": "613곳 중 최저",
-     "price": 12880
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 12870
-    },
-    {
-     "m": "26-02",
-     "p": 13400
-    },
-    {
-     "m": "26-03",
-     "p": 12320
-    },
-    {
-     "m": "26-04",
-     "p": 12190
-    },
-    {
-     "m": "26-05",
-     "p": 12070
-    },
-    {
-     "m": "26-06",
-     "p": 13050
-    },
-    {
-     "m": "26-07",
-     "p": 12420
-    },
-    {
-     "m": "26-08",
-     "p": 13520
-    },
-    {
-     "m": "26-09",
-     "p": 12110
-    },
-    {
-     "m": "26-10",
-     "p": 12110
-    },
-    {
-     "m": "26-11",
-     "p": 12440
-    },
-    {
-     "m": "26-12",
-     "p": 12880
-    }
-   ],
-   "link": "https://link.coupang.com/a/gF4ZB9qAh2"
   }
  ]
 }
