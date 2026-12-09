@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-09T10:01:24.804+09:00",
+ "updated": "2026-12-09T11:03:49.459+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1027598673",
+   "mall": "지마켓",
+   "title": "스팸 클래식 200g 9개",
+   "price": 21000,
+   "image": "https://gdimg.gmarket.co.kr/1552234801/goodsimage",
+   "sentAt": "2026-12-09T11:03:48.703+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2333
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1552234801"
+  },
   {
    "uid": "5469618349",
    "mall": "지마켓",
@@ -1506,87 +1519,6 @@
     "value": 1149
    },
    "link": "https://link.coupang.com/a/jhw1HBhNds"
-  },
-  {
-   "uid": "4223439222",
-   "mall": "쿠팡",
-   "title": "오리온 왕꿈틀이 젤리 67g 10개",
-   "price": 5470,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/514812914995714-f8a9e0b1-3eac-42b4-98da-21552a8d60d3.png",
-   "sentAt": "2026-12-07T15:01:56.758+09:00",
-   "saving": 36,
-   "baseline": 8610,
-   "baselineNote": "최근 한 달 시세 · 64곳",
-   "unit": {
-    "label": "개당",
-    "value": 547
-   },
-   "check": {
-    "market": 8610,
-    "malls": 64
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 6500
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 64곳",
-     "price": 8610
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 8260
-    },
-    {
-     "m": "26-02",
-     "p": 8090
-    },
-    {
-     "m": "26-03",
-     "p": 6500
-    },
-    {
-     "m": "26-04",
-     "p": 7990
-    },
-    {
-     "m": "26-05",
-     "p": 8110
-    },
-    {
-     "m": "26-06",
-     "p": 8370
-    },
-    {
-     "m": "26-07",
-     "p": 8120
-    },
-    {
-     "m": "26-08",
-     "p": 8290
-    },
-    {
-     "m": "26-09",
-     "p": 8270
-    },
-    {
-     "m": "26-10",
-     "p": 8000
-    },
-    {
-     "m": "26-11",
-     "p": 7900
-    },
-    {
-     "m": "26-12",
-     "p": 8620
-    }
-   ],
-   "link": "https://link.coupang.com/a/iDGkHc9SBU"
   }
  ]
 }
