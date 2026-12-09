@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-09T16:02:14.299+09:00",
+ "updated": "2026-12-09T16:04:18.871+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4165575035",
+   "mall": "토스쇼핑",
+   "title": "로마나 황금 고구마칩, 320g, 4개",
+   "price": 11900,
+   "image": "https://shopping.toss.im/live/temp/2026-08-10/20e248fc-5766-4547-9fc2-3bf847ab7803.jpeg",
+   "sentAt": "2026-12-09T16:04:18.339+09:00",
+   "saving": 36,
+   "baseline": 18530,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2975
+   },
+   "check": {
+    "market": 18530,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 18530
+    }
+   ],
+   "link": "https://toss.shopping/_m/p44vbO6o"
+  },
   {
    "uid": "7034000349",
    "mall": "토스쇼핑",
@@ -1619,19 +1645,6 @@
     "value": 715
    },
    "link": "https://link.coupang.com/a/jiDgWWLfeC"
-  },
-  {
-   "uid": "5159987104",
-   "mall": "롯데온",
-   "title": "플레이보이 패키지 드로즈 10매입 세트",
-   "price": 19980,
-   "image": "https://contents.lotteon.com/itemimage/20260408113107/LO/26/52/83/10/24/_2/65/28/31/02/5/LO2652831024_2652831025_1.jpg",
-   "sentAt": "2026-12-07T21:02:34.132+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1998
-   },
-   "link": "http://app.ac/fqnn7n253"
   }
  ]
 }
