@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-09T09:04:13.196+09:00",
+ "updated": "2026-12-09T09:06:11.554+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2362241172",
+   "mall": "쿠팡",
+   "title": "불닭볶음면 140g 10개",
+   "price": 8900,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/344801897244744-1de94e9f-29e9-408c-9143-88bbc2a9998e.png",
+   "sentAt": "2026-12-09T09:06:11.042+09:00",
+   "saving": 20,
+   "baseline": 11110,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 890
+   },
+   "check": {
+    "market": 11110,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 11110
+    }
+   ],
+   "link": "https://link.coupang.com/a/hgY1v3gKJw"
+  },
   {
    "uid": "1242988283",
    "mall": "쿠팡",
@@ -1561,32 +1587,6 @@
     "value": 273
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4607097148"
-  },
-  {
-   "uid": "8260757318",
-   "mall": "롯데온",
-   "title": "피지오겔 레드수딩 AI 바디로션 400ml 3개",
-   "price": 58900,
-   "image": "https://contents.lotteon.com/itemimage/20261204145736/LO/28/24/76/15/19/_2/82/47/61/52/0/LO2824761519_2824761520_1.png",
-   "sentAt": "2026-12-07T13:31:10.970+09:00",
-   "saving": 22,
-   "baseline": 75470,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 19633
-   },
-   "check": {
-    "market": 75470,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 75470
-    }
-   ],
-   "link": "http://app.ac/EjpVjPa23"
   }
  ]
 }
