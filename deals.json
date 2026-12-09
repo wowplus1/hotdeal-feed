@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-09T18:01:04.053+09:00",
+ "updated": "2026-12-09T19:18:26.338+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7171812456",
+   "mall": "쿠팡",
+   "title": "레고 포켓몬스터 이브이 72151",
+   "price": 56320,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/14/18/3/ba372783-9d49-4a06-a2fc-466d3a31bc6d.png",
+   "sentAt": "2026-12-09T19:18:25.492+09:00",
+   "link": "https://link.coupang.com/a/iqUTJYz59E"
+  },
   {
    "uid": "6531709858",
    "mall": "쿠팡",
@@ -1619,32 +1628,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jiFQhmmNyu"
-  },
-  {
-   "uid": "4610262530",
-   "mall": "쿠팡",
-   "title": "지리산수 무라벨, 2L, 18개",
-   "price": 8880,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/325765575430263-80acebd5-3852-485b-9910-3c88407c8b30.jpg",
-   "sentAt": "2026-12-08T07:36:30.134+09:00",
-   "saving": 27,
-   "baseline": 12100,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 493
-   },
-   "check": {
-    "market": 12100,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 12100
-    }
-   ],
-   "link": "https://link.coupang.com/a/jiEZEX9rJA"
   }
  ]
 }
