@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-10T07:28:11.816+09:00",
+ "updated": "2026-12-10T08:12:34.989+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7019294478",
+   "mall": "토스쇼핑",
+   "title": "더 빅토리아, 플레인, 500ml, 20개 + 레몬, 500ml, 20개",
+   "price": 17900,
+   "image": "https://shopping.toss.im/live/taca/ai/ZWMxOGNm/QUtFZHdZMUw2MkpGNzd5QUdIclJvWk8xa1RiRU1wSlNHMDF0bFhic1JLNys.png",
+   "sentAt": "2026-12-10T08:12:34.360+09:00",
+   "link": "https://toss.shopping/_m/FNAvznh7"
+  },
   {
    "uid": "5273874839",
    "mall": "쿠팡",
@@ -1599,19 +1608,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/g5ItQZ9zt6"
-  },
-  {
-   "uid": "5219536057",
-   "mall": "11번가",
-   "title": "국내산 닭다리살 두메산골 양념닭갈비 300g X 3팩",
-   "price": 7920,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/0/9/7/8/3/SrQBR/3505209783_217251022.jpg",
-   "sentAt": "2026-12-08T10:03:03.888+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2640
-   },
-   "link": "http://app.ac/SqDWn1243"
   }
  ]
 }
