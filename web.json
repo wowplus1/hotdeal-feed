@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-09T00:18:32.316+09:00",
+ "updated": "2026-12-09T10:20:57.990+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "7684567939",
+   "mall": "지마켓",
+   "title": "코카콜라 제로 190ml 60캔",
+   "price": 25170,
+   "image": "https://gdimg.gmarket.co.kr/4673836921/goodsimage",
+   "sentAt": "2026-12-09T10:20:57.990+09:00",
+   "saving": 15,
+   "baseline": 29560,
+   "baselineNote": "50곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 420
+   },
+   "check": {
+    "market": 29560,
+    "malls": 50
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 27950
+   },
+   "comps": [
+    {
+     "name": "50곳 중 최저",
+     "price": 29560
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 27950
+    },
+    {
+     "m": "26-02",
+     "p": 31140
+    },
+    {
+     "m": "26-03",
+     "p": 30170
+    },
+    {
+     "m": "26-04",
+     "p": 32240
+    },
+    {
+     "m": "26-05",
+     "p": 31060
+    },
+    {
+     "m": "26-06",
+     "p": 32650
+    },
+    {
+     "m": "26-07",
+     "p": 30550
+    },
+    {
+     "m": "26-08",
+     "p": 32660
+    },
+    {
+     "m": "26-09",
+     "p": 29320
+    },
+    {
+     "m": "26-10",
+     "p": 31950
+    },
+    {
+     "m": "26-11",
+     "p": 28980
+    },
+    {
+     "m": "26-12",
+     "p": 29020
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4673836921",
+   "web": true
+  },
   {
    "uid": "4096267411",
    "mall": "지마켓",
@@ -12353,29 +12435,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4157511492",
-   "web": true
-  },
-  {
-   "uid": "9940458140",
-   "mall": "쿠팡",
-   "title": "믈레코비타 3.5% 멸균우유, 1L, 12개",
-   "price": 16520,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/31460093780521-86d6c0d5-4bb7-4557-a164-ac42d2603e8f.jpg",
-   "sentAt": "2026-11-13T10:22:42.993+09:00",
-   "saving": 16,
-   "baseline": 19620,
-   "baselineNote": "판매글 28곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 1377
-   },
-   "comps": [
-    {
-     "name": "판매글 28곳 최저가",
-     "price": 19620
-    }
-   ],
-   "link": "https://link.coupang.com/a/iDmf1x419w",
    "web": true
   }
  ]
