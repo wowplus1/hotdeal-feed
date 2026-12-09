@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-09T15:00:47.375+09:00",
+ "updated": "2026-12-09T15:02:06.554+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4591058349",
+   "mall": "쿠팡",
+   "title": "씨그램 라임 무라벨, 350ml, 24개",
+   "price": 10230,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/image_audit/prod/1c4a74cd-b031-4c25-a93d-ba1079f489d0_fixing_v2.png",
+   "sentAt": "2026-12-09T15:02:06.031+09:00",
+   "saving": 24,
+   "baseline": 13520,
+   "baselineNote": "최근 한 달 시세 · 488곳",
+   "unit": {
+    "label": "개당",
+    "value": 426
+   },
+   "check": {
+    "market": 13520,
+    "malls": 488
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 10020
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 488곳",
+     "price": 13520
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 10670
+    },
+    {
+     "m": "26-02",
+     "p": 10120
+    },
+    {
+     "m": "26-03",
+     "p": 10110
+    },
+    {
+     "m": "26-04",
+     "p": 11060
+    },
+    {
+     "m": "26-05",
+     "p": 11940
+    },
+    {
+     "m": "26-06",
+     "p": 11900
+    },
+    {
+     "m": "26-07",
+     "p": 11940
+    },
+    {
+     "m": "26-08",
+     "p": 12450
+    },
+    {
+     "m": "26-09",
+     "p": 13600
+    },
+    {
+     "m": "26-10",
+     "p": 13650
+    },
+    {
+     "m": "26-11",
+     "p": 13520
+    },
+    {
+     "m": "26-12",
+     "p": 13130
+    }
+   ],
+   "link": "https://link.coupang.com/a/gcbVnVLyUu"
+  },
   {
    "uid": "6490319114",
    "mall": "롯데온",
@@ -1670,75 +1751,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iUoKb94d1U"
-  },
-  {
-   "uid": "1215229069",
-   "mall": "쿠팡",
-   "title": "오리온 초코칩쿠키, 256g, 2개",
-   "price": 4290,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/8d553645-6128-4f12-9d4c-efe5e34805ad6351506944400578914.png",
-   "sentAt": "2026-12-07T20:00:56.944+09:00",
-   "saving": 47,
-   "baseline": 8040,
-   "baselineNote": "최근 한 달 시세 · 31곳",
-   "unit": {
-    "label": "개당",
-    "value": 2145
-   },
-   "check": {
-    "market": 8040,
-    "malls": 31
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 7290
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 31곳",
-     "price": 8040
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-04",
-     "p": 7290
-    },
-    {
-     "m": "26-05",
-     "p": 7290
-    },
-    {
-     "m": "26-06",
-     "p": 7560
-    },
-    {
-     "m": "26-07",
-     "p": 7480
-    },
-    {
-     "m": "26-08",
-     "p": 7310
-    },
-    {
-     "m": "26-09",
-     "p": 7390
-    },
-    {
-     "m": "26-10",
-     "p": 7680
-    },
-    {
-     "m": "26-11",
-     "p": 7480
-    },
-    {
-     "m": "26-12",
-     "p": 8600
-    }
-   ],
-   "link": "https://link.coupang.com/a/jhRkxB4Tfg"
   }
  ]
 }
