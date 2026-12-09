@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-10T02:12:26.306+09:00",
+ "updated": "2026-12-10T08:26:10.102+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "3395338283",
+   "mall": "쿠팡",
+   "title": "폰타나 그릴드 머쉬룸 크림 수프 180g 10p + 크루통 10g 3p 세트, 1세트",
+   "price": 13670,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/82bd/1cf0655a4ebc75b71cd43cb99b111538aeaafaf21c992cb7952f071e649b.jpg",
+   "sentAt": "2026-12-10T08:26:10.102+09:00",
+   "link": "https://link.coupang.com/a/jl2nhWZsTk",
+   "web": true
+  },
   {
    "uid": "5573689651",
    "mall": "GS SHOP",
@@ -12070,102 +12080,6 @@
     }
    ],
    "link": "http://app.ac/ytncVrM53",
-   "web": true
-  },
-  {
-   "uid": "2751212063",
-   "mall": "지마켓",
-   "title": "gigabyte g27q26 260hz 체감가 21만",
-   "price": 267810,
-   "image": "https://gdimg.gmarket.co.kr/4866954411/goodsimage",
-   "sentAt": "2026-11-14T14:22:17.251+09:00",
-   "saving": 19,
-   "baseline": 329000,
-   "baselineNote": "29곳 중 최저 · 무료배송",
-   "check": {
-    "market": 329000,
-    "malls": 29,
-    "ship": 0
-   },
-   "comps": [
-    {
-     "name": "29곳 중 최저 · 무료배송",
-     "price": 329000
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-09",
-     "p": 329000
-    },
-    {
-     "m": "26-10",
-     "p": 329000
-    },
-    {
-     "m": "26-11",
-     "p": 329000
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "TY1DD",
-     "code": "TY1DD",
-     "id": "13778550017",
-     "price": 329000,
-     "ship": 0
-    },
-    {
-     "mall": "피시포올 (Pc4all)",
-     "code": "PVC14",
-     "id": "189348",
-     "price": 329000,
-     "ship": 0
-    },
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "9649612154",
-     "price": 329000,
-     "ship": 0
-    },
-    {
-     "mall": "이마트몰",
-     "code": "EE311",
-     "id": "1000885501689",
-     "price": 329000,
-     "ship": 0
-    },
-    {
-     "mall": "SSG.COM",
-     "code": "TN118",
-     "id": "1000885501689",
-     "price": 329000,
-     "ship": 0
-    },
-    {
-     "mall": "오늘의집",
-     "code": "TU710C",
-     "id": "4244752-32036567",
-     "price": 329000,
-     "ship": 0
-    },
-    {
-     "mall": "신세계몰",
-     "code": "ED901",
-     "id": "1000885501689",
-     "price": 329000,
-     "ship": 0
-    },
-    {
-     "mall": "롯데ON",
-     "code": "EE309",
-     "id": "LO2783492046",
-     "price": 329000,
-     "ship": 0
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4866954411",
    "web": true
   }
  ]
