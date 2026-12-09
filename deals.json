@@ -1,7 +1,101 @@
 {
- "updated": "2026-12-09T14:11:43.140+09:00",
+ "updated": "2026-12-09T14:26:32.940+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5530155052",
+   "mall": "토스쇼핑",
+   "title": "동아오츠카 나랑드사이다 제로, 오리지널, 345ml, 24개",
+   "price": 6200,
+   "image": "https://shopping.toss.im/live/temp/2025-08-16/583742ce-0d94-4d21-b53f-341a22dc0bc6.jpeg",
+   "sentAt": "2026-12-09T14:26:32.315+09:00",
+   "saving": 37,
+   "baseline": 9910,
+   "baselineNote": "717곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 258
+   },
+   "check": {
+    "market": 9910,
+    "malls": 717
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9910
+   },
+   "comps": [
+    {
+     "name": "717곳 중 최저",
+     "price": 9910
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 11330
+    },
+    {
+     "m": "26-02",
+     "p": 11850
+    },
+    {
+     "m": "26-03",
+     "p": 11980
+    },
+    {
+     "m": "26-04",
+     "p": 12390
+    },
+    {
+     "m": "26-05",
+     "p": 11740
+    },
+    {
+     "m": "26-06",
+     "p": 12660
+    },
+    {
+     "m": "26-07",
+     "p": 11890
+    },
+    {
+     "m": "26-08",
+     "p": 11940
+    },
+    {
+     "m": "26-09",
+     "p": 10630
+    },
+    {
+     "m": "26-10",
+     "p": 9910
+    },
+    {
+     "m": "26-11",
+     "p": 9910
+    },
+    {
+     "m": "26-12",
+     "p": 9910
+    }
+   ],
+   "link": "https://toss.im/_m/Xhde2z7i"
+  },
+  {
+   "uid": "5629603367",
+   "mall": "토스쇼핑",
+   "title": "센토 프라임 고불소 구취케어 치약 아쿠아민트향, 120g, 4개",
+   "price": 6450,
+   "image": "https://shopping.toss.im/live/temp/2026-06-09/b8f4256c-94c8-4e62-9a68-a4ae569808a1.jpeg",
+   "sentAt": "2026-12-09T14:26:32.315+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1613
+   },
+   "link": "https://toss.im/_m/txirl8Ey"
+  },
   {
    "uid": "9279462795",
    "mall": "쿠팡",
@@ -1649,100 +1743,6 @@
     "value": 2011
    },
    "link": "https://link.coupang.com/a/jhNLIa4d6O"
-  },
-  {
-   "uid": "4593242021",
-   "mall": "쿠팡",
-   "title": "몽쉘 생크림 케이크 카카오, 408g, 2개",
-   "price": 6650,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/490640339563430-0c9b92f5-f46f-4164-88b2-07f1b97a0d47.png",
-   "sentAt": "2026-12-07T19:04:11.465+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3325
-   },
-   "link": "https://link.coupang.com/a/ggB29tn01Y"
-  },
-  {
-   "uid": "6176940703",
-   "mall": "쿠팡",
-   "title": "크라운 빅파이 딸기, 324g, 2개",
-   "price": 5370,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/188237959489623-dc1b0170-ace1-443e-8f01-0db07c4da00b.jpg",
-   "sentAt": "2026-12-07T18:21:50.906+09:00",
-   "saving": 26,
-   "baseline": 7260,
-   "baselineNote": "최근 한 달 시세 · 71곳",
-   "unit": {
-    "label": "개당",
-    "value": 2685
-   },
-   "check": {
-    "market": 7260,
-    "malls": 71
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": false,
-    "low": 5100
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 71곳",
-     "price": 7260
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 6080
-    },
-    {
-     "m": "26-01",
-     "p": 5780
-    },
-    {
-     "m": "26-02",
-     "p": 5780
-    },
-    {
-     "m": "26-03",
-     "p": 5100
-    },
-    {
-     "m": "26-05",
-     "p": 5480
-    },
-    {
-     "m": "26-06",
-     "p": 5244
-    },
-    {
-     "m": "26-07",
-     "p": 7590
-    },
-    {
-     "m": "26-08",
-     "p": 7760
-    },
-    {
-     "m": "26-09",
-     "p": 7260
-    },
-    {
-     "m": "26-10",
-     "p": 7260
-    },
-    {
-     "m": "26-11",
-     "p": 7260
-    },
-    {
-     "m": "26-12",
-     "p": 7260
-    }
-   ],
-   "link": "https://link.coupang.com/a/jhKfulovcW"
   }
  ]
 }
