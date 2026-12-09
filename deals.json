@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-09T15:02:06.554+09:00",
+ "updated": "2026-12-09T15:14:04.749+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1245983095",
+   "mall": "토스쇼핑",
+   "title": "코피코 커피 캔디, 800g, 2개",
+   "price": 7950,
+   "image": "https://shopping.toss.im/live/taca/ai/MDRlMmI0/TWt2ZXlhMjBzWWl4eExITXpiazVNWE5QT1laek84WnpuTVk1alJ4T09Zdz0.png",
+   "sentAt": "2026-12-09T15:14:03.940+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3975
+   },
+   "link": "https://toss.shopping/_m/DGHT13ds"
+  },
   {
    "uid": "4591058349",
    "mall": "쿠팡",
@@ -1674,83 +1687,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jhR2UPohoG"
-  },
-  {
-   "uid": "9877925337",
-   "mall": "쿠팡",
-   "title": "크라운제과 참쌀 선과, 253g, 2개",
-   "price": 5810,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/dfa2/9640da7513fa9cd0789933232510f33ec7d1a54aac1b94b9662a2231efc5.jpg",
-   "sentAt": "2026-12-07T20:02:15.426+09:00",
-   "saving": 27,
-   "baseline": 7970,
-   "baselineNote": "최근 한 달 시세 · 441곳",
-   "unit": {
-    "label": "개당",
-    "value": 2905
-   },
-   "check": {
-    "market": 7970,
-    "malls": 441
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 7600
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 441곳",
-     "price": 7970
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 8890
-    },
-    {
-     "m": "26-01",
-     "p": 8650
-    },
-    {
-     "m": "26-02",
-     "p": 8650
-    },
-    {
-     "m": "26-03",
-     "p": 8070
-    },
-    {
-     "m": "26-04",
-     "p": 8960
-    },
-    {
-     "m": "26-05",
-     "p": 8360
-    },
-    {
-     "m": "26-08",
-     "p": 8270
-    },
-    {
-     "m": "26-09",
-     "p": 8830
-    },
-    {
-     "m": "26-10",
-     "p": 7600
-    },
-    {
-     "m": "26-11",
-     "p": 7880
-    },
-    {
-     "m": "26-12",
-     "p": 7990
-    }
-   ],
-   "link": "https://link.coupang.com/a/iUoKb94d1U"
   }
  ]
 }
