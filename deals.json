@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-09T11:03:49.459+09:00",
+ "updated": "2026-12-09T11:07:19.898+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9213255220",
+   "mall": "지마켓",
+   "title": "오향담은 순살족발 300g 4팩",
+   "price": 16920,
+   "image": "https://gdimg.gmarket.co.kr/4590481080/goodsimage",
+   "sentAt": "2026-12-09T11:07:19.399+09:00",
+   "saving": 23,
+   "baseline": 21930,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4230
+   },
+   "check": {
+    "market": 21930,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 21930
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4590481080"
+  },
   {
    "uid": "1027598673",
    "mall": "지마켓",
@@ -1506,19 +1532,6 @@
     }
    ],
    "link": "http://app.ac/VbpWccl63"
-  },
-  {
-   "uid": "3873437989",
-   "mall": "쿠팡",
-   "title": "꼬깔콘 고소한맛, 235g, 1개",
-   "price": 2700,
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/d203/7de719a949fa14d710bdb5f188330a00ee29ef595edc9e53510375193850.jpg",
-   "sentAt": "2026-12-07T15:16:55.679+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1149
-   },
-   "link": "https://link.coupang.com/a/jhw1HBhNds"
   }
  ]
 }
