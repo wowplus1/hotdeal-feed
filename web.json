@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-10T00:33:19.280+09:00",
+ "updated": "2026-12-10T00:36:47.531+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "3741721839",
+   "mall": "쿠팡",
+   "title": "비비고 김치왕교자 , 1.05kg, 1개",
+   "price": 6480,
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/whswti3u/23643f9aa4ef4c1faea28e771c46ce8c.jpg",
+   "sentAt": "2026-12-10T00:36:47.531+09:00",
+   "saving": 28,
+   "baseline": 9000,
+   "baselineNote": "53곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 617
+   },
+   "check": {
+    "market": 9000,
+    "malls": 53
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 7730
+   },
+   "comps": [
+    {
+     "name": "53곳 중 최저",
+     "price": 9000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 8310
+    },
+    {
+     "m": "26-02",
+     "p": 9100
+    },
+    {
+     "m": "26-03",
+     "p": 7730
+    },
+    {
+     "m": "26-04",
+     "p": 9100
+    },
+    {
+     "m": "26-05",
+     "p": 8190
+    },
+    {
+     "m": "26-06",
+     "p": 8190
+    },
+    {
+     "m": "26-07",
+     "p": 8190
+    },
+    {
+     "m": "26-08",
+     "p": 8360
+    },
+    {
+     "m": "26-09",
+     "p": 8920
+    },
+    {
+     "m": "26-10",
+     "p": 8640
+    },
+    {
+     "m": "26-11",
+     "p": 9000
+    },
+    {
+     "m": "26-12",
+     "p": 9000
+    }
+   ],
+   "link": "https://link.coupang.com/a/jluQPksjRc",
+   "web": true
+  },
   {
    "uid": "6905199623",
    "mall": "쿠팡",
@@ -12310,25 +12392,6 @@
     }
    ],
    "link": "http://app.ac/utV8DsM53",
-   "web": true
-  },
-  {
-   "uid": "6799971015",
-   "mall": "롯데온",
-   "title": "NSW 클럽 남성 써마 핏 패딩 재킷 IB2976-010",
-   "price": 156110,
-   "image": "https://contents.lotteon.com/itemimage/20261113190727/LE/12/20/48/74/59/_1/32/33/34/88/0/LE1220487459_1323334880_1.jpg",
-   "sentAt": "2026-11-13T22:12:25.776+09:00",
-   "saving": 20,
-   "baseline": 195950,
-   "baselineNote": "판매글 40곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 40곳 최저가",
-     "price": 195950
-    }
-   ],
-   "link": "http://app.ac/2bGLbel33",
    "web": true
   }
  ]
