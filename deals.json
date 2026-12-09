@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-10T08:12:34.989+09:00",
+ "updated": "2026-12-10T08:28:15.107+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2297755333",
+   "mall": "쿠팡",
+   "title": "스프라이트 사이다, 190ml, 30개",
+   "price": 11990,
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/472282660049551-2c914374-9b9d-4629-8e4f-ae06c0e41039.jpg",
+   "sentAt": "2026-12-10T08:28:14.212+09:00",
+   "saving": 28,
+   "baseline": 16550,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 400
+   },
+   "check": {
+    "market": 16550,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 16550
+    }
+   ],
+   "link": "https://link.coupang.com/a/hHauQSVcK4"
+  },
   {
    "uid": "7019294478",
    "mall": "토스쇼핑",
@@ -1582,32 +1608,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/BPtiTzvp"
-  },
-  {
-   "uid": "8094237094",
-   "mall": "쿠팡",
-   "title": "멘토스 미니 레인보우 츄잉캔디, 1kg, 1개",
-   "price": 7750,
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/5fca/f672dec06203fa4b663c35bcfbf347e9a5b53837a6dd3712fabd7bd70082.png",
-   "sentAt": "2026-12-08T10:04:08.119+09:00",
-   "saving": 39,
-   "baseline": 12730,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 775
-   },
-   "check": {
-    "market": 12730,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 12730
-    }
-   ],
-   "link": "https://link.coupang.com/a/g5ItQZ9zt6"
   }
  ]
 }
