@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-09T17:01:13.525+09:00",
+ "updated": "2026-12-09T18:01:04.053+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6531709858",
+   "mall": "쿠팡",
+   "title": "해남 호박고구마 한입 2kg",
+   "price": 6400,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f5ed/e9bed88115769c25e72afbbc9e874d29df1d0cb9383e6e79628b4e43c5ae.png",
+   "sentAt": "2026-12-09T18:01:03.237+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 320
+   },
+   "link": "https://link.coupang.com/a/jk2yVUd8zA"
+  },
   {
    "uid": "5845190478",
    "mall": "토스쇼핑",
@@ -1632,19 +1645,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jiEZEX9rJA"
-  },
-  {
-   "uid": "2827298481",
-   "mall": "쿠팡",
-   "title": "다우니 호텔 컬렉션 섬유스프레이 미스티크 향 본품, 370ml, 2개",
-   "price": 9990,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/71109553601189-53657f7e-42ca-4fcd-9ad5-35c895048126.jpg",
-   "sentAt": "2026-12-08T07:31:13.430+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4995
-   },
-   "link": "https://link.coupang.com/a/jiEDoHVSfc"
   }
  ]
 }
