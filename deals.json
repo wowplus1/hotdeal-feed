@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-09T16:04:18.871+09:00",
+ "updated": "2026-12-09T17:01:13.525+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5845190478",
+   "mall": "토스쇼핑",
+   "title": "프로즌 원팩낙곱새, 880g, 2개",
+   "price": 15265,
+   "image": "https://shopping.toss.im/live/taca/ai/MTY5M2Qz/UEp3bHJHM0xiaFNXMHVGTTNkWWVXRzBRWUhpRzFHYnc1a09jUmhqKzBWbz0.png",
+   "sentAt": "2026-12-09T17:01:12.701+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 7633
+   },
+   "link": "https://toss.shopping/_m/f4fqYkO3"
+  },
   {
    "uid": "4165575035",
    "mall": "토스쇼핑",
@@ -1632,19 +1645,6 @@
     "value": 4995
    },
    "link": "https://link.coupang.com/a/jiEDoHVSfc"
-  },
-  {
-   "uid": "5077280745",
-   "mall": "쿠팡",
-   "title": "첵스초코 시리얼, 1.2kg, 1개",
-   "price": 8580,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/167223773331984-4ce7296d-5a1e-4f72-a7ab-85a2582d68c6.jpg",
-   "sentAt": "2026-12-08T07:12:18.480+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 715
-   },
-   "link": "https://link.coupang.com/a/jiDgWWLfeC"
   }
  ]
 }
