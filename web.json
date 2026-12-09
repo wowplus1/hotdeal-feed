@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-10T00:07:13.782+09:00",
+ "updated": "2026-12-10T00:17:28.221+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "9464049230",
+   "mall": "쿠팡",
+   "title": "켈로그 아몬드 푸레이크 시리얼, 1.2kg, 1개",
+   "price": 7790,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/251139703039806-96164ab2-ef1c-4ebd-84a9-42fe6e56d85e.jpg",
+   "sentAt": "2026-12-10T00:17:28.221+09:00",
+   "saving": 21,
+   "baseline": 9900,
+   "baselineNote": "164곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 649
+   },
+   "check": {
+    "market": 9900,
+    "malls": 164
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 7600
+   },
+   "comps": [
+    {
+     "name": "164곳 중 최저",
+     "price": 9900
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 8980
+    },
+    {
+     "m": "26-02",
+     "p": 8980
+    },
+    {
+     "m": "26-03",
+     "p": 7600
+    },
+    {
+     "m": "26-04",
+     "p": 8790
+    },
+    {
+     "m": "26-05",
+     "p": 8900
+    },
+    {
+     "m": "26-06",
+     "p": 9770
+    },
+    {
+     "m": "26-07",
+     "p": 9890
+    },
+    {
+     "m": "26-08",
+     "p": 9600
+    },
+    {
+     "m": "26-09",
+     "p": 9840
+    },
+    {
+     "m": "26-10",
+     "p": 9751
+    },
+    {
+     "m": "26-11",
+     "p": 9900
+    },
+    {
+     "m": "26-12",
+     "p": 9900
+    }
+   ],
+   "link": "https://link.coupang.com/a/jltqN6V3Zc",
+   "web": true
+  },
   {
    "uid": "1486338412",
    "mall": "롯데온",
@@ -12184,25 +12266,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4667917611",
-   "web": true
-  },
-  {
-   "uid": "5336522415",
-   "mall": "지마켓",
-   "title": "펩시 제로라임 210mlx30캔+355ml 24캔",
-   "price": 18700,
-   "image": "https://gdimg.gmarket.co.kr/4627079578/goodsimage",
-   "sentAt": "2026-11-13T20:58:21.382+09:00",
-   "saving": 39,
-   "baseline": 30890,
-   "baselineNote": "판매글 6곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 6곳 최저가",
-     "price": 30890
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4627079578",
    "web": true
   }
  ]
