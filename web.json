@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-10T00:38:20.253+09:00",
+ "updated": "2026-12-10T01:37:53.088+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "5289163820",
+   "mall": "쿠팡",
+   "title": "백설 햄스빌 굿베이컨 75g 3개",
+   "price": 3000,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/bed080f3-4e60-4566-ab8e-d0bbe137d8004340680559243418265.png",
+   "sentAt": "2026-12-10T01:37:53.088+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1000
+   },
+   "link": "https://link.coupang.com/a/jlzdifanIa",
+   "web": true
+  },
   {
    "uid": "9366182133",
    "mall": "쿠팡",
@@ -12321,29 +12335,6 @@
     }
    ],
    "link": "http://app.ac/xtV6laM03",
-   "web": true
-  },
-  {
-   "uid": "2187457599",
-   "mall": "쿠팡",
-   "title": "오리온 비쵸비 비스켓, 125g, 8개",
-   "price": 17180,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/25745479454922-38876bff-80bb-4865-ba22-c4f25ef928ab.jpg",
-   "sentAt": "2026-11-13T23:41:36.676+09:00",
-   "saving": 17,
-   "baseline": 20700,
-   "baselineNote": "판매글 3곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 2148
-   },
-   "comps": [
-    {
-     "name": "판매글 3곳 최저가",
-     "price": 20700
-    }
-   ],
-   "link": "https://link.coupang.com/a/iEhlMEqH8u",
    "web": true
   }
  ]
