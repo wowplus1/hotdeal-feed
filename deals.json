@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-10T08:28:15.107+09:00",
+ "updated": "2026-12-10T08:37:09.440+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1438409136",
+   "mall": "토스쇼핑",
+   "title": "롯데칠성음료 펩시콜라 제로슈거 라임향, 190ml, 30개",
+   "price": 6250,
+   "image": "https://shopping.toss.im/live/taca/ai/ZDUxM2U5/QVBtcklJOGtYWmh2SFJ4bkhUcURtZWNQQk9ZeGs0ZTV4c2FqN25pQlZQLzQ.png",
+   "sentAt": "2026-12-10T08:37:08.664+09:00",
+   "saving": 42,
+   "baseline": 10820,
+   "baselineNote": "최근 한 달 시세 · 801곳",
+   "unit": {
+    "label": "개당",
+    "value": 208
+   },
+   "check": {
+    "market": 10820,
+    "malls": 801
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9722
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 801곳",
+     "price": 10820
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 11060
+    },
+    {
+     "m": "26-02",
+     "p": 11070
+    },
+    {
+     "m": "26-03",
+     "p": 10300
+    },
+    {
+     "m": "26-04",
+     "p": 9722
+    },
+    {
+     "m": "26-05",
+     "p": 10210
+    },
+    {
+     "m": "26-06",
+     "p": 10270
+    },
+    {
+     "m": "26-07",
+     "p": 10840
+    },
+    {
+     "m": "26-08",
+     "p": 10840
+    },
+    {
+     "m": "26-09",
+     "p": 11020
+    },
+    {
+     "m": "26-10",
+     "p": 11080
+    },
+    {
+     "m": "26-11",
+     "p": 10820
+    },
+    {
+     "m": "26-12",
+     "p": 11030
+    }
+   ],
+   "link": "https://toss.shopping/_m/ZDYCLr3e"
+  },
   {
    "uid": "2297755333",
    "mall": "쿠팡",
@@ -1582,32 +1663,6 @@
     "value": 1588
    },
    "link": "https://link.coupang.com/a/iYSJG8fOqO"
-  },
-  {
-   "uid": "6884238141",
-   "mall": "토스쇼핑",
-   "title": "던킨 아메리카노, 400ml, 24개",
-   "price": 19580,
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MzQ3NTgz/RzRkQ2o4OTQ3M2h3dzFUbnE0N3l0OVp3TFU1ZzQ5YXhtNDRwVDBSeDFyRT0.png",
-   "sentAt": "2026-12-08T10:26:36.247+09:00",
-   "saving": 28,
-   "baseline": 27360,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 816
-   },
-   "check": {
-    "market": 27360,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 27360
-    }
-   ],
-   "link": "https://toss.shopping/_m/BPtiTzvp"
   }
  ]
 }
