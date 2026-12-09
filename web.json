@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-10T00:17:28.221+09:00",
+ "updated": "2026-12-10T00:33:19.280+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6905199623",
+   "mall": "쿠팡",
+   "title": "비비고 왕교자 1.05kg 1개",
+   "price": 5090,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7688001523475-8c22055f-0b8f-44a1-af43-0c1b321cf70d.JPG",
+   "sentAt": "2026-12-10T00:33:19.280+09:00",
+   "saving": 45,
+   "baseline": 9250,
+   "baselineNote": "27곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 485
+   },
+   "check": {
+    "market": 9250,
+    "malls": 27
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9200
+   },
+   "comps": [
+    {
+     "name": "27곳 중 최저",
+     "price": 9250
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 9270
+    },
+    {
+     "m": "26-02",
+     "p": 10020
+    },
+    {
+     "m": "26-03",
+     "p": 10220
+    },
+    {
+     "m": "26-04",
+     "p": 10040
+    },
+    {
+     "m": "26-05",
+     "p": 10050
+    },
+    {
+     "m": "26-06",
+     "p": 10060
+    },
+    {
+     "m": "26-07",
+     "p": 10160
+    },
+    {
+     "m": "26-08",
+     "p": 10290
+    },
+    {
+     "m": "26-09",
+     "p": 10360
+    },
+    {
+     "m": "26-10",
+     "p": 9200
+    },
+    {
+     "m": "26-11",
+     "p": 9200
+    },
+    {
+     "m": "26-12",
+     "p": 9250
+    }
+   ],
+   "link": "https://link.coupang.com/a/iAYkk5gEyy",
+   "web": true
+  },
   {
    "uid": "9464049230",
    "mall": "쿠팡",
@@ -12247,25 +12329,6 @@
     }
    ],
    "link": "http://app.ac/2bGLbel33",
-   "web": true
-  },
-  {
-   "uid": "6192292003",
-   "mall": "지마켓",
-   "title": "펩시제로라임 제로카페인 210ml 30캔+ 355ml 24캔 펩시/콜라/제로카페인",
-   "price": 19260,
-   "image": "https://gdimg.gmarket.co.kr/4667917611/goodsimage",
-   "sentAt": "2026-11-13T22:03:33.088+09:00",
-   "saving": 38,
-   "baseline": 31070,
-   "baselineNote": "판매글 25곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 25곳 최저가",
-     "price": 31070
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4667917611",
    "web": true
   }
  ]
