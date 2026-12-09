@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-09T09:06:11.554+09:00",
+ "updated": "2026-12-09T10:01:24.804+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5469618349",
+   "mall": "지마켓",
+   "title": "고당도 논산 설향 딸기 특등급 400g",
+   "price": 14520,
+   "image": "https://gdimg.gmarket.co.kr/4920757072/goodsimage",
+   "sentAt": "2026-12-09T10:01:23.991+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 3630
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4920757072"
+  },
   {
    "uid": "2362241172",
    "mall": "쿠팡",
@@ -1574,19 +1587,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iDGkHc9SBU"
-  },
-  {
-   "uid": "2514794038",
-   "mall": "지마켓",
-   "title": "국내산 시나노골드 4kg",
-   "price": 10930,
-   "image": "https://gdimg.gmarket.co.kr/4607097148/goodsimage",
-   "sentAt": "2026-12-07T14:02:45.860+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 273
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4607097148"
   }
  ]
 }
