@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-09T14:26:32.940+09:00",
+ "updated": "2026-12-09T15:00:47.375+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6490319114",
+   "mall": "롯데온",
+   "title": "제주직송 고당도 써니트 한라봉",
+   "price": 16900,
+   "image": "https://contents.lotteon.com/itemimage/20261203133331/LO/28/30/51/90/17/_2/83/05/19/01/8/LO2830519017_2830519018_1.png",
+   "sentAt": "2026-12-09T15:00:46.745+09:00",
+   "link": "http://app.ac/vtnRtWM23"
+  },
   {
    "uid": "5530155052",
    "mall": "토스쇼핑",
@@ -1730,19 +1739,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jhRkxB4Tfg"
-  },
-  {
-   "uid": "6384587904",
-   "mall": "쿠팡",
-   "title": "롯데웰푸드 에이비씨 초콜릿, 187g, 1개",
-   "price": 3760,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/371996441453000-9badf92b-dba1-4a53-9fa2-82ce7b535b66.jpg",
-   "sentAt": "2026-12-07T19:11:15.100+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 2011
-   },
-   "link": "https://link.coupang.com/a/jhNLIa4d6O"
   }
  ]
 }
