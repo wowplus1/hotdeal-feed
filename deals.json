@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-09T11:22:06.361+09:00",
+ "updated": "2026-12-09T11:31:57.986+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4298731489",
+   "mall": "토스쇼핑",
+   "title": "깨끗한나라 더 클린 앤 소프트, 30m, 30롤, 1팩",
+   "price": 7950,
+   "image": "https://shopping.toss.im/live/taca/ai/YmJmNWI5/WXovbWQ1bVpuWnh1WVdaems1Nlp6RXg1WnpPejdwanREQkRuUG5GQXVQMD0.png",
+   "sentAt": "2026-12-09T11:31:57.347+09:00",
+   "saving": 49,
+   "baseline": 15440,
+   "baselineNote": "111곳 중 최저",
+   "check": {
+    "market": 15440,
+    "malls": 111
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 12290
+   },
+   "comps": [
+    {
+     "name": "111곳 중 최저",
+     "price": 15440
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 13660
+    },
+    {
+     "m": "26-02",
+     "p": 13640
+    },
+    {
+     "m": "26-03",
+     "p": 13860
+    },
+    {
+     "m": "26-04",
+     "p": 13310
+    },
+    {
+     "m": "26-05",
+     "p": 15210
+    },
+    {
+     "m": "26-06",
+     "p": 15350
+    },
+    {
+     "m": "26-07",
+     "p": 12290
+    },
+    {
+     "m": "26-08",
+     "p": 15536
+    },
+    {
+     "m": "26-09",
+     "p": 15910
+    },
+    {
+     "m": "26-10",
+     "p": 14310
+    },
+    {
+     "m": "26-11",
+     "p": 14840
+    },
+    {
+     "m": "26-12",
+     "p": 15440
+    }
+   ],
+   "link": "https://toss.shopping/_m/rVAeeyab"
+  },
   {
    "uid": "3631827888",
    "mall": "토스쇼핑",
@@ -1526,71 +1603,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261202113715/LO/28/29/10/10/01/_2/82/91/01/11/3/LO2829101001_2829101113_1.jpg",
    "sentAt": "2026-12-07T16:01:25.615+09:00",
    "link": "http://app.ac/6qDucT243"
-  },
-  {
-   "uid": "2385937935",
-   "mall": "쿠팡",
-   "title": "오리온 비쵸비 딸기, 125g, 2개",
-   "price": 3820,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/22829235970197-9d0766a0-32c2-4e23-8541-b6f94e3eecb3.jpg",
-   "sentAt": "2026-12-07T15:58:41.094+09:00",
-   "saving": 28,
-   "baseline": 5270,
-   "baselineNote": "최근 한 달 시세 · 95곳",
-   "unit": {
-    "label": "개당",
-    "value": 1910
-   },
-   "check": {
-    "market": 5270,
-    "malls": 95
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 5210
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 95곳",
-     "price": 5270
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-05",
-     "p": 5270
-    },
-    {
-     "m": "26-06",
-     "p": 5340
-    },
-    {
-     "m": "26-07",
-     "p": 5390
-    },
-    {
-     "m": "26-08",
-     "p": 5270
-    },
-    {
-     "m": "26-09",
-     "p": 5280
-    },
-    {
-     "m": "26-10",
-     "p": 5330
-    },
-    {
-     "m": "26-11",
-     "p": 5210
-    },
-    {
-     "m": "26-12",
-     "p": 5330
-    }
-   ],
-   "link": "https://link.coupang.com/a/iT9NDEib80"
   }
  ]
 }
