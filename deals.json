@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-09T15:14:04.749+09:00",
+ "updated": "2026-12-09T16:02:14.299+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7034000349",
+   "mall": "토스쇼핑",
+   "title": "배추 겉절이 김치, 2kg, 1개",
+   "price": 9420,
+   "image": "https://shopping.toss.im/live/temp/2026-10-23/bfc29d80-7768-43c8-ad20-5810da7e4f97.jpeg",
+   "sentAt": "2026-12-09T16:02:13.642+09:00",
+   "saving": 29,
+   "baseline": 13250,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 471
+   },
+   "check": {
+    "market": 13250,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 13250
+    }
+   ],
+   "link": "https://toss.shopping/_m/jqYpNo7u"
+  },
   {
    "uid": "1245983095",
    "mall": "토스쇼핑",
@@ -1606,87 +1632,6 @@
     "value": 1998
    },
    "link": "http://app.ac/fqnn7n253"
-  },
-  {
-   "uid": "5092261479",
-   "mall": "쿠팡",
-   "title": "오리온 땅콩강정, 80g, 5개",
-   "price": 4480,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/505e/41d7b82ba038903f13e39e7bf5b4605637d1c402c433a8cf65181b77903e.jpg",
-   "sentAt": "2026-12-07T20:11:06.562+09:00",
-   "saving": 43,
-   "baseline": 7830,
-   "baselineNote": "최근 한 달 시세 · 22곳",
-   "unit": {
-    "label": "개당",
-    "value": 896
-   },
-   "check": {
-    "market": 7830,
-    "malls": 22
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 6180
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 22곳",
-     "price": 7830
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 6880
-    },
-    {
-     "m": "26-02",
-     "p": 6850
-    },
-    {
-     "m": "26-03",
-     "p": 6740
-    },
-    {
-     "m": "26-04",
-     "p": 6830
-    },
-    {
-     "m": "26-05",
-     "p": 6310
-    },
-    {
-     "m": "26-06",
-     "p": 6310
-    },
-    {
-     "m": "26-07",
-     "p": 6320
-    },
-    {
-     "m": "26-08",
-     "p": 6460
-    },
-    {
-     "m": "26-09",
-     "p": 7060
-    },
-    {
-     "m": "26-10",
-     "p": 7280
-    },
-    {
-     "m": "26-11",
-     "p": 6180
-    },
-    {
-     "m": "26-12",
-     "p": 8350
-    }
-   ],
-   "link": "https://link.coupang.com/a/jhR2UPohoG"
   }
  ]
 }
