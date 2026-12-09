@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-09T11:47:02.465+09:00",
+ "updated": "2026-12-09T12:01:59.646+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4407430120",
+   "mall": "지마켓",
+   "title": "오쏘몰 2박스",
+   "price": 138970,
+   "image": "https://gdimg.gmarket.co.kr/4484854759/goodsimage",
+   "sentAt": "2026-12-09T12:01:59.045+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4484854759"
+  },
   {
    "uid": "8939479341",
    "mall": "토스쇼핑",
@@ -1666,87 +1675,6 @@
    "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f6af/e2689efbeeeb9c59ed9fa9130194181c9f8198669392d5030cc59911487d.png",
    "sentAt": "2026-12-07T17:01:38.495+09:00",
    "link": "https://link.coupang.com/a/jhEtetwoLs"
-  },
-  {
-   "uid": "8147828492",
-   "mall": "쿠팡",
-   "title": "오리온 비쵸비 비스켓, 125g, 2개",
-   "price": 3790,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/32994e93-8480-45b2-afb9-b4e092d11ce917453099966086297039.png",
-   "sentAt": "2026-12-07T16:12:05.875+09:00",
-   "saving": 37,
-   "baseline": 6030,
-   "baselineNote": "194곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1895
-   },
-   "check": {
-    "market": 6030,
-    "malls": 194
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 5200
-   },
-   "comps": [
-    {
-     "name": "194곳 중 최저",
-     "price": 6030
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 5500
-    },
-    {
-     "m": "26-02",
-     "p": 7320
-    },
-    {
-     "m": "26-03",
-     "p": 5360
-    },
-    {
-     "m": "26-04",
-     "p": 6770
-    },
-    {
-     "m": "26-05",
-     "p": 6880
-    },
-    {
-     "m": "26-06",
-     "p": 6880
-    },
-    {
-     "m": "26-07",
-     "p": 6880
-    },
-    {
-     "m": "26-08",
-     "p": 5970
-    },
-    {
-     "m": "26-09",
-     "p": 5990
-    },
-    {
-     "m": "26-10",
-     "p": 6030
-    },
-    {
-     "m": "26-11",
-     "p": 5200
-    },
-    {
-     "m": "26-12",
-     "p": 6030
-    }
-   ],
-   "link": "https://link.coupang.com/a/h9UI879HBQ"
   }
  ]
 }
