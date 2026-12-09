@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-09T08:02:26.743+09:00",
+ "updated": "2026-12-09T09:01:36.510+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7839151202",
+   "mall": "지마켓",
+   "title": "손질 특대 서대 6미 750g+조림소스 80g",
+   "price": 8970,
+   "image": "https://gdimg.gmarket.co.kr/4811071007/goodsimage",
+   "sentAt": "2026-12-09T09:01:35.569+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4811071007"
+  },
   {
    "uid": "5834251095",
    "mall": "쿠팡",
@@ -1578,32 +1587,6 @@
     "value": 1222
    },
    "link": "https://hotdeal.best/1700225144?utm_source=kakao"
-  },
-  {
-   "uid": "1108675353",
-   "mall": "지마켓",
-   "title": "호아비 베트남 야생화꿀 2kg 2개",
-   "price": 19790,
-   "image": "https://gdimg.gmarket.co.kr/4565654632/goodsimage",
-   "sentAt": "2026-12-07T12:58:31.845+09:00",
-   "saving": 27,
-   "baseline": 27050,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 9895
-   },
-   "check": {
-    "market": 27050,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 27050
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4565654632"
   }
  ]
 }
