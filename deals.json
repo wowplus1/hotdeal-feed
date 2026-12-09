@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-09T13:01:02.634+09:00",
+ "updated": "2026-12-09T14:11:43.140+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9279462795",
+   "mall": "쿠팡",
+   "title": "참그린 식기세척기 액체세제 920ml",
+   "price": 3450,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/433488501332410-7eabcaad-a017-4032-867e-3cbcdee10cd9.jpg",
+   "sentAt": "2026-12-09T14:11:42.341+09:00",
+   "saving": 40,
+   "baseline": 5780,
+   "baselineNote": "27곳 중 최저",
+   "check": {
+    "market": 5780,
+    "malls": 27
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 5100
+   },
+   "comps": [
+    {
+     "name": "27곳 중 최저",
+     "price": 5780
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 5890
+    },
+    {
+     "m": "26-02",
+     "p": 5890
+    },
+    {
+     "m": "26-03",
+     "p": 5100
+    },
+    {
+     "m": "26-04",
+     "p": 5890
+    },
+    {
+     "m": "26-05",
+     "p": 5280
+    },
+    {
+     "m": "26-06",
+     "p": 5590
+    },
+    {
+     "m": "26-07",
+     "p": 5710
+    },
+    {
+     "m": "26-08",
+     "p": 5710
+    },
+    {
+     "m": "26-09",
+     "p": 5710
+    },
+    {
+     "m": "26-10",
+     "p": 5650
+    },
+    {
+     "m": "26-11",
+     "p": 5780
+    },
+    {
+     "m": "26-12",
+     "p": 5780
+    }
+   ],
+   "link": "https://link.coupang.com/a/jkL8iWMQiy"
+  },
   {
    "uid": "6205567985",
    "mall": "쿠팡",
@@ -1666,15 +1743,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jhKfulovcW"
-  },
-  {
-   "uid": "8574758699",
-   "mall": "지마켓",
-   "title": "콘센트 멀티탭 자동 소화패치 21p",
-   "price": 11380,
-   "image": "https://gdimg.gmarket.co.kr/4196268904/goodsimage",
-   "sentAt": "2026-12-07T18:02:38.284+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4196268904"
   }
  ]
 }
