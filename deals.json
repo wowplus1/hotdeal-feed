@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-09T19:58:21.985+09:00",
+ "updated": "2026-12-09T20:13:35.634+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8407084448",
+   "mall": "토스쇼핑",
+   "title": "농심, 신라면 10봉 + 안성탕면 5봉 + 너구리 5봉, 20봉",
+   "price": 7419,
+   "image": "https://shopping.toss.im/live/taca/ai/MDk3YzY0/QU16UDhGeGVxMWU3L2VaZSt6dXdWNnV6RkdqUk94QzFKT2hVa0FHbFJHLys.png",
+   "sentAt": "2026-12-09T20:13:34.975+09:00",
+   "link": "https://toss.im/_m/hVGNN0Gs"
+  },
   {
    "uid": "7988831116",
    "mall": "지마켓",
@@ -1599,15 +1608,6 @@
    "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/23549401340111-688e83a8-91d7-4371-a10b-41928c1c38e9.jpg",
    "sentAt": "2026-12-08T09:03:07.976+09:00",
    "link": "https://link.coupang.com/a/gUITF927NI"
-  },
-  {
-   "uid": "2988761918",
-   "mall": "롯데온",
-   "title": "스너글 캡슐 세탁세제 허거블 코튼/블루스파클 30개입 x 2개 +)드라이시트 5매입 증정",
-   "price": 9500,
-   "image": "https://contents.lotteon.com/itemimage/20261008133030/LO/25/81/34/19/18/bndl_img/LO2581341918_1.jpg",
-   "sentAt": "2026-12-08T08:26:55.240+09:00",
-   "link": "http://app.ac/XbpKbCl33"
   }
  ]
 }
