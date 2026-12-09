@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-09T09:01:36.510+09:00",
+ "updated": "2026-12-09T09:04:13.196+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1242988283",
+   "mall": "쿠팡",
+   "title": "퀘이커 마시는 오트밀 단백질 80g,16개",
+   "price": 13800,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/03/06/17/1/0883b106-8481-4dc5-bacb-5342e3918a6d.png",
+   "sentAt": "2026-12-09T09:04:12.695+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 863
+   },
+   "link": "https://link.coupang.com/a/iQqCDwGeQe"
+  },
   {
    "uid": "7839151202",
    "mall": "지마켓",
@@ -1574,19 +1587,6 @@
     }
    ],
    "link": "http://app.ac/EjpVjPa23"
-  },
-  {
-   "uid": "1700225144",
-   "mall": "쿠팡",
-   "title": "롯데카스타드 오리지널, 230g, 1개",
-   "price": 2810,
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/139794341673100-1727e4d3-18b7-4778-a25b-fb9296ff8242.jpg",
-   "sentAt": "2026-12-07T13:18:05.327+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1222
-   },
-   "link": "https://hotdeal.best/1700225144?utm_source=kakao"
   }
  ]
 }
