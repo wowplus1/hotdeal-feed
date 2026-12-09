@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-09T19:36:24.888+09:00",
+ "updated": "2026-12-09T19:58:21.985+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7988831116",
+   "mall": "지마켓",
+   "title": "국내산 깍두기 1kg",
+   "price": 5460,
+   "image": "https://gdimg.gmarket.co.kr/4740577246/goodsimage",
+   "sentAt": "2026-12-09T19:58:21.186+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 546
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4740577246"
+  },
   {
    "uid": "8757671187",
    "mall": "쿠팡",
@@ -1595,19 +1608,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261008133030/LO/25/81/34/19/18/bndl_img/LO2581341918_1.jpg",
    "sentAt": "2026-12-08T08:26:55.240+09:00",
    "link": "http://app.ac/XbpKbCl33"
-  },
-  {
-   "uid": "1680867102",
-   "mall": "쿠팡",
-   "title": "가그린 제로 구강청결제, 1.2L, 2개",
-   "price": 8990,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2412923165467698-e1935ae5-ac40-4af8-8861-7f5e30dd41a4.jpg",
-   "sentAt": "2026-12-08T07:53:00.803+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4495
-   },
-   "link": "https://link.coupang.com/a/gkKvlsxQHs"
   }
  ]
 }
