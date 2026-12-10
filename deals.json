@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-10T14:01:14.809+09:00",
+ "updated": "2026-12-10T14:11:06.483+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8636380289",
+   "mall": "토스쇼핑",
+   "title": "한울 매일 아침 든든한 가뿐 고구마, 560g, 1봉",
+   "price": 9900,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/ZDYxOWQy/QUpuYW5iWlROR3hKSkt2VVM4dHhkTGF5bGxac1VqaXEwcGx2VlNoTGJKckw.png",
+   "sentAt": "2026-12-10T14:11:05.722+09:00",
+   "saving": 25,
+   "baseline": 13210,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 1768
+   },
+   "check": {
+    "market": 13210,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 13210
+    }
+   ],
+   "link": "https://toss.im/_m/999vBr8h"
+  },
   {
    "uid": "5481205420",
    "mall": "지마켓",
@@ -1848,32 +1874,6 @@
    "image": "https://gdimg.gmarket.co.kr/4919813662/goodsimage",
    "sentAt": "2026-12-08T15:01:02.414+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4919813662"
-  },
-  {
-   "uid": "4635760650",
-   "mall": "GS SHOP",
-   "title": "제주산 양념 돼지왕구이 600g x 3팩",
-   "price": 12720,
-   "image": "https://asset.m-gs.kr/prod/1138876017/1/550",
-   "sentAt": "2026-12-08T14:47:58.183+09:00",
-   "saving": 28,
-   "baseline": 17730,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 4240
-   },
-   "check": {
-    "market": 17730,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 17730
-    }
-   ],
-   "link": "http://app.ac/Yjpn3va63"
   }
  ]
 }
