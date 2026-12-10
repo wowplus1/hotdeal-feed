@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-10T16:04:07.501+09:00",
+ "updated": "2026-12-10T17:06:44.046+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3739937995",
+   "mall": "지마켓",
+   "title": "온플러그 2구 USB 멀티탭 3m 1+1",
+   "price": 11900,
+   "image": "https://gdimg.gmarket.co.kr/4922752176/goodsimage",
+   "sentAt": "2026-12-10T17:06:43.098+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4922752176"
+  },
   {
    "uid": "6515076702",
    "mall": "쿠팡",
@@ -1903,32 +1912,6 @@
     "value": 276
    },
    "link": "https://link.coupang.com/a/i7HTG2HFEO"
-  },
-  {
-   "uid": "1235369753",
-   "mall": "쿠팡",
-   "title": "롯데웰푸드 쌀로별 고소한맛, 78g, 10개",
-   "price": 8300,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/40025784947932-7317c59d-59ab-4c9f-80c0-9a58ef80276e.png",
-   "sentAt": "2026-12-08T16:36:46.128+09:00",
-   "saving": 36,
-   "baseline": 12960,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 830
-   },
-   "check": {
-    "market": 12960,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 12960
-    }
-   ],
-   "link": "https://link.coupang.com/a/g2bYirNMoS"
   }
  ]
 }
