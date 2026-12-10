@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-10T10:38:37.555+09:00",
+ "updated": "2026-12-10T14:47:49.553+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "5168915892",
+   "mall": "지마켓",
+   "title": "삼성전자 갤럭시탭s12 울트라 256gb 12램 x940 wifi",
+   "price": 1560000,
+   "image": "https://gdimg.gmarket.co.kr/4909478603/goodsimage",
+   "sentAt": "2026-12-10T14:47:49.553+09:00",
+   "saving": 13,
+   "baseline": 1793720,
+   "baselineNote": "182곳 중 최저",
+   "check": {
+    "market": 1793720,
+    "malls": 182
+   },
+   "hist": {
+    "months": 1,
+    "cheaper": true,
+    "low": 1637930
+   },
+   "comps": [
+    {
+     "name": "182곳 중 최저",
+     "price": 1793720
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-10",
+     "p": 1713270
+    },
+    {
+     "m": "26-11",
+     "p": 1637930
+    },
+    {
+     "m": "26-12",
+     "p": 1756280
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4909478603",
+   "web": true
+  },
   {
    "uid": "3333581368",
    "mall": "지마켓",
@@ -12251,25 +12293,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4716824967",
-   "web": true
-  },
-  {
-   "uid": "6683282590",
-   "mall": "11번가",
-   "title": "삼성공식파트너 하만카돈 루나2 포터블 무선 블루투스 스피커 LUNA2",
-   "price": 145260,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/4/8/3/2/1/2/dFXeo/9578483212_B.webp",
-   "sentAt": "2026-11-15T12:34:01.868+09:00",
-   "saving": 18,
-   "baseline": 178000,
-   "baselineNote": "판매글 12곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 12곳 최저가",
-     "price": 178000
-    }
-   ],
-   "link": "http://app.ac/WEw8mWS23",
    "web": true
   }
  ]
