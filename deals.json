@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-10T18:01:57.028+09:00",
+ "updated": "2026-12-10T19:02:12.904+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9908035844",
+   "mall": "지마켓",
+   "title": "ASUS STRIX B860-G GAMING WIFI",
+   "price": 244150,
+   "image": "https://gdimg.gmarket.co.kr/4295563754/goodsimage",
+   "sentAt": "2026-12-10T19:02:12.130+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4295563754"
+  },
   {
    "uid": "9664135646",
    "mall": "지마켓",
@@ -1916,32 +1925,6 @@
    "image": "https://gdimg.gmarket.co.kr/2245621189/goodsimage",
    "sentAt": "2026-12-08T18:08:07.530+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2245621189"
-  },
-  {
-   "uid": "9840111868",
-   "mall": "쿠팡",
-   "title": "누들핏 김치사발면맛 37.5g, 8개",
-   "price": 7280,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1828904941554949-0d8226a1-54e1-429d-99be-890a96a31ec9.jpg",
-   "sentAt": "2026-12-08T18:07:03.215+09:00",
-   "saving": 35,
-   "baseline": 11130,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 910
-   },
-   "check": {
-    "market": 11130,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 11130
-    }
-   ],
-   "link": "https://link.coupang.com/a/jjn2Co2XsW"
   }
  ]
 }
