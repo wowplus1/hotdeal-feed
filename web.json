@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-11T00:31:06.849+09:00",
+ "updated": "2026-12-11T01:47:57.233+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6233653023",
+   "mall": "쿠팡",
+   "title": "리솔라 멸균우유 1l 6개",
+   "price": 6800,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/9771/f67cc221888d88416339b5ad7146aecadee9865d6756c23cfcf9e7951dde.jpg",
+   "sentAt": "2026-12-11T01:47:57.233+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1133
+   },
+   "link": "https://link.coupang.com/a/jnePlZTIlM",
+   "web": true
+  },
   {
    "uid": "7189194071",
    "mall": "지마켓",
@@ -12000,20 +12014,6 @@
     }
    ],
    "link": "http://app.ac/t3C8VrJ23",
-   "web": true
-  },
-  {
-   "uid": "1296067996",
-   "mall": "쿠팡",
-   "title": "레이즈 더블 크런치 씨위드 감자칩 60g 6개",
-   "price": 7680,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/252279994072448-9252d94e-79ba-48d9-81fb-2977e0251f23.jpg",
-   "sentAt": "2026-11-16T01:38:07.609+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1280
-   },
-   "link": "https://link.coupang.com/a/iHJv388RRQ",
    "web": true
   }
  ]
