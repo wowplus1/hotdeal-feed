@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-10T14:11:06.483+09:00",
+ "updated": "2026-12-10T15:08:01.861+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6828816489",
+   "mall": "11번가",
+   "title": "필립스 LED 도넛 클립 스탠드",
+   "price": 16480,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/2/3/2/5/3/JXFSG/9735223253_244444588.webp",
+   "sentAt": "2026-12-10T15:08:01.062+09:00",
+   "link": "http://app.ac/ojpIvPa23"
+  },
   {
    "uid": "8636380289",
    "mall": "토스쇼핑",
@@ -1865,15 +1874,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4914476573"
-  },
-  {
-   "uid": "7141523019",
-   "mall": "지마켓",
-   "title": "이디야 아메리카노 2잔 + 디저트류 2개",
-   "price": 8970,
-   "image": "https://gdimg.gmarket.co.kr/4919813662/goodsimage",
-   "sentAt": "2026-12-08T15:01:02.414+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4919813662"
   }
  ]
 }
