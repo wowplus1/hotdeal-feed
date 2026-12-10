@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-10T10:18:18.255+09:00",
+ "updated": "2026-12-10T10:22:52.908+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "7727241909",
+   "mall": "롯데온",
+   "title": "조선호텔 특제육수 포기김치 4kg",
+   "price": 27960,
+   "image": "https://contents.lotteon.com/itemimage/20261113114026/LO/25/78/18/82/86/_2/57/81/88/28/7/LO2578188286_2578188287_1.jpg",
+   "sentAt": "2026-12-10T10:22:52.908+09:00",
+   "saving": 13,
+   "baseline": 32310,
+   "baselineNote": "227곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 699
+   },
+   "check": {
+    "market": 32310,
+    "malls": 227
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 27730
+   },
+   "comps": [
+    {
+     "name": "227곳 중 최저",
+     "price": 32310
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 29438
+    },
+    {
+     "m": "26-02",
+     "p": 29797
+    },
+    {
+     "m": "26-03",
+     "p": 27730
+    },
+    {
+     "m": "26-04",
+     "p": 29438
+    },
+    {
+     "m": "26-05",
+     "p": 30740
+    },
+    {
+     "m": "26-06",
+     "p": 32560
+    },
+    {
+     "m": "26-07",
+     "p": 31120
+    },
+    {
+     "m": "26-08",
+     "p": 27890
+    },
+    {
+     "m": "26-09",
+     "p": 31580
+    },
+    {
+     "m": "26-10",
+     "p": 33070
+    },
+    {
+     "m": "26-11",
+     "p": 32110
+    },
+    {
+     "m": "26-12",
+     "p": 32110
+    }
+   ],
+   "link": "http://app.ac/O3CKibJ63",
+   "web": true
+  },
   {
    "uid": "9877394608",
    "mall": "지마켓",
@@ -12124,25 +12206,6 @@
     "value": 1316
    },
    "link": "https://link.coupang.com/a/iGkYJiY2eG",
-   "web": true
-  },
-  {
-   "uid": "8756955762",
-   "mall": "쿠팡",
-   "title": "칙필에이 소스, 473ml*1개",
-   "price": 8260,
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/2166/4c05022c3a38020ca0cb049ab2cb8ba062a14cf398508fcdc9c0677a056c.png",
-   "sentAt": "2026-11-15T00:33:31.252+09:00",
-   "saving": 55,
-   "baseline": 18340,
-   "baselineNote": "판매글 5곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 5곳 최저가",
-     "price": 18340
-    }
-   ],
-   "link": "https://link.coupang.com/a/iepgm7RPci",
    "web": true
   }
  ]
