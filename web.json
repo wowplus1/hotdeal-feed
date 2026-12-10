@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-10T14:47:49.553+09:00",
+ "updated": "2026-12-10T17:00:52.495+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "5239929898",
+   "mall": "지마켓",
+   "title": "쿠쿠 간편세척 3.5L 가습기 CH G301FW",
+   "price": 49180,
+   "image": "https://gdimg.gmarket.co.kr/4157406384/goodsimage",
+   "sentAt": "2026-12-10T17:00:52.495+09:00",
+   "saving": 22,
+   "baseline": 63030,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "check": {
+    "market": 63030,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 63030
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4157406384",
+   "web": true
+  },
   {
    "uid": "5168915892",
    "mall": "지마켓",
@@ -12190,109 +12213,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/h9tcWPqXzE",
-   "web": true
-  },
-  {
-   "uid": "2337951489",
-   "mall": "지마켓",
-   "title": "써멀테이크 DDR5-6400 CL32 TOUGHRAM RGB 블랙 (32GB)",
-   "price": 699000,
-   "image": "https://gdimg.gmarket.co.kr/4716824967/goodsimage",
-   "sentAt": "2026-11-15T17:01:23.284+09:00",
-   "saving": 14,
-   "baseline": 815430,
-   "baselineNote": "21곳 중 최저",
-   "check": {
-    "market": 815430,
-    "malls": 21
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": false,
-    "low": 690000
-   },
-   "comps": [
-    {
-     "name": "21곳 중 최저",
-     "price": 815430
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-03",
-     "p": 817800
-    },
-    {
-     "m": "26-04",
-     "p": 822350
-    },
-    {
-     "m": "26-05",
-     "p": 690000
-    },
-    {
-     "m": "26-06",
-     "p": 709530
-    },
-    {
-     "m": "26-07",
-     "p": 709530
-    },
-    {
-     "m": "26-08",
-     "p": 709530
-    },
-    {
-     "m": "26-09",
-     "p": 789600
-    },
-    {
-     "m": "26-10",
-     "p": 809420
-    },
-    {
-     "m": "26-11",
-     "p": 815430
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "엔코퍼레이션",
-     "code": "PR50B",
-     "id": "5706166274",
-     "price": 815430,
-     "ship": 2500
-    },
-    {
-     "mall": "TW81FA",
-     "code": "TW81FA",
-     "id": "12070014422",
-     "price": 839300,
-     "ship": 3000
-    },
-    {
-     "mall": "옥션",
-     "code": "EE715",
-     "id": "F572104453",
-     "price": 849890,
-     "ship": 3000
-    },
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "9313494045",
-     "price": 966320,
-     "ship": 3000
-    },
-    {
-     "mall": "G마켓",
-     "code": "EE128",
-     "id": "4835668598",
-     "price": 1050000,
-     "ship": 2500
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4716824967",
    "web": true
   }
  ]
