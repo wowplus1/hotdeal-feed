@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-10T12:02:08.758+09:00",
+ "updated": "2026-12-10T12:36:16.621+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6680577493",
+   "mall": "지마켓",
+   "title": "국산 여수돌산 갓김치 5kg",
+   "price": 21070,
+   "image": "https://gdimg.gmarket.co.kr/4529701370/goodsimage",
+   "sentAt": "2026-12-10T12:36:15.972+09:00",
+   "saving": 47,
+   "baseline": 39510,
+   "baselineNote": "27곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 421
+   },
+   "check": {
+    "market": 39510,
+    "malls": 27
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 20980
+   },
+   "comps": [
+    {
+     "name": "27곳 중 최저",
+     "price": 39510
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 28440
+    },
+    {
+     "m": "26-02",
+     "p": 31190
+    },
+    {
+     "m": "26-03",
+     "p": 21750
+    },
+    {
+     "m": "26-04",
+     "p": 20980
+    },
+    {
+     "m": "26-05",
+     "p": 21240
+    },
+    {
+     "m": "26-06",
+     "p": 21620
+    },
+    {
+     "m": "26-07",
+     "p": 22302
+    },
+    {
+     "m": "26-08",
+     "p": 22525
+    },
+    {
+     "m": "26-09",
+     "p": 22525
+    },
+    {
+     "m": "26-10",
+     "p": 39070
+    },
+    {
+     "m": "26-11",
+     "p": 39510
+    },
+    {
+     "m": "26-12",
+     "p": 39510
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4529701370"
+  },
   {
    "uid": "2205185721",
    "mall": "토스쇼핑",
@@ -1692,32 +1773,6 @@
     "value": 2365
    },
    "link": "https://link.coupang.com/a/ji1RHZs13A"
-  },
-  {
-   "uid": "9423100664",
-   "mall": "쿠팡",
-   "title": "미끄럼방지 EVA 욕실화 2개",
-   "price": 7900,
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/fa6d/050cabd4e2865e21dc032d69cd292ccf96677efe60f0bd9b60f401ed4255.jpg",
-   "sentAt": "2026-12-08T12:47:25.570+09:00",
-   "saving": 26,
-   "baseline": 10620,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 3950
-   },
-   "check": {
-    "market": 10620,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 10620
-    }
-   ],
-   "link": "https://link.coupang.com/a/hYDxuhFEbs"
   }
  ]
 }
