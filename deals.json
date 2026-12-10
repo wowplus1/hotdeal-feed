@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-10T15:08:01.861+09:00",
+ "updated": "2026-12-10T16:03:00.935+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2950348442",
+   "mall": "쿠팡",
+   "title": "환타 제로 파인애플 탄산음료",
+   "price": 11900,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/02/06/15/0/870b5684-68be-4760-831d-c72ad38fe392.jpg",
+   "sentAt": "2026-12-10T16:03:00.292+09:00",
+   "link": "https://link.coupang.com/a/f9BbrLyLUy"
+  },
   {
    "uid": "6828816489",
    "mall": "11번가",
@@ -1848,32 +1857,6 @@
    "image": "https://asset.m-gs.kr/prod/1022249153/1/280",
    "sentAt": "2026-12-08T16:01:32.407+09:00",
    "link": "http://app.ac/HECdJBS53"
-  },
-  {
-   "uid": "2586302968",
-   "mall": "지마켓",
-   "title": "해태 구운 황치즈볼 110g 4개",
-   "price": 8700,
-   "image": "https://gdimg.gmarket.co.kr/4914476573/goodsimage",
-   "sentAt": "2026-12-08T15:11:11.343+09:00",
-   "saving": 39,
-   "baseline": 14200,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2175
-   },
-   "check": {
-    "market": 14200,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 14200
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4914476573"
   }
  ]
 }
