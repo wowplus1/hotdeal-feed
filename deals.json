@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-10T21:41:50.512+09:00",
+ "updated": "2026-12-11T07:52:26.911+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3478087229",
+   "mall": "지마켓",
+   "title": "빨래닥터 고농축 무색소 액체세탁세제 수퍼세븐 2.5L x 4개",
+   "price": 6990,
+   "image": "https://gdimg.gmarket.co.kr/4895613641/goodsimage",
+   "sentAt": "2026-12-11T07:52:26.133+09:00",
+   "saving": 23,
+   "baseline": 9123,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1748
+   },
+   "check": {
+    "market": 9123,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 9123
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4895613641"
+  },
   {
    "uid": "6160360125",
    "mall": "토스쇼핑",
@@ -1962,19 +1988,6 @@
     "value": 430
    },
    "link": "https://link.coupang.com/a/g6x6EBCRIi"
-  },
-  {
-   "uid": "5240021150",
-   "mall": "지마켓",
-   "title": "아트박스 후끈후끈 핫팩 140g 30개",
-   "price": 10680,
-   "image": "https://gdimg.gmarket.co.kr/4886121941/goodsimage",
-   "sentAt": "2026-12-08T21:03:06.663+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 356
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4886121941"
   }
  ]
 }
