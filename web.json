@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-11T00:18:19.861+09:00",
+ "updated": "2026-12-11T00:31:06.849+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "7189194071",
+   "mall": "지마켓",
+   "title": "고추장 닭스테이크 130g x 1팩",
+   "price": 5430,
+   "image": "https://gdimg.gmarket.co.kr/4929352309/goodsimage",
+   "sentAt": "2026-12-11T00:31:06.849+09:00",
+   "saving": 39,
+   "baseline": 8900,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 4177
+   },
+   "check": {
+    "market": 8900,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 8900
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4929352309",
+   "web": true
+  },
   {
    "uid": "4547989556",
    "mall": "11번가",
@@ -11987,25 +12014,6 @@
     "value": 1280
    },
    "link": "https://link.coupang.com/a/iHJv388RRQ",
-   "web": true
-  },
-  {
-   "uid": "1057651699",
-   "mall": "롯데온",
-   "title": "헤드앤숄더 샴푸/트리트먼트 850,800ml 3개 + 미니샴푸 2개증정",
-   "price": 24730,
-   "image": "https://contents.lotteon.com/itemimage/20260911104018/LO/26/75/23/19/12/bndl_img/LO2675231912_1.jpg",
-   "sentAt": "2026-11-16T00:42:21.028+09:00",
-   "saving": 47,
-   "baseline": 47030,
-   "baselineNote": "판매글 13곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 13곳 최저가",
-     "price": 47030
-    }
-   ],
-   "link": "http://app.ac/ltVR1TM13",
    "web": true
   }
  ]
