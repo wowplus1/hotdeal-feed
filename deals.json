@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-10T08:37:09.440+09:00",
+ "updated": "2026-12-10T09:04:01.815+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8546780858",
+   "mall": "지마켓",
+   "title": "하기스 매직컴포트 썸머 클리어런스 한박스 45,350원",
+   "price": 45350,
+   "image": "https://gdimg.gmarket.co.kr/4378288469/goodsimage",
+   "sentAt": "2026-12-10T09:04:01.186+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4378288469"
+  },
   {
    "uid": "1438409136",
    "mall": "토스쇼핑",
@@ -1650,19 +1659,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4808359256"
-  },
-  {
-   "uid": "9820574018",
-   "mall": "쿠팡",
-   "title": "롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
-   "price": 9530,
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/337794751939174-62910d40-d3a0-4576-8cdc-c8beb9b457f5.png",
-   "sentAt": "2026-12-08T10:32:48.093+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1588
-   },
-   "link": "https://link.coupang.com/a/iYSJG8fOqO"
   }
  ]
 }
