@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-10T11:44:04.709+09:00",
+ "updated": "2026-12-10T12:02:08.758+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2205185721",
+   "mall": "토스쇼핑",
+   "title": "햅푸드 구운계란, 대란, 30구, 2개",
+   "price": 10300,
+   "image": "https://shopping.toss.im/live/taca/ai/NzRhZWQ5/QU0rWlphMWxqamI5WkQyYVNaSjVpWEQyVWRoeXg4bk01N094enNGTSthZUI.png",
+   "sentAt": "2026-12-10T12:02:07.958+09:00",
+   "link": "https://toss.shopping/_m/DK23L3qj"
+  },
   {
    "uid": "4405805398",
    "mall": "토스쇼핑",
@@ -1709,19 +1718,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hYDxuhFEbs"
-  },
-  {
-   "uid": "8907837895",
-   "mall": "쿠팡",
-   "title": "클룹 제로소다 포도 250ml 48개",
-   "price": 14410,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/32043892440285-8c253e9d-17ac-4752-929e-432324667882.jpg",
-   "sentAt": "2026-12-08T12:36:55.765+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 300
-   },
-   "link": "https://link.coupang.com/a/ji0uTet5au"
   }
  ]
 }
