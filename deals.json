@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-10T17:50:56.661+09:00",
+ "updated": "2026-12-10T18:01:57.028+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9664135646",
+   "mall": "지마켓",
+   "title": "다우니 탈취파워 섬유유연제 1L 4개",
+   "price": 12260,
+   "image": "https://gdimg.gmarket.co.kr/1817455583/goodsimage",
+   "sentAt": "2026-12-10T18:01:56.431+09:00",
+   "saving": 27,
+   "baseline": 16900,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 3065
+   },
+   "check": {
+    "market": 16900,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 16900
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1817455583"
+  },
   {
    "uid": "2347167382",
    "mall": "쿠팡",
@@ -1916,15 +1942,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jjn2Co2XsW"
-  },
-  {
-   "uid": "7537227332",
-   "mall": "지마켓",
-   "title": "농심 하우스 바몬드 카레 골라담기 실리콘 스푼 스패출러 1개 증정",
-   "price": 14930,
-   "image": "https://gdimg.gmarket.co.kr/4827653748/goodsimage",
-   "sentAt": "2026-12-08T18:02:43.415+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4827653748"
   }
  ]
 }
