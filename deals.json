@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-10T19:02:12.904+09:00",
+ "updated": "2026-12-10T19:51:11.711+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3039419275",
+   "mall": "쿠팡",
+   "title": "켈로그 오곡 푸레이크 시리얼, 1.2kg, 1개",
+   "price": 7650,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/346392281025393-3fc922b6-3a9b-42e3-86cf-b964178bbf87.jpg",
+   "sentAt": "2026-12-10T19:51:11.064+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 638
+   },
+   "link": "https://link.coupang.com/a/jmPkXUnAQu"
+  },
   {
    "uid": "9908035844",
    "mall": "지마켓",
@@ -1916,15 +1929,6 @@
     }
    ],
    "link": "https://toss.im/_m/d5IZovVl"
-  },
-  {
-   "uid": "4284778720",
-   "mall": "지마켓",
-   "title": "스너글 섬유탈취제 470ml 허거블코튼 3개 + 증정",
-   "price": 11930,
-   "image": "https://gdimg.gmarket.co.kr/2245621189/goodsimage",
-   "sentAt": "2026-12-08T18:08:07.530+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2245621189"
   }
  ]
 }
