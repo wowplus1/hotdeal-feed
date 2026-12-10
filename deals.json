@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-10T13:01:48.542+09:00",
+ "updated": "2026-12-10T13:07:51.208+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6659331977",
+   "mall": "토스쇼핑",
+   "title": "이롬 황성주 국산콩두유 무가당 고칼슘, 190ml, 32개",
+   "price": 14900,
+   "image": "https://shopping.toss.im/live/taca/ai/NmJkZjg3/QU50RHROaHRzMXVtczI2OWE1NldLRU5KYVVJWGxyVDE4R1RZbG1rZUpTa0c.png",
+   "sentAt": "2026-12-10T13:07:50.534+09:00",
+   "saving": 22,
+   "baseline": 19140,
+   "baselineNote": "42곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 466
+   },
+   "check": {
+    "market": 19140,
+    "malls": 42
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 17370
+   },
+   "comps": [
+    {
+     "name": "42곳 중 최저",
+     "price": 19140
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 18390
+    },
+    {
+     "m": "26-02",
+     "p": 18400
+    },
+    {
+     "m": "26-03",
+     "p": 18040
+    },
+    {
+     "m": "26-04",
+     "p": 18400
+    },
+    {
+     "m": "26-05",
+     "p": 18400
+    },
+    {
+     "m": "26-06",
+     "p": 19400
+    },
+    {
+     "m": "26-07",
+     "p": 17380
+    },
+    {
+     "m": "26-08",
+     "p": 17370
+    },
+    {
+     "m": "26-09",
+     "p": 17520
+    },
+    {
+     "m": "26-10",
+     "p": 20400
+    },
+    {
+     "m": "26-11",
+     "p": 20400
+    },
+    {
+     "m": "26-12",
+     "p": 17970
+    }
+   ],
+   "link": "https://toss.shopping/_m/JIarWs6C"
+  },
   {
    "uid": "8247220004",
    "mall": "토스쇼핑",
@@ -1832,15 +1913,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/ji6RYfuYHk"
-  },
-  {
-   "uid": "4167925104",
-   "mall": "지마켓",
-   "title": "강진농협 탐진강 찰진 새청무쌀 26년",
-   "price": 29960,
-   "image": "https://gdimg.gmarket.co.kr/1861675590/goodsimage",
-   "sentAt": "2026-12-08T14:01:44.317+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1861675590"
   }
  ]
 }
