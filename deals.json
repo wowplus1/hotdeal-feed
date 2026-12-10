@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-10T20:02:30.948+09:00",
+ "updated": "2026-12-10T21:04:27.529+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2488715249",
+   "mall": "지마켓",
+   "title": "포니팡 유아 버블 클렌저 200ml 12개 28,350원",
+   "price": 28990,
+   "image": "https://gdimg.gmarket.co.kr/4460623265/goodsimage",
+   "sentAt": "2026-12-10T21:04:26.576+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2416
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4460623265"
+  },
   {
    "uid": "5369797054",
    "mall": "토스쇼핑",
@@ -1894,19 +1907,6 @@
     "value": 915
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1470790698"
-  },
-  {
-   "uid": "6400628933",
-   "mall": "지마켓",
-   "title": "미쟝센 스타일 스트롱 헤어젤 500ml 3개",
-   "price": 13800,
-   "image": "https://gdimg.gmarket.co.kr/1785721995/goodsimage",
-   "sentAt": "2026-12-08T19:01:12.593+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4600
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1785721995"
   }
  ]
 }
