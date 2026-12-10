@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-10T12:54:20.078+09:00",
+ "updated": "2026-12-10T13:01:48.542+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8247220004",
+   "mall": "토스쇼핑",
+   "title": "농심 짜파게티 범벅, 70g, 15개",
+   "price": 7325,
+   "image": "https://shopping.toss.im/39c/live/product/850127859/39c44eb4-4cbd-42df-a7b1-081c8ffebecc.jpg",
+   "sentAt": "2026-12-10T13:01:47.756+09:00",
+   "saving": 26,
+   "baseline": 9960,
+   "baselineNote": "515곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 488
+   },
+   "check": {
+    "market": 9960,
+    "malls": 515
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 8920
+   },
+   "comps": [
+    {
+     "name": "515곳 중 최저",
+     "price": 9960
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 10780
+    },
+    {
+     "m": "26-02",
+     "p": 11810
+    },
+    {
+     "m": "26-03",
+     "p": 8920
+    },
+    {
+     "m": "26-04",
+     "p": 10430
+    },
+    {
+     "m": "26-05",
+     "p": 11350
+    },
+    {
+     "m": "26-06",
+     "p": 10260
+    },
+    {
+     "m": "26-07",
+     "p": 10480
+    },
+    {
+     "m": "26-08",
+     "p": 11700
+    },
+    {
+     "m": "26-09",
+     "p": 9100
+    },
+    {
+     "m": "26-10",
+     "p": 9960
+    },
+    {
+     "m": "26-11",
+     "p": 9850
+    },
+    {
+     "m": "26-12",
+     "p": 9960
+    }
+   ],
+   "link": "https://toss.shopping/_m/9aV1mYyz"
+  },
   {
    "uid": "6957217981",
    "mall": "토스쇼핑",
@@ -1760,19 +1841,6 @@
    "image": "https://gdimg.gmarket.co.kr/1861675590/goodsimage",
    "sentAt": "2026-12-08T14:01:44.317+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1861675590"
-  },
-  {
-   "uid": "9658129477",
-   "mall": "쿠팡",
-   "title": "첵스초코 오곡으로 만든 시리얼, 570g, 1개",
-   "price": 4020,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/37485321608886-38d437db-0a8b-4303-8924-2def29f3269e.jpg",
-   "sentAt": "2026-12-08T13:06:43.516+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 705
-   },
-   "link": "https://link.coupang.com/a/h9tcWPqXzE"
   }
  ]
 }
