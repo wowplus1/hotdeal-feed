@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-10T13:17:07.191+09:00",
+ "updated": "2026-12-10T14:01:14.809+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5481205420",
+   "mall": "지마켓",
+   "title": "롱 팬티라이너 81p 3팩 + 21p 8팩",
+   "price": 19900,
+   "image": "https://gdimg.gmarket.co.kr/4400890524/goodsimage",
+   "sentAt": "2026-12-10T14:01:13.956+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4400890524"
+  },
   {
    "uid": "3080147739",
    "mall": "쿠팡",
@@ -1865,19 +1874,6 @@
     }
    ],
    "link": "http://app.ac/Yjpn3va63"
-  },
-  {
-   "uid": "5626778294",
-   "mall": "쿠팡",
-   "title": "엄마의선택 베이킹소다 2kg",
-   "price": 4000,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/917638360888997-9b63943a-be5c-46c8-89e8-7dff3abb5e2b.jpg",
-   "sentAt": "2026-12-08T14:31:33.954+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 200
-   },
-   "link": "https://link.coupang.com/a/ji8EhmayYL"
   }
  ]
 }
