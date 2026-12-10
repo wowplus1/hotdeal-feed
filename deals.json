@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-10T09:04:01.815+09:00",
+ "updated": "2026-12-10T10:02:52.018+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9781181413",
+   "mall": "GS SHOP",
+   "title": "아디다스 클래식 3바 로고 백팩",
+   "price": 14960,
+   "image": "https://asset.m-gs.kr/prod/1090859629/1/550",
+   "sentAt": "2026-12-10T10:02:51.201+09:00",
+   "link": "http://app.ac/P3CVzNJ33"
+  },
   {
    "uid": "8546780858",
    "mall": "지마켓",
@@ -1633,32 +1642,6 @@
    "image": "https://gdimg.gmarket.co.kr/3108640518/goodsimage",
    "sentAt": "2026-12-08T11:04:08.878+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=3108640518"
-  },
-  {
-   "uid": "4380593885",
-   "mall": "지마켓",
-   "title": "국내산 생표고버섯 파지 2kg",
-   "price": 8100,
-   "image": "https://gdimg.gmarket.co.kr/4808359256/goodsimage",
-   "sentAt": "2026-12-08T10:33:44.802+09:00",
-   "saving": 20,
-   "baseline": 10120,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 405
-   },
-   "check": {
-    "market": 10120,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 10120
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4808359256"
   }
  ]
 }
