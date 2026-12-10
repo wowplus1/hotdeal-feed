@@ -1,7 +1,165 @@
 {
- "updated": "2026-12-11T07:52:26.911+09:00",
+ "updated": "2026-12-11T08:11:18.156+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9619858317",
+   "mall": "쿠팡",
+   "title": "엠앤엠즈 밀크 픽앤믹스 초콜릿, 337.5g, 1개",
+   "price": 9010,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/0ebd/baa69dcd5dc1731003c7f1ecdfabc812f3d5e8525f76ae52d382d3783158.jpg",
+   "sentAt": "2026-12-11T08:11:17.652+09:00",
+   "saving": 28,
+   "baseline": 12470,
+   "baselineNote": "122곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 2670
+   },
+   "check": {
+    "market": 12470,
+    "malls": 122
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 12150
+   },
+   "comps": [
+    {
+     "name": "122곳 중 최저",
+     "price": 12470
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 14370
+    },
+    {
+     "m": "26-02",
+     "p": 13530
+    },
+    {
+     "m": "26-03",
+     "p": 13530
+    },
+    {
+     "m": "26-04",
+     "p": 13530
+    },
+    {
+     "m": "26-05",
+     "p": 14810
+    },
+    {
+     "m": "26-06",
+     "p": 14810
+    },
+    {
+     "m": "26-07",
+     "p": 14000
+    },
+    {
+     "m": "26-08",
+     "p": 14640
+    },
+    {
+     "m": "26-09",
+     "p": 14640
+    },
+    {
+     "m": "26-10",
+     "p": 14470
+    },
+    {
+     "m": "26-11",
+     "p": 12150
+    },
+    {
+     "m": "26-12",
+     "p": 12400
+    }
+   ],
+   "link": "https://link.coupang.com/a/f9zn55DdSe"
+  },
+  {
+   "uid": "3261297360",
+   "mall": "쿠팡",
+   "title": "홍영의 붉은대게 백간장, 500ml, 1개",
+   "price": 6520,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/13779973240795-2b82dcf3-28c0-4029-850b-62fc12f35a34.jpg",
+   "sentAt": "2026-12-11T08:11:17.652+09:00",
+   "saving": 23,
+   "baseline": 8500,
+   "baselineNote": "82곳 중 최저",
+   "check": {
+    "market": 8500,
+    "malls": 82
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 8490
+   },
+   "comps": [
+    {
+     "name": "82곳 중 최저",
+     "price": 8500
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 8700
+    },
+    {
+     "m": "26-02",
+     "p": 8670
+    },
+    {
+     "m": "26-03",
+     "p": 8490
+    },
+    {
+     "m": "26-04",
+     "p": 8560
+    },
+    {
+     "m": "26-05",
+     "p": 8610
+    },
+    {
+     "m": "26-06",
+     "p": 8640
+    },
+    {
+     "m": "26-07",
+     "p": 8980
+    },
+    {
+     "m": "26-08",
+     "p": 8820
+    },
+    {
+     "m": "26-09",
+     "p": 8870
+    },
+    {
+     "m": "26-10",
+     "p": 8920
+    },
+    {
+     "m": "26-11",
+     "p": 8810
+    },
+    {
+     "m": "26-12",
+     "p": 8500
+    }
+   ],
+   "link": "https://link.coupang.com/a/hskzEo0lzg"
+  },
   {
    "uid": "3478087229",
    "mall": "지마켓",
@@ -1949,45 +2107,6 @@
    "image": "https://gdimg.gmarket.co.kr/4811071007/goodsimage",
    "sentAt": "2026-12-09T09:01:35.569+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4811071007"
-  },
-  {
-   "uid": "5834251095",
-   "mall": "쿠팡",
-   "title": "코카콜라 오리지널, 300ml, 24개",
-   "price": 15320,
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/product/image/vendoritem/2019/02/27/3000333188/e9f052e6-5ae6-45e6-a2b0-e60fe3dbe7ac.jpg",
-   "sentAt": "2026-12-09T08:02:25.814+09:00",
-   "saving": 28,
-   "baseline": 21410,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 638
-   },
-   "check": {
-    "market": 21410,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 21410
-    }
-   ],
-   "link": "https://link.coupang.com/a/giK9GtXE4q"
-  },
-  {
-   "uid": "9120996343",
-   "mall": "쿠팡",
-   "title": "스프라이트 킨사이다 355ml 24개",
-   "price": 10320,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f7e7/1409ab6c1b22bd1713b0d0f685ffc9facfbae3982db53dc44d104106ab1c.jpg",
-   "sentAt": "2026-12-09T07:06:49.991+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 430
-   },
-   "link": "https://link.coupang.com/a/g6x6EBCRIi"
   }
  ]
 }
