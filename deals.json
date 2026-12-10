@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-10T20:01:28.356+09:00",
+ "updated": "2026-12-10T20:02:30.948+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5369797054",
+   "mall": "토스쇼핑",
+   "title": "스냅픽 블랙 트러플 하몽 크래커, 1.16kg, 1개",
+   "price": 6430,
+   "image": "https://shopping.toss.im/live/temp/2026-10-07/3056425d-8c0e-4d8f-a96b-5f766ad97967.png",
+   "sentAt": "2026-12-10T20:02:30.424+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 554
+   },
+   "link": "https://toss.shopping/_m/Fz2HjThv"
+  },
   {
    "uid": "8045451414",
    "mall": "지마켓",
@@ -1894,32 +1907,6 @@
     "value": 4600
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1785721995"
-  },
-  {
-   "uid": "4432337450",
-   "mall": "지마켓",
-   "title": "이클립스 페퍼민트 34g Tin 8개",
-   "price": 11700,
-   "image": "https://gdimg.gmarket.co.kr/1769099222/goodsimage",
-   "sentAt": "2026-12-08T18:31:31.385+09:00",
-   "saving": 25,
-   "baseline": 15580,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1463
-   },
-   "check": {
-    "market": 15580,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 15580
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1769099222"
   }
  ]
 }
