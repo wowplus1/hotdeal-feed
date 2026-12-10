@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-10T13:07:51.208+09:00",
+ "updated": "2026-12-10T13:17:07.191+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3080147739",
+   "mall": "쿠팡",
+   "title": "삼양라면 120g 20개",
+   "price": 9750,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1058553398768837-6426ca05-5c3b-422a-b444-ab4931ec7084.jpg",
+   "sentAt": "2026-12-10T13:17:06.418+09:00",
+   "saving": 27,
+   "baseline": 13380,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 488
+   },
+   "check": {
+    "market": 13380,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 13380
+    }
+   ],
+   "link": "https://link.coupang.com/a/jmnamnuig8"
+  },
   {
    "uid": "6659331977",
    "mall": "토스쇼핑",
@@ -1852,67 +1878,6 @@
     "value": 200
    },
    "link": "https://link.coupang.com/a/ji8EhmayYL"
-  },
-  {
-   "uid": "6552512772",
-   "mall": "쿠팡",
-   "title": "팔도 아리 모던누들 후추라볶이 140g, 4개",
-   "price": 2840,
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/01/9/2/c6119d83-e6a4-4b6d-8c8f-6625139c5118.png",
-   "sentAt": "2026-12-08T14:05:57.459+09:00",
-   "saving": 53,
-   "baseline": 5980,
-   "baselineNote": "70곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 710
-   },
-   "check": {
-    "market": 5980,
-    "malls": 70
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 5290
-   },
-   "comps": [
-    {
-     "name": "70곳 중 최저",
-     "price": 5980
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-06",
-     "p": 5600
-    },
-    {
-     "m": "26-07",
-     "p": 5480
-    },
-    {
-     "m": "26-08",
-     "p": 5290
-    },
-    {
-     "m": "26-09",
-     "p": 5310
-    },
-    {
-     "m": "26-10",
-     "p": 5340
-    },
-    {
-     "m": "26-11",
-     "p": 5960
-    },
-    {
-     "m": "26-12",
-     "p": 5980
-    }
-   ],
-   "link": "https://link.coupang.com/a/ji6RYfuYHk"
   }
  ]
 }
