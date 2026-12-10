@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-10T12:36:16.621+09:00",
+ "updated": "2026-12-10T12:54:20.078+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6957217981",
+   "mall": "토스쇼핑",
+   "title": "농심 사천 짜파게티 큰사발, 115g, 16개",
+   "price": 9570,
+   "image": "https://shopping.toss.im/14a/live/product/840479173/14a6ca0e-01d8-4d60-a97e-227f4ec75fd2.jpg",
+   "sentAt": "2026-12-10T12:54:19.498+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 598
+   },
+   "link": "https://toss.shopping/_m/L34ZGDb4"
+  },
   {
    "uid": "6680577493",
    "mall": "지마켓",
@@ -1760,19 +1773,6 @@
     "value": 705
    },
    "link": "https://link.coupang.com/a/h9tcWPqXzE"
-  },
-  {
-   "uid": "1859036318",
-   "mall": "쿠팡",
-   "title": "야바 그래놀라 바이트 초콜릿 바닐라, 125g, 2개",
-   "price": 4730,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/404802298527339-115d96c5-5f46-43a4-9e44-8169d0929591.jpg",
-   "sentAt": "2026-12-08T12:56:51.276+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2365
-   },
-   "link": "https://link.coupang.com/a/ji1RHZs13A"
   }
  ]
 }
