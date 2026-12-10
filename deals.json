@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T08:11:18.156+09:00",
+ "updated": "2026-12-11T08:44:24.811+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6744302182",
+   "mall": "토스쇼핑",
+   "title": "목우촌 주부9단 프랑크 소시지, 500g, 3개",
+   "price": 8600,
+   "image": "https://shopping.toss.im/live/temp/2025-08-27/9649e8fe-d02e-41bf-a1b6-731c2c8becbd.jpeg",
+   "sentAt": "2026-12-11T08:44:24.253+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2867
+   },
+   "link": "https://toss.shopping/_m/dQNTuMSf"
+  },
   {
    "uid": "9619858317",
    "mall": "쿠팡",
@@ -2098,15 +2111,6 @@
     "value": 863
    },
    "link": "https://link.coupang.com/a/iQqCDwGeQe"
-  },
-  {
-   "uid": "7839151202",
-   "mall": "지마켓",
-   "title": "손질 특대 서대 6미 750g+조림소스 80g",
-   "price": 8970,
-   "image": "https://gdimg.gmarket.co.kr/4811071007/goodsimage",
-   "sentAt": "2026-12-09T09:01:35.569+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4811071007"
   }
  ]
 }
