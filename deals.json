@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T16:37:05.144+09:00",
+ "updated": "2026-12-11T17:12:14.693+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9529840268",
+   "mall": "11번가",
+   "title": "조선호텔 특제육수 포기김치 8kg",
+   "price": 50260,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/1/4/1/6/4/3/nWYYI/7774141643_244955644.webp",
+   "sentAt": "2026-12-11T17:12:13.901+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 628
+   },
+   "link": "http://app.ac/ltnk76M43"
+  },
   {
    "uid": "8465611540",
    "mall": "토스쇼핑",
@@ -1963,19 +1976,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MDk3YzY0/QU16UDhGeGVxMWU3L2VaZSt6dXdWNnV6RkdqUk94QzFKT2hVa0FHbFJHLys.png",
    "sentAt": "2026-12-09T20:13:34.975+09:00",
    "link": "https://toss.im/_m/hVGNN0Gs"
-  },
-  {
-   "uid": "7988831116",
-   "mall": "지마켓",
-   "title": "국내산 깍두기 1kg",
-   "price": 5460,
-   "image": "https://gdimg.gmarket.co.kr/4740577246/goodsimage",
-   "sentAt": "2026-12-09T19:58:21.186+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 546
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4740577246"
   }
  ]
 }
