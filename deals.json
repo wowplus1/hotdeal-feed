@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-11T13:22:17.315+09:00",
+ "updated": "2026-12-11T13:33:27.658+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5941246920",
+   "mall": "11번가",
+   "title": "롯데웰푸드 위즐 베리치즈케익 660ml, 3개",
+   "price": 12600,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8679537689/B.webp?248217662",
+   "sentAt": "2026-12-11T13:33:27.077+09:00",
+   "saving": 35,
+   "baseline": 19290,
+   "baselineNote": "같은 상품 8곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4200
+   },
+   "check": {
+    "market": 19290,
+    "malls": 8
+   },
+   "comps": [
+    {
+     "name": "같은 상품 8곳 중 최저",
+     "price": 19290
+    }
+   ],
+   "link": "http://app.ac/EECOg5S53"
+  },
   {
    "uid": "5076296565",
    "mall": "롯데온",
@@ -1956,87 +1982,6 @@
     "value": 3975
    },
    "link": "https://toss.shopping/_m/DGHT13ds"
-  },
-  {
-   "uid": "4591058349",
-   "mall": "쿠팡",
-   "title": "씨그램 라임 무라벨, 350ml, 24개",
-   "price": 10230,
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/image_audit/prod/1c4a74cd-b031-4c25-a93d-ba1079f489d0_fixing_v2.png",
-   "sentAt": "2026-12-09T15:02:06.031+09:00",
-   "saving": 24,
-   "baseline": 13520,
-   "baselineNote": "최근 한 달 시세 · 488곳",
-   "unit": {
-    "label": "개당",
-    "value": 426
-   },
-   "check": {
-    "market": 13520,
-    "malls": 488
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": false,
-    "low": 10020
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 488곳",
-     "price": 13520
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 10670
-    },
-    {
-     "m": "26-02",
-     "p": 10120
-    },
-    {
-     "m": "26-03",
-     "p": 10110
-    },
-    {
-     "m": "26-04",
-     "p": 11060
-    },
-    {
-     "m": "26-05",
-     "p": 11940
-    },
-    {
-     "m": "26-06",
-     "p": 11900
-    },
-    {
-     "m": "26-07",
-     "p": 11940
-    },
-    {
-     "m": "26-08",
-     "p": 12450
-    },
-    {
-     "m": "26-09",
-     "p": 13600
-    },
-    {
-     "m": "26-10",
-     "p": 13650
-    },
-    {
-     "m": "26-11",
-     "p": 13520
-    },
-    {
-     "m": "26-12",
-     "p": 13130
-    }
-   ],
-   "link": "https://link.coupang.com/a/gcbVnVLyUu"
   }
  ]
 }
