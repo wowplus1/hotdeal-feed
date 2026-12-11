@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-12T00:11:57.479+09:00",
+ "updated": "2026-12-12T00:22:24.507+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "2671159419",
+   "mall": "쿠팡",
+   "title": "에뛰드 진저슈가 오버나이트 립 마스크 23g",
+   "price": 7380,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/63177c9b-ce7f-4f75-b334-6866c9c6fd1f10866229871240206984.png",
+   "sentAt": "2026-12-12T00:22:24.507+09:00",
+   "saving": 24,
+   "baseline": 9690,
+   "baselineNote": "같은 상품 8곳 중 최저",
+   "check": {
+    "market": 9690,
+    "malls": 8
+   },
+   "comps": [
+    {
+     "name": "같은 상품 8곳 중 최저",
+     "price": 9690
+    }
+   ],
+   "link": "https://link.coupang.com/a/ihKMlGTwuy",
+   "web": true
+  },
   {
    "uid": "1194557467",
    "mall": "지마켓",
@@ -11713,151 +11736,6 @@
     }
    ],
    "link": "http://app.ac/83C8OLJ03",
-   "web": true
-  },
-  {
-   "uid": "2015101611",
-   "mall": "쿠팡",
-   "title": "미닛메이드 자몽에이드 탄산, 355ml, 24개",
-   "price": 10940,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c39b/1ef49ea4a9591821ae81e0ad44915f3975a1cc9df44707e5875085422f09.jpg",
-   "sentAt": "2026-11-16T15:03:44.651+09:00",
-   "saving": 13,
-   "baseline": 12510,
-   "baselineNote": "618곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 456
-   },
-   "check": {
-    "market": 12510,
-    "malls": 618
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 11170
-   },
-   "review": {
-    "score": 4.7,
-    "count": 604,
-    "low": 2
-   },
-   "comps": [
-    {
-     "name": "618곳 중 최저",
-     "price": 12510
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 11430
-    },
-    {
-     "m": "26-01",
-     "p": 11170
-    },
-    {
-     "m": "26-02",
-     "p": 12410
-    },
-    {
-     "m": "26-03",
-     "p": 11630
-    },
-    {
-     "m": "26-04",
-     "p": 11330
-    },
-    {
-     "m": "26-05",
-     "p": 11430
-    },
-    {
-     "m": "26-06",
-     "p": 12410
-    },
-    {
-     "m": "26-07",
-     "p": 12410
-    },
-    {
-     "m": "26-08",
-     "p": 12410
-    },
-    {
-     "m": "26-09",
-     "p": 12570
-    },
-    {
-     "m": "26-10",
-     "p": 12420
-    },
-    {
-     "m": "26-11",
-     "p": 12480
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "옥션",
-     "code": "EE715",
-     "id": "F704801486",
-     "price": 12510,
-     "ship": 4000
-    },
-    {
-     "mall": "G마켓",
-     "code": "EE128",
-     "id": "4896624130",
-     "price": 12510,
-     "ship": 4000
-    },
-    {
-     "mall": "롯데ON",
-     "code": "EE309",
-     "id": "LO2756965484",
-     "price": 12780,
-     "ship": 3000
-    },
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "9580459545",
-     "price": 13130,
-     "ship": 3000
-    },
-    {
-     "mall": "TW6145",
-     "code": "TW6145",
-     "id": "11158557793",
-     "price": 14120,
-     "ship": 3000
-    },
-    {
-     "mall": "패션플러스",
-     "code": "TH002",
-     "id": "441370390",
-     "price": 14480,
-     "ship": 3000
-    },
-    {
-     "mall": "보리보리",
-     "code": "TG021",
-     "id": "423281178",
-     "price": 15180,
-     "ship": 3000
-    },
-    {
-     "mall": "배민상회",
-     "code": "TWB192",
-     "id": "38055",
-     "price": 15306,
-     "ship": 0
-    }
-   ],
-   "link": "https://link.coupang.com/a/gkKxunRYNo",
    "web": true
   }
  ]
