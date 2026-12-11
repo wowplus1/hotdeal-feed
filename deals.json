@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T08:44:24.811+09:00",
+ "updated": "2026-12-11T09:02:58.013+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3142387701",
+   "mall": "지마켓",
+   "title": "국내산 2026년 햇 곱창김 100장 400g 내외",
+   "price": 18360,
+   "image": "https://gdimg.gmarket.co.kr/4566339757/goodsimage",
+   "sentAt": "2026-12-11T09:02:57.263+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 184
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4566339757"
+  },
   {
    "uid": "6744302182",
    "mall": "토스쇼핑",
@@ -2098,19 +2111,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hgY1v3gKJw"
-  },
-  {
-   "uid": "1242988283",
-   "mall": "쿠팡",
-   "title": "퀘이커 마시는 오트밀 단백질 80g,16개",
-   "price": 13800,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/03/06/17/1/0883b106-8481-4dc5-bacb-5342e3918a6d.png",
-   "sentAt": "2026-12-09T09:04:12.695+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 863
-   },
-   "link": "https://link.coupang.com/a/iQqCDwGeQe"
   }
  ]
 }
