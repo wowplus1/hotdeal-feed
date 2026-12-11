@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-12T00:26:22.106+09:00",
+ "updated": "2026-12-12T00:41:21.314+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "8502162544",
+   "mall": "쿠팡",
+   "title": "메이지 타케노코노사토 63g",
+   "price": 2950,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/08/11/0/f32e0f73-2595-4333-a989-bc0e4c992d4d.jpg",
+   "sentAt": "2026-12-12T00:41:21.314+09:00",
+   "link": "https://link.coupang.com/a/joOXN1T2KO",
+   "web": true
+  },
   {
    "uid": "8846879654",
    "mall": "지마켓",
@@ -11721,25 +11731,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4734077791",
-   "web": true
-  },
-  {
-   "uid": "2706266424",
-   "mall": "롯데온",
-   "title": "TRU-FRAME 캐리어 55/20 FR PHANTOM BLACK I0099004",
-   "price": 196750,
-   "image": "https://contents.lotteon.com/itemimage/20261111160111/LE/28/13/99/65/44/bndl_img/LE2813996544_1.jpg",
-   "sentAt": "2026-11-16T15:54:12.062+09:00",
-   "saving": 16,
-   "baseline": 233620,
-   "baselineNote": "다른 곳 최저",
-   "comps": [
-    {
-     "name": "다른 곳 최저",
-     "price": 233620
-    }
-   ],
-   "link": "http://app.ac/83C8OLJ03",
    "web": true
   }
  ]
