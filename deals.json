@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T17:12:14.693+09:00",
+ "updated": "2026-12-11T17:41:19.962+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7506131150",
+   "mall": "토스쇼핑",
+   "title": "프로즌 원팩 곱도리탕, 590g, 2개",
+   "price": 7950,
+   "image": "https://shopping.toss.im/live/taca/ai/ZWRlOWM4/TVp2Yk9XZlpwcDhXa0I0Mm4wNXBiWjVabm5kNWViejN0ZURMUmk2anRndz0.png",
+   "sentAt": "2026-12-11T17:41:19.128+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3975
+   },
+   "link": "https://toss.shopping/_m/JXCkdyu2"
+  },
   {
    "uid": "9529840268",
    "mall": "11번가",
@@ -1967,15 +1980,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/Rn8vczVt"
-  },
-  {
-   "uid": "8407084448",
-   "mall": "토스쇼핑",
-   "title": "농심, 신라면 10봉 + 안성탕면 5봉 + 너구리 5봉, 20봉",
-   "price": 7419,
-   "image": "https://shopping.toss.im/live/taca/ai/MDk3YzY0/QU16UDhGeGVxMWU3L2VaZSt6dXdWNnV6RkdqUk94QzFKT2hVa0FHbFJHLys.png",
-   "sentAt": "2026-12-09T20:13:34.975+09:00",
-   "link": "https://toss.im/_m/hVGNN0Gs"
   }
  ]
 }
