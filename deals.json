@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T13:33:27.658+09:00",
+ "updated": "2026-12-11T13:42:27.368+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8243162367",
+   "mall": "지마켓",
+   "title": "프로틴 그래놀라 쉐이크 초코맛 50g x 12개",
+   "price": 13990,
+   "image": "https://gdimg.gmarket.co.kr/3242048515/goodsimage",
+   "sentAt": "2026-12-11T13:42:26.588+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1166
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=3242048515"
+  },
   {
    "uid": "5941246920",
    "mall": "11번가",
@@ -1969,19 +1982,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/jqYpNo7u"
-  },
-  {
-   "uid": "1245983095",
-   "mall": "토스쇼핑",
-   "title": "코피코 커피 캔디, 800g, 2개",
-   "price": 7950,
-   "image": "https://shopping.toss.im/live/taca/ai/MDRlMmI0/TWt2ZXlhMjBzWWl4eExITXpiazVNWE5QT1laek84WnpuTVk1alJ4T09Zdz0.png",
-   "sentAt": "2026-12-09T15:14:03.940+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3975
-   },
-   "link": "https://toss.shopping/_m/DGHT13ds"
   }
  ]
 }
