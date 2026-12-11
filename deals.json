@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T20:22:49.858+09:00",
+ "updated": "2026-12-11T21:06:48.310+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5217769896",
+   "mall": "토스쇼핑",
+   "title": "곱창파는 청년들 한우곱창, 200g, 1개",
+   "price": 12700,
+   "image": "https://shopping.toss.im/live/temp/2026-10-22/f3f2aa33-440f-4cc7-a716-a4b4994599be.jpeg",
+   "sentAt": "2026-12-11T21:06:47.771+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 6350
+   },
+   "link": "https://toss.shopping/_m/PjGDTblg"
+  },
   {
    "uid": "8976165008",
    "mall": "11번가",
@@ -1938,32 +1951,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/ZDYCLr3e"
-  },
-  {
-   "uid": "2297755333",
-   "mall": "쿠팡",
-   "title": "스프라이트 사이다, 190ml, 30개",
-   "price": 11990,
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/472282660049551-2c914374-9b9d-4629-8e4f-ae06c0e41039.jpg",
-   "sentAt": "2026-12-10T08:28:14.212+09:00",
-   "saving": 28,
-   "baseline": 16550,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 400
-   },
-   "check": {
-    "market": 16550,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 16550
-    }
-   ],
-   "link": "https://link.coupang.com/a/hHauQSVcK4"
   }
  ]
 }
