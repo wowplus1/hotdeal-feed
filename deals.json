@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T18:58:15.559+09:00",
+ "updated": "2026-12-11T19:02:29.288+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9344382943",
+   "mall": "지마켓",
+   "title": "국내산 고당도 샤인머스켓 2kg",
+   "price": 9900,
+   "image": "https://gdimg.gmarket.co.kr/4929659048/goodsimage",
+   "sentAt": "2026-12-11T19:02:28.702+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 495
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4929659048"
+  },
   {
    "uid": "5810197165",
    "mall": "쿠팡",
@@ -1951,19 +1964,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/ZWMxOGNm/QUtFZHdZMUw2MkpGNzd5QUdIclJvWk8xa1RiRU1wSlNHMDF0bFhic1JLNys.png",
    "sentAt": "2026-12-10T08:12:34.360+09:00",
    "link": "https://toss.shopping/_m/FNAvznh7"
-  },
-  {
-   "uid": "5273874839",
-   "mall": "쿠팡",
-   "title": "이롬 황성주 박사의 국산콩 두유 검은콩 190ml 24개",
-   "price": 9860,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/332170223195896-0108378e-8124-4f68-b006-f14e8cb188e8.jpg",
-   "sentAt": "2026-12-10T07:28:10.891+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 411
-   },
-   "link": "https://link.coupang.com/a/jlYdDRIhzw"
   }
  ]
 }
