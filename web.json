@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-12T00:41:21.314+09:00",
+ "updated": "2026-12-12T00:52:27.772+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6906360849",
+   "mall": "쿠팡",
+   "title": "농심 사리곰탕면 110g, 15개",
+   "price": 11470,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2458307022490-a216cc7e-6c59-4bc8-bd99-7286187c1887.jpg",
+   "sentAt": "2026-12-12T00:52:27.772+09:00",
+   "saving": 36,
+   "baseline": 17900,
+   "baselineNote": "최근 한 달 시세 · 30곳",
+   "unit": {
+    "label": "개당",
+    "value": 765
+   },
+   "check": {
+    "market": 17900,
+    "malls": 30
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 14020
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 30곳",
+     "price": 17900
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 17750
+    },
+    {
+     "m": "26-02",
+     "p": 17590
+    },
+    {
+     "m": "26-03",
+     "p": 15920
+    },
+    {
+     "m": "26-04",
+     "p": 17680
+    },
+    {
+     "m": "26-05",
+     "p": 17680
+    },
+    {
+     "m": "26-06",
+     "p": 17680
+    },
+    {
+     "m": "26-07",
+     "p": 18200
+    },
+    {
+     "m": "26-08",
+     "p": 17900
+    },
+    {
+     "m": "26-09",
+     "p": 14020
+    },
+    {
+     "m": "26-10",
+     "p": 15750
+    },
+    {
+     "m": "26-11",
+     "p": 17670
+    },
+    {
+     "m": "26-12",
+     "p": 16850
+    }
+   ],
+   "link": "https://link.coupang.com/a/joPJlwBwMm",
+   "web": true
+  },
   {
    "uid": "8502162544",
    "mall": "쿠팡",
@@ -11708,29 +11790,6 @@
     }
    ],
    "link": "http://app.ac/Itn5BVM83",
-   "web": true
-  },
-  {
-   "uid": "5457767011",
-   "mall": "지마켓",
-   "title": "홈스타 락스와세제 스프레이 후로랄 900ml x 4개",
-   "price": 12010,
-   "image": "https://gdimg.gmarket.co.kr/4734077791/goodsimage",
-   "sentAt": "2026-11-16T17:16:39.537+09:00",
-   "saving": 25,
-   "baseline": 16110,
-   "baselineNote": "판매글 23곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 3003
-   },
-   "comps": [
-    {
-     "name": "판매글 23곳 최저가",
-     "price": 16110
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4734077791",
    "web": true
   }
  ]
