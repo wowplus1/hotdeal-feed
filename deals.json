@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-11T09:06:56.207+09:00",
+ "updated": "2026-12-11T09:32:43.533+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1228525998",
+   "mall": "지마켓",
+   "title": "부산 다대포 꼬치어묵 40개",
+   "price": 11900,
+   "image": "https://gdimg.gmarket.co.kr/2258499382/goodsimage",
+   "sentAt": "2026-12-11T09:32:42.710+09:00",
+   "saving": 22,
+   "baseline": 15260,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 298
+   },
+   "check": {
+    "market": 15260,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 15260
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2258499382"
+  },
   {
    "uid": "3305000027",
    "mall": "쿠팡",
@@ -2153,19 +2179,6 @@
     "value": 2333
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1552234801"
-  },
-  {
-   "uid": "5469618349",
-   "mall": "지마켓",
-   "title": "고당도 논산 설향 딸기 특등급 400g",
-   "price": 14520,
-   "image": "https://gdimg.gmarket.co.kr/4920757072/goodsimage",
-   "sentAt": "2026-12-09T10:01:23.991+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 3630
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4920757072"
   }
  ]
 }
