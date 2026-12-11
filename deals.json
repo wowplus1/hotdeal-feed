@@ -1,7 +1,56 @@
 {
- "updated": "2026-12-11T11:17:23.256+09:00",
+ "updated": "2026-12-11T11:41:25.477+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5914727996",
+   "mall": "지마켓",
+   "title": "레노버 Y700 무극 12/256 8엘리트젠5 5G 태블릿 관부가세포함",
+   "price": 875000,
+   "image": "https://gdimg.gmarket.co.kr/4895036223/goodsimage",
+   "sentAt": "2026-12-11T11:41:24.787+09:00",
+   "saving": 22,
+   "baseline": 1118600,
+   "baselineNote": "24곳 중 최저",
+   "check": {
+    "market": 1118600,
+    "malls": 24
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 1080100
+   },
+   "comps": [
+    {
+     "name": "24곳 중 최저",
+     "price": 1118600
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-08",
+     "p": 1187790
+    },
+    {
+     "m": "26-09",
+     "p": 1150320
+    },
+    {
+     "m": "26-10",
+     "p": 1091900
+    },
+    {
+     "m": "26-11",
+     "p": 1080100
+    },
+    {
+     "m": "26-12",
+     "p": 1100000
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4895036223"
+  },
   {
    "uid": "6515146433",
    "mall": "토스쇼핑",
@@ -2081,15 +2130,6 @@
    "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/cead/60bc8dee8952dfa972686601beaf43db9eb06183573c1baceb95c1e7d464.png",
    "sentAt": "2026-12-09T13:01:01.796+09:00",
    "link": "https://link.coupang.com/a/jkG7sowpau"
-  },
-  {
-   "uid": "4407430120",
-   "mall": "지마켓",
-   "title": "오쏘몰 2박스",
-   "price": 138970,
-   "image": "https://gdimg.gmarket.co.kr/4484854759/goodsimage",
-   "sentAt": "2026-12-09T12:01:59.045+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4484854759"
   }
  ]
 }
