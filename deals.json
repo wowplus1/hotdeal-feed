@@ -1,7 +1,56 @@
 {
- "updated": "2026-12-11T21:06:48.310+09:00",
+ "updated": "2026-12-11T21:23:23.448+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2686393292",
+   "mall": "11번가",
+   "title": "비트 스트롱세븐 액체세제 일반드럼겸용 리필 2.22L, 4개",
+   "price": 15150,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9395900027/B.jpg?585989698",
+   "sentAt": "2026-12-11T21:23:22.671+09:00",
+   "saving": 27,
+   "baseline": 20630,
+   "baselineNote": "33곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 3788
+   },
+   "check": {
+    "market": 20630,
+    "malls": 33
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 17900
+   },
+   "comps": [
+    {
+     "name": "33곳 중 최저",
+     "price": 20630
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-09",
+     "p": 19168
+    },
+    {
+     "m": "26-10",
+     "p": 18549
+    },
+    {
+     "m": "26-11",
+     "p": 17900
+    },
+    {
+     "m": "26-12",
+     "p": 19900
+    }
+   ],
+   "link": "http://app.ac/iEC7InS73"
+  },
   {
    "uid": "5217769896",
    "mall": "토스쇼핑",
@@ -1870,87 +1919,6 @@
    "image": "https://gdimg.gmarket.co.kr/4378288469/goodsimage",
    "sentAt": "2026-12-10T09:04:01.186+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4378288469"
-  },
-  {
-   "uid": "1438409136",
-   "mall": "토스쇼핑",
-   "title": "롯데칠성음료 펩시콜라 제로슈거 라임향, 190ml, 30개",
-   "price": 6250,
-   "image": "https://shopping.toss.im/live/taca/ai/ZDUxM2U5/QVBtcklJOGtYWmh2SFJ4bkhUcURtZWNQQk9ZeGs0ZTV4c2FqN25pQlZQLzQ.png",
-   "sentAt": "2026-12-10T08:37:08.664+09:00",
-   "saving": 42,
-   "baseline": 10820,
-   "baselineNote": "최근 한 달 시세 · 801곳",
-   "unit": {
-    "label": "개당",
-    "value": 208
-   },
-   "check": {
-    "market": 10820,
-    "malls": 801
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 9722
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 801곳",
-     "price": 10820
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 11060
-    },
-    {
-     "m": "26-02",
-     "p": 11070
-    },
-    {
-     "m": "26-03",
-     "p": 10300
-    },
-    {
-     "m": "26-04",
-     "p": 9722
-    },
-    {
-     "m": "26-05",
-     "p": 10210
-    },
-    {
-     "m": "26-06",
-     "p": 10270
-    },
-    {
-     "m": "26-07",
-     "p": 10840
-    },
-    {
-     "m": "26-08",
-     "p": 10840
-    },
-    {
-     "m": "26-09",
-     "p": 11020
-    },
-    {
-     "m": "26-10",
-     "p": 11080
-    },
-    {
-     "m": "26-11",
-     "p": 10820
-    },
-    {
-     "m": "26-12",
-     "p": 11030
-    }
-   ],
-   "link": "https://toss.shopping/_m/ZDYCLr3e"
   }
  ]
 }
