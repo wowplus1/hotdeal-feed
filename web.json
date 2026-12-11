@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-12T00:22:24.507+09:00",
+ "updated": "2026-12-12T00:26:22.106+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "8846879654",
+   "mall": "지마켓",
+   "title": "마니커 리얼통살 치킨너겟 300g x 4팩",
+   "price": 10680,
+   "image": "https://gdimg.gmarket.co.kr/2320960728/goodsimage",
+   "sentAt": "2026-12-12T00:26:22.106+09:00",
+   "saving": 30,
+   "baseline": 15300,
+   "baselineNote": "같은 상품 8곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2670
+   },
+   "check": {
+    "market": 15300,
+    "malls": 8
+   },
+   "comps": [
+    {
+     "name": "같은 상품 8곳 중 최저",
+     "price": 15300
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2320960728",
+   "web": true
+  },
   {
    "uid": "2671159419",
    "mall": "쿠팡",
@@ -4692,29 +4719,6 @@
     }
    ],
    "link": "http://app.ac/8bGewLl83",
-   "web": true
-  },
-  {
-   "uid": "8846879654",
-   "mall": "지마켓",
-   "title": "마니커 리얼통살 치킨너겟 300g x 4팩",
-   "price": 11900,
-   "image": "https://gdimg.gmarket.co.kr/2320960728/goodsimage",
-   "sentAt": "2026-11-24T22:38:16.030+09:00",
-   "saving": 22,
-   "baseline": 15220,
-   "baselineNote": "판매글 4곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 2975
-   },
-   "comps": [
-    {
-     "name": "판매글 4곳 최저가",
-     "price": 15220
-    }
-   ],
-   "link": "https://item.gmarket.co.kr/Item?goodscode=2320960728",
    "web": true
   },
   {
