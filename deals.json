@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-11T12:03:04.304+09:00",
+ "updated": "2026-12-11T12:17:49.840+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6570232239",
+   "mall": "11번가",
+   "title": "코카콜라 190ml, 60개 + 증정",
+   "price": 23510,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9777716160/B.jpg?245397668",
+   "sentAt": "2026-12-11T12:17:49.035+09:00",
+   "saving": 33,
+   "baseline": 35010,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 35010,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 35010
+    }
+   ],
+   "link": "http://app.ac/JEwDudS73"
+  },
   {
    "uid": "9832234124",
    "mall": "11번가",
@@ -2057,83 +2079,6 @@
     "value": 1613
    },
    "link": "https://toss.im/_m/txirl8Ey"
-  },
-  {
-   "uid": "9279462795",
-   "mall": "쿠팡",
-   "title": "참그린 식기세척기 액체세제 920ml",
-   "price": 3450,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/433488501332410-7eabcaad-a017-4032-867e-3cbcdee10cd9.jpg",
-   "sentAt": "2026-12-09T14:11:42.341+09:00",
-   "saving": 40,
-   "baseline": 5780,
-   "baselineNote": "27곳 중 최저",
-   "check": {
-    "market": 5780,
-    "malls": 27
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 5100
-   },
-   "comps": [
-    {
-     "name": "27곳 중 최저",
-     "price": 5780
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 5890
-    },
-    {
-     "m": "26-02",
-     "p": 5890
-    },
-    {
-     "m": "26-03",
-     "p": 5100
-    },
-    {
-     "m": "26-04",
-     "p": 5890
-    },
-    {
-     "m": "26-05",
-     "p": 5280
-    },
-    {
-     "m": "26-06",
-     "p": 5590
-    },
-    {
-     "m": "26-07",
-     "p": 5710
-    },
-    {
-     "m": "26-08",
-     "p": 5710
-    },
-    {
-     "m": "26-09",
-     "p": 5710
-    },
-    {
-     "m": "26-10",
-     "p": 5650
-    },
-    {
-     "m": "26-11",
-     "p": 5780
-    },
-    {
-     "m": "26-12",
-     "p": 5780
-    }
-   ],
-   "link": "https://link.coupang.com/a/jkL8iWMQiy"
   }
  ]
 }
