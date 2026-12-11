@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-11T15:47:00.010+09:00",
+ "updated": "2026-12-11T16:01:33.964+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2253684159",
+   "mall": "지마켓",
+   "title": "농협안심한우 1++ 한우 선물세트 800g",
+   "price": 56900,
+   "image": "https://gdimg.gmarket.co.kr/4640894546/goodsimage",
+   "sentAt": "2026-12-11T16:01:33.373+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4640894546"
+  },
   {
    "uid": "1851779092",
    "mall": "토스쇼핑",
@@ -2015,15 +2024,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jk9mqMN8Q9"
-  },
-  {
-   "uid": "7171812456",
-   "mall": "쿠팡",
-   "title": "레고 포켓몬스터 이브이 72151",
-   "price": 56320,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/14/18/3/ba372783-9d49-4a06-a2fc-466d3a31bc6d.png",
-   "sentAt": "2026-12-09T19:18:25.492+09:00",
-   "link": "https://link.coupang.com/a/iqUTJYz59E"
   }
  ]
 }
