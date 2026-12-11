@@ -1,7 +1,68 @@
 {
- "updated": "2026-12-11T18:11:35.397+09:00",
+ "updated": "2026-12-11T18:58:15.559+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5810197165",
+   "mall": "쿠팡",
+   "title": "팔도 아리 모던누들 봉골레 125g 4개",
+   "price": 2840,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/01/11/1/9d69f6ba-89d0-42c1-b71f-0c3983c673ed.png",
+   "sentAt": "2026-12-11T18:58:14.969+09:00",
+   "saving": 34,
+   "baseline": 4300,
+   "baselineNote": "75곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 710
+   },
+   "check": {
+    "market": 4300,
+    "malls": 75
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 4300
+   },
+   "comps": [
+    {
+     "name": "75곳 중 최저",
+     "price": 4300
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-06",
+     "p": 5620
+    },
+    {
+     "m": "26-07",
+     "p": 5480
+    },
+    {
+     "m": "26-08",
+     "p": 5290
+    },
+    {
+     "m": "26-09",
+     "p": 5310
+    },
+    {
+     "m": "26-10",
+     "p": 4900
+    },
+    {
+     "m": "26-11",
+     "p": 4900
+    },
+    {
+     "m": "26-12",
+     "p": 4300
+    }
+   ],
+   "link": "https://link.coupang.com/a/joqq0oRPAi"
+  },
   {
    "uid": "8012558661",
    "mall": "11번가",
@@ -1903,15 +1964,6 @@
     "value": 411
    },
    "link": "https://link.coupang.com/a/jlYdDRIhzw"
-  },
-  {
-   "uid": "8491065174",
-   "mall": "11번가",
-   "title": "제철 홍합",
-   "price": 11780,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/4/2/2/3/9/5/vTFHr/9816422395_B.webp",
-   "sentAt": "2026-12-09T21:01:05.252+09:00",
-   "link": "http://app.ac/wjpDrra53"
   }
  ]
 }
