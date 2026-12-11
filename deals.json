@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T16:01:33.964+09:00",
+ "updated": "2026-12-11T16:37:05.144+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8465611540",
+   "mall": "토스쇼핑",
+   "title": "Bhc 뿌링팝콘, 60g, 12봉",
+   "price": 7750,
+   "image": "https://shopping.toss.im/live/temp/2026-12-07/e1bd98ba-6f39-4e32-a461-def13a8ae3b4.png",
+   "sentAt": "2026-12-11T16:37:04.488+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 646
+   },
+   "link": "https://toss.shopping/_m/nXPHi4Zh"
+  },
   {
    "uid": "2253684159",
    "mall": "지마켓",
@@ -1963,67 +1976,6 @@
     "value": 546
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4740577246"
-  },
-  {
-   "uid": "8757671187",
-   "mall": "쿠팡",
-   "title": "팔도 아리 모던누들 트러플불고기 130g, 4개",
-   "price": 2840,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/01/9/7/16d9bae8-e6df-46bd-9252-e67d10e8b10a.png",
-   "sentAt": "2026-12-09T19:36:24.205+09:00",
-   "saving": 53,
-   "baseline": 5980,
-   "baselineNote": "73곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 710
-   },
-   "check": {
-    "market": 5980,
-    "malls": 73
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 5310
-   },
-   "comps": [
-    {
-     "name": "73곳 중 최저",
-     "price": 5980
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-06",
-     "p": 5600
-    },
-    {
-     "m": "26-07",
-     "p": 5480
-    },
-    {
-     "m": "26-08",
-     "p": 5310
-    },
-    {
-     "m": "26-09",
-     "p": 5310
-    },
-    {
-     "m": "26-10",
-     "p": 5340
-    },
-    {
-     "m": "26-11",
-     "p": 5960
-    },
-    {
-     "m": "26-12",
-     "p": 5980
-    }
-   ],
-   "link": "https://link.coupang.com/a/jk9mqMN8Q9"
   }
  ]
 }
