@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T13:42:27.368+09:00",
+ "updated": "2026-12-11T14:03:32.595+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3101994489",
+   "mall": "지마켓",
+   "title": "국내산 한돈 앞다리 500g 500g 수육용",
+   "price": 14500,
+   "image": "https://gdimg.gmarket.co.kr/4648010851/goodsimage",
+   "sentAt": "2026-12-11T14:03:31.792+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 2900
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4648010851"
+  },
   {
    "uid": "8243162367",
    "mall": "지마켓",
@@ -1956,32 +1969,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/p44vbO6o"
-  },
-  {
-   "uid": "7034000349",
-   "mall": "토스쇼핑",
-   "title": "배추 겉절이 김치, 2kg, 1개",
-   "price": 9420,
-   "image": "https://shopping.toss.im/live/temp/2026-10-23/bfc29d80-7768-43c8-ad20-5810da7e4f97.jpeg",
-   "sentAt": "2026-12-09T16:02:13.642+09:00",
-   "saving": 29,
-   "baseline": 13250,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 471
-   },
-   "check": {
-    "market": 13250,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 13250
-    }
-   ],
-   "link": "https://toss.shopping/_m/jqYpNo7u"
   }
  ]
 }
