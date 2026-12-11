@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T15:02:49.680+09:00",
+ "updated": "2026-12-11T15:47:00.010+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1851779092",
+   "mall": "토스쇼핑",
+   "title": "동원 보성녹차, 1.5L, 12개",
+   "price": 6060,
+   "image": "https://shopping.toss.im/live/temp/2026-06-16/f44460e3-f0bd-475a-ab6d-bc56bd948106.jpeg",
+   "sentAt": "2026-12-11T15:46:59.210+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 505
+   },
+   "link": "https://toss.shopping/_m/dF3dwcrk"
+  },
   {
    "uid": "9738017689",
    "mall": "롯데온",
@@ -2011,19 +2024,6 @@
    "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/14/18/3/ba372783-9d49-4a06-a2fc-466d3a31bc6d.png",
    "sentAt": "2026-12-09T19:18:25.492+09:00",
    "link": "https://link.coupang.com/a/iqUTJYz59E"
-  },
-  {
-   "uid": "6531709858",
-   "mall": "쿠팡",
-   "title": "해남 호박고구마 한입 2kg",
-   "price": 6400,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f5ed/e9bed88115769c25e72afbbc9e874d29df1d0cb9383e6e79628b4e43c5ae.png",
-   "sentAt": "2026-12-09T18:01:03.237+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 320
-   },
-   "link": "https://link.coupang.com/a/jk2yVUd8zA"
   }
  ]
 }
