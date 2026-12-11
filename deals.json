@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-11T11:01:33.942+09:00",
+ "updated": "2026-12-11T11:11:57.181+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2532329455",
+   "mall": "토스쇼핑",
+   "title": "제주 삼다수, 라벨 랜덤, 2L, 12병",
+   "price": 6260,
+   "image": "https://shopping.toss.im/live/taca/ai/NjNiNTlm/ZU9ZUzlFZmo3NFg4RDZoNERXbVhhL3EwMEphVGtCYWxaUFRxVnF0U0pTaz0.png",
+   "sentAt": "2026-12-11T11:11:56.352+09:00",
+   "saving": 44,
+   "baseline": 11160,
+   "baselineNote": "94곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 522
+   },
+   "check": {
+    "market": 11160,
+    "malls": 94
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 8740
+   },
+   "comps": [
+    {
+     "name": "94곳 중 최저",
+     "price": 11160
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 8760
+    },
+    {
+     "m": "26-02",
+     "p": 9260
+    },
+    {
+     "m": "26-03",
+     "p": 8740
+    },
+    {
+     "m": "26-04",
+     "p": 9260
+    },
+    {
+     "m": "26-05",
+     "p": 10110
+    },
+    {
+     "m": "26-06",
+     "p": 10110
+    },
+    {
+     "m": "26-07",
+     "p": 10670
+    },
+    {
+     "m": "26-08",
+     "p": 10660
+    },
+    {
+     "m": "26-09",
+     "p": 11530
+    },
+    {
+     "m": "26-10",
+     "p": 11160
+    },
+    {
+     "m": "26-11",
+     "p": 12030
+    },
+    {
+     "m": "26-12",
+     "p": 11160
+    }
+   ],
+   "link": "https://toss.im/_m/XJIBfwO5"
+  },
   {
    "uid": "7886235444",
    "mall": "지마켓",
@@ -2009,83 +2090,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/zDiHjDRo"
-  },
-  {
-   "uid": "4298731489",
-   "mall": "토스쇼핑",
-   "title": "깨끗한나라 더 클린 앤 소프트, 30m, 30롤, 1팩",
-   "price": 7950,
-   "image": "https://shopping.toss.im/live/taca/ai/YmJmNWI5/WXovbWQ1bVpuWnh1WVdaems1Nlp6RXg1WnpPejdwanREQkRuUG5GQXVQMD0.png",
-   "sentAt": "2026-12-09T11:31:57.347+09:00",
-   "saving": 49,
-   "baseline": 15440,
-   "baselineNote": "111곳 중 최저",
-   "check": {
-    "market": 15440,
-    "malls": 111
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 12290
-   },
-   "comps": [
-    {
-     "name": "111곳 중 최저",
-     "price": 15440
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 13660
-    },
-    {
-     "m": "26-02",
-     "p": 13640
-    },
-    {
-     "m": "26-03",
-     "p": 13860
-    },
-    {
-     "m": "26-04",
-     "p": 13310
-    },
-    {
-     "m": "26-05",
-     "p": 15210
-    },
-    {
-     "m": "26-06",
-     "p": 15350
-    },
-    {
-     "m": "26-07",
-     "p": 12290
-    },
-    {
-     "m": "26-08",
-     "p": 15536
-    },
-    {
-     "m": "26-09",
-     "p": 15910
-    },
-    {
-     "m": "26-10",
-     "p": 14310
-    },
-    {
-     "m": "26-11",
-     "p": 14840
-    },
-    {
-     "m": "26-12",
-     "p": 15440
-    }
-   ],
-   "link": "https://toss.shopping/_m/rVAeeyab"
   }
  ]
 }
