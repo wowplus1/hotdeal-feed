@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-11T12:17:49.840+09:00",
+ "updated": "2026-12-11T12:18:47.178+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2395801010",
+   "mall": "지마켓",
+   "title": "제주도 노지 귤 대과 10kg",
+   "price": 8200,
+   "image": "https://gdimg.gmarket.co.kr/4566600754/goodsimage",
+   "sentAt": "2026-12-11T12:18:46.653+09:00",
+   "saving": 31,
+   "baseline": 11810,
+   "baselineNote": "48곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 82
+   },
+   "check": {
+    "market": 11810,
+    "malls": 48
+   },
+   "comps": [
+    {
+     "name": "48곳 중 최저",
+     "price": 11810
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4566600754"
+  },
   {
    "uid": "6570232239",
    "mall": "11번가",
@@ -2066,19 +2092,6 @@
     }
    ],
    "link": "https://toss.im/_m/Xhde2z7i"
-  },
-  {
-   "uid": "5629603367",
-   "mall": "토스쇼핑",
-   "title": "센토 프라임 고불소 구취케어 치약 아쿠아민트향, 120g, 4개",
-   "price": 6450,
-   "image": "https://shopping.toss.im/live/temp/2026-06-09/b8f4256c-94c8-4e62-9a68-a4ae569808a1.jpeg",
-   "sentAt": "2026-12-09T14:26:32.315+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1613
-   },
-   "link": "https://toss.im/_m/txirl8Ey"
   }
  ]
 }
