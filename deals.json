@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-12T07:37:04.990+09:00",
+ "updated": "2026-12-12T08:07:03.647+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1899826466",
+   "mall": "지마켓",
+   "title": "레고테크닉 42154 2022포드 gt. 110340원 무배",
+   "price": 110340,
+   "image": "https://gdimg.gmarket.co.kr/2815782746/goodsimage",
+   "sentAt": "2026-12-12T08:07:03.031+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2815782746"
+  },
   {
    "uid": "3730601202",
    "mall": "토스쇼핑",
@@ -1914,15 +1923,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/T9wd4zwm"
-  },
-  {
-   "uid": "9781181413",
-   "mall": "GS SHOP",
-   "title": "아디다스 클래식 3바 로고 백팩",
-   "price": 14960,
-   "image": "https://asset.m-gs.kr/prod/1090859629/1/550",
-   "sentAt": "2026-12-10T10:02:51.201+09:00",
-   "link": "http://app.ac/P3CVzNJ33"
   }
  ]
 }
