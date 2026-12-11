@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-11T10:03:23.365+09:00",
+ "updated": "2026-12-11T10:31:16.538+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4521800607",
+   "mall": "토스쇼핑",
+   "title": "스테비아 토망고 망고향, 500g, 4팩, 총 2kg",
+   "price": 4950,
+   "image": "https://shopping.toss.im/live/temp/2026-08-25/1d9ffecd-7f28-4036-9677-818ea8fb4908.jpeg",
+   "sentAt": "2026-12-11T10:31:15.400+09:00",
+   "link": "https://toss.shopping/_m/BYto54M3"
+  },
   {
    "uid": "1406981034",
    "mall": "지마켓",
@@ -2149,32 +2158,6 @@
     }
    ],
    "link": "https://toss.im/_m/9BNq519v"
-  },
-  {
-   "uid": "9213255220",
-   "mall": "지마켓",
-   "title": "오향담은 순살족발 300g 4팩",
-   "price": 16920,
-   "image": "https://gdimg.gmarket.co.kr/4590481080/goodsimage",
-   "sentAt": "2026-12-09T11:07:19.399+09:00",
-   "saving": 23,
-   "baseline": 21930,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 4230
-   },
-   "check": {
-    "market": 21930,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 21930
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4590481080"
   }
  ]
 }
