@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-11T19:02:29.288+09:00",
+ "updated": "2026-12-11T20:22:49.858+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8976165008",
+   "mall": "11번가",
+   "title": "국내산 골드키위 2kg 실속 혼합과 / 2박스 주문시 5kg 발송",
+   "price": 9570,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/8/1/1/4/0/6/rNfVa/9821811406_B.webp",
+   "sentAt": "2026-12-11T20:22:49.015+09:00",
+   "link": "http://app.ac/Q3CnUcJ83"
+  },
   {
    "uid": "9344382943",
    "mall": "지마켓",
@@ -1955,15 +1964,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hHauQSVcK4"
-  },
-  {
-   "uid": "7019294478",
-   "mall": "토스쇼핑",
-   "title": "더 빅토리아, 플레인, 500ml, 20개 + 레몬, 500ml, 20개",
-   "price": 17900,
-   "image": "https://shopping.toss.im/live/taca/ai/ZWMxOGNm/QUtFZHdZMUw2MkpGNzd5QUdIclJvWk8xa1RiRU1wSlNHMDF0bFhic1JLNys.png",
-   "sentAt": "2026-12-10T08:12:34.360+09:00",
-   "link": "https://toss.shopping/_m/FNAvznh7"
   }
  ]
 }
