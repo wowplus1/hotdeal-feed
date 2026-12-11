@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-11T09:02:58.013+09:00",
+ "updated": "2026-12-11T09:06:56.207+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3305000027",
+   "mall": "쿠팡",
+   "title": "위칙 소독 섬유유연제 리필 1.7L 2개",
+   "price": 9480,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/eeab/6796cda120ecb8f9648f8d09552d01d0c01d9739486b78edfd490171c83d.jpg",
+   "sentAt": "2026-12-11T09:06:55.676+09:00",
+   "saving": 57,
+   "baseline": 22170,
+   "baselineNote": "54곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4740
+   },
+   "check": {
+    "market": 22170,
+    "malls": 54
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 17800
+   },
+   "comps": [
+    {
+     "name": "54곳 중 최저",
+     "price": 22170
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 21460
+    },
+    {
+     "m": "26-02",
+     "p": 18800
+    },
+    {
+     "m": "26-03",
+     "p": 17800
+    },
+    {
+     "m": "26-04",
+     "p": 18800
+    },
+    {
+     "m": "26-05",
+     "p": 21820
+    },
+    {
+     "m": "26-06",
+     "p": 18900
+    },
+    {
+     "m": "26-07",
+     "p": 18600
+    },
+    {
+     "m": "26-08",
+     "p": 18600
+    },
+    {
+     "m": "26-09",
+     "p": 19600
+    },
+    {
+     "m": "26-10",
+     "p": 22170
+    },
+    {
+     "m": "26-11",
+     "p": 21680
+    },
+    {
+     "m": "26-12",
+     "p": 22170
+    }
+   ],
+   "link": "https://link.coupang.com/a/jnKcQtLH2G"
+  },
   {
    "uid": "3142387701",
    "mall": "지마켓",
@@ -2085,32 +2166,6 @@
     "value": 3630
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4920757072"
-  },
-  {
-   "uid": "2362241172",
-   "mall": "쿠팡",
-   "title": "불닭볶음면 140g 10개",
-   "price": 8900,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/344801897244744-1de94e9f-29e9-408c-9143-88bbc2a9998e.png",
-   "sentAt": "2026-12-09T09:06:11.042+09:00",
-   "saving": 20,
-   "baseline": 11110,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 890
-   },
-   "check": {
-    "market": 11110,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 11110
-    }
-   ],
-   "link": "https://link.coupang.com/a/hgY1v3gKJw"
   }
  ]
 }
