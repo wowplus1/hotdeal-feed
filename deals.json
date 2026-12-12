@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-12T12:04:08.433+09:00",
+ "updated": "2026-12-12T12:17:50.211+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3651768523",
+   "mall": "지마켓",
+   "title": "빠다코코낫 오리지날 300g 4곽",
+   "price": 11550,
+   "image": "https://gdimg.gmarket.co.kr/1579312733/goodsimage",
+   "sentAt": "2026-12-12T12:17:49.468+09:00",
+   "saving": 37,
+   "baseline": 18380,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 3850
+   },
+   "check": {
+    "market": 18380,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 18380
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1579312733"
+  },
   {
    "uid": "7695663150",
    "mall": "롯데온",
@@ -1664,15 +1690,6 @@
     }
    ],
    "link": "https://toss.im/_m/999vBr8h"
-  },
-  {
-   "uid": "5481205420",
-   "mall": "지마켓",
-   "title": "롱 팬티라이너 81p 3팩 + 21p 8팩",
-   "price": 19900,
-   "image": "https://gdimg.gmarket.co.kr/4400890524/goodsimage",
-   "sentAt": "2026-12-10T14:01:13.956+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4400890524"
   }
  ]
 }
