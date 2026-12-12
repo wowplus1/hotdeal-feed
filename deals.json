@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-12T16:37:05.647+09:00",
+ "updated": "2026-12-12T17:02:02.297+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5130401397",
+   "mall": "롯데온",
+   "title": "타미힐피거 자수로고 스웻셔츠",
+   "price": 17310,
+   "image": "https://contents.lotteon.com/itemimage/20261126174735/LO/25/82/42/25/83/_2/58/24/22/59/0/LO2582422583_2582422590_1.jpg",
+   "sentAt": "2026-12-12T17:02:01.691+09:00",
+   "link": "http://app.ac/8bGRpUl23"
+  },
   {
    "uid": "7378361135",
    "mall": "토스쇼핑",
@@ -1639,32 +1648,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1817455583"
-  },
-  {
-   "uid": "2347167382",
-   "mall": "쿠팡",
-   "title": "배스킨라빈스 민트초코 우유 190ml*24개",
-   "price": 11920,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1155570306024914-e9962cfd-802d-46a3-8836-be46bf1e68cf.jpg",
-   "sentAt": "2026-12-10T17:50:56.039+09:00",
-   "saving": 28,
-   "baseline": 16450,
-   "baselineNote": "같은 상품 8곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 497
-   },
-   "check": {
-    "market": 16450,
-    "malls": 8
-   },
-   "comps": [
-    {
-     "name": "같은 상품 8곳 중 최저",
-     "price": 16450
-    }
-   ],
-   "link": "https://link.coupang.com/a/hL1EGVlYxo"
   }
  ]
 }
