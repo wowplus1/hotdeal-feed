@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-12T11:12:37.430+09:00",
+ "updated": "2026-12-12T12:04:08.433+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7695663150",
+   "mall": "롯데온",
+   "title": "상하목장 유기농 멸균 우유 125ml 48팩+홀더증정",
+   "price": 32740,
+   "image": "https://contents.lotteon.com/itemimage/20260907155457/LO/25/92/32/58/34/_2/59/23/25/84/0/LO2592325834_2592325840_1.jpg",
+   "sentAt": "2026-12-12T12:04:07.348+09:00",
+   "link": "http://app.ac/6ECC68S53"
+  },
   {
    "uid": "4516138383",
    "mall": "토스쇼핑",
@@ -1664,32 +1673,6 @@
    "image": "https://gdimg.gmarket.co.kr/4400890524/goodsimage",
    "sentAt": "2026-12-10T14:01:13.956+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4400890524"
-  },
-  {
-   "uid": "3080147739",
-   "mall": "쿠팡",
-   "title": "삼양라면 120g 20개",
-   "price": 9750,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1058553398768837-6426ca05-5c3b-422a-b444-ab4931ec7084.jpg",
-   "sentAt": "2026-12-10T13:17:06.418+09:00",
-   "saving": 27,
-   "baseline": 13380,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 488
-   },
-   "check": {
-    "market": 13380,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 13380
-    }
-   ],
-   "link": "https://link.coupang.com/a/jmnamnuig8"
   }
  ]
 }
