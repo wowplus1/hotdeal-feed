@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-12T20:03:58.061+09:00",
+ "updated": "2026-12-12T21:00:56.005+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5293059719",
+   "mall": "쿠팡",
+   "title": "신제품 오예스 Big 위시케이크 100g, 2개",
+   "price": 6000,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/057767f1-7f99-4ef5-bde0-c736345cd4ce14965368829905236717.jpg",
+   "sentAt": "2026-12-12T21:00:55.354+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3000
+   },
+   "link": "https://link.coupang.com/a/jqd8bTySOW"
+  },
   {
    "uid": "3421563148",
    "mall": "쿠팡",
@@ -1680,19 +1693,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/xcRmmer8"
-  },
-  {
-   "uid": "2488715249",
-   "mall": "지마켓",
-   "title": "포니팡 유아 버블 클렌저 200ml 12개 28,350원",
-   "price": 28990,
-   "image": "https://gdimg.gmarket.co.kr/4460623265/goodsimage",
-   "sentAt": "2026-12-10T21:04:26.576+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2416
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4460623265"
   }
  ]
 }
