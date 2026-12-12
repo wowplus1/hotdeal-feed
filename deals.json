@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-12T10:17:04.306+09:00",
+ "updated": "2026-12-12T11:01:51.928+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5624799887",
+   "mall": "지마켓",
+   "title": "한입 LA갈비 500g 2팩",
+   "price": 26640,
+   "image": "https://gdimg.gmarket.co.kr/2906590278/goodsimage",
+   "sentAt": "2026-12-12T11:01:51.322+09:00",
+   "saving": 29,
+   "baseline": 37400,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 13320
+   },
+   "check": {
+    "market": 37400,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 37400
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2906590278"
+  },
   {
    "uid": "3597520309",
    "mall": "지마켓",
@@ -1732,87 +1758,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/JIarWs6C"
-  },
-  {
-   "uid": "8247220004",
-   "mall": "토스쇼핑",
-   "title": "농심 짜파게티 범벅, 70g, 15개",
-   "price": 7325,
-   "image": "https://shopping.toss.im/39c/live/product/850127859/39c44eb4-4cbd-42df-a7b1-081c8ffebecc.jpg",
-   "sentAt": "2026-12-10T13:01:47.756+09:00",
-   "saving": 26,
-   "baseline": 9960,
-   "baselineNote": "515곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 488
-   },
-   "check": {
-    "market": 9960,
-    "malls": 515
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 8920
-   },
-   "comps": [
-    {
-     "name": "515곳 중 최저",
-     "price": 9960
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 10780
-    },
-    {
-     "m": "26-02",
-     "p": 11810
-    },
-    {
-     "m": "26-03",
-     "p": 8920
-    },
-    {
-     "m": "26-04",
-     "p": 10430
-    },
-    {
-     "m": "26-05",
-     "p": 11350
-    },
-    {
-     "m": "26-06",
-     "p": 10260
-    },
-    {
-     "m": "26-07",
-     "p": 10480
-    },
-    {
-     "m": "26-08",
-     "p": 11700
-    },
-    {
-     "m": "26-09",
-     "p": 9100
-    },
-    {
-     "m": "26-10",
-     "p": 9960
-    },
-    {
-     "m": "26-11",
-     "p": 9850
-    },
-    {
-     "m": "26-12",
-     "p": 9960
-    }
-   ],
-   "link": "https://toss.shopping/_m/9aV1mYyz"
   }
  ]
 }
