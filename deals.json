@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-12T08:33:11.033+09:00",
+ "updated": "2026-12-12T09:06:51.082+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3233113668",
+   "mall": "지마켓",
+   "title": "카스테라 꽈배기 50g 10개입",
+   "price": 9990,
+   "image": "https://gdimg.gmarket.co.kr/4719954640/goodsimage",
+   "sentAt": "2026-12-12T09:06:50.184+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 999
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4719954640"
+  },
   {
    "uid": "6415883942",
    "mall": "토스쇼핑",
@@ -1910,19 +1923,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/lGLjUoBv"
-  },
-  {
-   "uid": "4914270148",
-   "mall": "지마켓",
-   "title": "볶음김치 1kg 2팩",
-   "price": 10680,
-   "image": "https://gdimg.gmarket.co.kr/4756460969/goodsimage",
-   "sentAt": "2026-12-10T11:02:44.491+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 5340
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4756460969"
   }
  ]
 }
