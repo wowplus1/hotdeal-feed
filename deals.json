@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-12T09:06:51.082+09:00",
+ "updated": "2026-12-12T09:31:39.254+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6443661330",
+   "mall": "쿠팡",
+   "title": "콜루시 통밀 크래커, 250g, 2개",
+   "price": 5800,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/324202768986487-5247e038-987b-41e7-bdcd-7d9cce9209d4.jpg",
+   "sentAt": "2026-12-12T09:31:38.584+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2900
+   },
+   "link": "https://link.coupang.com/a/jpqRcdMCTQ"
+  },
   {
    "uid": "3233113668",
    "mall": "지마켓",
@@ -1842,87 +1855,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/NzRhZWQ5/QU0rWlphMWxqamI5WkQyYVNaSjVpWEQyVWRoeXg4bk01N094enNGTSthZUI.png",
    "sentAt": "2026-12-10T12:02:07.958+09:00",
    "link": "https://toss.shopping/_m/DK23L3qj"
-  },
-  {
-   "uid": "4405805398",
-   "mall": "토스쇼핑",
-   "title": "삼양식품 삼양라면, 120g, 20개",
-   "price": 6375,
-   "image": "https://shopping.toss.im/live/taca/ai/YzUyNGFh/T01uM2podHlQZHNiUG1adjNIQXpteXpoeTUyWGRFV0c1eG11Unp6Y1ZYdz0.png",
-   "sentAt": "2026-12-10T11:44:04.019+09:00",
-   "saving": 37,
-   "baseline": 10140,
-   "baselineNote": "최근 한 달 시세 · 917곳",
-   "unit": {
-    "label": "개당",
-    "value": 319
-   },
-   "check": {
-    "market": 10140,
-    "malls": 917
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 7360
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 917곳",
-     "price": 10140
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 9970
-    },
-    {
-     "m": "26-02",
-     "p": 9850
-    },
-    {
-     "m": "26-03",
-     "p": 7360
-    },
-    {
-     "m": "26-04",
-     "p": 9760
-    },
-    {
-     "m": "26-05",
-     "p": 9880
-    },
-    {
-     "m": "26-06",
-     "p": 9900
-    },
-    {
-     "m": "26-07",
-     "p": 9890
-    },
-    {
-     "m": "26-08",
-     "p": 9890
-    },
-    {
-     "m": "26-09",
-     "p": 9890
-    },
-    {
-     "m": "26-10",
-     "p": 10260
-    },
-    {
-     "m": "26-11",
-     "p": 10020
-    },
-    {
-     "m": "26-12",
-     "p": 10260
-    }
-   ],
-   "link": "https://toss.shopping/_m/lGLjUoBv"
   }
  ]
 }
