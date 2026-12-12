@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-12T13:03:50.536+09:00",
+ "updated": "2026-12-12T14:04:24.367+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2549608451",
+   "mall": "쿠팡",
+   "title": "하베브릭스 5IN1 플레이볼 센터 완구 61,410원",
+   "price": 57510,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2706440836138678-14392c1c-71af-4fec-9132-91948db8d68a.jpg",
+   "sentAt": "2026-12-12T14:04:23.582+09:00",
+   "link": "https://link.coupang.com/a/g3GNgmv2PI"
+  },
   {
    "uid": "5353655499",
    "mall": "쿠팡",
@@ -1668,15 +1677,6 @@
    "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/02/06/15/0/870b5684-68be-4760-831d-c72ad38fe392.jpg",
    "sentAt": "2026-12-10T16:03:00.292+09:00",
    "link": "https://link.coupang.com/a/f9BbrLyLUy"
-  },
-  {
-   "uid": "6828816489",
-   "mall": "11번가",
-   "title": "필립스 LED 도넛 클립 스탠드",
-   "price": 16480,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/2/3/2/5/3/JXFSG/9735223253_244444588.webp",
-   "sentAt": "2026-12-10T15:08:01.062+09:00",
-   "link": "http://app.ac/ojpIvPa23"
   }
  ]
 }
