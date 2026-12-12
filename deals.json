@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-12T14:04:24.367+09:00",
+ "updated": "2026-12-12T15:18:14.123+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5132315136",
+   "mall": "지마켓",
+   "title": "그린티 씨드 히알루론산 크림 50ml 그린티 씨드 히알루론산 크림 1ml",
+   "price": 16830,
+   "image": "https://gdimg.gmarket.co.kr/4914553280/goodsimage",
+   "sentAt": "2026-12-12T15:18:12.964+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4914553280"
+  },
   {
    "uid": "2549608451",
    "mall": "쿠팡",
@@ -1668,15 +1677,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jmy6Bz5cPI"
-  },
-  {
-   "uid": "2950348442",
-   "mall": "쿠팡",
-   "title": "환타 제로 파인애플 탄산음료",
-   "price": 11900,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/02/06/15/0/870b5684-68be-4760-831d-c72ad38fe392.jpg",
-   "sentAt": "2026-12-10T16:03:00.292+09:00",
-   "link": "https://link.coupang.com/a/f9BbrLyLUy"
   }
  ]
 }
