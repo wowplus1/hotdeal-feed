@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-12T19:04:12.667+09:00",
+ "updated": "2026-12-12T20:01:22.370+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2771882521",
+   "mall": "쿠팡",
+   "title": "나랑드사이다 제로 그린애플 캔, 345ml, 24개",
+   "price": 9160,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/09/10/6/7de507e7-b04c-4081-a801-f7bc1e1c0e53.jpg",
+   "sentAt": "2026-12-12T20:01:21.748+09:00",
+   "saving": 27,
+   "baseline": 12590,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 382
+   },
+   "check": {
+    "market": 12590,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 12590
+    }
+   ],
+   "link": "https://link.coupang.com/a/gxIx15VpRI"
+  },
   {
    "uid": "3406959246",
    "mall": "지마켓",
@@ -1654,19 +1680,6 @@
     "value": 554
    },
    "link": "https://toss.shopping/_m/Fz2HjThv"
-  },
-  {
-   "uid": "8045451414",
-   "mall": "지마켓",
-   "title": "제철 국내산 진짜 대방어 필렛 500g",
-   "price": 23080,
-   "image": "https://gdimg.gmarket.co.kr/4926858417/goodsimage",
-   "sentAt": "2026-12-10T20:01:27.272+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 4616
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4926858417"
   }
  ]
 }
