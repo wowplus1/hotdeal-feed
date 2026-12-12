@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-13T01:12:43.446+09:00",
+ "updated": "2026-12-13T01:27:43.554+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "9658370370",
+   "mall": "쿠팡",
+   "title": "배홍동 막국수 114g 20개",
+   "price": 8780,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/75547608225448-c1b7939b-0998-48b3-bfe9-0066b9709ece.jpg",
+   "sentAt": "2026-12-13T01:27:43.554+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 439
+   },
+   "link": "https://link.coupang.com/a/jqxcVPG1gi",
+   "web": true
+  },
   {
    "uid": "2358098951",
    "mall": "쿠팡",
@@ -11580,29 +11594,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hQ438EgldQ",
-   "web": true
-  },
-  {
-   "uid": "1624457698",
-   "mall": "지마켓",
-   "title": "NEW 카스제로 0.00 350ml 24캔 논알콜맥주",
-   "price": 15900,
-   "image": "https://gdimg.gmarket.co.kr/2270095555/goodsimage",
-   "sentAt": "2026-11-16T21:57:13.987+09:00",
-   "saving": 27,
-   "baseline": 21870,
-   "baselineNote": "판매글 3곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 663
-   },
-   "comps": [
-    {
-     "name": "판매글 3곳 최저가",
-     "price": 21870
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2270095555",
    "web": true
   }
  ]
