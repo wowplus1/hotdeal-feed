@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-12T11:01:51.928+09:00",
+ "updated": "2026-12-12T11:12:37.430+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4516138383",
+   "mall": "토스쇼핑",
+   "title": "켄트 오리지널 부드러운 초극세모 칫솔, 6개입, 1개",
+   "price": 11400,
+   "image": "https://shopping.toss.im/live/taca/ai/NGM2N2Ex/QUplMFBuWnAyN2M3NHNUVG1MMDdUOHl6TnZqRVhaa3pja3JFOWF2eTVFcFU.png",
+   "sentAt": "2026-12-12T11:12:36.838+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1900
+   },
+   "link": "https://toss.shopping/_m/L4iDKAk"
+  },
   {
    "uid": "5624799887",
    "mall": "지마켓",
@@ -1677,87 +1690,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jmnamnuig8"
-  },
-  {
-   "uid": "6659331977",
-   "mall": "토스쇼핑",
-   "title": "이롬 황성주 국산콩두유 무가당 고칼슘, 190ml, 32개",
-   "price": 14900,
-   "image": "https://shopping.toss.im/live/taca/ai/NmJkZjg3/QU50RHROaHRzMXVtczI2OWE1NldLRU5KYVVJWGxyVDE4R1RZbG1rZUpTa0c.png",
-   "sentAt": "2026-12-10T13:07:50.534+09:00",
-   "saving": 22,
-   "baseline": 19140,
-   "baselineNote": "42곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 466
-   },
-   "check": {
-    "market": 19140,
-    "malls": 42
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 17370
-   },
-   "comps": [
-    {
-     "name": "42곳 중 최저",
-     "price": 19140
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 18390
-    },
-    {
-     "m": "26-02",
-     "p": 18400
-    },
-    {
-     "m": "26-03",
-     "p": 18040
-    },
-    {
-     "m": "26-04",
-     "p": 18400
-    },
-    {
-     "m": "26-05",
-     "p": 18400
-    },
-    {
-     "m": "26-06",
-     "p": 19400
-    },
-    {
-     "m": "26-07",
-     "p": 17380
-    },
-    {
-     "m": "26-08",
-     "p": 17370
-    },
-    {
-     "m": "26-09",
-     "p": 17520
-    },
-    {
-     "m": "26-10",
-     "p": 20400
-    },
-    {
-     "m": "26-11",
-     "p": 20400
-    },
-    {
-     "m": "26-12",
-     "p": 17970
-    }
-   ],
-   "link": "https://toss.shopping/_m/JIarWs6C"
   }
  ]
 }
