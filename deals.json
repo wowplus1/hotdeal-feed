@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-12T12:17:50.211+09:00",
+ "updated": "2026-12-12T13:03:50.536+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5353655499",
+   "mall": "쿠팡",
+   "title": "야미 스테비아 대추방울토마토, 1kg 6,640원",
+   "price": 6640,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/441048459717870-f5dc6bbf-62b2-49e1-b5fc-4f8e691f228a.jpg",
+   "sentAt": "2026-12-12T13:03:49.674+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 664
+   },
+   "link": "https://link.coupang.com/a/jpF2ryeWuO"
+  },
   {
    "uid": "3651768523",
    "mall": "지마켓",
@@ -1664,32 +1677,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/2/3/2/5/3/JXFSG/9735223253_244444588.webp",
    "sentAt": "2026-12-10T15:08:01.062+09:00",
    "link": "http://app.ac/ojpIvPa23"
-  },
-  {
-   "uid": "8636380289",
-   "mall": "토스쇼핑",
-   "title": "한울 매일 아침 든든한 가뿐 고구마, 560g, 1봉",
-   "price": 9900,
-   "image": "https://shopping.toss.im/live/taca/ai/v2/ZDYxOWQy/QUpuYW5iWlROR3hKSkt2VVM4dHhkTGF5bGxac1VqaXEwcGx2VlNoTGJKckw.png",
-   "sentAt": "2026-12-10T14:11:05.722+09:00",
-   "saving": 25,
-   "baseline": 13210,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 1768
-   },
-   "check": {
-    "market": 13210,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 13210
-    }
-   ],
-   "link": "https://toss.im/_m/999vBr8h"
   }
  ]
 }
