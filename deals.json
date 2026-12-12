@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-12T09:31:39.254+09:00",
+ "updated": "2026-12-12T09:36:21.341+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8820153418",
+   "mall": "쿠팡",
+   "title": "토레타 무라벨 이온음료, 340ml, 20개",
+   "price": 12460,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/60e2/371236cf8f80dafb32d5de8e9c0b451aafaac9ec374992cfa978595cc77e.png",
+   "sentAt": "2026-12-12T09:36:20.718+09:00",
+   "saving": 23,
+   "baseline": 16200,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 623
+   },
+   "check": {
+    "market": 16200,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 16200
+    }
+   ],
+   "link": "https://link.coupang.com/a/giLIMNKeMS"
+  },
   {
    "uid": "6443661330",
    "mall": "쿠팡",
@@ -1846,15 +1872,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4529701370"
-  },
-  {
-   "uid": "2205185721",
-   "mall": "토스쇼핑",
-   "title": "햅푸드 구운계란, 대란, 30구, 2개",
-   "price": 10300,
-   "image": "https://shopping.toss.im/live/taca/ai/NzRhZWQ5/QU0rWlphMWxqamI5WkQyYVNaSjVpWEQyVWRoeXg4bk01N094enNGTSthZUI.png",
-   "sentAt": "2026-12-10T12:02:07.958+09:00",
-   "link": "https://toss.shopping/_m/DK23L3qj"
   }
  ]
 }
