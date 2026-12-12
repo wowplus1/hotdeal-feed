@@ -1,7 +1,56 @@
 {
- "updated": "2026-12-12T18:04:11.717+09:00",
+ "updated": "2026-12-12T18:27:06.786+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7266936206",
+   "mall": "지마켓",
+   "title": "올가니카 타미리 프렌치스프 토마토 200g x 5팩",
+   "price": 14610,
+   "image": "https://gdimg.gmarket.co.kr/4843949853/goodsimage",
+   "sentAt": "2026-12-12T18:27:06.063+09:00",
+   "saving": 33,
+   "baseline": 21900,
+   "baselineNote": "최근 한 달 시세 · 30곳",
+   "unit": {
+    "label": "개당",
+    "value": 2922
+   },
+   "check": {
+    "market": 21900,
+    "malls": 30
+   },
+   "hist": {
+    "months": 1,
+    "cheaper": true,
+    "low": 19280
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 30곳",
+     "price": 21900
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-09",
+     "p": 25800
+    },
+    {
+     "m": "26-10",
+     "p": 19280
+    },
+    {
+     "m": "26-11",
+     "p": 19280
+    },
+    {
+     "m": "26-12",
+     "p": 21900
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4843949853"
+  },
   {
    "uid": "6902070001",
    "mall": "쿠팡",
@@ -1622,15 +1671,6 @@
     "value": 638
    },
    "link": "https://link.coupang.com/a/jmPkXUnAQu"
-  },
-  {
-   "uid": "9908035844",
-   "mall": "지마켓",
-   "title": "ASUS STRIX B860-G GAMING WIFI",
-   "price": 244150,
-   "image": "https://gdimg.gmarket.co.kr/4295563754/goodsimage",
-   "sentAt": "2026-12-10T19:02:12.130+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4295563754"
   }
  ]
 }
