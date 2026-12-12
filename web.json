@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-12T00:52:27.772+09:00",
+ "updated": "2026-12-12T22:37:54.383+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "3447375066",
+   "mall": "쿠팡",
+   "title": "나랑드사이다 제로 파인애플 245ml 60개",
+   "price": 19770,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/735464847943730-ab00cade-774a-47c5-b2fd-213fc94b2eb4.jpg",
+   "sentAt": "2026-12-12T22:37:54.383+09:00",
+   "saving": 25,
+   "baseline": 26500,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 330
+   },
+   "check": {
+    "market": 26500,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 26500
+    }
+   ],
+   "link": "https://link.coupang.com/a/jqk3HW3dy8",
+   "web": true
+  },
   {
    "uid": "6906360849",
    "mall": "쿠팡",
@@ -11685,111 +11712,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/imFc4Y1bRA",
-   "web": true
-  },
-  {
-   "uid": "6414243934",
-   "mall": "롯데온",
-   "title": "케라시스 클리닉 샴푸 980ml 3개 골라담기 + 180ml 미니어처 증정",
-   "price": 11660,
-   "image": "https://contents.lotteon.com/itemimage/20261109090344/LO/28/11/93/33/89/_2/81/19/33/39/0/LO2811933389_2811933390_1.jpg",
-   "sentAt": "2026-11-16T18:28:13.217+09:00",
-   "saving": 18,
-   "baseline": 14210,
-   "baselineNote": "17곳 중 최저 · 무료배송",
-   "check": {
-    "market": 14210,
-    "malls": 17,
-    "ship": 0
-   },
-   "comps": [
-    {
-     "name": "17곳 중 최저 · 무료배송",
-     "price": 14210
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-05",
-     "p": 16915
-    },
-    {
-     "m": "26-06",
-     "p": 14497
-    },
-    {
-     "m": "26-07",
-     "p": 13653
-    },
-    {
-     "m": "26-08",
-     "p": 14310
-    },
-    {
-     "m": "26-09",
-     "p": 12040
-    },
-    {
-     "m": "26-10",
-     "p": 12040
-    },
-    {
-     "m": "26-11",
-     "p": 12040
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "옥션",
-     "code": "EE715",
-     "id": "F616833345",
-     "price": 14210,
-     "ship": 0
-    },
-    {
-     "mall": "G마켓",
-     "code": "EE128",
-     "id": "4780494899",
-     "price": 14210,
-     "ship": 0
-    },
-    {
-     "mall": "SSG.COM",
-     "code": "TN118",
-     "id": "1000825407617",
-     "price": 14564,
-     "ship": 0
-    },
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "9335776000",
-     "price": 14880,
-     "ship": 0
-    },
-    {
-     "mall": "신세계몰",
-     "code": "ED901",
-     "id": "1000825407617",
-     "price": 15660,
-     "ship": 0
-    },
-    {
-     "mall": "이마트몰",
-     "code": "EE311",
-     "id": "1000825407617",
-     "price": 15660,
-     "ship": 0
-    },
-    {
-     "mall": "롯데ON",
-     "code": "EE309",
-     "id": "LO2810970634",
-     "price": 17980,
-     "ship": 0
-    }
-   ],
-   "link": "http://app.ac/Itn5BVM83",
    "web": true
   }
  ]
