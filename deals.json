@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-12T20:01:22.370+09:00",
+ "updated": "2026-12-12T20:03:58.061+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3421563148",
+   "mall": "쿠팡",
+   "title": "하늘보리 유기농 차, 200ml, 24개",
+   "price": 11970,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/5bbd/1c9f1af1645431da7a4c64308f1e1ec9b74746dee8965880421d1065c0a4.jpg",
+   "sentAt": "2026-12-12T20:03:57.387+09:00",
+   "saving": 35,
+   "baseline": 18450,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 499
+   },
+   "check": {
+    "market": 18450,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 18450
+    }
+   ],
+   "link": "https://link.coupang.com/a/gREPNUExMG"
+  },
   {
    "uid": "2771882521",
    "mall": "쿠팡",
@@ -1667,19 +1693,6 @@
     "value": 2416
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4460623265"
-  },
-  {
-   "uid": "5369797054",
-   "mall": "토스쇼핑",
-   "title": "스냅픽 블랙 트러플 하몽 크래커, 1.16kg, 1개",
-   "price": 6430,
-   "image": "https://shopping.toss.im/live/temp/2026-10-07/3056425d-8c0e-4d8f-a96b-5f766ad97967.png",
-   "sentAt": "2026-12-10T20:02:30.424+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 554
-   },
-   "link": "https://toss.shopping/_m/Fz2HjThv"
   }
  ]
 }
