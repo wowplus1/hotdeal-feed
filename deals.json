@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-12T10:01:54.435+09:00",
+ "updated": "2026-12-12T10:17:04.306+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3597520309",
+   "mall": "지마켓",
+   "title": "연육 85% 밀가루 없는 국대어묵탕 230g X 5팩",
+   "price": 11920,
+   "image": "https://gdimg.gmarket.co.kr/4695668574/goodsimage",
+   "sentAt": "2026-12-12T10:17:03.528+09:00",
+   "saving": 28,
+   "baseline": 16650,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2384
+   },
+   "check": {
+    "market": 16650,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 16650
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4695668574"
+  },
   {
    "uid": "4408864414",
    "mall": "지마켓",
@@ -1787,19 +1813,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/9aV1mYyz"
-  },
-  {
-   "uid": "6957217981",
-   "mall": "토스쇼핑",
-   "title": "농심 사천 짜파게티 큰사발, 115g, 16개",
-   "price": 9570,
-   "image": "https://shopping.toss.im/14a/live/product/840479173/14a6ca0e-01d8-4d60-a97e-227f4ec75fd2.jpg",
-   "sentAt": "2026-12-10T12:54:19.498+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 598
-   },
-   "link": "https://toss.shopping/_m/L34ZGDb4"
   }
  ]
 }
