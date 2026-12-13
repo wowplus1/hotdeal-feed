@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-13T12:05:04.557+09:00",
+ "updated": "2026-12-13T12:07:08.062+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2048690713",
+   "mall": "지마켓",
+   "title": "시리얼 콘푸로스트 다크초코 550g x 3개 + 쿠키앤크림 60g",
+   "price": 12730,
+   "image": "https://gdimg.gmarket.co.kr/3886381030/goodsimage",
+   "sentAt": "2026-12-13T12:07:07.529+09:00",
+   "saving": 20,
+   "baseline": 15960,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 15960,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 15960
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=3886381030"
+  },
   {
    "uid": "9101713897",
    "mall": "토스쇼핑",
@@ -1592,15 +1614,6 @@
     }
    ],
    "link": "https://toss.im/_m/XJIBfwO5"
-  },
-  {
-   "uid": "7886235444",
-   "mall": "지마켓",
-   "title": "베르데 엑스트라 버진 핸드피킹 올리브오일 1000ml",
-   "price": 19950,
-   "image": "https://gdimg.gmarket.co.kr/4580267746/goodsimage",
-   "sentAt": "2026-12-11T11:01:33.300+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4580267746"
   }
  ]
 }
