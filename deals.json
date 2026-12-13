@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T09:06:43.592+09:00",
+ "updated": "2026-12-13T09:42:19.822+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5077913897",
+   "mall": "토스쇼핑",
+   "title": "동아 나랑드사이다 제로 파인애플, 245ml, 30캔",
+   "price": 7200,
+   "image": "https://shopping.toss.im/a6c/live/product/772122991/a6c90687-9ce7-47ee-b4bd-9baaa222cc62.jpg",
+   "sentAt": "2026-12-13T09:42:18.763+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 240
+   },
+   "link": "https://toss.shopping/_m/rA2oSZ4k"
+  },
   {
    "uid": "7061500286",
    "mall": "GS SHOP",
@@ -1520,87 +1533,6 @@
     "value": 2867
    },
    "link": "https://toss.shopping/_m/dQNTuMSf"
-  },
-  {
-   "uid": "9619858317",
-   "mall": "쿠팡",
-   "title": "엠앤엠즈 밀크 픽앤믹스 초콜릿, 337.5g, 1개",
-   "price": 9010,
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/0ebd/baa69dcd5dc1731003c7f1ecdfabc812f3d5e8525f76ae52d382d3783158.jpg",
-   "sentAt": "2026-12-11T08:11:17.652+09:00",
-   "saving": 28,
-   "baseline": 12470,
-   "baselineNote": "122곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 2670
-   },
-   "check": {
-    "market": 12470,
-    "malls": 122
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 12150
-   },
-   "comps": [
-    {
-     "name": "122곳 중 최저",
-     "price": 12470
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 14370
-    },
-    {
-     "m": "26-02",
-     "p": 13530
-    },
-    {
-     "m": "26-03",
-     "p": 13530
-    },
-    {
-     "m": "26-04",
-     "p": 13530
-    },
-    {
-     "m": "26-05",
-     "p": 14810
-    },
-    {
-     "m": "26-06",
-     "p": 14810
-    },
-    {
-     "m": "26-07",
-     "p": 14000
-    },
-    {
-     "m": "26-08",
-     "p": 14640
-    },
-    {
-     "m": "26-09",
-     "p": 14640
-    },
-    {
-     "m": "26-10",
-     "p": 14470
-    },
-    {
-     "m": "26-11",
-     "p": 12150
-    },
-    {
-     "m": "26-12",
-     "p": 12400
-    }
-   ],
-   "link": "https://link.coupang.com/a/f9zn55DdSe"
   }
  ]
 }
