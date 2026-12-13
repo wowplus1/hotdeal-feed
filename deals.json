@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T17:02:28.058+09:00",
+ "updated": "2026-12-13T18:04:23.743+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6578266044",
+   "mall": "쿠팡",
+   "title": "이니스프리 레티놀 그린티 PDRN 스킨부스터 앰플, 25ml, 4개 35,480원",
+   "price": 35480,
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/02/04/10/3/831d8b8c-9b38-4408-9d51-7e7be2df2475.jpg",
+   "sentAt": "2026-12-13T18:04:22.750+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 8870
+   },
+   "link": "https://link.coupang.com/a/jrGnI3u72W"
+  },
   {
    "uid": "8570793257",
    "mall": "쿠팡",
@@ -1382,15 +1395,6 @@
     }
    ],
    "link": "http://app.ac/eAG6JK583"
-  },
-  {
-   "uid": "8876032819",
-   "mall": "11번가",
-   "title": "PN풍년 마레 데이즐리 28cm 프라이팬",
-   "price": 14960,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/7/8/0/7/0/zBMsa/8236278070_242485193.webp",
-   "sentAt": "2026-12-11T13:02:49.017+09:00",
-   "link": "http://app.ac/qtV82XM43"
   }
  ]
 }
