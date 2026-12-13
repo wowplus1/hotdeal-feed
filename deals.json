@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T15:04:33.118+09:00",
+ "updated": "2026-12-13T16:02:24.768+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3619628313",
+   "mall": "11번가",
+   "title": "HACCP 구운란 대란 구운 계란 60구",
+   "price": 13800,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9780016163/B.webp?22469470",
+   "sentAt": "2026-12-13T16:02:24.073+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 230
+   },
+   "link": "http://app.ac/3jpR8ua03"
+  },
   {
    "uid": "3388750818",
    "mall": "지마켓",
@@ -1374,19 +1387,6 @@
     }
    ],
    "link": "http://app.ac/JEwDudS73"
-  },
-  {
-   "uid": "9832234124",
-   "mall": "11번가",
-   "title": "청우 오즈랜드 유자치즈케익 608g /국산 유자쨈듬뿍/ 촉촉상큼 디저트케익",
-   "price": 10500,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/7/4/3/1/2/3/CgLCc/8414743123_B.webp",
-   "sentAt": "2026-12-11T12:03:03.525+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1727
-   },
-   "link": "http://app.ac/7AVR98573"
   }
  ]
 }
