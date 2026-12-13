@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T12:07:08.062+09:00",
+ "updated": "2026-12-13T13:01:53.969+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3893167793",
+   "mall": "지마켓",
+   "title": "제주 한돈 암돼지 냉장 목살 1kg",
+   "price": 18960,
+   "image": "https://gdimg.gmarket.co.kr/4208390805/goodsimage",
+   "sentAt": "2026-12-13T13:01:53.180+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1896
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4208390805"
+  },
   {
    "uid": "2048690713",
    "mall": "지마켓",
@@ -1533,87 +1546,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/R3yL9rKC"
-  },
-  {
-   "uid": "2532329455",
-   "mall": "토스쇼핑",
-   "title": "제주 삼다수, 라벨 랜덤, 2L, 12병",
-   "price": 6260,
-   "image": "https://shopping.toss.im/live/taca/ai/NjNiNTlm/ZU9ZUzlFZmo3NFg4RDZoNERXbVhhL3EwMEphVGtCYWxaUFRxVnF0U0pTaz0.png",
-   "sentAt": "2026-12-11T11:11:56.352+09:00",
-   "saving": 44,
-   "baseline": 11160,
-   "baselineNote": "94곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 522
-   },
-   "check": {
-    "market": 11160,
-    "malls": 94
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 8740
-   },
-   "comps": [
-    {
-     "name": "94곳 중 최저",
-     "price": 11160
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 8760
-    },
-    {
-     "m": "26-02",
-     "p": 9260
-    },
-    {
-     "m": "26-03",
-     "p": 8740
-    },
-    {
-     "m": "26-04",
-     "p": 9260
-    },
-    {
-     "m": "26-05",
-     "p": 10110
-    },
-    {
-     "m": "26-06",
-     "p": 10110
-    },
-    {
-     "m": "26-07",
-     "p": 10670
-    },
-    {
-     "m": "26-08",
-     "p": 10660
-    },
-    {
-     "m": "26-09",
-     "p": 11530
-    },
-    {
-     "m": "26-10",
-     "p": 11160
-    },
-    {
-     "m": "26-11",
-     "p": 12030
-    },
-    {
-     "m": "26-12",
-     "p": 11160
-    }
-   ],
-   "link": "https://toss.im/_m/XJIBfwO5"
   }
  ]
 }
