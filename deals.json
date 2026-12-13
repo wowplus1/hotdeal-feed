@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T10:46:51.577+09:00",
+ "updated": "2026-12-13T11:04:02.206+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8488089014",
+   "mall": "쿠팡",
+   "title": "팬틴 프레스티지 데미지 리페어 캡슐 트리트먼트 튜브 300ml 3개 9,900원",
+   "price": 9900,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/20/11/8/5d78e0e9-d9df-4de2-add6-47624f17000c.jpg",
+   "sentAt": "2026-12-13T11:04:01.685+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3300
+   },
+   "link": "https://link.coupang.com/a/jrcmVgbhZs"
+  },
   {
    "uid": "6445924169",
    "mall": "지마켓",
@@ -1516,32 +1529,6 @@
    "image": "https://gdimg.gmarket.co.kr/1593713785/goodsimage",
    "sentAt": "2026-12-11T10:03:22.407+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1593713785"
-  },
-  {
-   "uid": "1228525998",
-   "mall": "지마켓",
-   "title": "부산 다대포 꼬치어묵 40개",
-   "price": 11900,
-   "image": "https://gdimg.gmarket.co.kr/2258499382/goodsimage",
-   "sentAt": "2026-12-11T09:32:42.710+09:00",
-   "saving": 22,
-   "baseline": 15260,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 298
-   },
-   "check": {
-    "market": 15260,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 15260
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2258499382"
   }
  ]
 }
