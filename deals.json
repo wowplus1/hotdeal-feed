@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-13T13:01:53.969+09:00",
+ "updated": "2026-12-13T13:23:10.315+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3818572031",
+   "mall": "쿠팡",
+   "title": "아이시스 무라벨 eco 생수 2l 24개",
+   "price": 10750,
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/17588242154515-83ed82a3-bb3f-4664-b7d0-54b4cc0f8afe.jpg",
+   "sentAt": "2026-12-13T13:23:09.559+09:00",
+   "saving": 20,
+   "baseline": 13520,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 448
+   },
+   "check": {
+    "market": 13520,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 13520
+    }
+   ],
+   "link": "https://link.coupang.com/a/jrmiDxf6wC"
+  },
   {
    "uid": "3893167793",
    "mall": "지마켓",
@@ -1465,87 +1491,6 @@
     }
    ],
    "link": "https://toss.im/_m/RW4nJIrB"
-  },
-  {
-   "uid": "9690328160",
-   "mall": "토스쇼핑",
-   "title": "오리온 오징어땅콩, 98g, 16개",
-   "price": 10090,
-   "image": "https://shopping.toss.im/live/temp/2026-07-03/b64c2d03-336f-4e7f-8714-a23e13302017.jpeg",
-   "sentAt": "2026-12-11T11:16:04.719+09:00",
-   "saving": 34,
-   "baseline": 15210,
-   "baselineNote": "961곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 631
-   },
-   "check": {
-    "market": 15210,
-    "malls": 961
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 11230
-   },
-   "comps": [
-    {
-     "name": "961곳 중 최저",
-     "price": 15210
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 14750
-    },
-    {
-     "m": "26-02",
-     "p": 13900
-    },
-    {
-     "m": "26-03",
-     "p": 11230
-    },
-    {
-     "m": "26-04",
-     "p": 14750
-    },
-    {
-     "m": "26-05",
-     "p": 14780
-    },
-    {
-     "m": "26-06",
-     "p": 14780
-    },
-    {
-     "m": "26-07",
-     "p": 15200
-    },
-    {
-     "m": "26-08",
-     "p": 15540
-    },
-    {
-     "m": "26-09",
-     "p": 15710
-    },
-    {
-     "m": "26-10",
-     "p": 15210
-    },
-    {
-     "m": "26-11",
-     "p": 15720
-    },
-    {
-     "m": "26-12",
-     "p": 15210
-    }
-   ],
-   "link": "https://toss.shopping/_m/R3yL9rKC"
   }
  ]
 }
