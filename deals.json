@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-13T16:17:22.710+09:00",
+ "updated": "2026-12-13T17:02:28.058+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8570793257",
+   "mall": "쿠팡",
+   "title": "조지아 블랙 무라벨 커피, 370ml, 20개",
+   "price": 15060,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/129299413373747-329dd76d-4db8-417c-b8ac-4b62ff55c1d1.jpg",
+   "sentAt": "2026-12-13T17:02:27.435+09:00",
+   "saving": 36,
+   "baseline": 23670,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 753
+   },
+   "check": {
+    "market": 23670,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 23670
+    }
+   ],
+   "link": "https://link.coupang.com/a/gwhWYW2f3k"
+  },
   {
    "uid": "6517347518",
    "mall": "쿠팡",
@@ -1365,32 +1391,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/7/8/0/7/0/zBMsa/8236278070_242485193.webp",
    "sentAt": "2026-12-11T13:02:49.017+09:00",
    "link": "http://app.ac/qtV82XM43"
-  },
-  {
-   "uid": "2395801010",
-   "mall": "지마켓",
-   "title": "제주도 노지 귤 대과 10kg",
-   "price": 8200,
-   "image": "https://gdimg.gmarket.co.kr/4566600754/goodsimage",
-   "sentAt": "2026-12-11T12:18:46.653+09:00",
-   "saving": 31,
-   "baseline": 11810,
-   "baselineNote": "48곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 82
-   },
-   "check": {
-    "market": 11810,
-    "malls": 48
-   },
-   "comps": [
-    {
-     "name": "48곳 중 최저",
-     "price": 11810
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4566600754"
   }
  ]
 }
