@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T13:23:10.315+09:00",
+ "updated": "2026-12-13T14:00:46.564+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7088974421",
+   "mall": "쿠팡",
+   "title": "오레오 민트초코 샌드위치 쿠키, 80g, 6개",
+   "price": 5810,
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/228237793598821-9113cb46-dd1b-47fa-9fa3-8af9207cd2bc.jpg",
+   "sentAt": "2026-12-13T14:00:45.950+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 968
+   },
+   "link": "https://link.coupang.com/a/jro1CJAcKG"
+  },
   {
    "uid": "3818572031",
    "mall": "쿠팡",
@@ -1410,87 +1423,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4895036223"
-  },
-  {
-   "uid": "6515146433",
-   "mall": "토스쇼핑",
-   "title": "멈칫 섬유향수, 소프트블루솝, 250ml, 2개",
-   "price": 9090,
-   "image": "https://shopping.toss.im/live/taca/ai/MTFiOTYy/QVBmMEI4VGVqdy9GWGcvMEhJanpDdVBjODV4ai84eXI3MUFVZHp4UkZQMGM.png",
-   "sentAt": "2026-12-11T11:17:22.642+09:00",
-   "saving": 48,
-   "baseline": 17550,
-   "baselineNote": "37곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 4545
-   },
-   "check": {
-    "market": 17550,
-    "malls": 37
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 15240
-   },
-   "comps": [
-    {
-     "name": "37곳 중 최저",
-     "price": 17550
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 22760
-    },
-    {
-     "m": "26-02",
-     "p": 22900
-    },
-    {
-     "m": "26-03",
-     "p": 18160
-    },
-    {
-     "m": "26-04",
-     "p": 18920
-    },
-    {
-     "m": "26-05",
-     "p": 20070
-    },
-    {
-     "m": "26-06",
-     "p": 21200
-    },
-    {
-     "m": "26-07",
-     "p": 18520
-    },
-    {
-     "m": "26-08",
-     "p": 18520
-    },
-    {
-     "m": "26-09",
-     "p": 18520
-    },
-    {
-     "m": "26-10",
-     "p": 15240
-    },
-    {
-     "m": "26-11",
-     "p": 15240
-    },
-    {
-     "m": "26-12",
-     "p": 17550
-    }
-   ],
-   "link": "https://toss.im/_m/RW4nJIrB"
   }
  ]
 }
