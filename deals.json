@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T21:04:20.281+09:00",
+ "updated": "2026-12-14T07:12:06.248+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1365925506",
+   "mall": "쿠팡",
+   "title": "미닛메이드 레몬에이드 탄산음료, 355ml, 24개",
+   "price": 10670,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/03/20/10/8/ff0ae358-aeaa-47bd-9ecf-d984bc25fac7.jpg",
+   "sentAt": "2026-12-14T07:12:05.478+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 445
+   },
+   "link": "https://link.coupang.com/a/gnMUBIQLoy"
+  },
   {
    "uid": "5479258947",
    "mall": "쿠팡",
@@ -1408,19 +1421,6 @@
     "value": 505
    },
    "link": "https://toss.shopping/_m/dF3dwcrk"
-  },
-  {
-   "uid": "9738017689",
-   "mall": "롯데온",
-   "title": "통영 겨울별미 싱싱한 생물 홍합 5kg",
-   "price": 9970,
-   "image": "https://contents.lotteon.com/itemimage/20261211135331/LO/28/36/76/90/00/_2/83/67/69/00/1/LO2836769000_2836769001_1.jpg",
-   "sentAt": "2026-12-11T15:02:49.058+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 199
-   },
-   "link": "http://app.ac/wjp2zia73"
   }
  ]
 }
