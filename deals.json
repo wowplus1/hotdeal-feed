@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-13T10:01:59.118+09:00",
+ "updated": "2026-12-13T10:22:26.228+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3080916019",
+   "mall": "토스쇼핑",
+   "title": "더 빅토리아, 플레인, 500ml, 20개",
+   "price": 4950,
+   "image": "https://shopping.toss.im/live/taca/ai/NWQ4OTBi/QU0zanR1dTNHOGtrTjRQc1REOUxiWWVTdkVzUWJVU1NiRzlrdG14TlpNMlQ.png",
+   "sentAt": "2026-12-13T10:22:25.422+09:00",
+   "saving": 43,
+   "baseline": 8670,
+   "baselineNote": "526곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 248
+   },
+   "check": {
+    "market": 8670,
+    "malls": 526
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 6580
+   },
+   "comps": [
+    {
+     "name": "526곳 중 최저",
+     "price": 8670
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 8900
+    },
+    {
+     "m": "26-02",
+     "p": 8240
+    },
+    {
+     "m": "26-03",
+     "p": 6580
+    },
+    {
+     "m": "26-04",
+     "p": 8900
+    },
+    {
+     "m": "26-05",
+     "p": 7630
+    },
+    {
+     "m": "26-06",
+     "p": 7630
+    },
+    {
+     "m": "26-07",
+     "p": 8330
+    },
+    {
+     "m": "26-08",
+     "p": 8300
+    },
+    {
+     "m": "26-09",
+     "p": 8670
+    },
+    {
+     "m": "26-10",
+     "p": 8670
+    },
+    {
+     "m": "26-11",
+     "p": 8420
+    },
+    {
+     "m": "26-12",
+     "p": 8670
+    }
+   ],
+   "link": "https://toss.im/_m/b4clEvSy"
+  },
   {
    "uid": "3549089821",
    "mall": "롯데온",
@@ -1516,19 +1597,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jnKcQtLH2G"
-  },
-  {
-   "uid": "3142387701",
-   "mall": "지마켓",
-   "title": "국내산 2026년 햇 곱창김 100장 400g 내외",
-   "price": 18360,
-   "image": "https://gdimg.gmarket.co.kr/4566339757/goodsimage",
-   "sentAt": "2026-12-11T09:02:57.263+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 184
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4566339757"
   }
  ]
 }
