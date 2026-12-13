@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-13T18:42:24.140+09:00",
+ "updated": "2026-12-13T19:07:59.147+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2234264531",
+   "mall": "지마켓",
+   "title": "김정문알로에 큐어 안티에이징 크림 50ml 큐어 플러스 크림 80g",
+   "price": 15700,
+   "image": "https://gdimg.gmarket.co.kr/4908147693/goodsimage",
+   "sentAt": "2026-12-13T19:07:58.379+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4908147693"
+  },
   {
    "uid": "2141360405",
    "mall": "토스쇼핑",
@@ -1488,19 +1497,6 @@
     "value": 2900
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4648010851"
-  },
-  {
-   "uid": "8243162367",
-   "mall": "지마켓",
-   "title": "프로틴 그래놀라 쉐이크 초코맛 50g x 12개",
-   "price": 13990,
-   "image": "https://gdimg.gmarket.co.kr/3242048515/goodsimage",
-   "sentAt": "2026-12-11T13:42:26.588+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1166
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3242048515"
   }
  ]
 }
