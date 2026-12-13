@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-14T07:12:06.248+09:00",
+ "updated": "2026-12-14T07:32:49.141+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8528673044",
+   "mall": "쿠팡",
+   "title": "닥터지 레드 블레미쉬 오일 컨트롤 페이퍼 70매입 2개",
+   "price": 4000,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/69367606602812-d8d44463-ec3b-4737-9893-be69b16ebbce.jpg",
+   "sentAt": "2026-12-14T07:32:48.331+09:00",
+   "link": "https://link.coupang.com/a/jsCb308Q0a"
+  },
   {
    "uid": "1365925506",
    "mall": "쿠팡",
@@ -1408,19 +1417,6 @@
    "image": "https://gdimg.gmarket.co.kr/4640894546/goodsimage",
    "sentAt": "2026-12-11T16:01:33.373+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4640894546"
-  },
-  {
-   "uid": "1851779092",
-   "mall": "토스쇼핑",
-   "title": "동원 보성녹차, 1.5L, 12개",
-   "price": 6060,
-   "image": "https://shopping.toss.im/live/temp/2026-06-16/f44460e3-f0bd-475a-ab6d-bc56bd948106.jpeg",
-   "sentAt": "2026-12-11T15:46:59.210+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 505
-   },
-   "link": "https://toss.shopping/_m/dF3dwcrk"
   }
  ]
 }
