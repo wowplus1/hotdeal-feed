@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-13T01:27:43.554+09:00",
+ "updated": "2026-12-13T11:03:57.397+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "9974425278",
+   "mall": "지마켓",
+   "title": "크리넥스 3겹 순수소프트 다이노탱 25M 24롤 2팩 휴지",
+   "price": 20496,
+   "image": "https://gdimg.gmarket.co.kr/4456500051/goodsimage",
+   "sentAt": "2026-12-13T11:03:57.397+09:00",
+   "saving": 15,
+   "baseline": 24210,
+   "baselineNote": "50곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 10248
+   },
+   "check": {
+    "market": 24210,
+    "malls": 50
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 22930
+   },
+   "comps": [
+    {
+     "name": "50곳 중 최저",
+     "price": 24210
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 23460
+    },
+    {
+     "m": "26-02",
+     "p": 23600
+    },
+    {
+     "m": "26-03",
+     "p": 22930
+    },
+    {
+     "m": "26-04",
+     "p": 24030
+    },
+    {
+     "m": "26-05",
+     "p": 24840
+    },
+    {
+     "m": "26-06",
+     "p": 27120
+    },
+    {
+     "m": "26-07",
+     "p": 24210
+    },
+    {
+     "m": "26-08",
+     "p": 24210
+    },
+    {
+     "m": "26-09",
+     "p": 24160
+    },
+    {
+     "m": "26-10",
+     "p": 23960
+    },
+    {
+     "m": "26-11",
+     "p": 24570
+    },
+    {
+     "m": "26-12",
+     "p": 24210
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4456500051",
+   "web": true
+  },
   {
    "uid": "9658370370",
    "mall": "쿠팡",
@@ -11536,64 +11618,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iJZN4wV1TE",
-   "web": true
-  },
-  {
-   "uid": "8534946572",
-   "mall": "쿠팡",
-   "title": "하이뮨 프로틴 울트라 블랙초코, 400ml, 6개",
-   "price": 13800,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/05/19/17/9/f9c15860-0166-4a33-bb29-36feb1f92d4d.jpg",
-   "sentAt": "2026-11-16T22:23:37.827+09:00",
-   "saving": 40,
-   "baseline": 23000,
-   "baselineNote": "18곳 중 최저 · 무료배송",
-   "unit": {
-    "label": "개당",
-    "value": 2300
-   },
-   "check": {
-    "market": 23000,
-    "malls": 18,
-    "ship": 0
-   },
-   "comps": [
-    {
-     "name": "18곳 중 최저 · 무료배송",
-     "price": 23000
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "9460821740",
-     "price": 23000,
-     "ship": 0
-    },
-    {
-     "mall": "롯데ON",
-     "code": "EE309",
-     "id": "LO2688268180",
-     "price": 23400,
-     "ship": 0
-    },
-    {
-     "mall": "옥션",
-     "code": "EE715",
-     "id": "F574527101",
-     "price": 24550,
-     "ship": 0
-    },
-    {
-     "mall": "G마켓",
-     "code": "EE128",
-     "id": "4766486757",
-     "price": 24560,
-     "ship": 0
-    }
-   ],
-   "link": "https://link.coupang.com/a/hQ438EgldQ",
    "web": true
   }
  ]
