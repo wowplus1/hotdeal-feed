@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-13T19:07:59.147+09:00",
+ "updated": "2026-12-13T20:07:48.118+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5048181371",
+   "mall": "지마켓",
+   "title": "팸퍼스 기저귀 3박스 골라담기 모음딜+신세계5천원+세타필베이비크림10gx6개+체험팩24매증정",
+   "price": 190710,
+   "image": "https://gdimg.gmarket.co.kr/2104209006/goodsimage",
+   "sentAt": "2026-12-13T20:07:47.269+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2104209006"
+  },
   {
    "uid": "2234264531",
    "mall": "지마켓",
@@ -1484,19 +1493,6 @@
     }
    ],
    "link": "https://hotdeal.best/4249929256?utm_source=kakao"
-  },
-  {
-   "uid": "3101994489",
-   "mall": "지마켓",
-   "title": "국내산 한돈 앞다리 500g 500g 수육용",
-   "price": 14500,
-   "image": "https://gdimg.gmarket.co.kr/4648010851/goodsimage",
-   "sentAt": "2026-12-11T14:03:31.792+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 2900
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4648010851"
   }
  ]
 }
