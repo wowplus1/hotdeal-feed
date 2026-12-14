@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-14T10:01:47.522+09:00",
+ "updated": "2026-12-14T10:12:22.080+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8644519693",
+   "mall": "쿠팡",
+   "title": "LED 동작감지 센서등 2개",
+   "price": 7800,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/034a/5f2bf2a97aaebea9deb6041140ddbcb9e6a6bbf00ae3b7a9a327bcfed807.png",
+   "sentAt": "2026-12-14T10:12:21.373+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3900
+   },
+   "link": "https://link.coupang.com/a/jsNyTs0l7Q"
+  },
   {
    "uid": "2822261457",
    "mall": "지마켓",
@@ -1561,19 +1574,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/8/1/1/4/0/6/rNfVa/9821811406_B.webp",
    "sentAt": "2026-12-11T20:22:49.015+09:00",
    "link": "http://app.ac/Q3CnUcJ83"
-  },
-  {
-   "uid": "9344382943",
-   "mall": "지마켓",
-   "title": "국내산 고당도 샤인머스켓 2kg",
-   "price": 9900,
-   "image": "https://gdimg.gmarket.co.kr/4929659048/goodsimage",
-   "sentAt": "2026-12-11T19:02:28.702+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 495
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4929659048"
   }
  ]
 }
