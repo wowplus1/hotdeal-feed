@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-14T17:37:00.224+09:00",
+ "updated": "2026-12-14T18:16:34.769+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2238495345",
+   "mall": "지마켓",
+   "title": "심명진 국산 민물장어 자포니카 손질 초벌 순살",
+   "price": 17720,
+   "image": "https://gdimg.gmarket.co.kr/3954565886/goodsimage",
+   "sentAt": "2026-12-14T18:16:33.985+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=3954565886"
+  },
   {
    "uid": "4292171372",
    "mall": "지마켓",
@@ -1820,19 +1829,6 @@
    "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2706440836138678-14392c1c-71af-4fec-9132-91948db8d68a.jpg",
    "sentAt": "2026-12-12T14:04:23.582+09:00",
    "link": "https://link.coupang.com/a/g3GNgmv2PI"
-  },
-  {
-   "uid": "5353655499",
-   "mall": "쿠팡",
-   "title": "야미 스테비아 대추방울토마토, 1kg 6,640원",
-   "price": 6640,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/441048459717870-f5dc6bbf-62b2-49e1-b5fc-4f8e691f228a.jpg",
-   "sentAt": "2026-12-12T13:03:49.674+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 664
-   },
-   "link": "https://link.coupang.com/a/jpF2ryeWuO"
   }
  ]
 }
