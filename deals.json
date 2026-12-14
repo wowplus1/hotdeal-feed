@@ -1,7 +1,76 @@
 {
- "updated": "2026-12-14T08:46:41.630+09:00",
+ "updated": "2026-12-14T09:12:16.794+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5457486529",
+   "mall": "쿠팡",
+   "title": "정발 레노버 리전 Y700 5세대 RAM 12GB 화이트",
+   "price": 765620,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/334978051918418-eec17672-8627-414b-a5af-4ab0c4a78ee6.jpg",
+   "sentAt": "2026-12-14T09:12:16.212+09:00",
+   "saving": 23,
+   "baseline": 999000,
+   "baselineNote": "60곳 중 최저",
+   "check": {
+    "market": 999000,
+    "malls": 60
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 912000
+   },
+   "comps": [
+    {
+     "name": "60곳 중 최저",
+     "price": 999000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-03",
+     "p": 999000
+    },
+    {
+     "m": "26-04",
+     "p": 988690
+    },
+    {
+     "m": "26-05",
+     "p": 985400
+    },
+    {
+     "m": "26-06",
+     "p": 912000
+    },
+    {
+     "m": "26-07",
+     "p": 937830
+    },
+    {
+     "m": "26-08",
+     "p": 998850
+    },
+    {
+     "m": "26-09",
+     "p": 988810
+    },
+    {
+     "m": "26-10",
+     "p": 958000
+    },
+    {
+     "m": "26-11",
+     "p": 975930
+    },
+    {
+     "m": "26-12",
+     "p": 999000
+    }
+   ],
+   "link": "https://link.coupang.com/a/jsJgZylFBY"
+  },
   {
    "uid": "7179193024",
    "mall": "지마켓",
@@ -1408,19 +1477,6 @@
     "value": 628
    },
    "link": "http://app.ac/ltnk76M43"
-  },
-  {
-   "uid": "8465611540",
-   "mall": "토스쇼핑",
-   "title": "Bhc 뿌링팝콘, 60g, 12봉",
-   "price": 7750,
-   "image": "https://shopping.toss.im/live/temp/2026-12-07/e1bd98ba-6f39-4e32-a461-def13a8ae3b4.png",
-   "sentAt": "2026-12-11T16:37:04.488+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 646
-   },
-   "link": "https://toss.shopping/_m/nXPHi4Zh"
   }
  ]
 }
