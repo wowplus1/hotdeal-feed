@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-14T14:52:03.908+09:00",
+ "updated": "2026-12-14T15:02:50.996+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1502415869",
+   "mall": "롯데온",
+   "title": "조선호텔 특제육수 포기김치 8kg 외 2.5kg/4kg",
+   "price": 51830,
+   "image": "https://contents.lotteon.com/itemimage/20260903132017/LO/27/60/70/94/06/_2/76/07/09/40/8/LO2760709406_2760709408_1.jpg",
+   "sentAt": "2026-12-14T15:02:50.343+09:00",
+   "link": "http://app.ac/L3M6jYJ03"
+  },
   {
    "uid": "7757374896",
    "mall": "롯데온",
@@ -1714,15 +1723,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4695668574"
-  },
-  {
-   "uid": "4408864414",
-   "mall": "지마켓",
-   "title": "메추리알 장조림 1kg+1kg",
-   "price": 11860,
-   "image": "https://gdimg.gmarket.co.kr/2698370023/goodsimage",
-   "sentAt": "2026-12-12T10:01:53.790+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2698370023"
   }
  ]
 }
