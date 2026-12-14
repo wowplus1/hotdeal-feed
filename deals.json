@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-14T19:01:06.775+09:00",
+ "updated": "2026-12-14T19:46:50.732+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3305531947",
+   "mall": "지마켓",
+   "title": "동일식품 어포튀각 12봉 3가지맛 선택",
+   "price": 19650,
+   "image": "https://gdimg.gmarket.co.kr/2567204490/goodsimage",
+   "sentAt": "2026-12-14T19:46:50.010+09:00",
+   "saving": 26,
+   "baseline": 26550,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1638
+   },
+   "check": {
+    "market": 26550,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 26550
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2567204490"
+  },
   {
    "uid": "1238816721",
    "mall": "지마켓",
@@ -1820,15 +1846,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261211104230/LO/26/99/41/33/74/_2/69/94/13/37/5/LO2699413374_2699413375_1.jpg",
    "sentAt": "2026-12-12T16:01:44.653+09:00",
    "link": "http://app.ac/AEw26US03"
-  },
-  {
-   "uid": "5132315136",
-   "mall": "지마켓",
-   "title": "그린티 씨드 히알루론산 크림 50ml 그린티 씨드 히알루론산 크림 1ml",
-   "price": 16830,
-   "image": "https://gdimg.gmarket.co.kr/4914553280/goodsimage",
-   "sentAt": "2026-12-12T15:18:12.964+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4914553280"
   }
  ]
 }
