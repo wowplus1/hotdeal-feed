@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-14T10:51:56.792+09:00",
+ "updated": "2026-12-14T11:04:18.369+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6282832238",
+   "mall": "지마켓",
+   "title": "일리윤 세라마이드 아토로션 564ml 2개 +일리윤 세라마이드 아토 로션 50ml 1개",
+   "price": 27180,
+   "image": "https://gdimg.gmarket.co.kr/1534849667/goodsimage",
+   "sentAt": "2026-12-14T11:04:17.783+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1534849667"
+  },
   {
    "uid": "2212973746",
    "mall": "쿠팡",
@@ -1578,55 +1587,6 @@
     "value": 1125
    },
    "link": "https://toss.shopping/_m/RLo4CBK2"
-  },
-  {
-   "uid": "2686393292",
-   "mall": "11번가",
-   "title": "비트 스트롱세븐 액체세제 일반드럼겸용 리필 2.22L, 4개",
-   "price": 15150,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9395900027/B.jpg?585989698",
-   "sentAt": "2026-12-11T21:23:22.671+09:00",
-   "saving": 27,
-   "baseline": 20630,
-   "baselineNote": "33곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 3788
-   },
-   "check": {
-    "market": 20630,
-    "malls": 33
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 17900
-   },
-   "comps": [
-    {
-     "name": "33곳 중 최저",
-     "price": 20630
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-09",
-     "p": 19168
-    },
-    {
-     "m": "26-10",
-     "p": 18549
-    },
-    {
-     "m": "26-11",
-     "p": 17900
-    },
-    {
-     "m": "26-12",
-     "p": 19900
-    }
-   ],
-   "link": "http://app.ac/iEC7InS73"
   }
  ]
 }
