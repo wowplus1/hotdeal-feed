@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-14T13:22:48.210+09:00",
+ "updated": "2026-12-14T14:22:48.432+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7970804796",
+   "mall": "쿠팡",
+   "title": "웅진 애사비 파인애플, 500ml, 24개",
+   "price": 13830,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/07/11/1/1f22f693-521f-40a9-ab59-edbf8b292191.jpg",
+   "sentAt": "2026-12-14T14:22:47.662+09:00",
+   "saving": 23,
+   "baseline": 17890,
+   "baselineNote": "175곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 576
+   },
+   "check": {
+    "market": 17890,
+    "malls": 175
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 17890
+   },
+   "comps": [
+    {
+     "name": "175곳 중 최저",
+     "price": 17890
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-02",
+     "p": 19900
+    },
+    {
+     "m": "26-03",
+     "p": 19900
+    },
+    {
+     "m": "26-04",
+     "p": 20340
+    },
+    {
+     "m": "26-05",
+     "p": 20340
+    },
+    {
+     "m": "26-06",
+     "p": 20660
+    },
+    {
+     "m": "26-07",
+     "p": 20330
+    },
+    {
+     "m": "26-08",
+     "p": 21270
+    },
+    {
+     "m": "26-09",
+     "p": 19660
+    },
+    {
+     "m": "26-10",
+     "p": 18210
+    },
+    {
+     "m": "26-11",
+     "p": 17890
+    },
+    {
+     "m": "26-12",
+     "p": 17890
+    }
+   ],
+   "link": "https://link.coupang.com/a/hRmf5qdGb6"
+  },
   {
    "uid": "6057489531",
    "mall": "쿠팡",
@@ -1591,19 +1668,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/giLIMNKeMS"
-  },
-  {
-   "uid": "6443661330",
-   "mall": "쿠팡",
-   "title": "콜루시 통밀 크래커, 250g, 2개",
-   "price": 5800,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/324202768986487-5247e038-987b-41e7-bdcd-7d9cce9209d4.jpg",
-   "sentAt": "2026-12-12T09:31:38.584+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2900
-   },
-   "link": "https://link.coupang.com/a/jpqRcdMCTQ"
   }
  ]
 }
