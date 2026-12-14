@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-14T14:22:48.432+09:00",
+ "updated": "2026-12-14T14:52:03.908+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7757374896",
+   "mall": "롯데온",
+   "title": "케라시스 클린노트 퓨어코튼 바디로션 500ml*2개",
+   "price": 10100,
+   "image": "https://contents.lotteon.com/itemimage/20261207113618/LO/25/88/25/49/83/_2/58/82/54/98/4/LO2588254983_2588254984_2.png",
+   "sentAt": "2026-12-14T14:52:03.306+09:00",
+   "saving": 26,
+   "baseline": 13720,
+   "baselineNote": "24곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 5050
+   },
+   "check": {
+    "market": 13720,
+    "malls": 24
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 12220
+   },
+   "comps": [
+    {
+     "name": "24곳 중 최저",
+     "price": 13720
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 13520
+    },
+    {
+     "m": "26-02",
+     "p": 13520
+    },
+    {
+     "m": "26-03",
+     "p": 13850
+    },
+    {
+     "m": "26-04",
+     "p": 13850
+    },
+    {
+     "m": "26-05",
+     "p": 13850
+    },
+    {
+     "m": "26-06",
+     "p": 14110
+    },
+    {
+     "m": "26-07",
+     "p": 13110
+    },
+    {
+     "m": "26-08",
+     "p": 13410
+    },
+    {
+     "m": "26-09",
+     "p": 12220
+    },
+    {
+     "m": "26-10",
+     "p": 13410
+    },
+    {
+     "m": "26-11",
+     "p": 14000
+    },
+    {
+     "m": "26-12",
+     "p": 13720
+    }
+   ],
+   "link": "http://app.ac/fjpRB0a83"
+  },
   {
    "uid": "7970804796",
    "mall": "쿠팡",
@@ -1642,32 +1723,6 @@
    "image": "https://gdimg.gmarket.co.kr/2698370023/goodsimage",
    "sentAt": "2026-12-12T10:01:53.790+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2698370023"
-  },
-  {
-   "uid": "8820153418",
-   "mall": "쿠팡",
-   "title": "토레타 무라벨 이온음료, 340ml, 20개",
-   "price": 12460,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/60e2/371236cf8f80dafb32d5de8e9c0b451aafaac9ec374992cfa978595cc77e.png",
-   "sentAt": "2026-12-12T09:36:20.718+09:00",
-   "saving": 23,
-   "baseline": 16200,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 623
-   },
-   "check": {
-    "market": 16200,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 16200
-    }
-   ],
-   "link": "https://link.coupang.com/a/giLIMNKeMS"
   }
  ]
 }
