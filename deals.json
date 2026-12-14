@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-14T12:11:29.336+09:00",
+ "updated": "2026-12-14T12:46:23.886+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1032406805",
+   "mall": "11번가",
+   "title": "켈로그 프로틴 그래놀라 제로슈거 35g, 12입, 1개",
+   "price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9814156359/B.webp?956093634",
+   "sentAt": "2026-12-14T12:46:23.223+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 825
+   },
+   "link": "http://app.ac/Q3C2YUJ73"
+  },
   {
    "uid": "1467093873",
    "mall": "지마켓",
@@ -1523,87 +1536,6 @@
     "value": 999
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4719954640"
-  },
-  {
-   "uid": "6415883942",
-   "mall": "토스쇼핑",
-   "title": "배스킨라빈스 베리베리 스트로베리 우유 190ml, 24개",
-   "price": 8900,
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MWVjMTdj/QUpOTGFiUk1pN0pKMnp0ODhDU2tteHZtMmFXR2tqbGJhMmxtVnJhbG82Rlo.png",
-   "sentAt": "2026-12-12T08:33:10.363+09:00",
-   "saving": 46,
-   "baseline": 16550,
-   "baselineNote": "최근 한 달 시세 · 33곳",
-   "unit": {
-    "label": "개당",
-    "value": 371
-   },
-   "check": {
-    "market": 16550,
-    "malls": 33
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 11912
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 33곳",
-     "price": 16550
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 16160
-    },
-    {
-     "m": "26-02",
-     "p": 13330
-    },
-    {
-     "m": "26-03",
-     "p": 16160
-    },
-    {
-     "m": "26-04",
-     "p": 11912
-    },
-    {
-     "m": "26-05",
-     "p": 14440
-    },
-    {
-     "m": "26-06",
-     "p": 16350
-    },
-    {
-     "m": "26-07",
-     "p": 16560
-    },
-    {
-     "m": "26-08",
-     "p": 16740
-    },
-    {
-     "m": "26-09",
-     "p": 16840
-    },
-    {
-     "m": "26-10",
-     "p": 16700
-    },
-    {
-     "m": "26-11",
-     "p": 15790
-    },
-    {
-     "m": "26-12",
-     "p": 14930
-    }
-   ],
-   "link": "https://toss.shopping/_m/ZmQO2wPf"
   }
  ]
 }
