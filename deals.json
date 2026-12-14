@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-14T11:11:59.093+09:00",
+ "updated": "2026-12-14T12:11:29.336+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1467093873",
+   "mall": "지마켓",
+   "title": "제주 효돈감귤 로얄과 10kg",
+   "price": 13740,
+   "image": "https://gdimg.gmarket.co.kr/4931910476/goodsimage",
+   "sentAt": "2026-12-14T12:11:28.526+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 137
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4931910476"
+  },
   {
    "uid": "2787485139",
    "mall": "토스쇼핑",
@@ -1591,15 +1604,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/ZmQO2wPf"
-  },
-  {
-   "uid": "1899826466",
-   "mall": "지마켓",
-   "title": "레고테크닉 42154 2022포드 gt. 110340원 무배",
-   "price": 110340,
-   "image": "https://gdimg.gmarket.co.kr/2815782746/goodsimage",
-   "sentAt": "2026-12-12T08:07:03.031+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2815782746"
   }
  ]
 }
