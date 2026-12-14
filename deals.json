@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-14T09:58:15.847+09:00",
+ "updated": "2026-12-14T10:01:47.522+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2822261457",
+   "mall": "지마켓",
+   "title": "호주산 100% 통마카다미아 120g x 4팩",
+   "price": 19900,
+   "image": "https://gdimg.gmarket.co.kr/4904152249/goodsimage",
+   "sentAt": "2026-12-14T10:01:47.007+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4975
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4904152249"
+  },
   {
    "uid": "4254306678",
    "mall": "쿠팡",
@@ -1561,67 +1574,6 @@
     "value": 495
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4929659048"
-  },
-  {
-   "uid": "5810197165",
-   "mall": "쿠팡",
-   "title": "팔도 아리 모던누들 봉골레 125g 4개",
-   "price": 2840,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/01/11/1/9d69f6ba-89d0-42c1-b71f-0c3983c673ed.png",
-   "sentAt": "2026-12-11T18:58:14.969+09:00",
-   "saving": 34,
-   "baseline": 4300,
-   "baselineNote": "75곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 710
-   },
-   "check": {
-    "market": 4300,
-    "malls": 75
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 4300
-   },
-   "comps": [
-    {
-     "name": "75곳 중 최저",
-     "price": 4300
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-06",
-     "p": 5620
-    },
-    {
-     "m": "26-07",
-     "p": 5480
-    },
-    {
-     "m": "26-08",
-     "p": 5290
-    },
-    {
-     "m": "26-09",
-     "p": 5310
-    },
-    {
-     "m": "26-10",
-     "p": 4900
-    },
-    {
-     "m": "26-11",
-     "p": 4900
-    },
-    {
-     "m": "26-12",
-     "p": 4300
-    }
-   ],
-   "link": "https://link.coupang.com/a/joqq0oRPAi"
   }
  ]
 }
