@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-14T17:02:34.371+09:00",
+ "updated": "2026-12-14T17:37:00.224+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4292171372",
+   "mall": "지마켓",
+   "title": "국내산 여수 새꼬막 3Kg",
+   "price": 7200,
+   "image": "https://gdimg.gmarket.co.kr/4896547586/goodsimage",
+   "sentAt": "2026-12-14T17:36:59.392+09:00",
+   "saving": 26,
+   "baseline": 9710,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 240
+   },
+   "check": {
+    "market": 9710,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 9710
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4896547586"
+  },
   {
    "uid": "2687322575",
    "mall": "롯데온",
@@ -1807,32 +1833,6 @@
     "value": 664
    },
    "link": "https://link.coupang.com/a/jpF2ryeWuO"
-  },
-  {
-   "uid": "3651768523",
-   "mall": "지마켓",
-   "title": "빠다코코낫 오리지날 300g 4곽",
-   "price": 11550,
-   "image": "https://gdimg.gmarket.co.kr/1579312733/goodsimage",
-   "sentAt": "2026-12-12T12:17:49.468+09:00",
-   "saving": 37,
-   "baseline": 18380,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 3850
-   },
-   "check": {
-    "market": 18380,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 18380
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1579312733"
   }
  ]
 }
