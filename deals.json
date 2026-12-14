@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-14T12:46:23.886+09:00",
+ "updated": "2026-12-14T13:22:48.210+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6057489531",
+   "mall": "쿠팡",
+   "title": "리츠 샌드위치 크래커 치즈 96g 6개",
+   "price": 6030,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5320138990660392-a324f045-4e6e-43fd-8d5b-76024f2546ae.jpg",
+   "sentAt": "2026-12-14T13:22:47.266+09:00",
+   "saving": 32,
+   "baseline": 8820,
+   "baselineNote": "77곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1005
+   },
+   "check": {
+    "market": 8820,
+    "malls": 77
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 8200
+   },
+   "comps": [
+    {
+     "name": "77곳 중 최저",
+     "price": 8820
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 8450
+    },
+    {
+     "m": "26-02",
+     "p": 8450
+    },
+    {
+     "m": "26-03",
+     "p": 8450
+    },
+    {
+     "m": "26-04",
+     "p": 8200
+    },
+    {
+     "m": "26-05",
+     "p": 8310
+    },
+    {
+     "m": "26-06",
+     "p": 8890
+    },
+    {
+     "m": "26-07",
+     "p": 9220
+    },
+    {
+     "m": "26-08",
+     "p": 9230
+    },
+    {
+     "m": "26-09",
+     "p": 9230
+    },
+    {
+     "m": "26-10",
+     "p": 9130
+    },
+    {
+     "m": "26-11",
+     "p": 9080
+    },
+    {
+     "m": "26-12",
+     "p": 8820
+    }
+   ],
+   "link": "https://link.coupang.com/a/js1cTyxvRA"
+  },
   {
    "uid": "1032406805",
    "mall": "11번가",
@@ -1523,19 +1604,6 @@
     "value": 2900
    },
    "link": "https://link.coupang.com/a/jpqRcdMCTQ"
-  },
-  {
-   "uid": "3233113668",
-   "mall": "지마켓",
-   "title": "카스테라 꽈배기 50g 10개입",
-   "price": 9990,
-   "image": "https://gdimg.gmarket.co.kr/4719954640/goodsimage",
-   "sentAt": "2026-12-12T09:06:50.184+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 999
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4719954640"
   }
  ]
 }
