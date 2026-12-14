@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-14T20:02:34.985+09:00",
+ "updated": "2026-12-14T21:22:23.525+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5332785346",
+   "mall": "지마켓",
+   "title": "네파키즈 27SS 시그니처 고학년 책가방",
+   "price": 51200,
+   "image": "https://gdimg.gmarket.co.kr/4918327541/goodsimage",
+   "sentAt": "2026-12-14T21:22:22.660+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4918327541"
+  },
   {
    "uid": "6594322593",
    "mall": "지마켓",
@@ -1781,75 +1790,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261126174735/LO/25/82/42/25/83/_2/58/24/22/59/0/LO2582422583_2582422590_1.jpg",
    "sentAt": "2026-12-12T17:02:01.691+09:00",
    "link": "http://app.ac/8bGRpUl23"
-  },
-  {
-   "uid": "7378361135",
-   "mall": "토스쇼핑",
-   "title": "교동 사골곰탕, 500g, 18개",
-   "price": 10900,
-   "image": "https://shopping.toss.im/live/taca/ai/YTYwZmFj/QUtrN2N2RTVLVWJaOGVuNDJUTWtnOUZrcEoyWmpKUVRhMzVVYmlXNVVwSHk.png",
-   "sentAt": "2026-12-12T16:37:04.515+09:00",
-   "saving": 45,
-   "baseline": 19900,
-   "baselineNote": "49곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 606
-   },
-   "check": {
-    "market": 19900,
-    "malls": 49
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 21360
-   },
-   "comps": [
-    {
-     "name": "49곳 중 최저",
-     "price": 19900
-    }
-   ],
-   "trend": [
-    {
-     "m": "25-12",
-     "p": 29700
-    },
-    {
-     "m": "26-01",
-     "p": 29060
-    },
-    {
-     "m": "26-02",
-     "p": 29060
-    },
-    {
-     "m": "26-03",
-     "p": 27450
-    },
-    {
-     "m": "26-04",
-     "p": 30290
-    },
-    {
-     "m": "26-05",
-     "p": 29290
-    },
-    {
-     "m": "26-06",
-     "p": 29700
-    },
-    {
-     "m": "26-07",
-     "p": 23120
-    },
-    {
-     "m": "26-09",
-     "p": 21360
-    }
-   ],
-   "link": "https://toss.im/_m/hyNk4hdq"
   }
  ]
 }
