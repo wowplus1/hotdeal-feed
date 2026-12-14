@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-14T16:07:50.937+09:00",
+ "updated": "2026-12-14T16:51:48.594+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5799110089",
+   "mall": "지마켓",
+   "title": "비비고 사골곰탕 500g 18개",
+   "price": 15500,
+   "image": "https://gdimg.gmarket.co.kr/1649311897/goodsimage",
+   "sentAt": "2026-12-14T16:51:48.000+09:00",
+   "saving": 30,
+   "baseline": 22010,
+   "baselineNote": "최근 한 달 시세 · 888곳",
+   "unit": {
+    "label": "개당",
+    "value": 861
+   },
+   "check": {
+    "market": 22010,
+    "malls": 888
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 16600
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 888곳",
+     "price": 22010
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 16600
+    },
+    {
+     "m": "26-02",
+     "p": 21370
+    },
+    {
+     "m": "26-03",
+     "p": 21350
+    },
+    {
+     "m": "26-04",
+     "p": 21110
+    },
+    {
+     "m": "26-05",
+     "p": 20420
+    },
+    {
+     "m": "26-06",
+     "p": 19110
+    },
+    {
+     "m": "26-07",
+     "p": 21380
+    },
+    {
+     "m": "26-08",
+     "p": 21390
+    },
+    {
+     "m": "26-09",
+     "p": 19120
+    },
+    {
+     "m": "26-10",
+     "p": 21170
+    },
+    {
+     "m": "26-11",
+     "p": 18090
+    },
+    {
+     "m": "26-12",
+     "p": 22020
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1649311897"
+  },
   {
    "uid": "5422534002",
    "mall": "11번가",
@@ -1748,19 +1829,6 @@
    "image": "https://contents.lotteon.com/itemimage/20260907155457/LO/25/92/32/58/34/_2/59/23/25/84/0/LO2592325834_2592325840_1.jpg",
    "sentAt": "2026-12-12T12:04:07.348+09:00",
    "link": "http://app.ac/6ECC68S53"
-  },
-  {
-   "uid": "4516138383",
-   "mall": "토스쇼핑",
-   "title": "켄트 오리지널 부드러운 초극세모 칫솔, 6개입, 1개",
-   "price": 11400,
-   "image": "https://shopping.toss.im/live/taca/ai/NGM2N2Ex/QUplMFBuWnAyN2M3NHNUVG1MMDdUOHl6TnZqRVhaa3pja3JFOWF2eTVFcFU.png",
-   "sentAt": "2026-12-12T11:12:36.838+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1900
-   },
-   "link": "https://toss.shopping/_m/L4iDKAk"
   }
  ]
 }
