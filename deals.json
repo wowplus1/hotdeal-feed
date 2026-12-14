@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-14T09:31:59.024+09:00",
+ "updated": "2026-12-14T09:46:55.149+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5926036417",
+   "mall": "토스쇼핑",
+   "title": "농심 육개장 사발면, 86g, 12개",
+   "price": 6220,
+   "image": "https://shopping.toss.im/live/temp/2025-07-20/4d1423f1-8a03-407e-b032-7c371d1ecf5e.jpeg",
+   "sentAt": "2026-12-14T09:46:54.285+09:00",
+   "saving": 36,
+   "baseline": 9780,
+   "baselineNote": "844곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 518
+   },
+   "check": {
+    "market": 9780,
+    "malls": 844
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 7550
+   },
+   "comps": [
+    {
+     "name": "844곳 중 최저",
+     "price": 9780
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 10250
+    },
+    {
+     "m": "26-02",
+     "p": 10250
+    },
+    {
+     "m": "26-03",
+     "p": 9740
+    },
+    {
+     "m": "26-04",
+     "p": 9790
+    },
+    {
+     "m": "26-05",
+     "p": 9800
+    },
+    {
+     "m": "26-06",
+     "p": 9860
+    },
+    {
+     "m": "26-07",
+     "p": 7550
+    },
+    {
+     "m": "26-08",
+     "p": 9660
+    },
+    {
+     "m": "26-09",
+     "p": 9710
+    },
+    {
+     "m": "26-10",
+     "p": 9770
+    },
+    {
+     "m": "26-11",
+     "p": 9650
+    },
+    {
+     "m": "26-12",
+     "p": 9810
+    }
+   ],
+   "link": "https://toss.shopping/_m/ZC8ckLIq"
+  },
   {
    "uid": "8332047169",
    "mall": "토스쇼핑",
@@ -1532,19 +1613,6 @@
     "value": 2234
    },
    "link": "http://app.ac/6bGuhll03"
-  },
-  {
-   "uid": "7506131150",
-   "mall": "토스쇼핑",
-   "title": "프로즌 원팩 곱도리탕, 590g, 2개",
-   "price": 7950,
-   "image": "https://shopping.toss.im/live/taca/ai/ZWRlOWM4/TVp2Yk9XZlpwcDhXa0I0Mm4wNXBiWjVabm5kNWViejN0ZURMUmk2anRndz0.png",
-   "sentAt": "2026-12-11T17:41:19.128+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3975
-   },
-   "link": "https://toss.shopping/_m/JXCkdyu2"
   }
  ]
 }
