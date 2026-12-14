@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-14T15:08:18.732+09:00",
+ "updated": "2026-12-14T16:07:50.937+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5422534002",
+   "mall": "11번가",
+   "title": "쿡솜씨 매콤오징어볶음 밀키트 2인분",
+   "price": 5600,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/2825909925/B.webp",
+   "sentAt": "2026-12-14T16:07:50.110+09:00",
+   "link": "http://app.ac/2ECqL7S83"
+  },
   {
    "uid": "4076596890",
    "mall": "쿠팡",
@@ -1752,32 +1761,6 @@
     "value": 1900
    },
    "link": "https://toss.shopping/_m/L4iDKAk"
-  },
-  {
-   "uid": "5624799887",
-   "mall": "지마켓",
-   "title": "한입 LA갈비 500g 2팩",
-   "price": 26640,
-   "image": "https://gdimg.gmarket.co.kr/2906590278/goodsimage",
-   "sentAt": "2026-12-12T11:01:51.322+09:00",
-   "saving": 29,
-   "baseline": 37400,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 13320
-   },
-   "check": {
-    "market": 37400,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 37400
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2906590278"
   }
  ]
 }
