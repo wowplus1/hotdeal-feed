@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-14T09:46:55.149+09:00",
+ "updated": "2026-12-14T09:58:15.847+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4254306678",
+   "mall": "쿠팡",
+   "title": "세타필 모이스춰라이징 로션 1.25L",
+   "price": 17280,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/34596278653464-caa22e7d-dff4-4c9a-a8da-143cd32d85aa.jpg",
+   "sentAt": "2026-12-14T09:58:15.263+09:00",
+   "saving": 26,
+   "baseline": 23400,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "check": {
+    "market": 23400,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 23400
+    }
+   ],
+   "link": "https://link.coupang.com/a/gYlZ4rRaeq"
+  },
   {
    "uid": "5926036417",
    "mall": "토스쇼핑",
@@ -1600,19 +1622,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/joqq0oRPAi"
-  },
-  {
-   "uid": "8012558661",
-   "mall": "11번가",
-   "title": "논산 딸기 설향딸기 특품 500g 외",
-   "price": 11170,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/3/1/6/5/8/9/DXKeH/9813316589_B.webp",
-   "sentAt": "2026-12-11T18:11:34.446+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 2234
-   },
-   "link": "http://app.ac/6bGuhll03"
   }
  ]
 }
