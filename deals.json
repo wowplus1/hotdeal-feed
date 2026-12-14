@@ -1,7 +1,56 @@
 {
- "updated": "2026-12-14T10:12:22.080+09:00",
+ "updated": "2026-12-14T10:46:01.150+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2821871344",
+   "mall": "쿠팡",
+   "title": "오뚜기 한강라면 110g, 12개",
+   "price": 11150,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/65336cb2-f14b-4fd1-810a-012faeef8a3011446850209758645147.png",
+   "sentAt": "2026-12-14T10:46:00.376+09:00",
+   "saving": 26,
+   "baseline": 15130,
+   "baselineNote": "63곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 929
+   },
+   "check": {
+    "market": 15130,
+    "malls": 63
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 15140
+   },
+   "comps": [
+    {
+     "name": "63곳 중 최저",
+     "price": 15130
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-09",
+     "p": 15650
+    },
+    {
+     "m": "26-10",
+     "p": 15350
+    },
+    {
+     "m": "26-11",
+     "p": 15290
+    },
+    {
+     "m": "26-12",
+     "p": 15140
+    }
+   ],
+   "link": "https://link.coupang.com/a/jsPZw0L2Bg"
+  },
   {
    "uid": "8644519693",
    "mall": "쿠팡",
@@ -1565,15 +1614,6 @@
     "value": 6350
    },
    "link": "https://toss.shopping/_m/PjGDTblg"
-  },
-  {
-   "uid": "8976165008",
-   "mall": "11번가",
-   "title": "국내산 골드키위 2kg 실속 혼합과 / 2박스 주문시 5kg 발송",
-   "price": 9570,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/8/1/1/4/0/6/rNfVa/9821811406_B.webp",
-   "sentAt": "2026-12-11T20:22:49.015+09:00",
-   "link": "http://app.ac/Q3CnUcJ83"
   }
  ]
 }
