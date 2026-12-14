@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-14T09:12:16.794+09:00",
+ "updated": "2026-12-14T09:31:59.024+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8332047169",
+   "mall": "토스쇼핑",
+   "title": "유한락스 욕실청소용, 600ml, 4개",
+   "price": 7250,
+   "image": "https://shopping.toss.im/live/taca/ai/MmFhYzlh/QUtIazhpTlcyZ1J1YW5IVG5CWjVkcGx0am9qeGcyYmhSbmJFb1VhOVZCYTk.png",
+   "sentAt": "2026-12-14T09:31:58.269+09:00",
+   "saving": 46,
+   "baseline": 13510,
+   "baselineNote": "581곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1813
+   },
+   "check": {
+    "market": 13510,
+    "malls": 581
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 10350
+   },
+   "comps": [
+    {
+     "name": "581곳 중 최저",
+     "price": 13510
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 12190
+    },
+    {
+     "m": "26-02",
+     "p": 12070
+    },
+    {
+     "m": "26-03",
+     "p": 12070
+    },
+    {
+     "m": "26-04",
+     "p": 12440
+    },
+    {
+     "m": "26-05",
+     "p": 12220
+    },
+    {
+     "m": "26-06",
+     "p": 12230
+    },
+    {
+     "m": "26-07",
+     "p": 12480
+    },
+    {
+     "m": "26-08",
+     "p": 10350
+    },
+    {
+     "m": "26-09",
+     "p": 12940
+    },
+    {
+     "m": "26-10",
+     "p": 12430
+    },
+    {
+     "m": "26-11",
+     "p": 12430
+    },
+    {
+     "m": "26-12",
+     "p": 13490
+    }
+   ],
+   "link": "https://toss.shopping/_m/7J9bMK0x"
+  },
   {
    "uid": "5457486529",
    "mall": "쿠팡",
@@ -1464,19 +1545,6 @@
     "value": 3975
    },
    "link": "https://toss.shopping/_m/JXCkdyu2"
-  },
-  {
-   "uid": "9529840268",
-   "mall": "11번가",
-   "title": "조선호텔 특제육수 포기김치 8kg",
-   "price": 50260,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/1/4/1/6/4/3/nWYYI/7774141643_244955644.webp",
-   "sentAt": "2026-12-11T17:12:13.901+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 628
-   },
-   "link": "http://app.ac/ltnk76M43"
   }
  ]
 }
