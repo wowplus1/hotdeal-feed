@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-14T18:16:34.769+09:00",
+ "updated": "2026-12-14T19:01:06.775+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1238816721",
+   "mall": "지마켓",
+   "title": "칙촉 168g x 4곽 + 마가렛트 오리지널 352g x 2곽",
+   "price": 15980,
+   "image": "https://gdimg.gmarket.co.kr/3881916958/goodsimage",
+   "sentAt": "2026-12-14T19:01:05.753+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=3881916958"
+  },
   {
    "uid": "2238495345",
    "mall": "지마켓",
@@ -1820,15 +1829,6 @@
    "image": "https://gdimg.gmarket.co.kr/4914553280/goodsimage",
    "sentAt": "2026-12-12T15:18:12.964+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4914553280"
-  },
-  {
-   "uid": "2549608451",
-   "mall": "쿠팡",
-   "title": "하베브릭스 5IN1 플레이볼 센터 완구 61,410원",
-   "price": 57510,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2706440836138678-14392c1c-71af-4fec-9132-91948db8d68a.jpg",
-   "sentAt": "2026-12-12T14:04:23.582+09:00",
-   "link": "https://link.coupang.com/a/g3GNgmv2PI"
   }
  ]
 }
