@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-14T11:04:18.369+09:00",
+ "updated": "2026-12-14T11:11:59.093+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2787485139",
+   "mall": "토스쇼핑",
+   "title": "광천김 양념에 찍어 먹는 구운 파래김, 50매, 1개",
+   "price": 7250,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MzMwOGFj/QU5ZNTArbHh6dVkrNzNBNlZoblI0OHptTHp5MnVhdlBTMTd3TnJTcnhPbk0.png",
+   "sentAt": "2026-12-14T11:11:58.373+09:00",
+   "saving": 27,
+   "baseline": 9880,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 145
+   },
+   "check": {
+    "market": 9880,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 9880
+    }
+   ],
+   "link": "https://toss.shopping/_m/HWwoLzTl"
+  },
   {
    "uid": "6282832238",
    "mall": "지마켓",
@@ -1574,19 +1600,6 @@
    "image": "https://gdimg.gmarket.co.kr/2815782746/goodsimage",
    "sentAt": "2026-12-12T08:07:03.031+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2815782746"
-  },
-  {
-   "uid": "3730601202",
-   "mall": "토스쇼핑",
-   "title": "랩노쉬 프로틴 드링크 퍼펙트 메론, 메론맛, 350ml, 6개",
-   "price": 6750,
-   "image": "https://shopping.toss.im/live/temp/2026-06-09/3b9c7995-ab1c-43d2-8ef5-5184f9b446dc.jpeg",
-   "sentAt": "2026-12-12T07:37:04.041+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1125
-   },
-   "link": "https://toss.shopping/_m/RLo4CBK2"
   }
  ]
 }
