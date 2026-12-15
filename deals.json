@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-15T10:22:42.298+09:00",
+ "updated": "2026-12-15T11:04:12.359+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1991746651",
+   "mall": "쿠팡",
+   "title": "바세린 립 테라피 립밤 7개 13,130원",
+   "price": 13130,
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/a7a5b960-e183-463e-9369-1c868031d3683135310515386790001.png",
+   "sentAt": "2026-12-15T11:04:11.586+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1876
+   },
+   "link": "https://link.coupang.com/a/juwbf2l0sT"
+  },
   {
    "uid": "4884147866",
    "mall": "지마켓",
@@ -1864,19 +1877,6 @@
     }
    ],
    "link": "https://toss.im/_m/3wU9WW9A"
-  },
-  {
-   "uid": "5293059719",
-   "mall": "쿠팡",
-   "title": "신제품 오예스 Big 위시케이크 100g, 2개",
-   "price": 6000,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/057767f1-7f99-4ef5-bde0-c736345cd4ce14965368829905236717.jpg",
-   "sentAt": "2026-12-12T21:00:55.354+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3000
-   },
-   "link": "https://link.coupang.com/a/jqd8bTySOW"
   }
  ]
 }
