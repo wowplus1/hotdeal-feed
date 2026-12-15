@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-15T11:04:12.359+09:00",
+ "updated": "2026-12-15T11:27:13.644+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5286097204",
+   "mall": "토스쇼핑",
+   "title": "광천김 3대째 달인 김자반, 60g, 5봉",
+   "price": 7240,
+   "image": "https://shopping.toss.im/live/taca/ai/NTk0MWRl/QUtXN3ZDbFc2M2x6VjZ0NWIycFQ1dGF0T1dmVHJXRzFyMXJVV1hENjFPYk4.png",
+   "sentAt": "2026-12-15T11:27:13.046+09:00",
+   "saving": 23,
+   "baseline": 9360,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1448
+   },
+   "check": {
+    "market": 9360,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 9360
+    }
+   ],
+   "link": "https://toss.im/_m/HxGNfEKp"
+  },
   {
    "uid": "1991746651",
    "mall": "쿠팡",
@@ -1820,63 +1846,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/ghbC8coQxw"
-  },
-  {
-   "uid": "9005853273",
-   "mall": "토스쇼핑",
-   "title": "임성근의 한끗다른 특 토종순대국, 600g, 7팩",
-   "price": 9910,
-   "image": "https://shopping.toss.im/422/live/product/622923719/4225ca5c-ec76-49b2-a6d9-b31a850e2532.jpg",
-   "sentAt": "2026-12-13T07:11:42.484+09:00",
-   "saving": 33,
-   "baseline": 14900,
-   "baselineNote": "77곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1416
-   },
-   "check": {
-    "market": 14900,
-    "malls": 77
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 14020
-   },
-   "comps": [
-    {
-     "name": "77곳 중 최저",
-     "price": 14900
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-07",
-     "p": 15690
-    },
-    {
-     "m": "26-08",
-     "p": 15656
-    },
-    {
-     "m": "26-09",
-     "p": 15970
-    },
-    {
-     "m": "26-10",
-     "p": 14647
-    },
-    {
-     "m": "26-11",
-     "p": 14647
-    },
-    {
-     "m": "26-12",
-     "p": 14020
-    }
-   ],
-   "link": "https://toss.im/_m/3wU9WW9A"
   }
  ]
 }
