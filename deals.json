@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-16T07:02:49.194+09:00",
+ "updated": "2026-12-16T07:07:53.707+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9878273167",
+   "mall": "쿠팡",
+   "title": "하늘보리 에코 무라벨 500ml 20개",
+   "price": 11950,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/381711721875626-f63d3efa-506b-42b8-9515-f19e338b5d79.jpg",
+   "sentAt": "2026-12-16T07:07:53.055+09:00",
+   "saving": 30,
+   "baseline": 17070,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 598
+   },
+   "check": {
+    "market": 17070,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 17070
+    }
+   ],
+   "link": "https://link.coupang.com/a/gF4DJc9Foi"
+  },
   {
    "uid": "5398122562",
    "mall": "쿠팡",
@@ -1777,32 +1803,6 @@
     "value": 8870
    },
    "link": "https://link.coupang.com/a/jrGnI3u72W"
-  },
-  {
-   "uid": "8570793257",
-   "mall": "쿠팡",
-   "title": "조지아 블랙 무라벨 커피, 370ml, 20개",
-   "price": 15060,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/129299413373747-329dd76d-4db8-417c-b8ac-4b62ff55c1d1.jpg",
-   "sentAt": "2026-12-13T17:02:27.435+09:00",
-   "saving": 36,
-   "baseline": 23670,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 753
-   },
-   "check": {
-    "market": 23670,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 23670
-    }
-   ],
-   "link": "https://link.coupang.com/a/gwhWYW2f3k"
   }
  ]
 }
