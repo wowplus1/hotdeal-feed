@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-15T14:01:50.064+09:00",
+ "updated": "2026-12-15T14:18:00.166+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8463070344",
+   "mall": "지마켓",
+   "title": "코카콜라제로 190ml 30캔",
+   "price": 12880,
+   "image": "https://gdimg.gmarket.co.kr/1758567637/goodsimage",
+   "sentAt": "2026-12-15T14:17:59.244+09:00",
+   "saving": 25,
+   "baseline": 17190,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 429
+   },
+   "check": {
+    "market": 17190,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 17190
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1758567637"
+  },
   {
    "uid": "9153691608",
    "mall": "지마켓",
@@ -1836,19 +1862,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jrgEKxwkay"
-  },
-  {
-   "uid": "8488089014",
-   "mall": "쿠팡",
-   "title": "팬틴 프레스티지 데미지 리페어 캡슐 트리트먼트 튜브 300ml 3개 9,900원",
-   "price": 9900,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/20/11/8/5d78e0e9-d9df-4de2-add6-47624f17000c.jpg",
-   "sentAt": "2026-12-13T11:04:01.685+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3300
-   },
-   "link": "https://link.coupang.com/a/jrcmVgbhZs"
   }
  ]
 }
