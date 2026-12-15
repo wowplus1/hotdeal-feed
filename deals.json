@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-15T16:04:20.239+09:00",
+ "updated": "2026-12-15T17:02:55.691+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8534696485",
+   "mall": "토스쇼핑",
+   "title": "한경희 보풀 제거기, IA-7300FS, 베이지, 1개",
+   "price": 15900,
+   "image": "https://shopping.toss.im/live/temp/2026-09-08/cca01829-f408-4cd7-83de-69ab5f91634c.jpeg",
+   "sentAt": "2026-12-15T17:02:55.075+09:00",
+   "link": "https://toss.shopping/_m/rTI3Vezk"
+  },
   {
    "uid": "7488818085",
    "mall": "지마켓",
@@ -1772,28 +1781,6 @@
     "value": 1896
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4208390805"
-  },
-  {
-   "uid": "2048690713",
-   "mall": "지마켓",
-   "title": "시리얼 콘푸로스트 다크초코 550g x 3개 + 쿠키앤크림 60g",
-   "price": 12730,
-   "image": "https://gdimg.gmarket.co.kr/3886381030/goodsimage",
-   "sentAt": "2026-12-13T12:07:07.529+09:00",
-   "saving": 20,
-   "baseline": 15960,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "check": {
-    "market": 15960,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 15960
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3886381030"
   }
  ]
 }
