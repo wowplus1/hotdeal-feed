@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-15T13:46:50.769+09:00",
+ "updated": "2026-12-15T13:53:01.392+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3930145819",
+   "mall": "지마켓",
+   "title": "아이깨끗해X포차코 핸드워시 순향 리필 1.8L 2개",
+   "price": 16110,
+   "image": "https://gdimg.gmarket.co.kr/4532629602/goodsimage",
+   "sentAt": "2026-12-15T13:53:00.668+09:00",
+   "saving": 26,
+   "baseline": 21690,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 8055
+   },
+   "check": {
+    "market": 21690,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 21690
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4532629602"
+  },
   {
    "uid": "6946814956",
    "mall": "지마켓",
@@ -1864,15 +1890,6 @@
     }
    ],
    "link": "https://toss.im/_m/b4clEvSy"
-  },
-  {
-   "uid": "3549089821",
-   "mall": "롯데온",
-   "title": "시그니처 체크 반팔 셔츠 3color",
-   "price": 14330,
-   "image": "https://contents.lotteon.com/itemimage/20260805183837/LO/25/16/36/91/55/bndl_img/LO2516369155_1.jpg",
-   "sentAt": "2026-12-13T10:01:58.477+09:00",
-   "link": "http://app.ac/XqnewB213"
   }
  ]
 }
