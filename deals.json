@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-16T07:22:58.002+09:00",
+ "updated": "2026-12-16T08:06:55.458+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1311534187",
+   "mall": "쿠팡",
+   "title": "찍먹 나쵸 치폴레마요소스맛 84g 3개",
+   "price": 3730,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/295273443044122-10a3ec7e-6d6e-48eb-810d-b9d1b69e11a9.jpg",
+   "sentAt": "2026-12-16T08:06:54.513+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1243
+   },
+   "link": "https://link.coupang.com/a/jvYqYl9zTU"
+  },
   {
    "uid": "6735911050",
    "mall": "쿠팡",
@@ -1735,87 +1748,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/xQRDufIA"
-  },
-  {
-   "uid": "8034980164",
-   "mall": "쿠팡",
-   "title": "팔도 빅뽀로로 제로 딸기맛, 360ml, 24개",
-   "price": 12010,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/06/26/13/4/583e7866-62fb-4f1f-aa4d-b46eb6197d79.jpg",
-   "sentAt": "2026-12-13T18:36:29.189+09:00",
-   "saving": 30,
-   "baseline": 17100,
-   "baselineNote": "302곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 500
-   },
-   "check": {
-    "market": 17100,
-    "malls": 302
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 15930
-   },
-   "comps": [
-    {
-     "name": "302곳 중 최저",
-     "price": 17100
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 16230
-    },
-    {
-     "m": "26-02",
-     "p": 15930
-    },
-    {
-     "m": "26-03",
-     "p": 16120
-    },
-    {
-     "m": "26-04",
-     "p": 16720
-    },
-    {
-     "m": "26-05",
-     "p": 16400
-    },
-    {
-     "m": "26-06",
-     "p": 17090
-    },
-    {
-     "m": "26-07",
-     "p": 17090
-    },
-    {
-     "m": "26-08",
-     "p": 17410
-    },
-    {
-     "m": "26-09",
-     "p": 16710
-    },
-    {
-     "m": "26-10",
-     "p": 16740
-    },
-    {
-     "m": "26-11",
-     "p": 16730
-    },
-    {
-     "m": "26-12",
-     "p": 17100
-    }
-   ],
-   "link": "https://link.coupang.com/a/iqQQB7oDL2"
   }
  ]
 }
