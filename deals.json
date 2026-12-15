@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-15T08:36:26.152+09:00",
+ "updated": "2026-12-15T09:32:23.715+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3998242858",
+   "mall": "토스쇼핑",
+   "title": "애슐리 볶음밥, 6인분, 통새우 2개 + 랍스터 2개 + 버터와규 2개, 1380g, 1개",
+   "price": 12782,
+   "image": "https://shopping.toss.im/live/temp/2026-06-12/ae825f23-4fe9-4204-816d-f70ef7fdb907.jpeg",
+   "sentAt": "2026-12-15T09:32:22.753+09:00",
+   "link": "https://toss.shopping/_m/tWxSCn6A"
+  },
   {
    "uid": "4554043181",
    "mall": "쿠팡",
@@ -1885,15 +1894,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gxIx15VpRI"
-  },
-  {
-   "uid": "3406959246",
-   "mall": "지마켓",
-   "title": "하기스 매직컴포트 기저귀 3박스 98,930원",
-   "price": 95910,
-   "image": "https://gdimg.gmarket.co.kr/4864900227/goodsimage",
-   "sentAt": "2026-12-12T19:04:11.850+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4864900227"
   }
  ]
 }
