@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-15T13:56:21.661+09:00",
+ "updated": "2026-12-15T14:01:50.064+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9153691608",
+   "mall": "지마켓",
+   "title": "26년 햅쌀 임실농협 진주닮은쌀 해담미 상등급 20kg",
+   "price": 55430,
+   "image": "https://gdimg.gmarket.co.kr/4386318975/goodsimage",
+   "sentAt": "2026-12-15T14:01:49.400+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 277
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4386318975"
+  },
   {
    "uid": "2811772953",
    "mall": "쿠팡",
@@ -1836,32 +1849,6 @@
     "value": 3300
    },
    "link": "https://link.coupang.com/a/jrcmVgbhZs"
-  },
-  {
-   "uid": "6445924169",
-   "mall": "지마켓",
-   "title": "코디 천연펄프 시카 로션 화장지 30m 30롤 2팩",
-   "price": 26900,
-   "image": "https://gdimg.gmarket.co.kr/4849466429/goodsimage",
-   "sentAt": "2026-12-13T10:46:50.910+09:00",
-   "saving": 26,
-   "baseline": 36540,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 13450
-   },
-   "check": {
-    "market": 36540,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 36540
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4849466429"
   }
  ]
 }
