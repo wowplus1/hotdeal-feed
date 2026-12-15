@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-15T12:06:57.676+09:00",
+ "updated": "2026-12-15T13:11:47.042+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9080974488",
+   "mall": "토스쇼핑",
+   "title": "클리어 천연펄프 쁘띠 프리미엄 화장지, 3겹, 30m, 12롤, 1팩",
+   "price": 5990,
+   "image": "https://shopping.toss.im/live/temp/2026-10-29/08c6567b-27d2-419b-8526-8d2ab0485751.jpeg",
+   "sentAt": "2026-12-15T13:11:46.270+09:00",
+   "link": "https://toss.shopping/_m/BXbvi93p"
+  },
   {
    "uid": "4393751286",
    "mall": "지마켓",
@@ -1820,15 +1829,6 @@
     "value": 240
    },
    "link": "https://toss.shopping/_m/rA2oSZ4k"
-  },
-  {
-   "uid": "7061500286",
-   "mall": "GS SHOP",
-   "title": "지담채 통참깨 더진한 참기름350ml+350ml 저온압착 당일착유",
-   "price": 12920,
-   "image": "https://asset.m-gs.kr/prod/1140929675/1/550",
-   "sentAt": "2026-12-13T09:06:42.963+09:00",
-   "link": "http://app.ac/MjpgHCa53"
   }
  ]
 }
