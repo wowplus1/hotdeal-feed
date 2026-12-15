@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-15T14:18:00.166+09:00",
+ "updated": "2026-12-15T15:03:40.987+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3939580580",
+   "mall": "쿠팡",
+   "title": "초코송이, 648g, 1개",
+   "price": 8640,
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/225479658275839-ff29cc81-f425-4a9c-b035-2e975000f5f1.jpg",
+   "sentAt": "2026-12-15T15:03:40.356+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1333
+   },
+   "link": "https://link.coupang.com/a/hWtPQZnXK8"
+  },
   {
    "uid": "8463070344",
    "mall": "지마켓",
@@ -1785,83 +1798,6 @@
     "value": 1750
    },
    "link": "https://toss.shopping/_m/9b5mLFP1"
-  },
-  {
-   "uid": "5069233262",
-   "mall": "쿠팡",
-   "title": "써모스 뉴 데일리 원터치 텀블러, 얼씨핑크, 350ml 18,360원",
-   "price": 18360,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/05/22/14/0/be6e5411-d96d-450e-91c0-53f8225b3556.jpg",
-   "sentAt": "2026-12-13T12:04:05.557+09:00",
-   "saving": 27,
-   "baseline": 25100,
-   "baselineNote": "71곳 중 최저",
-   "check": {
-    "market": 25100,
-    "malls": 71
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 21912
-   },
-   "comps": [
-    {
-     "name": "71곳 중 최저",
-     "price": 25100
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 24940
-    },
-    {
-     "m": "26-02",
-     "p": 24920
-    },
-    {
-     "m": "26-03",
-     "p": 21912
-    },
-    {
-     "m": "26-04",
-     "p": 24000
-    },
-    {
-     "m": "26-05",
-     "p": 24972
-    },
-    {
-     "m": "26-06",
-     "p": 25500
-    },
-    {
-     "m": "26-07",
-     "p": 25410
-    },
-    {
-     "m": "26-08",
-     "p": 27130
-    },
-    {
-     "m": "26-09",
-     "p": 27100
-    },
-    {
-     "m": "26-10",
-     "p": 24760
-    },
-    {
-     "m": "26-11",
-     "p": 23520
-    },
-    {
-     "m": "26-12",
-     "p": 24800
-    }
-   ],
-   "link": "https://link.coupang.com/a/jrgEKxwkay"
   }
  ]
 }
