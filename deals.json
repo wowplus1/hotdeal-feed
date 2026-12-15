@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-15T19:03:32.741+09:00",
+ "updated": "2026-12-15T20:01:17.916+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2417251557",
+   "mall": "지마켓",
+   "title": "하이뮨 면역엔 알로에 20g 14포 1박스",
+   "price": 4960,
+   "image": "https://gdimg.gmarket.co.kr/3466418429/goodsimage",
+   "sentAt": "2026-12-15T20:01:17.249+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 354
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=3466418429"
+  },
   {
    "uid": "7383708640",
    "mall": "롯데온",
@@ -1794,19 +1807,6 @@
     "value": 230
    },
    "link": "http://app.ac/3jpR8ua03"
-  },
-  {
-   "uid": "3388750818",
-   "mall": "지마켓",
-   "title": "루솔 진한배도라지즙 126포 74,640원",
-   "price": 74640,
-   "image": "https://gdimg.gmarket.co.kr/4573500461/goodsimage",
-   "sentAt": "2026-12-13T15:04:32.222+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 592
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4573500461"
   }
  ]
 }
