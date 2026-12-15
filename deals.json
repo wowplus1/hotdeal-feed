@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-15T10:07:26.687+09:00",
+ "updated": "2026-12-15T10:22:42.298+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4884147866",
+   "mall": "지마켓",
+   "title": "알로에 수딩젤 수분크림 1000ml 2개 알로에베라 99%",
+   "price": 8910,
+   "image": "https://gdimg.gmarket.co.kr/4439810880/goodsimage",
+   "sentAt": "2026-12-15T10:22:41.572+09:00",
+   "saving": 34,
+   "baseline": 13400,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4455
+   },
+   "check": {
+    "market": 13400,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 13400
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4439810880"
+  },
   {
    "uid": "2869592129",
    "mall": "지마켓",
@@ -1851,32 +1877,6 @@
     "value": 3000
    },
    "link": "https://link.coupang.com/a/jqd8bTySOW"
-  },
-  {
-   "uid": "3421563148",
-   "mall": "쿠팡",
-   "title": "하늘보리 유기농 차, 200ml, 24개",
-   "price": 11970,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/5bbd/1c9f1af1645431da7a4c64308f1e1ec9b74746dee8965880421d1065c0a4.jpg",
-   "sentAt": "2026-12-12T20:03:57.387+09:00",
-   "saving": 35,
-   "baseline": 18450,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 499
-   },
-   "check": {
-    "market": 18450,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 18450
-    }
-   ],
-   "link": "https://link.coupang.com/a/gREPNUExMG"
   }
  ]
 }
