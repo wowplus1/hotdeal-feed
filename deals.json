@@ -1,7 +1,64 @@
 {
- "updated": "2026-12-15T13:11:47.042+09:00",
+ "updated": "2026-12-15T13:46:50.769+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6946814956",
+   "mall": "지마켓",
+   "title": "이너홈 건전지 알카라인 40입",
+   "price": 8900,
+   "image": "https://gdimg.gmarket.co.kr/4610125466/goodsimage",
+   "sentAt": "2026-12-15T13:46:50.167+09:00",
+   "saving": 21,
+   "baseline": 11250,
+   "baselineNote": "20곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 223
+   },
+   "check": {
+    "market": 11250,
+    "malls": 20
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 10330
+   },
+   "comps": [
+    {
+     "name": "20곳 중 최저",
+     "price": 11250
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-07",
+     "p": 12400
+    },
+    {
+     "m": "26-08",
+     "p": 10470
+    },
+    {
+     "m": "26-09",
+     "p": 10960
+    },
+    {
+     "m": "26-10",
+     "p": 11920
+    },
+    {
+     "m": "26-11",
+     "p": 10330
+    },
+    {
+     "m": "26-12",
+     "p": 11250
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4610125466"
+  },
   {
    "uid": "9080974488",
    "mall": "토스쇼핑",
@@ -1816,19 +1873,6 @@
    "image": "https://contents.lotteon.com/itemimage/20260805183837/LO/25/16/36/91/55/bndl_img/LO2516369155_1.jpg",
    "sentAt": "2026-12-13T10:01:58.477+09:00",
    "link": "http://app.ac/XqnewB213"
-  },
-  {
-   "uid": "5077913897",
-   "mall": "토스쇼핑",
-   "title": "동아 나랑드사이다 제로 파인애플, 245ml, 30캔",
-   "price": 7200,
-   "image": "https://shopping.toss.im/a6c/live/product/772122991/a6c90687-9ce7-47ee-b4bd-9baaa222cc62.jpg",
-   "sentAt": "2026-12-13T09:42:18.763+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 240
-   },
-   "link": "https://toss.shopping/_m/rA2oSZ4k"
   }
  ]
 }
