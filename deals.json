@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-15T21:05:40.527+09:00",
+ "updated": "2026-12-16T07:02:49.194+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5398122562",
+   "mall": "쿠팡",
+   "title": "스프라이트 캔, 350ml, 24개",
+   "price": 12990,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/57530485560223-8c46bde4-cb99-424c-a0f8-e178fb99cceb.jpg",
+   "sentAt": "2026-12-16T07:02:48.237+09:00",
+   "saving": 24,
+   "baseline": 17200,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 541
+   },
+   "check": {
+    "market": 17200,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 17200
+    }
+   ],
+   "link": "https://link.coupang.com/a/f9BDMfPkGq"
+  },
   {
    "uid": "4031699215",
    "mall": "지마켓",
@@ -1777,32 +1803,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gwhWYW2f3k"
-  },
-  {
-   "uid": "6517347518",
-   "mall": "쿠팡",
-   "title": "티즐 스파클링 레몬말차 350ml 20개",
-   "price": 9060,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/17/9/0/8cdf362c-c68c-41ae-979c-506ebdee232f.png",
-   "sentAt": "2026-12-13T16:17:21.807+09:00",
-   "saving": 35,
-   "baseline": 13900,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 453
-   },
-   "check": {
-    "market": 13900,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 13900
-    }
-   ],
-   "link": "https://link.coupang.com/a/hpaKIFwEsS"
   }
  ]
 }
