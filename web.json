@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-14T00:17:35.634+09:00",
+ "updated": "2026-12-15T09:27:47.479+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6307493589",
+   "mall": "쿠팡",
+   "title": "6시간 타임딜 asus tuf gaming wifi7 듀얼 밴드 게이밍 공유기 be3600 31 즉시",
+   "price": 128990,
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/09/09/17/9/6ec2f54e-350f-484f-baa6-3345730f1c5c.jpg",
+   "sentAt": "2026-12-15T09:27:47.479+09:00",
+   "saving": 32,
+   "baseline": 189000,
+   "baselineNote": "68곳 중 최저",
+   "check": {
+    "market": 189000,
+    "malls": 68
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 179040
+   },
+   "comps": [
+    {
+     "name": "68곳 중 최저",
+     "price": 189000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-09",
+     "p": 188790
+    },
+    {
+     "m": "26-10",
+     "p": 179040
+    },
+    {
+     "m": "26-11",
+     "p": 186990
+    },
+    {
+     "m": "26-12",
+     "p": 188990
+    }
+   ],
+   "link": "https://link.coupang.com/a/jupj6x0p3I",
+   "web": true
+  },
   {
    "uid": "9349352640",
    "mall": "쿠팡",
@@ -11353,131 +11399,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iKfa0bF3Dg",
-   "web": true
-  },
-  {
-   "uid": "3378702068",
-   "mall": "롯데온",
-   "title": "켈로그 에너지바 크런치넛/레드베리 12개 + 추가증정",
-   "price": 10420,
-   "image": "https://contents.lotteon.com/itemimage/20261116110900/LO/28/07/17/93/06/_2/80/71/79/31/2/LO2807179306_2807179312_1.jpg",
-   "sentAt": "2026-11-17T11:03:18.444+09:00",
-   "saving": 11,
-   "baseline": 11750,
-   "baselineNote": "104곳 중 최저",
-   "check": {
-    "market": 11750,
-    "malls": 104
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": false,
-    "low": 8580
-   },
-   "review": {
-    "score": 4.6,
-    "count": 312,
-    "low": 2
-   },
-   "comps": [
-    {
-     "name": "104곳 중 최저",
-     "price": 11750
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-04",
-     "p": 9640
-    },
-    {
-     "m": "26-05",
-     "p": 8900
-    },
-    {
-     "m": "26-06",
-     "p": 8960
-    },
-    {
-     "m": "26-07",
-     "p": 10080
-    },
-    {
-     "m": "26-08",
-     "p": 10080
-    },
-    {
-     "m": "26-09",
-     "p": 8580
-    },
-    {
-     "m": "26-10",
-     "p": 10686
-    },
-    {
-     "m": "26-11",
-     "p": 12382
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "옥션",
-     "code": "EE715",
-     "id": "C795346316",
-     "price": 11750,
-     "ship": 3000
-    },
-    {
-     "mall": "SSG.COM",
-     "code": "TN118",
-     "id": "1000048389295",
-     "price": 12053,
-     "ship": 0
-    },
-    {
-     "mall": "G마켓",
-     "code": "EE128",
-     "id": "4252825450",
-     "price": 12530,
-     "ship": 0
-    },
-    {
-     "mall": "신세계몰",
-     "code": "ED901",
-     "id": "1000048389295",
-     "price": 12960,
-     "ship": 0
-    },
-    {
-     "mall": "이마트몰",
-     "code": "EE311",
-     "id": "1000048389295",
-     "price": 12960,
-     "ship": 0
-    },
-    {
-     "mall": "롯데ON",
-     "code": "EE309",
-     "id": "LI2853617781",
-     "price": 13230,
-     "ship": 0
-    },
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "2886734320",
-     "price": 13420,
-     "ship": 0
-    },
-    {
-     "mall": "주식회사 신세계라이브쇼핑",
-     "code": "TRB03",
-     "id": "90720578",
-     "price": 13800,
-     "ship": 0
-    }
-   ],
-   "link": "http://app.ac/tAV5w9503",
    "web": true
   }
  ]
