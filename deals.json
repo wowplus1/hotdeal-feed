@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-15T11:27:13.644+09:00",
+ "updated": "2026-12-15T12:06:57.676+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4393751286",
+   "mall": "지마켓",
+   "title": "최상급 통영 햇 생굴 1kg+1kg 총 2kg",
+   "price": 16000,
+   "image": "https://gdimg.gmarket.co.kr/4936144970/goodsimage",
+   "sentAt": "2026-12-15T12:06:56.739+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4936144970"
+  },
   {
    "uid": "5286097204",
    "mall": "토스쇼핑",
@@ -1820,32 +1829,6 @@
    "image": "https://asset.m-gs.kr/prod/1140929675/1/550",
    "sentAt": "2026-12-13T09:06:42.963+09:00",
    "link": "http://app.ac/MjpgHCa53"
-  },
-  {
-   "uid": "3411758459",
-   "mall": "쿠팡",
-   "title": "나랑드사이다 제로 파인애플, 245ml, 30개",
-   "price": 10630,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/114987458150827-8083bb1e-fe8f-4872-9211-05523085061e.jpg",
-   "sentAt": "2026-12-13T08:38:04.367+09:00",
-   "saving": 26,
-   "baseline": 14420,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 354
-   },
-   "check": {
-    "market": 14420,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 14420
-    }
-   ],
-   "link": "https://link.coupang.com/a/ghbC8coQxw"
   }
  ]
 }
