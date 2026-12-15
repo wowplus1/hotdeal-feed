@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-15T18:03:10.640+09:00",
+ "updated": "2026-12-15T19:03:32.741+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7383708640",
+   "mall": "롯데온",
+   "title": "바르온 도가니탕 500g x 5팩",
+   "price": 10900,
+   "image": "https://contents.lotteon.com/itemimage/20260820103120/LO/25/30/05/72/16/_2/53/00/57/21/7/LO2530057216_2530057217_1.jpg",
+   "sentAt": "2026-12-15T19:03:31.964+09:00",
+   "saving": 22,
+   "baseline": 13900,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2180
+   },
+   "check": {
+    "market": 13900,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 13900
+    }
+   ],
+   "link": "http://app.ac/CtV59LM03"
+  },
   {
    "uid": "7772365418",
    "mall": "쿠팡",
@@ -1781,19 +1807,6 @@
     "value": 592
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4573500461"
-  },
-  {
-   "uid": "7088974421",
-   "mall": "쿠팡",
-   "title": "오레오 민트초코 샌드위치 쿠키, 80g, 6개",
-   "price": 5810,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/228237793598821-9113cb46-dd1b-47fa-9fa3-8af9207cd2bc.jpg",
-   "sentAt": "2026-12-13T14:00:45.950+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 968
-   },
-   "link": "https://link.coupang.com/a/jro1CJAcKG"
   }
  ]
 }
