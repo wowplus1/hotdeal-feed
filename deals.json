@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-15T09:32:23.715+09:00",
+ "updated": "2026-12-15T10:07:26.687+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2869592129",
+   "mall": "지마켓",
+   "title": "코카콜라제로+스프라이트제로+환타제로파인 190ml 90캔",
+   "price": 35900,
+   "image": "https://gdimg.gmarket.co.kr/4715896689/goodsimage",
+   "sentAt": "2026-12-15T10:07:25.933+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4715896689"
+  },
   {
    "uid": "3998242858",
    "mall": "토스쇼핑",
@@ -1868,32 +1877,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gREPNUExMG"
-  },
-  {
-   "uid": "2771882521",
-   "mall": "쿠팡",
-   "title": "나랑드사이다 제로 그린애플 캔, 345ml, 24개",
-   "price": 9160,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/09/10/6/7de507e7-b04c-4081-a801-f7bc1e1c0e53.jpg",
-   "sentAt": "2026-12-12T20:01:21.748+09:00",
-   "saving": 27,
-   "baseline": 12590,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 382
-   },
-   "check": {
-    "market": 12590,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 12590
-    }
-   ],
-   "link": "https://link.coupang.com/a/gxIx15VpRI"
   }
  ]
 }
