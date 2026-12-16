@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T07:27:12.014+09:00",
+ "updated": "2026-12-17T08:06:18.112+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5541433608",
+   "mall": "쿠팡",
+   "title": "코코라 올레즈 치즈 초코 크래커 10g, 120개",
+   "price": 9900,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/59174978293194-b4a841d1-537c-4f14-b001-5774687db719.jpg",
+   "sentAt": "2026-12-17T08:06:17.181+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 83
+   },
+   "link": "https://link.coupang.com/a/jxDhtx6lnU"
+  },
   {
    "uid": "1601083602",
    "mall": "쿠팡",
@@ -1497,15 +1510,6 @@
    "image": "https://gdimg.gmarket.co.kr/3881916958/goodsimage",
    "sentAt": "2026-12-14T19:01:05.753+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=3881916958"
-  },
-  {
-   "uid": "2238495345",
-   "mall": "지마켓",
-   "title": "심명진 국산 민물장어 자포니카 손질 초벌 순살",
-   "price": 17720,
-   "image": "https://gdimg.gmarket.co.kr/3954565886/goodsimage",
-   "sentAt": "2026-12-14T18:16:33.985+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3954565886"
   }
  ]
 }
