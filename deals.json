@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-16T13:04:08.532+09:00",
+ "updated": "2026-12-16T14:06:58.108+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3065678447",
+   "mall": "지마켓",
+   "title": "클리어 샴푸 650ml 2개 + 샴푸브러쉬 증정",
+   "price": 11460,
+   "image": "https://gdimg.gmarket.co.kr/4938236916/goodsimage",
+   "sentAt": "2026-12-16T14:06:57.300+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4938236916"
+  },
   {
    "uid": "6986733387",
    "mall": "쿠팡",
@@ -1745,19 +1754,6 @@
     "value": 3900
    },
    "link": "https://link.coupang.com/a/jsNyTs0l7Q"
-  },
-  {
-   "uid": "2822261457",
-   "mall": "지마켓",
-   "title": "호주산 100% 통마카다미아 120g x 4팩",
-   "price": 19900,
-   "image": "https://gdimg.gmarket.co.kr/4904152249/goodsimage",
-   "sentAt": "2026-12-14T10:01:47.007+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4975
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4904152249"
   }
  ]
 }
