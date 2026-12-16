@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-16T18:41:44.404+09:00",
+ "updated": "2026-12-17T00:12:18.291+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "1502128035",
+   "mall": "지마켓",
+   "title": "삼육김본사 광천 올리브 녹차김 도시락김 4g 32봉",
+   "price": 8450,
+   "image": "https://gdimg.gmarket.co.kr/4427716161/goodsimage",
+   "sentAt": "2026-12-17T00:12:18.291+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 264
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4427716161",
+   "web": true
+  },
   {
    "uid": "9186454461",
    "mall": "GS SHOP",
@@ -11189,25 +11203,6 @@
     }
    ],
    "link": "http://app.ac/MqDX1S213",
-   "web": true
-  },
-  {
-   "uid": "6810401068",
-   "mall": "11번가",
-   "title": "빙그레 바나나맛 딸기맛 우유 미니 120ml 24팩+24팩 골라담기",
-   "price": 27460,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/6/4/5/3/8/3/uGObJ/4277645383_241428858.webp",
-   "sentAt": "2026-11-17T15:03:51.886+09:00",
-   "saving": 12,
-   "baseline": 31220,
-   "baselineNote": "판매글 4곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 4곳 최저가",
-     "price": 31220
-    }
-   ],
-   "link": "http://app.ac/RqnQNN243",
    "web": true
   }
  ]
