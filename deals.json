@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-16T11:01:35.013+09:00",
+ "updated": "2026-12-16T11:35:56.165+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5199810738",
+   "mall": "쿠팡",
+   "title": "몰티져스 다크 버켓, 465g, 1개",
+   "price": 8320,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/155742060472720-3e372b4a-a4fe-448f-a2fe-e3c7880ff88c.jpg",
+   "sentAt": "2026-12-16T11:35:55.554+09:00",
+   "saving": 47,
+   "baseline": 15830,
+   "baselineNote": "31곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 1789
+   },
+   "check": {
+    "market": 15830,
+    "malls": 31
+   },
+   "hist": {
+    "months": 1,
+    "cheaper": true,
+    "low": 15830
+   },
+   "comps": [
+    {
+     "name": "31곳 중 최저",
+     "price": 15830
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-10",
+     "p": 15830
+    },
+    {
+     "m": "26-11",
+     "p": 15830
+    },
+    {
+     "m": "26-12",
+     "p": 15830
+    }
+   ],
+   "link": "https://link.coupang.com/a/jwdm0Rr0Dc"
+  },
   {
    "uid": "5687227946",
    "mall": "지마켓",
@@ -1769,15 +1814,6 @@
     "value": 268
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4602975005"
-  },
-  {
-   "uid": "8528673044",
-   "mall": "쿠팡",
-   "title": "닥터지 레드 블레미쉬 오일 컨트롤 페이퍼 70매입 2개",
-   "price": 4000,
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/69367606602812-d8d44463-ec3b-4737-9893-be69b16ebbce.jpg",
-   "sentAt": "2026-12-14T07:32:48.331+09:00",
-   "link": "https://link.coupang.com/a/jsCb308Q0a"
   }
  ]
 }
