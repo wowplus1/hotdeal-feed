@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-16T19:03:21.960+09:00",
+ "updated": "2026-12-16T19:22:03.452+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5802325868",
+   "mall": "지마켓",
+   "title": "국내산 제주 감귤 10kg",
+   "price": 9060,
+   "image": "https://gdimg.gmarket.co.kr/4930982755/goodsimage",
+   "sentAt": "2026-12-16T19:22:02.773+09:00",
+   "saving": 35,
+   "baseline": 13900,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 91
+   },
+   "check": {
+    "market": 13900,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 13900
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4930982755"
+  },
   {
    "uid": "4060702867",
    "mall": "지마켓",
@@ -1497,15 +1523,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/js8H7O2AGO"
-  },
-  {
-   "uid": "1502415869",
-   "mall": "롯데온",
-   "title": "조선호텔 특제육수 포기김치 8kg 외 2.5kg/4kg",
-   "price": 51830,
-   "image": "https://contents.lotteon.com/itemimage/20260903132017/LO/27/60/70/94/06/_2/76/07/09/40/8/LO2760709406_2760709408_1.jpg",
-   "sentAt": "2026-12-14T15:02:50.343+09:00",
-   "link": "http://app.ac/L3M6jYJ03"
   }
  ]
 }
