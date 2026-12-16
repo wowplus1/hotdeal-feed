@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-16T19:22:03.452+09:00",
+ "updated": "2026-12-16T20:03:36.276+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8553644901",
+   "mall": "쿠팡",
+   "title": "마이리틀타이거 아이스크림파티 칼라클레이세트 13,730원",
+   "price": 13730,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3497631339328757-9813d357-2ae7-4393-bb8f-ed60ffd5eef7.jpg",
+   "sentAt": "2026-12-16T20:03:35.286+09:00",
+   "link": "https://link.coupang.com/a/jwNFGXYTJs"
+  },
   {
    "uid": "5802325868",
    "mall": "지마켓",
@@ -1442,87 +1451,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/2825909925/B.webp",
    "sentAt": "2026-12-14T16:07:50.110+09:00",
    "link": "http://app.ac/2ECqL7S83"
-  },
-  {
-   "uid": "4076596890",
-   "mall": "쿠팡",
-   "title": "폰즈 브라이트 뷰티 클리어 스파 아미노 애시드 클렌징폼 150ml 2개",
-   "price": 5960,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/08/26/17/9/3f9170c5-a8d5-4078-9b7c-7b77566dd9f3.jpg",
-   "sentAt": "2026-12-14T15:08:17.836+09:00",
-   "saving": 46,
-   "baseline": 11090,
-   "baselineNote": "최근 한 달 시세 · 72곳",
-   "unit": {
-    "label": "개당",
-    "value": 2980
-   },
-   "check": {
-    "market": 11090,
-    "malls": 72
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 8970
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 72곳",
-     "price": 11090
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 11660
-    },
-    {
-     "m": "26-02",
-     "p": 11700
-    },
-    {
-     "m": "26-03",
-     "p": 8970
-    },
-    {
-     "m": "26-04",
-     "p": 11815
-    },
-    {
-     "m": "26-05",
-     "p": 11440
-    },
-    {
-     "m": "26-06",
-     "p": 11440
-    },
-    {
-     "m": "26-07",
-     "p": 11520
-    },
-    {
-     "m": "26-08",
-     "p": 11520
-    },
-    {
-     "m": "26-09",
-     "p": 10880
-    },
-    {
-     "m": "26-10",
-     "p": 10880
-    },
-    {
-     "m": "26-11",
-     "p": 9490
-    },
-    {
-     "m": "26-12",
-     "p": 10680
-    }
-   ],
-   "link": "https://link.coupang.com/a/js8H7O2AGO"
   }
  ]
 }
