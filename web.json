@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-17T00:36:48.141+09:00",
+ "updated": "2026-12-17T00:37:54.652+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "5713655287",
+   "mall": "쿠팡",
+   "title": "농심 감자면 117g 10개",
+   "price": 8800,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/9a9b/48d3ed378a444523759c95901d07b78b7198b3a3f146aa4abc43215f0447.jpg",
+   "sentAt": "2026-12-17T00:37:54.652+09:00",
+   "saving": 26,
+   "baseline": 11940,
+   "baselineNote": "133곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 880
+   },
+   "check": {
+    "market": 11940,
+    "malls": 133
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9250
+   },
+   "comps": [
+    {
+     "name": "133곳 중 최저",
+     "price": 11940
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 12270
+    },
+    {
+     "m": "26-02",
+     "p": 12270
+    },
+    {
+     "m": "26-03",
+     "p": 9250
+    },
+    {
+     "m": "26-04",
+     "p": 12240
+    },
+    {
+     "m": "26-05",
+     "p": 12120
+    },
+    {
+     "m": "26-06",
+     "p": 12120
+    },
+    {
+     "m": "26-07",
+     "p": 11940
+    },
+    {
+     "m": "26-08",
+     "p": 12020
+    },
+    {
+     "m": "26-09",
+     "p": 12220
+    },
+    {
+     "m": "26-10",
+     "p": 11990
+    },
+    {
+     "m": "26-11",
+     "p": 12020
+    },
+    {
+     "m": "26-12",
+     "p": 11940
+    }
+   ],
+   "link": "https://link.coupang.com/a/gzpeb7Ii1k",
+   "web": true
+  },
   {
    "uid": "6597383007",
    "mall": "지마켓",
@@ -11100,25 +11182,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2230897307",
-   "web": true
-  },
-  {
-   "uid": "5038134452",
-   "mall": "11번가",
-   "title": "국내산 1등급 한돈 냉장 삼겹살 500g x 2 총 1kg",
-   "price": 16740,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/4/8/7/5/8/0/IHbMN/9763487580_B.webp",
-   "sentAt": "2026-11-17T22:16:09.049+09:00",
-   "saving": 34,
-   "baseline": 25410,
-   "baselineNote": "판매글 13곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 13곳 최저가",
-     "price": 25410
-    }
-   ],
-   "link": "http://app.ac/PqDXF0213",
    "web": true
   }
  ]
