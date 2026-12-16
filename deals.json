@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-17T08:06:18.112+09:00",
+ "updated": "2026-12-17T08:52:11.149+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8767914203",
+   "mall": "지마켓",
+   "title": "골든 맥주효모 샴푸 1000ml 2개+200ml",
+   "price": 8890,
+   "image": "https://gdimg.gmarket.co.kr/4201910011/goodsimage",
+   "sentAt": "2026-12-17T08:52:10.217+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4201910011"
+  },
   {
    "uid": "5541433608",
    "mall": "쿠팡",
@@ -1501,15 +1510,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2567204490"
-  },
-  {
-   "uid": "1238816721",
-   "mall": "지마켓",
-   "title": "칙촉 168g x 4곽 + 마가렛트 오리지널 352g x 2곽",
-   "price": 15980,
-   "image": "https://gdimg.gmarket.co.kr/3881916958/goodsimage",
-   "sentAt": "2026-12-14T19:01:05.753+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3881916958"
   }
  ]
 }
