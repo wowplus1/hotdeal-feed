@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-16T14:15:45.285+09:00",
+ "updated": "2026-12-16T15:04:13.632+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7287716706",
+   "mall": "지마켓",
+   "title": "듀오락 생유산균 초코볼 55개입 2개+증정 30,380원",
+   "price": 29440,
+   "image": "https://gdimg.gmarket.co.kr/2618481105/goodsimage",
+   "sentAt": "2026-12-16T15:04:13.032+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=2618481105"
+  },
   {
    "uid": "8815060432",
    "mall": "쿠팡",
@@ -1705,55 +1714,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jsQmAlVL3I"
-  },
-  {
-   "uid": "2821871344",
-   "mall": "쿠팡",
-   "title": "오뚜기 한강라면 110g, 12개",
-   "price": 11150,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/65336cb2-f14b-4fd1-810a-012faeef8a3011446850209758645147.png",
-   "sentAt": "2026-12-14T10:46:00.376+09:00",
-   "saving": 26,
-   "baseline": 15130,
-   "baselineNote": "63곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 929
-   },
-   "check": {
-    "market": 15130,
-    "malls": 63
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 15140
-   },
-   "comps": [
-    {
-     "name": "63곳 중 최저",
-     "price": 15130
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-09",
-     "p": 15650
-    },
-    {
-     "m": "26-10",
-     "p": 15350
-    },
-    {
-     "m": "26-11",
-     "p": 15290
-    },
-    {
-     "m": "26-12",
-     "p": 15140
-    }
-   ],
-   "link": "https://link.coupang.com/a/jsPZw0L2Bg"
   }
  ]
 }
