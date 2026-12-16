@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-16T12:36:57.744+09:00",
+ "updated": "2026-12-16T13:04:08.532+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6986733387",
+   "mall": "쿠팡",
+   "title": "캐치티니핑 슈팅스타 우주별 정거장 완구 세트 56,100원",
+   "price": 56100,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/01/15/12/1/01690cd7-b824-4678-8439-21db4bc88e7b.png",
+   "sentAt": "2026-12-16T13:04:07.596+09:00",
+   "link": "https://link.coupang.com/a/jwjEzQP4ma"
+  },
   {
    "uid": "3612383866",
    "mall": "지마켓",
@@ -1749,28 +1758,6 @@
     "value": 4975
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4904152249"
-  },
-  {
-   "uid": "4254306678",
-   "mall": "쿠팡",
-   "title": "세타필 모이스춰라이징 로션 1.25L",
-   "price": 17280,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/34596278653464-caa22e7d-dff4-4c9a-a8da-143cd32d85aa.jpg",
-   "sentAt": "2026-12-14T09:58:15.263+09:00",
-   "saving": 26,
-   "baseline": 23400,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "check": {
-    "market": 23400,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 23400
-    }
-   ],
-   "link": "https://link.coupang.com/a/gYlZ4rRaeq"
   }
  ]
 }
