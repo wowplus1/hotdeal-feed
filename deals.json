@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-16T17:06:53.355+09:00",
+ "updated": "2026-12-16T18:03:46.505+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7233522730",
+   "mall": "지마켓",
+   "title": "얼미부부기저귀 오로라 티파타파 루니핏 팬티기저귀 8팩 67,150원",
+   "price": 67150,
+   "image": "https://gdimg.gmarket.co.kr/4868614705/goodsimage",
+   "sentAt": "2026-12-16T18:03:45.494+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 8394
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4868614705"
+  },
   {
    "uid": "6139119761",
    "mall": "지마켓",
@@ -1612,87 +1625,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hRmf5qdGb6"
-  },
-  {
-   "uid": "6057489531",
-   "mall": "쿠팡",
-   "title": "리츠 샌드위치 크래커 치즈 96g 6개",
-   "price": 6030,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5320138990660392-a324f045-4e6e-43fd-8d5b-76024f2546ae.jpg",
-   "sentAt": "2026-12-14T13:22:47.266+09:00",
-   "saving": 32,
-   "baseline": 8820,
-   "baselineNote": "77곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1005
-   },
-   "check": {
-    "market": 8820,
-    "malls": 77
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 8200
-   },
-   "comps": [
-    {
-     "name": "77곳 중 최저",
-     "price": 8820
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 8450
-    },
-    {
-     "m": "26-02",
-     "p": 8450
-    },
-    {
-     "m": "26-03",
-     "p": 8450
-    },
-    {
-     "m": "26-04",
-     "p": 8200
-    },
-    {
-     "m": "26-05",
-     "p": 8310
-    },
-    {
-     "m": "26-06",
-     "p": 8890
-    },
-    {
-     "m": "26-07",
-     "p": 9220
-    },
-    {
-     "m": "26-08",
-     "p": 9230
-    },
-    {
-     "m": "26-09",
-     "p": 9230
-    },
-    {
-     "m": "26-10",
-     "p": 9130
-    },
-    {
-     "m": "26-11",
-     "p": 9080
-    },
-    {
-     "m": "26-12",
-     "p": 8820
-    }
-   ],
-   "link": "https://link.coupang.com/a/js1cTyxvRA"
   }
  ]
 }
