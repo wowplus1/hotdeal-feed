@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-16T10:02:38.034+09:00",
+ "updated": "2026-12-16T10:04:10.616+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4566494215",
+   "mall": "쿠팡",
+   "title": "가그린 어린이용 구강세정제 사과향, 380ml, 3개",
+   "price": 6310,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2779441148604899-89312534-afe5-44da-9607-7c85bfe582f6.png",
+   "sentAt": "2026-12-16T10:04:10.021+09:00",
+   "saving": 29,
+   "baseline": 8930,
+   "baselineNote": "421곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2103
+   },
+   "check": {
+    "market": 8930,
+    "malls": 421
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 7450
+   },
+   "comps": [
+    {
+     "name": "421곳 중 최저",
+     "price": 8930
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 7450
+    },
+    {
+     "m": "26-02",
+     "p": 9470
+    },
+    {
+     "m": "26-03",
+     "p": 8940
+    },
+    {
+     "m": "26-04",
+     "p": 8930
+    },
+    {
+     "m": "26-05",
+     "p": 9250
+    },
+    {
+     "m": "26-06",
+     "p": 8940
+    },
+    {
+     "m": "26-07",
+     "p": 8410
+    },
+    {
+     "m": "26-08",
+     "p": 9460
+    },
+    {
+     "m": "26-09",
+     "p": 8630
+    },
+    {
+     "m": "26-10",
+     "p": 8940
+    },
+    {
+     "m": "26-11",
+     "p": 8410
+    },
+    {
+     "m": "26-12",
+     "p": 8930
+    }
+   ],
+   "link": "https://link.coupang.com/a/gK6zhuAdHM"
+  },
   {
    "uid": "2685373057",
    "mall": "11번가",
@@ -1701,15 +1782,6 @@
     "value": 445
    },
    "link": "https://link.coupang.com/a/gnMUBIQLoy"
-  },
-  {
-   "uid": "5479258947",
-   "mall": "쿠팡",
-   "title": "세타필 베이비 데일리 로션, 400ml, 1개",
-   "price": 8920,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4015727893534-22bb65af-b241-4be3-8f86-5004c5cc47af.jpg",
-   "sentAt": "2026-12-13T21:04:19.528+09:00",
-   "link": "https://link.coupang.com/a/grI53VDYKy"
   }
  ]
 }
