@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-16T15:07:22.175+09:00",
+ "updated": "2026-12-16T15:21:46.285+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5202045565",
+   "mall": "지마켓",
+   "title": "부드러운 숏다리 200g 소스증정",
+   "price": 7810,
+   "image": "https://gdimg.gmarket.co.kr/4204802567/goodsimage",
+   "sentAt": "2026-12-16T15:21:45.720+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4204802567"
+  },
   {
    "uid": "4566441789",
    "mall": "쿠팡",
@@ -1692,15 +1701,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/HWwoLzTl"
-  },
-  {
-   "uid": "6282832238",
-   "mall": "지마켓",
-   "title": "일리윤 세라마이드 아토로션 564ml 2개 +일리윤 세라마이드 아토 로션 50ml 1개",
-   "price": 27180,
-   "image": "https://gdimg.gmarket.co.kr/1534849667/goodsimage",
-   "sentAt": "2026-12-14T11:04:17.783+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1534849667"
   }
  ]
 }
