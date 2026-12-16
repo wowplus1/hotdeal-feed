@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-16T21:22:33.917+09:00",
+ "updated": "2026-12-17T07:06:49.060+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3274016777",
+   "mall": "쿠팡",
+   "title": "토레타 이온음료, 900ml, 12개",
+   "price": 12070,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/256443333365950-43851ede-a605-467a-9df5-e00f0cbe1db7.jpg",
+   "sentAt": "2026-12-17T07:06:47.956+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1006
+   },
+   "link": "https://link.coupang.com/a/grfkrtS9MO"
+  },
   {
    "uid": "9235746508",
    "mall": "쿠팡",
@@ -1438,19 +1451,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4896547586"
-  },
-  {
-   "uid": "2687322575",
-   "mall": "롯데온",
-   "title": "제주 제철 햇 극조생 감귤, 꼬마소과, 중과 3/5kg 산지 직송",
-   "price": 8590,
-   "image": "https://contents.lotteon.com/itemimage/20260930152247/LO/27/76/86/82/84/_2/77/68/68/28/5/LO2776868284_2776868285_1.jpg",
-   "sentAt": "2026-12-14T17:02:33.717+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 172
-   },
-   "link": "http://app.ac/X3Mve7J83"
   }
  ]
 }
