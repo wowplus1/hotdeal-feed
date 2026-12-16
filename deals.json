@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-17T07:06:49.060+09:00",
+ "updated": "2026-12-17T07:27:12.014+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1601083602",
+   "mall": "쿠팡",
+   "title": "온더바디 발을 씻자 코튼풋 쿨링 샴푸 리필 500ml 4개",
+   "price": 16520,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1746028537044214-03b4f0a0-ad4d-4fb3-9135-2fffc3ec45e5.jpg",
+   "sentAt": "2026-12-17T07:27:11.207+09:00",
+   "saving": 42,
+   "baseline": 28360,
+   "baselineNote": "36곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4130
+   },
+   "check": {
+    "market": 28360,
+    "malls": 36
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 27690
+   },
+   "comps": [
+    {
+     "name": "36곳 중 최저",
+     "price": 28360
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 32470
+    },
+    {
+     "m": "26-02",
+     "p": 31610
+    },
+    {
+     "m": "26-03",
+     "p": 32350
+    },
+    {
+     "m": "26-04",
+     "p": 32350
+    },
+    {
+     "m": "26-05",
+     "p": 32350
+    },
+    {
+     "m": "26-06",
+     "p": 32350
+    },
+    {
+     "m": "26-07",
+     "p": 33600
+    },
+    {
+     "m": "26-08",
+     "p": 28040
+    },
+    {
+     "m": "26-09",
+     "p": 27880
+    },
+    {
+     "m": "26-10",
+     "p": 27710
+    },
+    {
+     "m": "26-11",
+     "p": 27690
+    },
+    {
+     "m": "26-12",
+     "p": 28360
+    }
+   ],
+   "link": "https://link.coupang.com/a/jxAtMgTcXI"
+  },
   {
    "uid": "3274016777",
    "mall": "쿠팡",
@@ -1425,32 +1506,6 @@
    "image": "https://gdimg.gmarket.co.kr/3954565886/goodsimage",
    "sentAt": "2026-12-14T18:16:33.985+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=3954565886"
-  },
-  {
-   "uid": "4292171372",
-   "mall": "지마켓",
-   "title": "국내산 여수 새꼬막 3Kg",
-   "price": 7200,
-   "image": "https://gdimg.gmarket.co.kr/4896547586/goodsimage",
-   "sentAt": "2026-12-14T17:36:59.392+09:00",
-   "saving": 26,
-   "baseline": 9710,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 240
-   },
-   "check": {
-    "market": 9710,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 9710
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4896547586"
   }
  ]
 }
