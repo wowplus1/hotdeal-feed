@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-16T10:04:10.616+09:00",
+ "updated": "2026-12-16T11:01:35.013+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5687227946",
+   "mall": "지마켓",
+   "title": "2+1 살림백서 오브제 고체탈취제 350g 라벤더가든향",
+   "price": 17900,
+   "image": "https://gdimg.gmarket.co.kr/4822437657/goodsimage",
+   "sentAt": "2026-12-16T11:01:34.200+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4822437657"
+  },
   {
    "uid": "4566494215",
    "mall": "쿠팡",
@@ -1769,19 +1778,6 @@
    "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/69367606602812-d8d44463-ec3b-4737-9893-be69b16ebbce.jpg",
    "sentAt": "2026-12-14T07:32:48.331+09:00",
    "link": "https://link.coupang.com/a/jsCb308Q0a"
-  },
-  {
-   "uid": "1365925506",
-   "mall": "쿠팡",
-   "title": "미닛메이드 레몬에이드 탄산음료, 355ml, 24개",
-   "price": 10670,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/03/20/10/8/ff0ae358-aeaa-47bd-9ecf-d984bc25fac7.jpg",
-   "sentAt": "2026-12-14T07:12:05.478+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 445
-   },
-   "link": "https://link.coupang.com/a/gnMUBIQLoy"
   }
  ]
 }
