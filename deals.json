@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-16T18:03:46.505+09:00",
+ "updated": "2026-12-16T18:07:11.856+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4770023681",
+   "mall": "지마켓",
+   "title": "썬키스트 에너지 355ml 24개",
+   "price": 15770,
+   "image": "https://gdimg.gmarket.co.kr/4883597317/goodsimage",
+   "sentAt": "2026-12-16T18:07:11.207+09:00",
+   "saving": 23,
+   "baseline": 20470,
+   "baselineNote": "같은 상품 10곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 657
+   },
+   "check": {
+    "market": 20470,
+    "malls": 10
+   },
+   "comps": [
+    {
+     "name": "같은 상품 10곳 중 최저",
+     "price": 20470
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4883597317"
+  },
   {
    "uid": "7233522730",
    "mall": "지마켓",
@@ -1548,83 +1574,6 @@
     }
    ],
    "link": "http://app.ac/fjpRB0a83"
-  },
-  {
-   "uid": "7970804796",
-   "mall": "쿠팡",
-   "title": "웅진 애사비 파인애플, 500ml, 24개",
-   "price": 13830,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/07/11/1/1f22f693-521f-40a9-ab59-edbf8b292191.jpg",
-   "sentAt": "2026-12-14T14:22:47.662+09:00",
-   "saving": 23,
-   "baseline": 17890,
-   "baselineNote": "175곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 576
-   },
-   "check": {
-    "market": 17890,
-    "malls": 175
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 17890
-   },
-   "comps": [
-    {
-     "name": "175곳 중 최저",
-     "price": 17890
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-02",
-     "p": 19900
-    },
-    {
-     "m": "26-03",
-     "p": 19900
-    },
-    {
-     "m": "26-04",
-     "p": 20340
-    },
-    {
-     "m": "26-05",
-     "p": 20340
-    },
-    {
-     "m": "26-06",
-     "p": 20660
-    },
-    {
-     "m": "26-07",
-     "p": 20330
-    },
-    {
-     "m": "26-08",
-     "p": 21270
-    },
-    {
-     "m": "26-09",
-     "p": 19660
-    },
-    {
-     "m": "26-10",
-     "p": 18210
-    },
-    {
-     "m": "26-11",
-     "p": 17890
-    },
-    {
-     "m": "26-12",
-     "p": 17890
-    }
-   ],
-   "link": "https://link.coupang.com/a/hRmf5qdGb6"
   }
  ]
 }
