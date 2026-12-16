@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T08:52:11.149+09:00",
+ "updated": "2026-12-17T08:57:59.827+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7383397753",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 명가 찰떡파이 350g 1개",
+   "price": 3900,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/34625546159665-46859525-f58a-46ca-98f0-09b846a81cb0.jpg",
+   "sentAt": "2026-12-17T08:57:59.233+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1114
+   },
+   "link": "https://link.coupang.com/a/jxGZaNndaS"
+  },
   {
    "uid": "8767914203",
    "mall": "지마켓",
@@ -1484,32 +1497,6 @@
     "value": 1279
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4833020611"
-  },
-  {
-   "uid": "3305531947",
-   "mall": "지마켓",
-   "title": "동일식품 어포튀각 12봉 3가지맛 선택",
-   "price": 19650,
-   "image": "https://gdimg.gmarket.co.kr/2567204490/goodsimage",
-   "sentAt": "2026-12-14T19:46:50.010+09:00",
-   "saving": 26,
-   "baseline": 26550,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1638
-   },
-   "check": {
-    "market": 26550,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 26550
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2567204490"
   }
  ]
 }
