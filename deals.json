@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-16T17:03:46.226+09:00",
+ "updated": "2026-12-16T17:06:53.355+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6139119761",
+   "mall": "지마켓",
+   "title": "오징어집 78g 20개",
+   "price": 18710,
+   "image": "https://gdimg.gmarket.co.kr/1703139400/goodsimage",
+   "sentAt": "2026-12-16T17:06:52.758+09:00",
+   "saving": 25,
+   "baseline": 24900,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 936
+   },
+   "check": {
+    "market": 24900,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 24900
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1703139400"
+  },
   {
    "uid": "3899043464",
    "mall": "지마켓",
@@ -1667,19 +1693,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/js1cTyxvRA"
-  },
-  {
-   "uid": "1032406805",
-   "mall": "11번가",
-   "title": "켈로그 프로틴 그래놀라 제로슈거 35g, 12입, 1개",
-   "price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9814156359/B.webp?956093634",
-   "sentAt": "2026-12-14T12:46:23.223+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 825
-   },
-   "link": "http://app.ac/Q3C2YUJ73"
   }
  ]
 }
