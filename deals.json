@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-16T11:35:56.165+09:00",
+ "updated": "2026-12-16T12:03:41.708+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7428632087",
+   "mall": "토스쇼핑",
+   "title": "햇살드리 골든퀸3호 수향미, 상등급, 3kg, 1개",
+   "price": 8900,
+   "image": "https://shopping.toss.im/live/taca/ai/NTk3Nzdi/TTY5cHRKMHJjdnRuVkkwdHZ0R1RVajh2YlB4U3V3a25yVXpTMnJOUWJTVT0.png",
+   "sentAt": "2026-12-16T12:03:40.967+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 297
+   },
+   "link": "https://toss.shopping/_m/lWRYpKj9"
+  },
   {
    "uid": "5199810738",
    "mall": "쿠팡",
@@ -1801,19 +1814,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jsJgZylFBY"
-  },
-  {
-   "uid": "7179193024",
-   "mall": "지마켓",
-   "title": "하루견과 스마트플러스 18g 100봉",
-   "price": 26790,
-   "image": "https://gdimg.gmarket.co.kr/4602975005/goodsimage",
-   "sentAt": "2026-12-14T08:46:40.614+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 268
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4602975005"
   }
  ]
 }
