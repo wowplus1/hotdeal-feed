@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-16T16:02:40.149+09:00",
+ "updated": "2026-12-16T17:03:46.226+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3899043464",
+   "mall": "지마켓",
+   "title": "블루독 베이직 머플러 16,400원",
+   "price": 16400,
+   "image": "https://gdimg.gmarket.co.kr/4197543716/goodsimage",
+   "sentAt": "2026-12-16T17:03:45.282+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4197543716"
+  },
   {
    "uid": "8616584859",
    "mall": "지마켓",
@@ -1671,19 +1680,6 @@
     "value": 825
    },
    "link": "http://app.ac/Q3C2YUJ73"
-  },
-  {
-   "uid": "1467093873",
-   "mall": "지마켓",
-   "title": "제주 효돈감귤 로얄과 10kg",
-   "price": 13740,
-   "image": "https://gdimg.gmarket.co.kr/4931910476/goodsimage",
-   "sentAt": "2026-12-14T12:11:28.526+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 137
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4931910476"
   }
  ]
 }
