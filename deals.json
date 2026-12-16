@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-16T14:06:58.108+09:00",
+ "updated": "2026-12-16T14:15:45.285+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8815060432",
+   "mall": "쿠팡",
+   "title": "곰곰 고소한 보리차 무라벨, 500ml, 20개",
+   "price": 9650,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/150536094651582-7925ed14-3298-44d2-9c8d-ccd3c0f3ae4d.jpg",
+   "sentAt": "2026-12-16T14:15:44.720+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 483
+   },
+   "link": "https://link.coupang.com/a/hAxep3kqTA"
+  },
   {
    "uid": "3065678447",
    "mall": "지마켓",
@@ -1741,19 +1754,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jsPZw0L2Bg"
-  },
-  {
-   "uid": "8644519693",
-   "mall": "쿠팡",
-   "title": "LED 동작감지 센서등 2개",
-   "price": 7800,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/034a/5f2bf2a97aaebea9deb6041140ddbcb9e6a6bbf00ae3b7a9a327bcfed807.png",
-   "sentAt": "2026-12-14T10:12:21.373+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3900
-   },
-   "link": "https://link.coupang.com/a/jsNyTs0l7Q"
   }
  ]
 }
