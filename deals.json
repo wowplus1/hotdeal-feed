@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-16T15:21:46.285+09:00",
+ "updated": "2026-12-16T16:02:40.149+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8616584859",
+   "mall": "지마켓",
+   "title": "스너글 초고농축 섬유유연제 오리지널 2L + 2.6L",
+   "price": 16500,
+   "image": "https://gdimg.gmarket.co.kr/1894144268/goodsimage",
+   "sentAt": "2026-12-16T16:02:39.381+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=1894144268"
+  },
   {
    "uid": "5202045565",
    "mall": "지마켓",
@@ -1675,32 +1684,6 @@
     "value": 137
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4931910476"
-  },
-  {
-   "uid": "2787485139",
-   "mall": "토스쇼핑",
-   "title": "광천김 양념에 찍어 먹는 구운 파래김, 50매, 1개",
-   "price": 7250,
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MzMwOGFj/QU5ZNTArbHh6dVkrNzNBNlZoblI0OHptTHp5MnVhdlBTMTd3TnJTcnhPbk0.png",
-   "sentAt": "2026-12-14T11:11:58.373+09:00",
-   "saving": 27,
-   "baseline": 9880,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 145
-   },
-   "check": {
-    "market": 9880,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 9880
-    }
-   ],
-   "link": "https://toss.shopping/_m/HWwoLzTl"
   }
  ]
 }
