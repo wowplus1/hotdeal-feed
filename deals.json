@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T07:21:41.065+09:00",
+ "updated": "2026-12-18T08:21:18.436+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1296067996",
+   "mall": "쿠팡",
+   "title": "레이즈 더블 크런치 씨위드 감자칩 60g 6개",
+   "price": 6900,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/252279994072448-9252d94e-79ba-48d9-81fb-2977e0251f23.jpg",
+   "sentAt": "2026-12-18T08:21:17.643+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1150
+   },
+   "link": "https://link.coupang.com/a/iHJv388RRQ"
+  },
   {
    "uid": "1571783549",
    "mall": "쿠팡",
@@ -1454,15 +1467,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/f9BDMfPkGq"
-  },
-  {
-   "uid": "4031699215",
-   "mall": "지마켓",
-   "title": "히든 스트링 기모 와이드팬츠 1+1",
-   "price": 18770,
-   "image": "https://gdimg.gmarket.co.kr/4938291049/goodsimage",
-   "sentAt": "2026-12-15T21:05:39.718+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4938291049"
   }
  ]
 }
