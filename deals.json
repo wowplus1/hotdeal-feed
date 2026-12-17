@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T20:02:00.935+09:00",
+ "updated": "2026-12-17T21:07:08.984+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1129652378",
+   "mall": "지마켓",
+   "title": "튀김소보로 호두과자 14개입",
+   "price": 15690,
+   "image": "https://gdimg.gmarket.co.kr/4257686607/goodsimage",
+   "sentAt": "2026-12-17T21:07:08.209+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1121
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4257686607"
+  },
   {
    "uid": "3756728769",
    "mall": "지마켓",
@@ -1327,32 +1340,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hQlm79cHcG"
-  },
-  {
-   "uid": "5105649506",
-   "mall": "지마켓",
-   "title": "광동 옥수수수염차 무라벨 1.5L 12입",
-   "price": 13520,
-   "image": "https://gdimg.gmarket.co.kr/3256148328/goodsimage",
-   "sentAt": "2026-12-15T18:02:11.685+09:00",
-   "saving": 31,
-   "baseline": 19600,
-   "baselineNote": "같은 상품 8곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1127
-   },
-   "check": {
-    "market": 19600,
-    "malls": 8
-   },
-   "comps": [
-    {
-     "name": "같은 상품 8곳 중 최저",
-     "price": 19600
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3256148328"
   }
  ]
 }
