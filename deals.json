@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-17T15:21:42.036+09:00",
+ "updated": "2026-12-17T16:13:19.746+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9768068046",
+   "mall": "지마켓",
+   "title": "한돈 돼지국밥 600g 4팩+다대기 4봉 증정",
+   "price": 15190,
+   "image": "https://gdimg.gmarket.co.kr/4716099533/goodsimage",
+   "sentAt": "2026-12-17T16:13:18.833+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4716099533"
+  },
   {
    "uid": "1315262258",
    "mall": "토스쇼핑",
@@ -1375,32 +1384,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/juItPMqXOm"
-  },
-  {
-   "uid": "3930145819",
-   "mall": "지마켓",
-   "title": "아이깨끗해X포차코 핸드워시 순향 리필 1.8L 2개",
-   "price": 16110,
-   "image": "https://gdimg.gmarket.co.kr/4532629602/goodsimage",
-   "sentAt": "2026-12-15T13:53:00.668+09:00",
-   "saving": 26,
-   "baseline": 21690,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 8055
-   },
-   "check": {
-    "market": 21690,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 21690
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4532629602"
   }
  ]
 }
