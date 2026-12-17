@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T09:08:08.126+09:00",
+ "updated": "2026-12-17T09:22:10.209+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9065571118",
+   "mall": "쿠팡",
+   "title": "삼립 잼있는 사과쿠키, 75g, 20개",
+   "price": 7220,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/10689053143998-f1a753f1-f0d4-40b3-997f-269839e98ede.jpg",
+   "sentAt": "2026-12-17T09:22:09.592+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 361
+   },
+   "link": "https://link.coupang.com/a/inM6jFHkkK"
+  },
   {
    "uid": "2943056419",
    "mall": "지마켓",
@@ -1488,15 +1501,6 @@
    "image": "https://gdimg.gmarket.co.kr/4191422970/goodsimage",
    "sentAt": "2026-12-15T08:21:44.713+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4191422970"
-  },
-  {
-   "uid": "5332785346",
-   "mall": "지마켓",
-   "title": "네파키즈 27SS 시그니처 고학년 책가방",
-   "price": 51200,
-   "image": "https://gdimg.gmarket.co.kr/4918327541/goodsimage",
-   "sentAt": "2026-12-14T21:22:22.660+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4918327541"
   }
  ]
 }
