@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-18T07:02:37.976+09:00",
+ "updated": "2026-12-18T07:13:08.430+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2532065394",
+   "mall": "쿠팡",
+   "title": "조지아 크래프트 아메리카노, 470ml, 24개",
+   "price": 17480,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/dc59/c285f278b0cdb26409faab083be330ad387c5314ebeeae7d438dfae382ef.jpg",
+   "sentAt": "2026-12-18T07:13:07.716+09:00",
+   "saving": 40,
+   "baseline": 29000,
+   "baselineNote": "최근 한 달 시세 · 49곳",
+   "unit": {
+    "label": "개당",
+    "value": 728
+   },
+   "check": {
+    "market": 29000,
+    "malls": 49
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 22035
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 49곳",
+     "price": 29000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 22883
+    },
+    {
+     "m": "26-02",
+     "p": 27110
+    },
+    {
+     "m": "26-03",
+     "p": 22035
+    },
+    {
+     "m": "26-04",
+     "p": 27110
+    },
+    {
+     "m": "26-05",
+     "p": 27380
+    },
+    {
+     "m": "26-06",
+     "p": 27380
+    },
+    {
+     "m": "26-07",
+     "p": 27380
+    },
+    {
+     "m": "26-08",
+     "p": 28810
+    },
+    {
+     "m": "26-09",
+     "p": 29500
+    },
+    {
+     "m": "26-10",
+     "p": 29000
+    },
+    {
+     "m": "26-11",
+     "p": 29000
+    },
+    {
+     "m": "26-12",
+     "p": 29000
+    }
+   ],
+   "link": "https://link.coupang.com/a/gdK8EaGrNk"
+  },
   {
    "uid": "2550811146",
    "mall": "쿠팡",
@@ -1369,32 +1450,6 @@
     "value": 354
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=3466418429"
-  },
-  {
-   "uid": "7383708640",
-   "mall": "롯데온",
-   "title": "바르온 도가니탕 500g x 5팩",
-   "price": 10900,
-   "image": "https://contents.lotteon.com/itemimage/20260820103120/LO/25/30/05/72/16/_2/53/00/57/21/7/LO2530057216_2530057217_1.jpg",
-   "sentAt": "2026-12-15T19:03:31.964+09:00",
-   "saving": 22,
-   "baseline": 13900,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2180
-   },
-   "check": {
-    "market": 13900,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 13900
-    }
-   ],
-   "link": "http://app.ac/CtV59LM03"
   }
  ]
 }
