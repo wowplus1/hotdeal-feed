@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-18T08:21:18.436+09:00",
+ "updated": "2026-12-18T08:46:54.701+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7806193301",
+   "mall": "토스쇼핑",
+   "title": "숨 시그니처 물티슈, 63gsm, 70매, 10팩",
+   "price": 6900,
+   "image": "https://shopping.toss.im/live/taca/ai/ZGFhZTVh/QVB1QlhwdlZ0VmpuUzd3YTV2ODBheFpBcGJsR3EzUXladmY4cTFxb1FkYTU.png",
+   "sentAt": "2026-12-18T08:46:54.106+09:00",
+   "saving": 37,
+   "baseline": 11030,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "check": {
+    "market": 11030,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 11030
+    }
+   ],
+   "link": "https://toss.shopping/_m/reCMZRX6"
+  },
   {
    "uid": "1296067996",
    "mall": "쿠팡",
@@ -1441,32 +1463,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gF4DJc9Foi"
-  },
-  {
-   "uid": "5398122562",
-   "mall": "쿠팡",
-   "title": "스프라이트 캔, 350ml, 24개",
-   "price": 12990,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/57530485560223-8c46bde4-cb99-424c-a0f8-e178fb99cceb.jpg",
-   "sentAt": "2026-12-16T07:02:48.237+09:00",
-   "saving": 24,
-   "baseline": 17200,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 541
-   },
-   "check": {
-    "market": 17200,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 17200
-    }
-   ],
-   "link": "https://link.coupang.com/a/f9BDMfPkGq"
   }
  ]
 }
