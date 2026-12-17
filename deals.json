@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-17T18:01:44.503+09:00",
+ "updated": "2026-12-17T18:21:08.224+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5544498272",
+   "mall": "쿠팡",
+   "title": "유한락스 멀티액션 락스와세제 바닥청소용 1L",
+   "price": 2700,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/9682/896fa40b54c42056087ee4bbc0ccaec5572ea94278746b1c34214295cd6b.jpg",
+   "sentAt": "2026-12-17T18:21:07.563+09:00",
+   "link": "https://link.coupang.com/a/jyldN3cy5s"
+  },
   {
    "uid": "8490270594",
    "mall": "지마켓",
@@ -1340,19 +1349,6 @@
    "image": "https://gdimg.gmarket.co.kr/4646464076/goodsimage",
    "sentAt": "2026-12-15T16:04:19.345+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4646464076"
-  },
-  {
-   "uid": "3939580580",
-   "mall": "쿠팡",
-   "title": "초코송이, 648g, 1개",
-   "price": 8640,
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/225479658275839-ff29cc81-f425-4a9c-b035-2e975000f5f1.jpg",
-   "sentAt": "2026-12-15T15:03:40.356+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1333
-   },
-   "link": "https://link.coupang.com/a/hWtPQZnXK8"
   }
  ]
 }
