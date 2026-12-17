@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-17T10:01:33.438+09:00",
+ "updated": "2026-12-17T10:12:05.291+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7684475640",
+   "mall": "지마켓",
+   "title": "공주 알밤 2kg 26년 햇밤 사곡농협선별",
+   "price": 12430,
+   "image": "https://gdimg.gmarket.co.kr/4266115200/goodsimage",
+   "sentAt": "2026-12-17T10:12:04.382+09:00",
+   "saving": 31,
+   "baseline": 17930,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 622
+   },
+   "check": {
+    "market": 17930,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 17930
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4266115200"
+  },
   {
    "uid": "4228397822",
    "mall": "롯데온",
@@ -1420,87 +1446,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-06-12/ae825f23-4fe9-4204-816d-f70ef7fdb907.jpeg",
    "sentAt": "2026-12-15T09:32:22.753+09:00",
    "link": "https://toss.shopping/_m/tWxSCn6A"
-  },
-  {
-   "uid": "4554043181",
-   "mall": "쿠팡",
-   "title": "웅진빅토리아 더빅토리아 자두 탄산음료, 500ml, 20개",
-   "price": 8930,
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/25b5/5bfee366a13134a346518589e43a1530068f7a15e4e8887673fd3a05dc18.jpg",
-   "sentAt": "2026-12-15T08:36:25.572+09:00",
-   "saving": 23,
-   "baseline": 11670,
-   "baselineNote": "172곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 447
-   },
-   "check": {
-    "market": 11670,
-    "malls": 172
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": false,
-    "low": 8610
-   },
-   "comps": [
-    {
-     "name": "172곳 중 최저",
-     "price": 11670
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 11880
-    },
-    {
-     "m": "26-02",
-     "p": 11950
-    },
-    {
-     "m": "26-03",
-     "p": 8610
-    },
-    {
-     "m": "26-04",
-     "p": 10710
-    },
-    {
-     "m": "26-05",
-     "p": 11890
-    },
-    {
-     "m": "26-06",
-     "p": 11890
-    },
-    {
-     "m": "26-07",
-     "p": 11680
-    },
-    {
-     "m": "26-08",
-     "p": 11780
-    },
-    {
-     "m": "26-09",
-     "p": 9770
-    },
-    {
-     "m": "26-10",
-     "p": 11620
-    },
-    {
-     "m": "26-11",
-     "p": 11625
-    },
-    {
-     "m": "26-12",
-     "p": 11670
-    }
-   ],
-   "link": "https://link.coupang.com/a/julCl329i8"
   }
  ]
 }
