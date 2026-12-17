@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T17:22:33.980+09:00",
+ "updated": "2026-12-17T18:01:44.503+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8490270594",
+   "mall": "지마켓",
+   "title": "국내산 왕고갈비 고등어 5미 손질 후 1.5kg 내외",
+   "price": 17920,
+   "image": "https://gdimg.gmarket.co.kr/4932206259/goodsimage",
+   "sentAt": "2026-12-17T18:01:43.891+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1195
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4932206259"
+  },
   {
    "uid": "9927110992",
    "mall": "토스쇼핑",
@@ -1340,32 +1353,6 @@
     "value": 1333
    },
    "link": "https://link.coupang.com/a/hWtPQZnXK8"
-  },
-  {
-   "uid": "8463070344",
-   "mall": "지마켓",
-   "title": "코카콜라제로 190ml 30캔",
-   "price": 12880,
-   "image": "https://gdimg.gmarket.co.kr/1758567637/goodsimage",
-   "sentAt": "2026-12-15T14:17:59.244+09:00",
-   "saving": 25,
-   "baseline": 17190,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 429
-   },
-   "check": {
-    "market": 17190,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 17190
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1758567637"
   }
  ]
 }
