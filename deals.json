@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T13:33:07.203+09:00",
+ "updated": "2026-12-17T14:02:06.432+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4151276240",
+   "mall": "토스쇼핑",
+   "title": "너트루 와플 땅콩빵, 400g, 1개",
+   "price": 11900,
+   "image": "https://shopping.toss.im/live/temp/2026-04-21/0409c17a-6f99-4076-aaf8-82f8438fb0bc.png",
+   "sentAt": "2026-12-17T14:02:05.800+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 2975
+   },
+   "link": "https://toss.shopping/_m/be3KOO7y"
+  },
   {
    "uid": "8322217449",
    "mall": "지마켓",
@@ -1432,15 +1445,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-29/08c6567b-27d2-419b-8526-8d2ab0485751.jpeg",
    "sentAt": "2026-12-15T13:11:46.270+09:00",
    "link": "https://toss.shopping/_m/BXbvi93p"
-  },
-  {
-   "uid": "4393751286",
-   "mall": "지마켓",
-   "title": "최상급 통영 햇 생굴 1kg+1kg 총 2kg",
-   "price": 16000,
-   "image": "https://gdimg.gmarket.co.kr/4936144970/goodsimage",
-   "sentAt": "2026-12-15T12:06:56.739+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4936144970"
   }
  ]
 }
