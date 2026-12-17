@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T18:21:08.224+09:00",
+ "updated": "2026-12-17T19:04:24.699+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5894087068",
+   "mall": "쿠팡",
+   "title": "일리 볼드 로스트 스틱 원두 커피 레귤러 70개입 15,900원",
+   "price": 15900,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/b267/7ee9a24774d8a643ba91f47bf984da14c5e7d643541bf84901284020c0ff.jpg",
+   "sentAt": "2026-12-17T19:04:23.914+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 227
+   },
+   "link": "https://link.coupang.com/a/jyohUyhmkC"
+  },
   {
    "uid": "5544498272",
    "mall": "쿠팡",
@@ -1340,15 +1353,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-09-08/cca01829-f408-4cd7-83de-69ab5f91634c.jpeg",
    "sentAt": "2026-12-15T17:02:55.075+09:00",
    "link": "https://toss.shopping/_m/rTI3Vezk"
-  },
-  {
-   "uid": "7488818085",
-   "mall": "지마켓",
-   "title": "하기스 맥스드라이 3박스 118,810원",
-   "price": 118299,
-   "image": "https://gdimg.gmarket.co.kr/4646464076/goodsimage",
-   "sentAt": "2026-12-15T16:04:19.345+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4646464076"
   }
  ]
 }
