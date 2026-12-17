@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-17T16:13:19.746+09:00",
+ "updated": "2026-12-17T17:02:19.913+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7366858523",
+   "mall": "지마켓",
+   "title": "한입삼겹살 500g x 2팩 총1kg",
+   "price": 11930,
+   "image": "https://gdimg.gmarket.co.kr/4936293346/goodsimage",
+   "sentAt": "2026-12-17T17:02:19.312+09:00",
+   "saving": 22,
+   "baseline": 15320,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "check": {
+    "market": 15320,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 15320
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4936293346"
+  },
   {
    "uid": "9768068046",
    "mall": "지마켓",
@@ -1331,59 +1353,6 @@
     "value": 277
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4386318975"
-  },
-  {
-   "uid": "2811772953",
-   "mall": "쿠팡",
-   "title": "오리온 다이제 초코 미니, 240g, 5개",
-   "price": 10710,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/51726131103304-361d1682-bc74-4059-bcf2-bbd28f02e616.png",
-   "sentAt": "2026-12-15T13:56:21.114+09:00",
-   "saving": 34,
-   "baseline": 16210,
-   "baselineNote": "27곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2142
-   },
-   "check": {
-    "market": 16210,
-    "malls": 27
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 16160
-   },
-   "comps": [
-    {
-     "name": "27곳 중 최저",
-     "price": 16210
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-08",
-     "p": 18020
-    },
-    {
-     "m": "26-09",
-     "p": 16570
-    },
-    {
-     "m": "26-10",
-     "p": 16160
-    },
-    {
-     "m": "26-11",
-     "p": 16210
-    },
-    {
-     "m": "26-12",
-     "p": 16210
-    }
-   ],
-   "link": "https://link.coupang.com/a/juItPMqXOm"
   }
  ]
 }
