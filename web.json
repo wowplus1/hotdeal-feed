@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-17T12:06:59.808+09:00",
+ "updated": "2026-12-17T15:32:35.350+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "7769872726",
+   "mall": "지마켓",
+   "title": "LG U7 32U701B 4K UHD 콘솔용모니터",
+   "price": 311116,
+   "image": "https://gdimg.gmarket.co.kr/4822045188/goodsimage",
+   "sentAt": "2026-12-17T15:32:35.350+09:00",
+   "saving": 12,
+   "baseline": 353430,
+   "baselineNote": "113곳 중 최저",
+   "check": {
+    "market": 353430,
+    "malls": 113
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 327889
+   },
+   "comps": [
+    {
+     "name": "113곳 중 최저",
+     "price": 353430
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-06",
+     "p": 449000
+    },
+    {
+     "m": "26-07",
+     "p": 449000
+    },
+    {
+     "m": "26-08",
+     "p": 329000
+    },
+    {
+     "m": "26-09",
+     "p": 352000
+    },
+    {
+     "m": "26-10",
+     "p": 329000
+    },
+    {
+     "m": "26-11",
+     "p": 327889
+    },
+    {
+     "m": "26-12",
+     "p": 337930
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4822045188",
+   "web": true
+  },
   {
    "uid": "4744415720",
    "mall": "지마켓",
@@ -11159,29 +11217,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gpsa4StInQ",
-   "web": true
-  },
-  {
-   "uid": "3573966653",
-   "mall": "지마켓",
-   "title": "제주 달콤 노지감귤 9kg 로얄or소과랜덤",
-   "price": 8710,
-   "image": "https://gdimg.gmarket.co.kr/2230897307/goodsimage",
-   "sentAt": "2026-11-18T00:09:05.898+09:00",
-   "saving": 45,
-   "baseline": 15870,
-   "baselineNote": "판매글 5곳 최저가",
-   "unit": {
-    "label": "100g당",
-    "value": 97
-   },
-   "comps": [
-    {
-     "name": "판매글 5곳 최저가",
-     "price": 15870
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2230897307",
    "web": true
   }
  ]
