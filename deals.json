@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-17T19:04:24.699+09:00",
+ "updated": "2026-12-17T20:02:00.935+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3756728769",
+   "mall": "지마켓",
+   "title": "국내산 순살갈치 1kg/900g",
+   "price": 17880,
+   "image": "https://gdimg.gmarket.co.kr/4814995335/goodsimage",
+   "sentAt": "2026-12-17T20:02:00.329+09:00",
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4814995335"
+  },
   {
    "uid": "5894087068",
    "mall": "쿠팡",
@@ -1344,15 +1353,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=3256148328"
-  },
-  {
-   "uid": "8534696485",
-   "mall": "토스쇼핑",
-   "title": "한경희 보풀 제거기, IA-7300FS, 베이지, 1개",
-   "price": 15900,
-   "image": "https://shopping.toss.im/live/temp/2026-09-08/cca01829-f408-4cd7-83de-69ab5f91634c.jpeg",
-   "sentAt": "2026-12-15T17:02:55.075+09:00",
-   "link": "https://toss.shopping/_m/rTI3Vezk"
   }
  ]
 }
