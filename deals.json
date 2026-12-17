@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T12:57:12.933+09:00",
+ "updated": "2026-12-17T13:03:42.442+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3111205766",
+   "mall": "지마켓",
+   "title": "글래드 매직랩 점보형 3개 22,860원",
+   "price": 22860,
+   "image": "https://gdimg.gmarket.co.kr/4700704178/goodsimage",
+   "sentAt": "2026-12-17T13:03:41.641+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 7620
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4700704178"
+  },
   {
    "uid": "9510260551",
    "mall": "쿠팡",
@@ -1428,19 +1441,6 @@
     }
    ],
    "link": "https://toss.im/_m/HxGNfEKp"
-  },
-  {
-   "uid": "1991746651",
-   "mall": "쿠팡",
-   "title": "바세린 립 테라피 립밤 7개 13,130원",
-   "price": 13130,
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/a7a5b960-e183-463e-9369-1c868031d3683135310515386790001.png",
-   "sentAt": "2026-12-15T11:04:11.586+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1876
-   },
-   "link": "https://link.coupang.com/a/juwbf2l0sT"
   }
  ]
 }
