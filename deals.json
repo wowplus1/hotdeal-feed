@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-17T17:02:19.913+09:00",
+ "updated": "2026-12-17T17:22:33.980+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9927110992",
+   "mall": "토스쇼핑",
+   "title": "예진원 국내산 도라지배즙, 80ml, 35팩",
+   "price": 8900,
+   "image": "https://shopping.toss.im/live/temp/2026-08-28/1ac04d4a-cece-423c-bf74-e7e53e00db6f.jpeg",
+   "sentAt": "2026-12-17T17:22:33.184+09:00",
+   "saving": 30,
+   "baseline": 12780,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 254
+   },
+   "check": {
+    "market": 12780,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 12780
+    }
+   ],
+   "link": "https://toss.shopping/_m/rDxDZu8t"
+  },
   {
    "uid": "7366858523",
    "mall": "지마켓",
@@ -1340,19 +1366,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1758567637"
-  },
-  {
-   "uid": "9153691608",
-   "mall": "지마켓",
-   "title": "26년 햅쌀 임실농협 진주닮은쌀 해담미 상등급 20kg",
-   "price": 55430,
-   "image": "https://gdimg.gmarket.co.kr/4386318975/goodsimage",
-   "sentAt": "2026-12-15T14:01:49.400+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 277
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4386318975"
   }
  ]
 }
