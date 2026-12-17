@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-17T14:28:05.566+09:00",
+ "updated": "2026-12-17T15:21:42.036+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1315262258",
+   "mall": "토스쇼핑",
+   "title": "모란카노 GaN PD 25W C타입 초고속 충전기 어댑터, 화이트, 1개",
+   "price": 5158,
+   "image": "https://shopping.toss.im/live/temp/2026-12-04/d4103f7b-3272-458a-a88d-0289440a7606.jpeg",
+   "sentAt": "2026-12-17T15:21:41.332+09:00",
+   "link": "https://toss.shopping/_m/p8aWqqhu"
+  },
   {
    "uid": "9917499869",
    "mall": "쿠팡",
@@ -1392,63 +1401,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4532629602"
-  },
-  {
-   "uid": "6946814956",
-   "mall": "지마켓",
-   "title": "이너홈 건전지 알카라인 40입",
-   "price": 8900,
-   "image": "https://gdimg.gmarket.co.kr/4610125466/goodsimage",
-   "sentAt": "2026-12-15T13:46:50.167+09:00",
-   "saving": 21,
-   "baseline": 11250,
-   "baselineNote": "20곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 223
-   },
-   "check": {
-    "market": 11250,
-    "malls": 20
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 10330
-   },
-   "comps": [
-    {
-     "name": "20곳 중 최저",
-     "price": 11250
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-07",
-     "p": 12400
-    },
-    {
-     "m": "26-08",
-     "p": 10470
-    },
-    {
-     "m": "26-09",
-     "p": 10960
-    },
-    {
-     "m": "26-10",
-     "p": 11920
-    },
-    {
-     "m": "26-11",
-     "p": 10330
-    },
-    {
-     "m": "26-12",
-     "p": 11250
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4610125466"
   }
  ]
 }
