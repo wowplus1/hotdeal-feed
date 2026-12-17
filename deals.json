@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T11:01:58.671+09:00",
+ "updated": "2026-12-17T12:03:13.410+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6602308578",
+   "mall": "지마켓",
+   "title": "국내산 아삭한 월동무 가정용 10kg 혼합과",
+   "price": 7060,
+   "image": "https://gdimg.gmarket.co.kr/4322463925/goodsimage",
+   "sentAt": "2026-12-17T12:03:12.499+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 71
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4322463925"
+  },
   {
    "uid": "9272017382",
    "mall": "지마켓",
@@ -1441,15 +1454,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4439810880"
-  },
-  {
-   "uid": "2869592129",
-   "mall": "지마켓",
-   "title": "코카콜라제로+스프라이트제로+환타제로파인 190ml 90캔",
-   "price": 35900,
-   "image": "https://gdimg.gmarket.co.kr/4715896689/goodsimage",
-   "sentAt": "2026-12-15T10:07:25.933+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4715896689"
   }
  ]
 }
