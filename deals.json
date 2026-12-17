@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T14:02:06.432+09:00",
+ "updated": "2026-12-17T14:28:05.566+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9917499869",
+   "mall": "쿠팡",
+   "title": "닥터유 다이제 오리지널, 351g, 4개",
+   "price": 7180,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/901171707143513-1c7a484f-654f-4442-9b78-c00507f146f0.jpg",
+   "sentAt": "2026-12-17T14:28:04.657+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1795
+   },
+   "link": "https://link.coupang.com/a/i8bNdTXvFc"
+  },
   {
    "uid": "4151276240",
    "mall": "토스쇼핑",
@@ -1436,15 +1449,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4610125466"
-  },
-  {
-   "uid": "9080974488",
-   "mall": "토스쇼핑",
-   "title": "클리어 천연펄프 쁘띠 프리미엄 화장지, 3겹, 30m, 12롤, 1팩",
-   "price": 5990,
-   "image": "https://shopping.toss.im/live/temp/2026-10-29/08c6567b-27d2-419b-8526-8d2ab0485751.jpeg",
-   "sentAt": "2026-12-15T13:11:46.270+09:00",
-   "link": "https://toss.shopping/_m/BXbvi93p"
   }
  ]
 }
