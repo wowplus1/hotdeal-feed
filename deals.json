@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T10:12:05.291+09:00",
+ "updated": "2026-12-17T11:01:58.671+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9272017382",
+   "mall": "지마켓",
+   "title": "아웃도어프로덕츠 롱 슬리브 2팩",
+   "price": 27680,
+   "image": "https://gdimg.gmarket.co.kr/4864909476/goodsimage",
+   "sentAt": "2026-12-17T11:01:58.063+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 13840
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4864909476"
+  },
   {
    "uid": "7684475640",
    "mall": "지마켓",
@@ -1437,15 +1450,6 @@
    "image": "https://gdimg.gmarket.co.kr/4715896689/goodsimage",
    "sentAt": "2026-12-15T10:07:25.933+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4715896689"
-  },
-  {
-   "uid": "3998242858",
-   "mall": "토스쇼핑",
-   "title": "애슐리 볶음밥, 6인분, 통새우 2개 + 랍스터 2개 + 버터와규 2개, 1380g, 1개",
-   "price": 12782,
-   "image": "https://shopping.toss.im/live/temp/2026-06-12/ae825f23-4fe9-4204-816d-f70ef7fdb907.jpeg",
-   "sentAt": "2026-12-15T09:32:22.753+09:00",
-   "link": "https://toss.shopping/_m/tWxSCn6A"
   }
  ]
 }
