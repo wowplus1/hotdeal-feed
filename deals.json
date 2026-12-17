@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-17T09:52:47.613+09:00",
+ "updated": "2026-12-17T10:01:33.438+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4228397822",
+   "mall": "롯데온",
+   "title": "미도수산 프리미엄 포항 햇 발과메기 야채세트, 진공포장",
+   "price": 13240,
+   "image": "https://contents.lotteon.com/itemimage/20261214100757/LO/28/25/71/64/03/_2/82/57/16/40/9/LO2825716403_2825716409_1.jpg",
+   "sentAt": "2026-12-17T10:01:32.692+09:00",
+   "link": "http://app.ac/JjpT8za13"
+  },
   {
    "uid": "4496803058",
    "mall": "11번가",
@@ -1492,87 +1501,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/julCl329i8"
-  },
-  {
-   "uid": "4151365471",
-   "mall": "쿠팡",
-   "title": "유한락스 곰팡이제거제 510ml 3개",
-   "price": 7440,
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/f42b/01be20961602c5fb0d86ba7d942badebaac4a76519af0723ec4fddf70bb7.jpg",
-   "sentAt": "2026-12-15T08:22:51.479+09:00",
-   "saving": 20,
-   "baseline": 9310,
-   "baselineNote": "32곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2480
-   },
-   "check": {
-    "market": 9310,
-    "malls": 32
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 8990
-   },
-   "comps": [
-    {
-     "name": "32곳 중 최저",
-     "price": 9310
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 8990
-    },
-    {
-     "m": "26-02",
-     "p": 8990
-    },
-    {
-     "m": "26-03",
-     "p": 8990
-    },
-    {
-     "m": "26-04",
-     "p": 8990
-    },
-    {
-     "m": "26-05",
-     "p": 9310
-    },
-    {
-     "m": "26-06",
-     "p": 9310
-    },
-    {
-     "m": "26-07",
-     "p": 9310
-    },
-    {
-     "m": "26-08",
-     "p": 9310
-    },
-    {
-     "m": "26-09",
-     "p": 9310
-    },
-    {
-     "m": "26-10",
-     "p": 9310
-    },
-    {
-     "m": "26-11",
-     "p": 9310
-    },
-    {
-     "m": "26-12",
-     "p": 9310
-    }
-   ],
-   "link": "https://link.coupang.com/a/gaE939LvgW"
   }
  ]
 }
