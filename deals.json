@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-17T08:57:59.827+09:00",
+ "updated": "2026-12-17T09:08:08.126+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2943056419",
+   "mall": "지마켓",
+   "title": "국내산 깻잎김치 1kg",
+   "price": 12580,
+   "image": "https://gdimg.gmarket.co.kr/4476951191/goodsimage",
+   "sentAt": "2026-12-17T09:08:07.273+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1258
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4476951191"
+  },
   {
    "uid": "7383397753",
    "mall": "쿠팡",
@@ -1484,19 +1497,6 @@
    "image": "https://gdimg.gmarket.co.kr/4918327541/goodsimage",
    "sentAt": "2026-12-14T21:22:22.660+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4918327541"
-  },
-  {
-   "uid": "6594322593",
-   "mall": "지마켓",
-   "title": "돼지 생 막창 1kg 대용량",
-   "price": 12790,
-   "image": "https://gdimg.gmarket.co.kr/4833020611/goodsimage",
-   "sentAt": "2026-12-14T20:02:34.067+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1279
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4833020611"
   }
  ]
 }
