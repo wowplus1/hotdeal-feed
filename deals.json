@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-18T17:01:54.275+09:00",
+ "updated": "2026-12-18T18:00:59.362+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9041024338",
+   "mall": "토스쇼핑",
+   "title": "액화방지 360도 회전 초고온 1300도 화력 부탄 가스 토치, 1개",
+   "price": 6900,
+   "image": "https://shopping.toss.im/live/temp/2026-12-18/59455c57-ffbe-40aa-b0ba-8c7b208105e9.webp",
+   "sentAt": "2026-12-18T18:00:58.510+09:00",
+   "link": "https://toss.shopping/_m/xzutL67a"
+  },
   {
    "uid": "6648565677",
    "mall": "토스쇼핑",
@@ -1383,32 +1392,6 @@
    "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/01/15/12/1/01690cd7-b824-4678-8439-21db4bc88e7b.png",
    "sentAt": "2026-12-16T13:04:07.596+09:00",
    "link": "https://link.coupang.com/a/jwjEzQP4ma"
-  },
-  {
-   "uid": "3612383866",
-   "mall": "지마켓",
-   "title": "오징어 숏다리 200G",
-   "price": 7810,
-   "image": "https://gdimg.gmarket.co.kr/4586188515/goodsimage",
-   "sentAt": "2026-12-16T12:36:57.153+09:00",
-   "saving": 29,
-   "baseline": 11000,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 3905
-   },
-   "check": {
-    "market": 11000,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 11000
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4586188515"
   }
  ]
 }
