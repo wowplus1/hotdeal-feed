@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T09:02:05.065+09:00",
+ "updated": "2026-12-18T10:16:41.385+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5965293441",
+   "mall": "지마켓",
+   "title": "하남쭈꾸미 보통매운맛 500g 5팩",
+   "price": 44010,
+   "image": "https://gdimg.gmarket.co.kr/4619094160/goodsimage",
+   "sentAt": "2026-12-18T10:16:40.497+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 8802
+   },
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4619094160"
+  },
   {
    "uid": "9548962524",
    "mall": "토스쇼핑",
@@ -1424,32 +1437,6 @@
     "value": 1243
    },
    "link": "https://link.coupang.com/a/jvYqYl9zTU"
-  },
-  {
-   "uid": "6735911050",
-   "mall": "쿠팡",
-   "title": "코카콜라 오리지널, 190ml, 30개",
-   "price": 13480,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/89720961368927-a2bc7a57-cb63-4376-b222-56cce7c5c2fd.jpg",
-   "sentAt": "2026-12-16T07:22:57.423+09:00",
-   "saving": 26,
-   "baseline": 18240,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 449
-   },
-   "check": {
-    "market": 18240,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 18240
-    }
-   ],
-   "link": "https://link.coupang.com/a/gfBAmA2fkq"
   }
  ]
 }
