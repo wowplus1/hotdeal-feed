@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-19T07:17:33.045+09:00",
+ "updated": "2026-12-19T07:51:57.024+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5992790268",
+   "mall": "쿠팡",
+   "title": "나랑드사이다 제로 그린애플, 245ml, 30개",
+   "price": 10580,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/323324544247932-f54ea056-eb69-41a7-b7a8-9de2d13c5dc4.jpg",
+   "sentAt": "2026-12-19T07:51:56.446+09:00",
+   "saving": 27,
+   "baseline": 14420,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 353
+   },
+   "check": {
+    "market": 14420,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 14420
+    }
+   ],
+   "link": "https://link.coupang.com/a/gfB1uTi0Q0"
+  },
   {
    "uid": "7908239468",
    "mall": "쿠팡",
@@ -1476,15 +1502,6 @@
    "image": "https://gdimg.gmarket.co.kr/4197543716/goodsimage",
    "sentAt": "2026-12-16T17:03:45.282+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4197543716"
-  },
-  {
-   "uid": "8616584859",
-   "mall": "지마켓",
-   "title": "스너글 초고농축 섬유유연제 오리지널 2L + 2.6L",
-   "price": 16500,
-   "image": "https://gdimg.gmarket.co.kr/1894144268/goodsimage",
-   "sentAt": "2026-12-16T16:02:39.381+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=1894144268"
   }
  ]
 }
