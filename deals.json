@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T21:07:20.150+09:00",
+ "updated": "2026-12-19T07:16:38.276+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7665939285",
+   "mall": "쿠팡",
+   "title": "카리노재팬 소스야끼소바 생면 2인분 320g, 2개",
+   "price": 3670,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/9867/9454a17d81bded5e2043d705093f7d824daf7a41a64a853b7ca0b6829ae7.jpg",
+   "sentAt": "2026-12-19T07:16:37.454+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1835
+   },
+   "link": "https://link.coupang.com/a/iDZQXlkMnc"
+  },
   {
    "uid": "9003061979",
    "mall": "11번가",
@@ -1468,19 +1481,6 @@
    "image": "https://gdimg.gmarket.co.kr/4204802567/goodsimage",
    "sentAt": "2026-12-16T15:21:45.720+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4204802567"
-  },
-  {
-   "uid": "4566441789",
-   "mall": "쿠팡",
-   "title": "비비드키친 저칼로리 크레이지핫소스, 315g, 2개",
-   "price": 4340,
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/63390236451653-cba367f8-242b-4e70-9451-1fe8ff4b9724.png",
-   "sentAt": "2026-12-16T15:07:21.478+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2170
-   },
-   "link": "https://link.coupang.com/a/gnSCvP82vc"
   }
  ]
 }
