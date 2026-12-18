@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T13:50:42.824+09:00",
+ "updated": "2026-12-18T16:03:59.608+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7753181189",
+   "mall": "쿠팡",
+   "title": "만토바 230도 오일 스프레이, 200ml, 2개 14,980원",
+   "price": 14980,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/180513245823525-60c9873d-2cda-4f03-8bce-ab5a21b5f7cf.jpg",
+   "sentAt": "2026-12-18T16:03:58.603+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 7490
+   },
+   "link": "https://link.coupang.com/a/jzQkoAIX9M"
+  },
   {
    "uid": "6398996621",
    "mall": "쿠팡",
@@ -1464,87 +1477,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gkVaa1D6e4"
-  },
-  {
-   "uid": "8011435519",
-   "mall": "토스쇼핑",
-   "title": "농심 김치사발면, 86g, 12개",
-   "price": 6950,
-   "image": "https://shopping.toss.im/live/temp/2026-04-23/3ba633ae-76b2-46f4-a814-b3f3b8df7a8c.png",
-   "sentAt": "2026-12-16T12:04:35.358+09:00",
-   "saving": 35,
-   "baseline": 10650,
-   "baselineNote": "519곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 579
-   },
-   "check": {
-    "market": 10650,
-    "malls": 519
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 7550
-   },
-   "comps": [
-    {
-     "name": "519곳 중 최저",
-     "price": 10650
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 9360
-    },
-    {
-     "m": "26-02",
-     "p": 9540
-    },
-    {
-     "m": "26-03",
-     "p": 7870
-    },
-    {
-     "m": "26-04",
-     "p": 9820
-    },
-    {
-     "m": "26-05",
-     "p": 9860
-    },
-    {
-     "m": "26-06",
-     "p": 9850
-    },
-    {
-     "m": "26-07",
-     "p": 7550
-    },
-    {
-     "m": "26-08",
-     "p": 9180
-    },
-    {
-     "m": "26-09",
-     "p": 9200
-    },
-    {
-     "m": "26-10",
-     "p": 10360
-    },
-    {
-     "m": "26-11",
-     "p": 10340
-    },
-    {
-     "m": "26-12",
-     "p": 10650
-    }
-   ],
-   "link": "https://toss.shopping/_m/LnAYBwyp"
   }
  ]
 }
