@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T11:17:11.930+09:00",
+ "updated": "2026-12-18T12:04:30.818+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4606616034",
+   "mall": "토스쇼핑",
+   "title": "신라명과 골든쿠키세트, 6가지맛, 620g, 1박스",
+   "price": 7103,
+   "image": "https://shopping.toss.im/live/temp/2025-08-29/1fdf9617-c575-4289-be57-89528170d12b.jpeg",
+   "sentAt": "2026-12-18T12:04:30.156+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1146
+   },
+   "link": "https://toss.im/_m/35Oaab9n"
+  },
   {
    "uid": "2990843251",
    "mall": "지마켓",
@@ -1411,32 +1424,6 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/6/0/9/2/0/VkBAN/3443260920_239803276.webp",
    "sentAt": "2026-12-16T10:02:37.146+09:00",
    "link": "http://app.ac/7bpHO2l13"
-  },
-  {
-   "uid": "9328037081",
-   "mall": "지마켓",
-   "title": "26년 제조 국산 해피데이 군용 핫팩 포켓용 150g 30매",
-   "price": 13550,
-   "image": "https://gdimg.gmarket.co.kr/4583158784/goodsimage",
-   "sentAt": "2026-12-16T09:58:36.281+09:00",
-   "saving": 28,
-   "baseline": 18800,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 452
-   },
-   "check": {
-    "market": 18800,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 18800
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4583158784"
   }
  ]
 }
