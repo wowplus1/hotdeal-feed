@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T07:16:38.276+09:00",
+ "updated": "2026-12-19T07:17:33.045+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7908239468",
+   "mall": "쿠팡",
+   "title": "센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개",
+   "price": 11360,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/10/21/10/4/09f68ab7-5074-4ea7-bdd5-259c0f82fa5e.png",
+   "sentAt": "2026-12-19T07:17:32.412+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2272
+   },
+   "link": "https://link.coupang.com/a/gzov8rbAOG"
+  },
   {
    "uid": "7665939285",
    "mall": "쿠팡",
@@ -1472,15 +1485,6 @@
    "image": "https://gdimg.gmarket.co.kr/1894144268/goodsimage",
    "sentAt": "2026-12-16T16:02:39.381+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1894144268"
-  },
-  {
-   "uid": "5202045565",
-   "mall": "지마켓",
-   "title": "부드러운 숏다리 200g 소스증정",
-   "price": 7810,
-   "image": "https://gdimg.gmarket.co.kr/4204802567/goodsimage",
-   "sentAt": "2026-12-16T15:21:45.720+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4204802567"
   }
  ]
 }
