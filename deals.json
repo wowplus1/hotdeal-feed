@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-18T11:01:37.922+09:00",
+ "updated": "2026-12-18T11:17:11.930+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2990843251",
+   "mall": "지마켓",
+   "title": "하동관의 하동가곰탕600g 5팩",
+   "price": 23880,
+   "image": "https://gdimg.gmarket.co.kr/4458072111/goodsimage",
+   "sentAt": "2026-12-18T11:17:11.132+09:00",
+   "saving": 30,
+   "baseline": 34260,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4776
+   },
+   "check": {
+    "market": 34260,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 34260
+    }
+   ],
+   "link": "https://ad0981.kr/link/2463553347?gmarket2=4458072111"
+  },
   {
    "uid": "3351562973",
    "mall": "롯데온",
@@ -1411,28 +1437,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4583158784"
-  },
-  {
-   "uid": "6437047787",
-   "mall": "지마켓",
-   "title": "도브 포밍 핸드워시 딥너리싱 본품 240ml 1개 + 리필 430ml 2개 + 증정",
-   "price": 9300,
-   "image": "https://gdimg.gmarket.co.kr/2421491410/goodsimage",
-   "sentAt": "2026-12-16T09:06:55.822+09:00",
-   "saving": 36,
-   "baseline": 14540,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "check": {
-    "market": 14540,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 14540
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2421491410"
   }
  ]
 }
