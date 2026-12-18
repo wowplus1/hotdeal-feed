@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-18T19:48:08.598+09:00",
+ "updated": "2026-12-18T20:33:29.195+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5880385973",
+   "mall": "쿠팡",
+   "title": "사푸토 스트링 치즈 라이트, 23.6g, 12개입, 4개",
+   "price": 15100,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/069c40dd-ddbb-41a3-8836-d3d6ca8ba4907869737643681245371.png",
+   "sentAt": "2026-12-18T20:33:28.321+09:00",
+   "link": "https://link.coupang.com/a/gY0KBLrfRA"
+  },
   {
    "uid": "1322232789",
    "mall": "쿠팡",
@@ -1455,19 +1464,6 @@
    "image": "https://gdimg.gmarket.co.kr/2618481105/goodsimage",
    "sentAt": "2026-12-16T15:04:13.032+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2618481105"
-  },
-  {
-   "uid": "8815060432",
-   "mall": "쿠팡",
-   "title": "곰곰 고소한 보리차 무라벨, 500ml, 20개",
-   "price": 9650,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/150536094651582-7925ed14-3298-44d2-9c8d-ccd3c0f3ae4d.jpg",
-   "sentAt": "2026-12-16T14:15:44.720+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 483
-   },
-   "link": "https://link.coupang.com/a/hAxep3kqTA"
   }
  ]
 }
