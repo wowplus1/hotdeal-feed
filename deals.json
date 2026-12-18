@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-18T13:04:17.055+09:00",
+ "updated": "2026-12-18T13:26:44.478+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3414586183",
+   "mall": "쿠팡",
+   "title": "암바사 제로 by 환타, 345ml, 24개",
+   "price": 11910,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/4b05/d9668a8b1de2086150ff6ae00c44b82a99062a00ef6edca525d82d1adf21.jpg",
+   "sentAt": "2026-12-18T13:26:43.400+09:00",
+   "saving": 26,
+   "baseline": 16200,
+   "baselineNote": "345곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 496
+   },
+   "check": {
+    "market": 16200,
+    "malls": 345
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 11620
+   },
+   "comps": [
+    {
+     "name": "345곳 중 최저",
+     "price": 16200
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 14108
+    },
+    {
+     "m": "26-02",
+     "p": 14680
+    },
+    {
+     "m": "26-03",
+     "p": 11620
+    },
+    {
+     "m": "26-04",
+     "p": 14460
+    },
+    {
+     "m": "26-05",
+     "p": 14460
+    },
+    {
+     "m": "26-06",
+     "p": 15330
+    },
+    {
+     "m": "26-07",
+     "p": 12460
+    },
+    {
+     "m": "26-08",
+     "p": 15970
+    },
+    {
+     "m": "26-09",
+     "p": 15980
+    },
+    {
+     "m": "26-10",
+     "p": 14130
+    },
+    {
+     "m": "26-11",
+     "p": 16200
+    },
+    {
+     "m": "26-12",
+     "p": 15410
+    }
+   ],
+   "link": "https://link.coupang.com/a/gJDOYu0shM"
+  },
   {
    "uid": "5348915726",
    "mall": "쿠팡",
@@ -1396,51 +1477,6 @@
     "value": 297
    },
    "link": "https://toss.shopping/_m/lWRYpKj9"
-  },
-  {
-   "uid": "5199810738",
-   "mall": "쿠팡",
-   "title": "몰티져스 다크 버켓, 465g, 1개",
-   "price": 8320,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/155742060472720-3e372b4a-a4fe-448f-a2fe-e3c7880ff88c.jpg",
-   "sentAt": "2026-12-16T11:35:55.554+09:00",
-   "saving": 47,
-   "baseline": 15830,
-   "baselineNote": "31곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 1789
-   },
-   "check": {
-    "market": 15830,
-    "malls": 31
-   },
-   "hist": {
-    "months": 1,
-    "cheaper": true,
-    "low": 15830
-   },
-   "comps": [
-    {
-     "name": "31곳 중 최저",
-     "price": 15830
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-10",
-     "p": 15830
-    },
-    {
-     "m": "26-11",
-     "p": 15830
-    },
-    {
-     "m": "26-12",
-     "p": 15830
-    }
-   ],
-   "link": "https://link.coupang.com/a/jwdm0Rr0Dc"
   }
  ]
 }
