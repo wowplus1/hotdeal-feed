@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T08:46:54.701+09:00",
+ "updated": "2026-12-18T09:02:05.065+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9548962524",
+   "mall": "토스쇼핑",
+   "title": "푸드앳홈 냉동 블루베리 실속형, 1kg, 1팩",
+   "price": 7730,
+   "image": "https://shopping.toss.im/live/temp/2026-04-28/665d6355-0bf8-462a-afb0-a8d58155e74f.jpeg",
+   "sentAt": "2026-12-18T09:02:04.455+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 773
+   },
+   "link": "https://toss.shopping/_m/5XJIactf"
+  },
   {
    "uid": "7806193301",
    "mall": "토스쇼핑",
@@ -1437,32 +1450,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gfBAmA2fkq"
-  },
-  {
-   "uid": "9878273167",
-   "mall": "쿠팡",
-   "title": "하늘보리 에코 무라벨 500ml 20개",
-   "price": 11950,
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/381711721875626-f63d3efa-506b-42b8-9515-f19e338b5d79.jpg",
-   "sentAt": "2026-12-16T07:07:53.055+09:00",
-   "saving": 30,
-   "baseline": 17070,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 598
-   },
-   "check": {
-    "market": 17070,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 17070
-    }
-   ],
-   "link": "https://link.coupang.com/a/gF4DJc9Foi"
   }
  ]
 }
