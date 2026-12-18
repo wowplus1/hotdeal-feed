@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T07:51:57.024+09:00",
+ "updated": "2026-12-19T08:42:08.210+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2760977342",
+   "mall": "쿠팡",
+   "title": "오레오 치즈케이크 210g 8,620원",
+   "price": 7750,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/nshpltdj/1d16e5edc3d646ae9548b52977b226d9.jpg",
+   "sentAt": "2026-12-19T08:42:07.414+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 3690
+   },
+   "link": "https://link.coupang.com/a/jAZDWNRTki"
+  },
   {
    "uid": "5992790268",
    "mall": "쿠팡",
@@ -1493,15 +1506,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=1703139400"
-  },
-  {
-   "uid": "3899043464",
-   "mall": "지마켓",
-   "title": "블루독 베이직 머플러 16,400원",
-   "price": 16400,
-   "image": "https://gdimg.gmarket.co.kr/4197543716/goodsimage",
-   "sentAt": "2026-12-16T17:03:45.282+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4197543716"
   }
  ]
 }
