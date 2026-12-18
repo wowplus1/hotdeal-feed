@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-18T20:33:29.195+09:00",
+ "updated": "2026-12-18T21:07:20.150+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9003061979",
+   "mall": "11번가",
+   "title": "광천김 3대째 달인 재래전장김 20g 10봉",
+   "price": 9300,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/2/8/6/8/0/2/ySaIs/9633286802_B.webp",
+   "sentAt": "2026-12-18T21:07:19.191+09:00",
+   "saving": 32,
+   "baseline": 13590,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 930
+   },
+   "check": {
+    "market": 13590,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 13590
+    }
+   ],
+   "link": "http://app.ac/Dtngi2M23"
+  },
   {
    "uid": "5880385973",
    "mall": "쿠팡",
@@ -1455,15 +1481,6 @@
     "value": 2170
    },
    "link": "https://link.coupang.com/a/gnSCvP82vc"
-  },
-  {
-   "uid": "7287716706",
-   "mall": "지마켓",
-   "title": "듀오락 생유산균 초코볼 55개입 2개+증정 30,380원",
-   "price": 29440,
-   "image": "https://gdimg.gmarket.co.kr/2618481105/goodsimage",
-   "sentAt": "2026-12-16T15:04:13.032+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2618481105"
   }
  ]
 }
