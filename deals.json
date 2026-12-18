@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T18:00:59.362+09:00",
+ "updated": "2026-12-18T19:01:51.881+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3700472762",
+   "mall": "쿠팡",
+   "title": "백설 저당 매실청, 645g, 1개",
+   "price": 7310,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/05/14/16/0/2a93afc3-4a44-4c31-abf2-40a54b55a731.png",
+   "sentAt": "2026-12-18T19:01:51.048+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1133
+   },
+   "link": "https://link.coupang.com/a/jz23sDTgC4"
+  },
   {
    "uid": "9041024338",
    "mall": "토스쇼핑",
@@ -1383,15 +1396,6 @@
    "image": "https://gdimg.gmarket.co.kr/4938236916/goodsimage",
    "sentAt": "2026-12-16T14:06:57.300+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4938236916"
-  },
-  {
-   "uid": "6986733387",
-   "mall": "쿠팡",
-   "title": "캐치티니핑 슈팅스타 우주별 정거장 완구 세트 56,100원",
-   "price": 56100,
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/01/15/12/1/01690cd7-b824-4678-8439-21db4bc88e7b.png",
-   "sentAt": "2026-12-16T13:04:07.596+09:00",
-   "link": "https://link.coupang.com/a/jwjEzQP4ma"
   }
  ]
 }
