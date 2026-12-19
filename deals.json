@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-19T12:18:11.361+09:00",
+ "updated": "2026-12-19T13:26:42.668+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2891601260",
+   "mall": "쿠팡",
+   "title": "시티즌 에코드라이브 BM7620-83A 흰판 남자시계",
+   "price": 159990,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/3f79/ffd44f1253ee181c17e04b832f2196c2a9c09e314eb26e24f7c998f328e1.jpg",
+   "sentAt": "2026-12-19T13:26:41.895+09:00",
+   "link": "https://link.coupang.com/a/hNTSdvPzZA"
+  },
   {
    "uid": "3902867444",
    "mall": "쿠팡",
@@ -1446,32 +1455,6 @@
    "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3497631339328757-9813d357-2ae7-4393-bb8f-ed60ffd5eef7.jpg",
    "sentAt": "2026-12-16T20:03:35.286+09:00",
    "link": "https://link.coupang.com/a/jwNFGXYTJs"
-  },
-  {
-   "uid": "5802325868",
-   "mall": "지마켓",
-   "title": "국내산 제주 감귤 10kg",
-   "price": 9060,
-   "image": "https://gdimg.gmarket.co.kr/4930982755/goodsimage",
-   "sentAt": "2026-12-16T19:22:02.773+09:00",
-   "saving": 35,
-   "baseline": 13900,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 91
-   },
-   "check": {
-    "market": 13900,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 13900
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4930982755"
   }
  ]
 }
