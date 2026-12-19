@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T13:26:42.668+09:00",
+ "updated": "2026-12-19T14:04:03.854+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8978314539",
+   "mall": "쿠팡",
+   "title": "종이나라 모아색종이 80색 1000매 3세트 24,380원",
+   "price": 24380,
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5c23fccb-2fca-4537-bb6b-613c49c1982a475011357623246518.png",
+   "sentAt": "2026-12-19T14:04:03.239+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 24
+   },
+   "link": "https://link.coupang.com/a/jBmEKMOjOm"
+  },
   {
    "uid": "2891601260",
    "mall": "쿠팡",
@@ -1446,15 +1459,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=2738892896"
-  },
-  {
-   "uid": "8553644901",
-   "mall": "쿠팡",
-   "title": "마이리틀타이거 아이스크림파티 칼라클레이세트 13,730원",
-   "price": 13730,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3497631339328757-9813d357-2ae7-4393-bb8f-ed60ffd5eef7.jpg",
-   "sentAt": "2026-12-16T20:03:35.286+09:00",
-   "link": "https://link.coupang.com/a/jwNFGXYTJs"
   }
  ]
 }
