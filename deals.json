@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T09:04:01.500+09:00",
+ "updated": "2026-12-19T10:07:58.080+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3911887545",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 빈츠 204g 1개",
+   "price": 3290,
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/93092816551447-4ca0b559-00a2-44da-9e07-ac17fecb69aa.jpg",
+   "sentAt": "2026-12-19T10:07:57.284+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1613
+   },
+   "link": "https://link.coupang.com/a/jA5MWAB6Iu"
+  },
   {
    "uid": "1997662812",
    "mall": "쿠팡",
@@ -1476,19 +1489,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4883597317"
-  },
-  {
-   "uid": "7233522730",
-   "mall": "지마켓",
-   "title": "얼미부부기저귀 오로라 티파타파 루니핏 팬티기저귀 8팩 67,150원",
-   "price": 67150,
-   "image": "https://gdimg.gmarket.co.kr/4868614705/goodsimage",
-   "sentAt": "2026-12-16T18:03:45.494+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 8394
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4868614705"
   }
  ]
 }
