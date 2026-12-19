@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-19T10:07:58.080+09:00",
+ "updated": "2026-12-19T11:06:46.910+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3069527326",
+   "mall": "롯데온",
+   "title": "F/W 이태리 까를로바르베라 블루 수트 PJ2008",
+   "price": 128480,
+   "image": "https://contents.lotteon.com/itemimage/20261211020418/LE/12/22/16/54/17/_1/33/43/86/94/4/LE1222165417_1334386944_1.jpg",
+   "sentAt": "2026-12-19T11:06:46.247+09:00",
+   "link": "http://app.ac/8bGvnxl23"
+  },
   {
    "uid": "3911887545",
    "mall": "쿠팡",
@@ -1463,32 +1472,6 @@
     "value": 10850
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4939782611"
-  },
-  {
-   "uid": "4770023681",
-   "mall": "지마켓",
-   "title": "썬키스트 에너지 355ml 24개",
-   "price": 15770,
-   "image": "https://gdimg.gmarket.co.kr/4883597317/goodsimage",
-   "sentAt": "2026-12-16T18:07:11.207+09:00",
-   "saving": 23,
-   "baseline": 20470,
-   "baselineNote": "같은 상품 10곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 657
-   },
-   "check": {
-    "market": 20470,
-    "malls": 10
-   },
-   "comps": [
-    {
-     "name": "같은 상품 10곳 중 최저",
-     "price": 20470
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4883597317"
   }
  ]
 }
