@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T15:07:00.195+09:00",
+ "updated": "2026-12-19T17:12:01.193+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3559592280",
+   "mall": "토스쇼핑",
+   "title": "풀무원 매일아침 순생나또, 49.5g, 30개",
+   "price": 18900,
+   "image": "https://shopping.toss.im/live/taca/ai/ZTYzMmEz/QU5jL3h0azBtVDQ1emsyMmNYc1dTYVBCNHllT2JnYTJXZkxZMjNHSllXV08.png",
+   "sentAt": "2026-12-19T17:12:00.363+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 630
+   },
+   "link": "https://toss.shopping/_m/pg0HauGy"
+  },
   {
    "uid": "5405502412",
    "mall": "토스쇼핑",
@@ -1382,15 +1395,6 @@
     "value": 1006
    },
    "link": "https://link.coupang.com/a/grfkrtS9MO"
-  },
-  {
-   "uid": "9235746508",
-   "mall": "쿠팡",
-   "title": "액션맨 운전석용 차량 편광 선바이저",
-   "price": 10220,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c007/4b41a39077ff343e2d8e21f7141fbc94633176b8c0232bd8c7716cc1f09b.png",
-   "sentAt": "2026-12-16T21:22:32.857+09:00",
-   "link": "https://link.coupang.com/a/jwTjqo7Ghg"
   }
  ]
 }
