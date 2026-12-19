@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-19T21:03:51.214+09:00",
+ "updated": "2026-12-19T21:16:19.346+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4655413126",
+   "mall": "쿠팡",
+   "title": "뿌셔뿌셔 불고기맛, 90g, 24개",
+   "price": 12920,
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/71263469739442-7c74727a-ca68-411e-a893-0d3a5c089982.jpg",
+   "sentAt": "2026-12-19T21:16:18.768+09:00",
+   "saving": 30,
+   "baseline": 18360,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 538
+   },
+   "check": {
+    "market": 18360,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 18360
+    }
+   ],
+   "link": "https://link.coupang.com/a/jBRxf1fydE"
+  },
   {
    "uid": "7744918798",
    "mall": "쿠팡",
@@ -1350,19 +1376,6 @@
     "value": 1258
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4476951191"
-  },
-  {
-   "uid": "7383397753",
-   "mall": "쿠팡",
-   "title": "롯데웰푸드 명가 찰떡파이 350g 1개",
-   "price": 3900,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/34625546159665-46859525-f58a-46ca-98f0-09b846a81cb0.jpg",
-   "sentAt": "2026-12-17T08:57:59.233+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1114
-   },
-   "link": "https://link.coupang.com/a/jxGZaNndaS"
   }
  ]
 }
