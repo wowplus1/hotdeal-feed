@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-19T17:12:01.193+09:00",
+ "updated": "2026-12-19T18:02:07.279+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1199864637",
+   "mall": "롯데온",
+   "title": "25년 겨울 남성 온트 후디 OMTFO4152-193",
+   "price": 30520,
+   "image": "https://contents.lotteon.com/itemimage/20261219170421/LE/12/20/74/69/80/_1/32/49/31/23/5/LE1220746980_1324931235_1.jpg",
+   "sentAt": "2026-12-19T18:02:06.512+09:00",
+   "link": "http://app.ac/LbGvz4l23"
+  },
   {
    "uid": "3559592280",
    "mall": "토스쇼핑",
@@ -1382,19 +1391,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jxAtMgTcXI"
-  },
-  {
-   "uid": "3274016777",
-   "mall": "쿠팡",
-   "title": "토레타 이온음료, 900ml, 12개",
-   "price": 12070,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/256443333365950-43851ede-a605-467a-9df5-e00f0cbe1db7.jpg",
-   "sentAt": "2026-12-17T07:06:47.956+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1006
-   },
-   "link": "https://link.coupang.com/a/grfkrtS9MO"
   }
  ]
 }
