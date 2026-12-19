@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T19:03:48.245+09:00",
+ "updated": "2026-12-19T20:03:37.201+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1029560271",
+   "mall": "쿠팡",
+   "title": "널담 고단백 배꼽 베이글 플레인 12개 12,640원",
+   "price": 12640,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4024883842873089-eebd109a-a9c6-4527-9ba2-9a76f188d7a6.jpg",
+   "sentAt": "2026-12-19T20:03:36.321+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1053
+   },
+   "link": "https://link.coupang.com/a/jBMnKRPTm8"
+  },
   {
    "uid": "7724484305",
    "mall": "쿠팡",
@@ -1306,19 +1319,6 @@
    "image": "https://gdimg.gmarket.co.kr/4201910011/goodsimage",
    "sentAt": "2026-12-17T08:52:10.217+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4201910011"
-  },
-  {
-   "uid": "5541433608",
-   "mall": "쿠팡",
-   "title": "코코라 올레즈 치즈 초코 크래커 10g, 120개",
-   "price": 9900,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/59174978293194-b4a841d1-537c-4f14-b001-5774687db719.jpg",
-   "sentAt": "2026-12-17T08:06:17.181+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 83
-   },
-   "link": "https://link.coupang.com/a/jxDhtx6lnU"
   }
  ]
 }
