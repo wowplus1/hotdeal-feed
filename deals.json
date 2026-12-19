@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T11:06:46.910+09:00",
+ "updated": "2026-12-19T12:18:11.361+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3902867444",
+   "mall": "쿠팡",
+   "title": "비비고 도톰 동그랑땡 795g 3개",
+   "price": 18550,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/45389051810172-f0aaa6c2-02c5-4519-86b9-acf2ec355534.jpg",
+   "sentAt": "2026-12-19T12:18:10.545+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 6183
+   },
+   "link": "https://link.coupang.com/a/jBe4Y54DqC"
+  },
   {
    "uid": "3069527326",
    "mall": "롯데온",
@@ -1459,19 +1472,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4930982755"
-  },
-  {
-   "uid": "4060702867",
-   "mall": "지마켓",
-   "title": "닥터지 블랙 스네일 크림 50ml 2개 클리어수딩폼10ml",
-   "price": 21700,
-   "image": "https://gdimg.gmarket.co.kr/4939782611/goodsimage",
-   "sentAt": "2026-12-16T19:03:21.157+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 10850
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4939782611"
   }
  ]
 }
