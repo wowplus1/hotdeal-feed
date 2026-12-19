@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T14:04:03.854+09:00",
+ "updated": "2026-12-19T15:07:00.195+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5405502412",
+   "mall": "토스쇼핑",
+   "title": "오즈랜드 리얼 생감자 스틱, 20g, 18봉, 2박스",
+   "price": 13900,
+   "image": "https://shopping.toss.im/live/temp/2026-07-31/b0d16d16-39b3-4b77-876d-63264a53ce0a.jpeg",
+   "sentAt": "2026-12-19T15:06:59.403+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 772
+   },
+   "link": "https://toss.shopping/_m/rHl6Zkop"
+  },
   {
    "uid": "8978314539",
    "mall": "쿠팡",
@@ -1378,87 +1391,6 @@
    "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c007/4b41a39077ff343e2d8e21f7141fbc94633176b8c0232bd8c7716cc1f09b.png",
    "sentAt": "2026-12-16T21:22:32.857+09:00",
    "link": "https://link.coupang.com/a/jwTjqo7Ghg"
-  },
-  {
-   "uid": "9113727224",
-   "mall": "지마켓",
-   "title": "밀카 초코무 40g 24개",
-   "price": 14140,
-   "image": "https://gdimg.gmarket.co.kr/2738892896/goodsimage",
-   "sentAt": "2026-12-16T20:26:59.218+09:00",
-   "saving": 25,
-   "baseline": 18810,
-   "baselineNote": "30곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 589
-   },
-   "check": {
-    "market": 18810,
-    "malls": 30
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 17840
-   },
-   "comps": [
-    {
-     "name": "30곳 중 최저",
-     "price": 18810
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 19710
-    },
-    {
-     "m": "26-02",
-     "p": 19710
-    },
-    {
-     "m": "26-03",
-     "p": 19460
-    },
-    {
-     "m": "26-04",
-     "p": 20900
-    },
-    {
-     "m": "26-05",
-     "p": 20150
-    },
-    {
-     "m": "26-06",
-     "p": 20390
-    },
-    {
-     "m": "26-07",
-     "p": 20390
-    },
-    {
-     "m": "26-08",
-     "p": 20390
-    },
-    {
-     "m": "26-09",
-     "p": 21290
-    },
-    {
-     "m": "26-10",
-     "p": 20610
-    },
-    {
-     "m": "26-11",
-     "p": 21300
-    },
-    {
-     "m": "26-12",
-     "p": 18810
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=2738892896"
   }
  ]
 }
