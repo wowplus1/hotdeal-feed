@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-20T13:03:38.210+09:00",
+ "updated": "2026-12-20T14:01:05.941+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7964910356",
+   "mall": "롯데온",
+   "title": "치즈와퍼주니어+비프불고기버거+콜라R+콜라R+쉐이킹프라이 구운갈릭",
+   "price": 8970,
+   "image": "https://contents.lotteon.com/itemimage/20260918175726/LO/27/71/44/99/13/bndl_img/LO2771449913_1.jpg",
+   "sentAt": "2026-12-20T14:01:05.344+09:00",
+   "link": "http://app.ac/YjwR6ma43"
+  },
   {
    "uid": "3866385237",
    "mall": "토스쇼핑",
@@ -1317,19 +1326,6 @@
     "value": 3000
    },
    "link": "https://link.coupang.com/a/jxX34UScMe"
-  },
-  {
-   "uid": "6602308578",
-   "mall": "지마켓",
-   "title": "국내산 아삭한 월동무 가정용 10kg 혼합과",
-   "price": 7060,
-   "image": "https://gdimg.gmarket.co.kr/4322463925/goodsimage",
-   "sentAt": "2026-12-17T12:03:12.499+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 71
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4322463925"
   }
  ]
 }
