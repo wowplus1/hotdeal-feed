@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-20T09:07:39.382+09:00",
+ "updated": "2026-12-20T09:20:52.941+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2699539564",
+   "mall": "쿠팡",
+   "title": "파워에이드 마운틴블라스트 무라벨, 355ml, 20개",
+   "price": 12750,
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3791012530342-62232d3f-aa6f-4929-98e6-09442c8e391d.jpg",
+   "sentAt": "2026-12-20T09:20:52.345+09:00",
+   "saving": 39,
+   "baseline": 20850,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 638
+   },
+   "check": {
+    "market": 20850,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 20850
+    }
+   ],
+   "link": "https://link.coupang.com/a/gnRAgAQf3k"
+  },
   {
    "uid": "4920841431",
    "mall": "롯데온",
@@ -1359,19 +1385,6 @@
     }
    ],
    "link": "http://app.ac/lECq6XS63"
-  },
-  {
-   "uid": "9065571118",
-   "mall": "쿠팡",
-   "title": "삼립 잼있는 사과쿠키, 75g, 20개",
-   "price": 7220,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/10689053143998-f1a753f1-f0d4-40b3-997f-269839e98ede.jpg",
-   "sentAt": "2026-12-17T09:22:09.592+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 361
-   },
-   "link": "https://link.coupang.com/a/inM6jFHkkK"
   }
  ]
 }
