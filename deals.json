@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-20T18:07:54.204+09:00",
+ "updated": "2026-12-20T19:06:58.300+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4763323014",
+   "mall": "롯데온",
+   "title": "갈비탕 600g x 5팩",
+   "price": 18900,
+   "image": "https://contents.lotteon.com/itemimage/20261219171449/LO/25/62/47/81/15/_2/56/24/78/11/6/LO2562478115_2562478116_1.jpg",
+   "sentAt": "2026-12-20T19:06:57.247+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3780
+   },
+   "link": "http://app.ac/mtn1iNM53"
+  },
   {
    "uid": "9241634192",
    "mall": "롯데온",
@@ -1296,19 +1309,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-04/d4103f7b-3272-458a-a88d-0289440a7606.jpeg",
    "sentAt": "2026-12-17T15:21:41.332+09:00",
    "link": "https://toss.shopping/_m/p8aWqqhu"
-  },
-  {
-   "uid": "9917499869",
-   "mall": "쿠팡",
-   "title": "닥터유 다이제 오리지널, 351g, 4개",
-   "price": 7180,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/901171707143513-1c7a484f-654f-4442-9b78-c00507f146f0.jpg",
-   "sentAt": "2026-12-17T14:28:04.657+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1795
-   },
-   "link": "https://link.coupang.com/a/i8bNdTXvFc"
   }
  ]
 }
