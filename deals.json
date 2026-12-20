@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-20T17:16:54.375+09:00",
+ "updated": "2026-12-20T18:07:54.204+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9241634192",
+   "mall": "롯데온",
+   "title": "팥앙금과 프랑스버터가 가득한 굳지 않는 앙버터 절편 400g",
+   "price": 5660,
+   "image": "https://contents.lotteon.com/itemimage/20261201145200/LO/28/29/09/59/31/_2/82/90/95/93/2/LO2829095931_2829095932_1.jpg",
+   "sentAt": "2026-12-20T18:07:53.579+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1415
+   },
+   "link": "http://app.ac/V3CTWHJ23"
+  },
   {
    "uid": "7496641140",
    "mall": "토스쇼핑",
@@ -1296,19 +1309,6 @@
     "value": 1795
    },
    "link": "https://link.coupang.com/a/i8bNdTXvFc"
-  },
-  {
-   "uid": "4151276240",
-   "mall": "토스쇼핑",
-   "title": "너트루 와플 땅콩빵, 400g, 1개",
-   "price": 11900,
-   "image": "https://shopping.toss.im/live/temp/2026-04-21/0409c17a-6f99-4076-aaf8-82f8438fb0bc.png",
-   "sentAt": "2026-12-17T14:02:05.800+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 2975
-   },
-   "link": "https://toss.shopping/_m/be3KOO7y"
   }
  ]
 }
