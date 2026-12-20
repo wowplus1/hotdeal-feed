@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-20T21:02:31.181+09:00",
+ "updated": "2026-12-21T07:41:57.242+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6272456778",
+   "mall": "쿠팡",
+   "title": "만전김 캔 곱창김, 2개",
+   "price": 4970,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1752bdd1-5c33-4e81-ac1b-4e808153ace410738281957888753977.png",
+   "sentAt": "2026-12-21T07:41:56.360+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2485
+   },
+   "link": "https://link.coupang.com/a/jEfayicm9A"
+  },
   {
    "uid": "6371925334",
    "mall": "롯데온",
@@ -1287,32 +1300,6 @@
     "value": 1195
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4932206259"
-  },
-  {
-   "uid": "9927110992",
-   "mall": "토스쇼핑",
-   "title": "예진원 국내산 도라지배즙, 80ml, 35팩",
-   "price": 8900,
-   "image": "https://shopping.toss.im/live/temp/2026-08-28/1ac04d4a-cece-423c-bf74-e7e53e00db6f.jpeg",
-   "sentAt": "2026-12-17T17:22:33.184+09:00",
-   "saving": 30,
-   "baseline": 12780,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 254
-   },
-   "check": {
-    "market": 12780,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 12780
-    }
-   ],
-   "link": "https://toss.shopping/_m/rDxDZu8t"
   }
  ]
 }
