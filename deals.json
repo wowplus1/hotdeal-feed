@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-20T20:07:09.081+09:00",
+ "updated": "2026-12-20T21:02:31.181+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6371925334",
+   "mall": "롯데온",
+   "title": "낫소 모크 패딩방한화 방한화 패딩신발 겨울신발 겨울슬리퍼 방한슬리퍼 슬립온 털슬리퍼 털실내화",
+   "price": 19950,
+   "image": "https://contents.lotteon.com/itemimage/20261218113639/LO/25/80/18/79/06/_2/58/01/87/90/7/LO2580187906_2580187907_1.jpg",
+   "sentAt": "2026-12-20T21:02:30.302+09:00",
+   "link": "http://app.ac/6qDH60243"
+  },
   {
    "uid": "5589000163",
    "mall": "롯데온",
@@ -1304,28 +1313,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/rDxDZu8t"
-  },
-  {
-   "uid": "7366858523",
-   "mall": "지마켓",
-   "title": "한입삼겹살 500g x 2팩 총1kg",
-   "price": 11930,
-   "image": "https://gdimg.gmarket.co.kr/4936293346/goodsimage",
-   "sentAt": "2026-12-17T17:02:19.312+09:00",
-   "saving": 22,
-   "baseline": 15320,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "check": {
-    "market": 15320,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 15320
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4936293346"
   }
  ]
 }
