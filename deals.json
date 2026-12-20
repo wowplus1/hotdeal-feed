@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-20T16:07:09.115+09:00",
+ "updated": "2026-12-20T17:16:54.375+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7496641140",
+   "mall": "토스쇼핑",
+   "title": "국내산 제주흑돼지왕구이, 양념구이, 1kg, 2개",
+   "price": 12720,
+   "image": "https://shopping.toss.im/live/temp/2026-10-16/e4f2e22c-8c8d-4ded-831b-abcb347ab6f7.png",
+   "sentAt": "2026-12-20T17:16:53.562+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 6360
+   },
+   "link": "https://toss.shopping/_m/hmjh8W2j"
+  },
   {
    "uid": "3535994655",
    "mall": "롯데온",
@@ -1296,32 +1309,6 @@
     "value": 2975
    },
    "link": "https://toss.shopping/_m/be3KOO7y"
-  },
-  {
-   "uid": "8322217449",
-   "mall": "지마켓",
-   "title": "한우 등심 1등급 암소 1kg",
-   "price": 54400,
-   "image": "https://gdimg.gmarket.co.kr/3647910338/goodsimage",
-   "sentAt": "2026-12-17T13:33:06.604+09:00",
-   "saving": 22,
-   "baseline": 69360,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 5440
-   },
-   "check": {
-    "market": 69360,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 69360
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3647910338"
   }
  ]
 }
