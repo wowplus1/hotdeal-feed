@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-20T11:03:34.207+09:00",
+ "updated": "2026-12-20T13:03:38.210+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3866385237",
+   "mall": "토스쇼핑",
+   "title": "동원 덴마크 인포켓치즈 오리지널, 20g, 30개",
+   "price": 11940,
+   "image": "https://shopping.toss.im/live/taca/ai/NjIzYjkx/QU50YTI2V05XTkt0WlZackpTV01wTTF6TFRWWktHeHViZG1rMHJYazBxMWE.png",
+   "sentAt": "2026-12-20T13:03:37.428+09:00",
+   "saving": 39,
+   "baseline": 19610,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 398
+   },
+   "check": {
+    "market": 19610,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 19610
+    }
+   ],
+   "link": "https://toss.im/_m/FWoLdVBn"
+  },
   {
    "uid": "9364874811",
    "mall": "쿠팡",
@@ -1304,19 +1330,6 @@
     "value": 71
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4322463925"
-  },
-  {
-   "uid": "9272017382",
-   "mall": "지마켓",
-   "title": "아웃도어프로덕츠 롱 슬리브 2팩",
-   "price": 27680,
-   "image": "https://gdimg.gmarket.co.kr/4864909476/goodsimage",
-   "sentAt": "2026-12-17T11:01:58.063+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 13840
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4864909476"
   }
  ]
 }
