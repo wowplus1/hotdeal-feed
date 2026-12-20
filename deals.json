@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-20T10:47:45.235+09:00",
+ "updated": "2026-12-20T11:03:34.207+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9364874811",
+   "mall": "쿠팡",
+   "title": "하베브릭스 블루투스 피아노드럼 악기놀이완구 58,060원",
+   "price": 51710,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1158342164176883-8b053378-0574-4330-8d73-66b5eb790c75.png",
+   "sentAt": "2026-12-20T11:03:33.606+09:00",
+   "link": "https://link.coupang.com/a/ibga9GE4g8"
+  },
   {
    "uid": "6743009664",
    "mall": "쿠팡",
@@ -1308,32 +1317,6 @@
     "value": 13840
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4864909476"
-  },
-  {
-   "uid": "7684475640",
-   "mall": "지마켓",
-   "title": "공주 알밤 2kg 26년 햇밤 사곡농협선별",
-   "price": 12430,
-   "image": "https://gdimg.gmarket.co.kr/4266115200/goodsimage",
-   "sentAt": "2026-12-17T10:12:04.382+09:00",
-   "saving": 31,
-   "baseline": 17930,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 622
-   },
-   "check": {
-    "market": 17930,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 17930
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4266115200"
   }
  ]
 }
