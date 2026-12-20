@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-20T10:02:53.335+09:00",
+ "updated": "2026-12-20T10:47:45.235+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6743009664",
+   "mall": "쿠팡",
+   "title": "센소다인 멀티케어 치약, 100g, 5개",
+   "price": 15160,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/ecc8f0d5-d699-4083-99da-e1e06ea5eb8016645050704032082198.png",
+   "sentAt": "2026-12-20T10:47:42.862+09:00",
+   "saving": 28,
+   "baseline": 21060,
+   "baselineNote": "같은 상품 9곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 3032
+   },
+   "check": {
+    "market": 21060,
+    "malls": 9
+   },
+   "comps": [
+    {
+     "name": "같은 상품 9곳 중 최저",
+     "price": 21060
+    }
+   ],
+   "link": "https://link.coupang.com/a/hAvQV6gdVc"
+  },
   {
    "uid": "8872621541",
    "mall": "11번가",
@@ -1308,15 +1334,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4266115200"
-  },
-  {
-   "uid": "4228397822",
-   "mall": "롯데온",
-   "title": "미도수산 프리미엄 포항 햇 발과메기 야채세트, 진공포장",
-   "price": 13240,
-   "image": "https://contents.lotteon.com/itemimage/20261214100757/LO/28/25/71/64/03/_2/82/57/16/40/9/LO2825716403_2825716409_1.jpg",
-   "sentAt": "2026-12-17T10:01:32.692+09:00",
-   "link": "http://app.ac/JjpT8za13"
   }
  ]
 }
