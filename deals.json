@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-21T14:01:53.282+09:00",
+ "updated": "2026-12-21T15:15:50.336+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9248027773",
+   "mall": "쿠팡",
+   "title": "메이지 갈보 알알이 으깬 딸기 파우치, 58g, 16개",
+   "price": 39200,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f9f7/6a51e811ca2d0b598b36c060513313beb4c962732005e269745be7517542.jpg",
+   "sentAt": "2026-12-21T15:15:49.529+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2450
+   },
+   "link": "https://link.coupang.com/a/jELDi7yY8a"
+  },
   {
    "uid": "4604945615",
    "mall": "롯데온",
@@ -1355,87 +1368,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jze1zrwrnw"
-  },
-  {
-   "uid": "2532065394",
-   "mall": "쿠팡",
-   "title": "조지아 크래프트 아메리카노, 470ml, 24개",
-   "price": 17480,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/dc59/c285f278b0cdb26409faab083be330ad387c5314ebeeae7d438dfae382ef.jpg",
-   "sentAt": "2026-12-18T07:13:07.716+09:00",
-   "saving": 40,
-   "baseline": 29000,
-   "baselineNote": "최근 한 달 시세 · 49곳",
-   "unit": {
-    "label": "개당",
-    "value": 728
-   },
-   "check": {
-    "market": 29000,
-    "malls": 49
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 22035
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 49곳",
-     "price": 29000
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 22883
-    },
-    {
-     "m": "26-02",
-     "p": 27110
-    },
-    {
-     "m": "26-03",
-     "p": 22035
-    },
-    {
-     "m": "26-04",
-     "p": 27110
-    },
-    {
-     "m": "26-05",
-     "p": 27380
-    },
-    {
-     "m": "26-06",
-     "p": 27380
-    },
-    {
-     "m": "26-07",
-     "p": 27380
-    },
-    {
-     "m": "26-08",
-     "p": 28810
-    },
-    {
-     "m": "26-09",
-     "p": 29500
-    },
-    {
-     "m": "26-10",
-     "p": 29000
-    },
-    {
-     "m": "26-11",
-     "p": 29000
-    },
-    {
-     "m": "26-12",
-     "p": 29000
-    }
-   ],
-   "link": "https://link.coupang.com/a/gdK8EaGrNk"
   }
  ]
 }
