@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-21T11:04:05.816+09:00",
+ "updated": "2026-12-21T12:02:54.538+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2108556760",
+   "mall": "쿠팡",
+   "title": "존쿡 델리미트 전g베이컨 200g 3개",
+   "price": 5480,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/39229407479927-bebe48f9-992e-4946-ac7c-186a96c1dafc.jpg",
+   "sentAt": "2026-12-21T12:02:53.950+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1827
+   },
+   "link": "https://link.coupang.com/a/jExPdou5wO"
+  },
   {
    "uid": "9769981407",
    "mall": "쿠팡",
@@ -1423,15 +1436,6 @@
     "value": 1121
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4257686607"
-  },
-  {
-   "uid": "3756728769",
-   "mall": "지마켓",
-   "title": "국내산 순살갈치 1kg/900g",
-   "price": 17880,
-   "image": "https://gdimg.gmarket.co.kr/4814995335/goodsimage",
-   "sentAt": "2026-12-17T20:02:00.329+09:00",
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4814995335"
   }
  ]
 }
