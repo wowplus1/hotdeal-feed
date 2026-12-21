@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-21T15:25:39.451+09:00",
+ "updated": "2026-12-21T15:52:29.959+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6355600705",
+   "mall": "쿠팡",
+   "title": "초정탄산수 190ml 30개",
+   "price": 7630,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/84a7/0943035247310d127c1ca4b57300c5c8cbfb3a3b31863fa39e38e268e450.jpg",
+   "sentAt": "2026-12-21T15:52:29.347+09:00",
+   "saving": 30,
+   "baseline": 10880,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 254
+   },
+   "check": {
+    "market": 10880,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 10880
+    }
+   ],
+   "link": "https://link.coupang.com/a/jEOfRpccnt"
+  },
   {
    "uid": "3133082915",
    "mall": "쿠팡",
@@ -1410,19 +1436,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/reCMZRX6"
-  },
-  {
-   "uid": "1296067996",
-   "mall": "쿠팡",
-   "title": "레이즈 더블 크런치 씨위드 감자칩 60g 6개",
-   "price": 6900,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/252279994072448-9252d94e-79ba-48d9-81fb-2977e0251f23.jpg",
-   "sentAt": "2026-12-18T08:21:17.643+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1150
-   },
-   "link": "https://link.coupang.com/a/iHJv388RRQ"
   }
  ]
 }
