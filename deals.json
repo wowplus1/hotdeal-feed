@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-21T12:02:54.538+09:00",
+ "updated": "2026-12-21T13:32:22.141+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9043323614",
+   "mall": "쿠팡",
+   "title": "복음자리 딸기잼 500g 2개",
+   "price": 10330,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/889093156628822-ed7522ed-1897-42a8-a4dc-e10aa1e71c39.jpg",
+   "sentAt": "2026-12-21T13:32:21.316+09:00",
+   "saving": 23,
+   "baseline": 13420,
+   "baselineNote": "87곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 5165
+   },
+   "check": {
+    "market": 13420,
+    "malls": 87
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 13090
+   },
+   "comps": [
+    {
+     "name": "87곳 중 최저",
+     "price": 13420
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 13410
+    },
+    {
+     "m": "26-02",
+     "p": 13410
+    },
+    {
+     "m": "26-03",
+     "p": 13090
+    },
+    {
+     "m": "26-04",
+     "p": 14000
+    },
+    {
+     "m": "26-05",
+     "p": 13350
+    },
+    {
+     "m": "26-06",
+     "p": 13460
+    },
+    {
+     "m": "26-07",
+     "p": 13400
+    },
+    {
+     "m": "26-08",
+     "p": 13270
+    },
+    {
+     "m": "26-09",
+     "p": 13380
+    },
+    {
+     "m": "26-10",
+     "p": 13390
+    },
+    {
+     "m": "26-11",
+     "p": 13420
+    },
+    {
+     "m": "26-12",
+     "p": 13410
+    }
+   ],
+   "link": "https://link.coupang.com/a/jEEbTwqqnA"
+  },
   {
    "uid": "2108556760",
    "mall": "쿠팡",
@@ -1423,19 +1504,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/giJHiA7zzg"
-  },
-  {
-   "uid": "1129652378",
-   "mall": "지마켓",
-   "title": "튀김소보로 호두과자 14개입",
-   "price": 15690,
-   "image": "https://gdimg.gmarket.co.kr/4257686607/goodsimage",
-   "sentAt": "2026-12-17T21:07:08.209+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1121
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4257686607"
   }
  ]
 }
