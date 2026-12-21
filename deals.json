@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-21T09:02:01.653+09:00",
+ "updated": "2026-12-21T10:04:15.185+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3671404404",
+   "mall": "쿠팡",
+   "title": "캐치티니핑 프린세스 카 29,800원",
+   "price": 29800,
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/10/22/15/0/b3da985c-df8a-4358-8bda-a76ffbdb4ebe.jpg",
+   "sentAt": "2026-12-21T10:04:14.214+09:00",
+   "link": "https://link.coupang.com/a/jEpjumeCSi"
+  },
   {
    "uid": "1498603198",
    "mall": "쿠팡",
@@ -1359,15 +1368,6 @@
     "value": 227
    },
    "link": "https://link.coupang.com/a/jyohUyhmkC"
-  },
-  {
-   "uid": "5544498272",
-   "mall": "쿠팡",
-   "title": "유한락스 멀티액션 락스와세제 바닥청소용 1L",
-   "price": 2700,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/9682/896fa40b54c42056087ee4bbc0ccaec5572ea94278746b1c34214295cd6b.jpg",
-   "sentAt": "2026-12-17T18:21:07.563+09:00",
-   "link": "https://link.coupang.com/a/jyldN3cy5s"
   }
  ]
 }
