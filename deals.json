@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-21T15:15:50.336+09:00",
+ "updated": "2026-12-21T15:25:39.451+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3133082915",
+   "mall": "쿠팡",
+   "title": "몰티져스 밀크 초콜릿, 756g, 1개",
+   "price": 14530,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/e6a0/75d51c275bec9d06e16738c984bd92b5d6953ebf7a28d5527dc5d1f905e7.jpg",
+   "sentAt": "2026-12-21T15:25:38.765+09:00",
+   "saving": 37,
+   "baseline": 23240,
+   "baselineNote": "52곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 1922
+   },
+   "check": {
+    "market": 23240,
+    "malls": 52
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 16770
+   },
+   "comps": [
+    {
+     "name": "52곳 중 최저",
+     "price": 23240
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 20850
+    },
+    {
+     "m": "26-02",
+     "p": 20850
+    },
+    {
+     "m": "26-03",
+     "p": 16770
+    },
+    {
+     "m": "26-04",
+     "p": 20860
+    },
+    {
+     "m": "26-05",
+     "p": 21450
+    },
+    {
+     "m": "26-06",
+     "p": 21450
+    },
+    {
+     "m": "26-07",
+     "p": 21450
+    },
+    {
+     "m": "26-08",
+     "p": 21450
+    },
+    {
+     "m": "26-09",
+     "p": 22340
+    },
+    {
+     "m": "26-10",
+     "p": 23240
+    },
+    {
+     "m": "26-11",
+     "p": 20860
+    },
+    {
+     "m": "26-12",
+     "p": 22350
+    }
+   ],
+   "link": "https://link.coupang.com/a/jEMks4JyTs"
+  },
   {
    "uid": "9248027773",
    "mall": "쿠팡",
@@ -1342,32 +1423,6 @@
     "value": 1150
    },
    "link": "https://link.coupang.com/a/iHJv388RRQ"
-  },
-  {
-   "uid": "1571783549",
-   "mall": "쿠팡",
-   "title": "크라운 콘초 초코가나슈, 66g, 8개",
-   "price": 6200,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/147519597677190-54ec0e18-730a-41ba-8930-4834d7d42bb3.jpg",
-   "sentAt": "2026-12-18T07:21:40.390+09:00",
-   "saving": 30,
-   "baseline": 8820,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 775
-   },
-   "check": {
-    "market": 8820,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 8820
-    }
-   ],
-   "link": "https://link.coupang.com/a/jze1zrwrnw"
   }
  ]
 }
