@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-21T10:04:15.185+09:00",
+ "updated": "2026-12-21T11:04:05.816+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9769981407",
+   "mall": "쿠팡",
+   "title": "넘버블럭스 11-20 수학완구 IN94477 35,390원",
+   "price": 35390,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/188383385485462-51d44dbd-bcaa-47ba-8b2a-b91d714aa123.jpg",
+   "sentAt": "2026-12-21T11:04:04.900+09:00",
+   "saving": 33,
+   "baseline": 52800,
+   "baselineNote": "55곳 중 최저",
+   "check": {
+    "market": 52800,
+    "malls": 55
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 52800
+   },
+   "comps": [
+    {
+     "name": "55곳 중 최저",
+     "price": 52800
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 53000
+    },
+    {
+     "m": "26-02",
+     "p": 55370
+    },
+    {
+     "m": "26-03",
+     "p": 53550
+    },
+    {
+     "m": "26-04",
+     "p": 54020
+    },
+    {
+     "m": "26-05",
+     "p": 55000
+    },
+    {
+     "m": "26-06",
+     "p": 56700
+    },
+    {
+     "m": "26-07",
+     "p": 55900
+    },
+    {
+     "m": "26-08",
+     "p": 58480
+    },
+    {
+     "m": "26-09",
+     "p": 58400
+    },
+    {
+     "m": "26-10",
+     "p": 56700
+    },
+    {
+     "m": "26-11",
+     "p": 56690
+    },
+    {
+     "m": "26-12",
+     "p": 52800
+    }
+   ],
+   "link": "https://link.coupang.com/a/jEtBqWsOFU"
+  },
   {
    "uid": "3671404404",
    "mall": "쿠팡",
@@ -1355,19 +1432,6 @@
    "image": "https://gdimg.gmarket.co.kr/4814995335/goodsimage",
    "sentAt": "2026-12-17T20:02:00.329+09:00",
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4814995335"
-  },
-  {
-   "uid": "5894087068",
-   "mall": "쿠팡",
-   "title": "일리 볼드 로스트 스틱 원두 커피 레귤러 70개입 15,900원",
-   "price": 15900,
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/b267/7ee9a24774d8a643ba91f47bf984da14c5e7d643541bf84901284020c0ff.jpg",
-   "sentAt": "2026-12-17T19:04:23.914+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 227
-   },
-   "link": "https://link.coupang.com/a/jyohUyhmkC"
   }
  ]
 }
