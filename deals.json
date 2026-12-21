@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-21T15:52:29.959+09:00",
+ "updated": "2026-12-21T16:01:35.387+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2143488032",
+   "mall": "롯데온",
+   "title": "독일 식세기세제 미니 2개+주방세제 랜덤",
+   "price": 27900,
+   "image": "https://contents.lotteon.com/itemimage/20261221110855/LO/28/43/42/36/70/_2/84/34/23/67/1/LO2843423670_2843423671_2.jpg",
+   "sentAt": "2026-12-21T16:01:34.808+09:00",
+   "link": "http://app.ac/h3CTheJ63"
+  },
   {
    "uid": "6355600705",
    "mall": "쿠팡",
@@ -1414,28 +1423,6 @@
     "value": 773
    },
    "link": "https://toss.shopping/_m/5XJIactf"
-  },
-  {
-   "uid": "7806193301",
-   "mall": "토스쇼핑",
-   "title": "숨 시그니처 물티슈, 63gsm, 70매, 10팩",
-   "price": 6900,
-   "image": "https://shopping.toss.im/live/taca/ai/ZGFhZTVh/QVB1QlhwdlZ0VmpuUzd3YTV2ODBheFpBcGJsR3EzUXladmY4cTFxb1FkYTU.png",
-   "sentAt": "2026-12-18T08:46:54.106+09:00",
-   "saving": 37,
-   "baseline": 11030,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "check": {
-    "market": 11030,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 11030
-    }
-   ],
-   "link": "https://toss.shopping/_m/reCMZRX6"
   }
  ]
 }
