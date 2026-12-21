@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-21T07:41:57.242+09:00",
+ "updated": "2026-12-21T09:02:01.653+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1498603198",
+   "mall": "쿠팡",
+   "title": "롯데제과 칙촉 오리지널, 168g, 4개",
+   "price": 9380,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/597802743635892-fdbffafc-b581-404a-b522-0beb2b0b406a.jpg",
+   "sentAt": "2026-12-21T09:02:00.724+09:00",
+   "saving": 31,
+   "baseline": 13600,
+   "baselineNote": "최근 한 달 시세 · 30곳",
+   "unit": {
+    "label": "개당",
+    "value": 2345
+   },
+   "check": {
+    "market": 13600,
+    "malls": 30
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 12960
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 30곳",
+     "price": 13600
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 12960
+    },
+    {
+     "m": "26-02",
+     "p": 12960
+    },
+    {
+     "m": "26-03",
+     "p": 12960
+    },
+    {
+     "m": "26-04",
+     "p": 13340
+    },
+    {
+     "m": "26-05",
+     "p": 13320
+    },
+    {
+     "m": "26-06",
+     "p": 13340
+    },
+    {
+     "m": "26-07",
+     "p": 13760
+    },
+    {
+     "m": "26-08",
+     "p": 13440
+    },
+    {
+     "m": "26-09",
+     "p": 13520
+    },
+    {
+     "m": "26-10",
+     "p": 13120
+    },
+    {
+     "m": "26-11",
+     "p": 12960
+    },
+    {
+     "m": "26-12",
+     "p": 13590
+    }
+   ],
+   "link": "https://link.coupang.com/a/gkKj7EvlF6"
+  },
   {
    "uid": "6272456778",
    "mall": "쿠팡",
@@ -1287,19 +1368,6 @@
    "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/9682/896fa40b54c42056087ee4bbc0ccaec5572ea94278746b1c34214295cd6b.jpg",
    "sentAt": "2026-12-17T18:21:07.563+09:00",
    "link": "https://link.coupang.com/a/jyldN3cy5s"
-  },
-  {
-   "uid": "8490270594",
-   "mall": "지마켓",
-   "title": "국내산 왕고갈비 고등어 5미 손질 후 1.5kg 내외",
-   "price": 17920,
-   "image": "https://gdimg.gmarket.co.kr/4932206259/goodsimage",
-   "sentAt": "2026-12-17T18:01:43.891+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1195
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4932206259"
   }
  ]
 }
