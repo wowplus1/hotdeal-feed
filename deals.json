@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-23T08:06:22.987+09:00",
+ "updated": "2026-12-23T08:36:13.424+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6085239686",
+   "mall": "쿠팡",
+   "title": "클룹 애사비소다 오리지널, 500ml, 24개",
+   "price": 20610,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/24599535340050-cb0e951e-5cc4-46ba-94d2-ddfc455ce91b.png",
+   "sentAt": "2026-12-23T08:36:12.815+09:00",
+   "saving": 22,
+   "baseline": 26280,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 859
+   },
+   "check": {
+    "market": 26280,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 26280
+    }
+   ],
+   "link": "https://link.coupang.com/a/gaxA0Ll6xo"
+  },
   {
    "uid": "4621561817",
    "mall": "쿠팡",
@@ -1113,19 +1139,6 @@
    "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/06/16/1/1b23d043-ce1e-46e9-b7af-f803a16c6132.jpg",
    "sentAt": "2026-12-19T09:04:00.924+09:00",
    "link": "https://link.coupang.com/a/hbAnJtyDUy"
-  },
-  {
-   "uid": "2760977342",
-   "mall": "쿠팡",
-   "title": "오레오 치즈케이크 210g 8,620원",
-   "price": 7750,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/nshpltdj/1d16e5edc3d646ae9548b52977b226d9.jpg",
-   "sentAt": "2026-12-19T08:42:07.414+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 3690
-   },
-   "link": "https://link.coupang.com/a/jAZDWNRTki"
   }
  ]
 }
