@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T07:47:02.978+09:00",
+ "updated": "2026-12-23T08:06:22.987+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4621561817",
+   "mall": "쿠팡",
+   "title": "KitKat F1 초콜릿 3p, 36g, 3개",
+   "price": 6800,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/43977781-93dc-41b3-ba16-050ecbec39eb14082933304488015757.png",
+   "sentAt": "2026-12-23T08:06:22.298+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2267
+   },
+   "link": "https://link.coupang.com/a/jg3FJYHA0j"
+  },
   {
    "uid": "2720534836",
    "mall": "쿠팡",
@@ -1113,32 +1126,6 @@
     "value": 3690
    },
    "link": "https://link.coupang.com/a/jAZDWNRTki"
-  },
-  {
-   "uid": "5992790268",
-   "mall": "쿠팡",
-   "title": "나랑드사이다 제로 그린애플, 245ml, 30개",
-   "price": 10580,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/323324544247932-f54ea056-eb69-41a7-b7a8-9de2d13c5dc4.jpg",
-   "sentAt": "2026-12-19T07:51:56.446+09:00",
-   "saving": 27,
-   "baseline": 14420,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 353
-   },
-   "check": {
-    "market": 14420,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 14420
-    }
-   ],
-   "link": "https://link.coupang.com/a/gfB1uTi0Q0"
   }
  ]
 }
