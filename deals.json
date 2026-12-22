@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-23T07:41:56.385+09:00",
+ "updated": "2026-12-23T07:47:02.978+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2720534836",
+   "mall": "쿠팡",
+   "title": "가나 초콜렛 드링크 190ml 24개",
+   "price": 11120,
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/883569564034578-5af7ead2-add7-45ab-bee8-8b681546888d.jpg",
+   "sentAt": "2026-12-23T07:47:02.428+09:00",
+   "saving": 34,
+   "baseline": 16830,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 463
+   },
+   "check": {
+    "market": 16830,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 16830
+    }
+   ],
+   "link": "https://link.coupang.com/a/hgDApQfP0S"
+  },
   {
    "uid": "3932470989",
    "mall": "토스쇼핑",
@@ -1113,19 +1139,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gfB1uTi0Q0"
-  },
-  {
-   "uid": "7908239468",
-   "mall": "쿠팡",
-   "title": "센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개",
-   "price": 11360,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/10/21/10/4/09f68ab7-5074-4ea7-bdd5-259c0f82fa5e.png",
-   "sentAt": "2026-12-19T07:17:32.412+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2272
-   },
-   "link": "https://link.coupang.com/a/gzov8rbAOG"
   }
  ]
 }
