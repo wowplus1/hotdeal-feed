@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-22T15:43:35.603+09:00",
+ "updated": "2026-12-22T17:26:32.434+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6569553752",
+   "mall": "롯데온",
+   "title": "키크론 K10 PRO SE2 ZMK 레트로 파스텔 유무선 바나나축 풀배열 사무실 기계식 키보드",
+   "price": 109560,
+   "image": "https://contents.lotteon.com/itemimage/20260930160033/LO/26/18/66/76/75/bndl_img/LO2618667675_1.jpg",
+   "sentAt": "2026-12-22T17:26:32.434+09:00",
+   "saving": 15,
+   "baseline": 129000,
+   "baselineNote": "38곳 중 최저",
+   "check": {
+    "market": 129000,
+    "malls": 38
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 109220
+   },
+   "comps": [
+    {
+     "name": "38곳 중 최저",
+     "price": 129000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 139000
+    },
+    {
+     "m": "26-02",
+     "p": 139000
+    },
+    {
+     "m": "26-03",
+     "p": 139000
+    },
+    {
+     "m": "26-04",
+     "p": 123190
+    },
+    {
+     "m": "26-05",
+     "p": 123190
+    },
+    {
+     "m": "26-06",
+     "p": 124590
+    },
+    {
+     "m": "26-07",
+     "p": 130200
+    },
+    {
+     "m": "26-08",
+     "p": 128800
+    },
+    {
+     "m": "26-09",
+     "p": 128800
+    },
+    {
+     "m": "26-10",
+     "p": 119970
+    },
+    {
+     "m": "26-11",
+     "p": 109220
+    },
+    {
+     "m": "26-12",
+     "p": 115570
+    }
+   ],
+   "link": "http://app.ac/6ECYw4S43",
+   "web": true
+  },
   {
    "uid": "8135813128",
    "mall": "하이마트",
@@ -10633,29 +10711,6 @@
     "ship": 0
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4562580482",
-   "web": true
-  },
-  {
-   "uid": "7661700432",
-   "mall": "쿠팡",
-   "title": "몽크슈 저당 저칼로리 스위트 칠리소스 310g 1개",
-   "price": 3130,
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/09/08/14/3/c4be4cbc-1c6e-49e3-9d93-28ded8404f58.jpg",
-   "sentAt": "2026-11-19T02:53:39.563+09:00",
-   "saving": 62,
-   "baseline": 8280,
-   "baselineNote": "판매글 38곳 최저가",
-   "unit": {
-    "label": "100g당",
-    "value": 1010
-   },
-   "comps": [
-    {
-     "name": "판매글 38곳 최저가",
-     "price": 8280
-    }
-   ],
-   "link": "https://link.coupang.com/a/iMNAS6YyXY",
    "web": true
   }
  ]
