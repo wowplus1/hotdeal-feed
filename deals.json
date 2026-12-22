@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-22T18:06:43.756+09:00",
+ "updated": "2026-12-22T19:22:04.489+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9626330843",
+   "mall": "쿠팡",
+   "title": "레노버 아이디어패드 슬림3 R5 125 16GB 256GB",
+   "price": 799000,
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/12/08/16/2/a2fe3701-5983-4f26-a720-0be1d35170f5.jpg",
+   "sentAt": "2026-12-22T19:22:03.661+09:00",
+   "link": "https://link.coupang.com/a/jGH5PCxxyT"
+  },
   {
    "uid": "7021709735",
    "mall": "롯데온",
@@ -1134,87 +1143,6 @@
    "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/069c40dd-ddbb-41a3-8836-d3d6ca8ba4907869737643681245371.png",
    "sentAt": "2026-12-18T20:33:28.321+09:00",
    "link": "https://link.coupang.com/a/gY0KBLrfRA"
-  },
-  {
-   "uid": "1322232789",
-   "mall": "쿠팡",
-   "title": "청우식품 초코파이찰떡 10p 215g 3개",
-   "price": 7440,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/46934257471097-fe6f041d-1195-460b-8f12-d97233e924ee.jpg",
-   "sentAt": "2026-12-18T19:48:07.966+09:00",
-   "saving": 23,
-   "baseline": 9630,
-   "baselineNote": "최근 한 달 시세 · 49곳",
-   "unit": {
-    "label": "개당",
-    "value": 2480
-   },
-   "check": {
-    "market": 9630,
-    "malls": 49
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 9000
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 49곳",
-     "price": 9630
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 12720
-    },
-    {
-     "m": "26-02",
-     "p": 10710
-    },
-    {
-     "m": "26-03",
-     "p": 9630
-    },
-    {
-     "m": "26-04",
-     "p": 10520
-    },
-    {
-     "m": "26-05",
-     "p": 10410
-    },
-    {
-     "m": "26-06",
-     "p": 10530
-    },
-    {
-     "m": "26-07",
-     "p": 11300
-    },
-    {
-     "m": "26-08",
-     "p": 10790
-    },
-    {
-     "m": "26-09",
-     "p": 10600
-    },
-    {
-     "m": "26-10",
-     "p": 10590
-    },
-    {
-     "m": "26-11",
-     "p": 9010
-    },
-    {
-     "m": "26-12",
-     "p": 9000
-    }
-   ],
-   "link": "https://link.coupang.com/a/jz6kIXghOu"
   }
  ]
 }
