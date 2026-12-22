@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-22T16:08:12.291+09:00",
+ "updated": "2026-12-22T17:01:03.059+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6213251220",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 빼빼로 초코, 55g, 3개",
+   "price": 3020,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/65110918596992-d1399118-cf21-4d2a-9431-aa8a8fe4d5c5.png",
+   "sentAt": "2026-12-22T17:01:02.460+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1007
+   },
+   "link": "https://link.coupang.com/a/jGx1BdQPT2"
+  },
   {
    "uid": "7076986041",
    "mall": "11번가",
@@ -1198,19 +1211,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-18/59455c57-ffbe-40aa-b0ba-8c7b208105e9.webp",
    "sentAt": "2026-12-18T18:00:58.510+09:00",
    "link": "https://toss.shopping/_m/xzutL67a"
-  },
-  {
-   "uid": "6648565677",
-   "mall": "토스쇼핑",
-   "title": "풍연 굳지않는 저당 앙꼬절편, 50g, 20개",
-   "price": 7900,
-   "image": "https://shopping.toss.im/live/temp/2026-10-20/7aa7bbf8-013d-464e-b66c-308c9009a108.jpeg",
-   "sentAt": "2026-12-18T17:01:53.456+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 395
-   },
-   "link": "https://toss.shopping/_m/tKRn2lv"
   }
  ]
 }
