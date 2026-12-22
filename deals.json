@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-22T14:12:06.404+09:00",
+ "updated": "2026-12-22T15:06:26.225+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1759125925",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 스카치캔디 세가지맛, 157g, 3개",
+   "price": 3450,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/387584786075036-cc15515b-f5d3-4c98-9edf-88b6bc4a13c3.jpg",
+   "sentAt": "2026-12-22T15:06:25.586+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1150
+   },
+   "link": "https://link.coupang.com/a/jGpOf0sqnk"
+  },
   {
    "uid": "3395913186",
    "mall": "롯데온",
@@ -1261,87 +1274,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jzGPBLKkSG"
-  },
-  {
-   "uid": "3414586183",
-   "mall": "쿠팡",
-   "title": "암바사 제로 by 환타, 345ml, 24개",
-   "price": 11910,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/4b05/d9668a8b1de2086150ff6ae00c44b82a99062a00ef6edca525d82d1adf21.jpg",
-   "sentAt": "2026-12-18T13:26:43.400+09:00",
-   "saving": 26,
-   "baseline": 16200,
-   "baselineNote": "345곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 496
-   },
-   "check": {
-    "market": 16200,
-    "malls": 345
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": false,
-    "low": 11620
-   },
-   "comps": [
-    {
-     "name": "345곳 중 최저",
-     "price": 16200
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 14108
-    },
-    {
-     "m": "26-02",
-     "p": 14680
-    },
-    {
-     "m": "26-03",
-     "p": 11620
-    },
-    {
-     "m": "26-04",
-     "p": 14460
-    },
-    {
-     "m": "26-05",
-     "p": 14460
-    },
-    {
-     "m": "26-06",
-     "p": 15330
-    },
-    {
-     "m": "26-07",
-     "p": 12460
-    },
-    {
-     "m": "26-08",
-     "p": 15970
-    },
-    {
-     "m": "26-09",
-     "p": 15980
-    },
-    {
-     "m": "26-10",
-     "p": 14130
-    },
-    {
-     "m": "26-11",
-     "p": 16200
-    },
-    {
-     "m": "26-12",
-     "p": 15410
-    }
-   ],
-   "link": "https://link.coupang.com/a/gJDOYu0shM"
   }
  ]
 }
