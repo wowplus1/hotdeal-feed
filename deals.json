@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-22T09:07:12.140+09:00",
+ "updated": "2026-12-22T09:10:57.813+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5986421451",
+   "mall": "쿠팡",
+   "title": "미에로화이바, 210ml, 10개",
+   "price": 8100,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/69895864857595-b02bcd55-2074-4f23-a1e3-5d64d6cb24a7.jpg",
+   "sentAt": "2026-12-22T09:10:57.318+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 810
+   },
+   "link": "https://link.coupang.com/a/h5325ujd2i"
+  },
   {
    "uid": "4130949334",
    "mall": "토스쇼핑",
@@ -1410,19 +1423,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261012150019/LO/23/54/85/29/16/bndl_img/LO2354852916_1.jpg",
    "sentAt": "2026-12-18T11:01:37.280+09:00",
    "link": "http://app.ac/qjpTdSa93"
-  },
-  {
-   "uid": "5965293441",
-   "mall": "지마켓",
-   "title": "하남쭈꾸미 보통매운맛 500g 5팩",
-   "price": 44010,
-   "image": "https://gdimg.gmarket.co.kr/4619094160/goodsimage",
-   "sentAt": "2026-12-18T10:16:40.497+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 8802
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4619094160"
   }
  ]
 }
