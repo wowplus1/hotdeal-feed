@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-22T17:26:32.434+09:00",
+ "updated": "2026-12-23T00:16:31.967+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "4464943276",
+   "mall": "쿠팡",
+   "title": "아침햇살 제로슈가, 500ml, 20개",
+   "price": 15100,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/928873044478241-cecfc2d8-bf83-4759-9280-fd1c6ab13fb6.jpg",
+   "sentAt": "2026-12-23T00:16:31.967+09:00",
+   "saving": 25,
+   "baseline": 20100,
+   "baselineNote": "345곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 755
+   },
+   "check": {
+    "market": 20100,
+    "malls": 345
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 16900
+   },
+   "comps": [
+    {
+     "name": "345곳 중 최저",
+     "price": 20100
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 18900
+    },
+    {
+     "m": "26-02",
+     "p": 19310
+    },
+    {
+     "m": "26-03",
+     "p": 20310
+    },
+    {
+     "m": "26-04",
+     "p": 16900
+    },
+    {
+     "m": "26-05",
+     "p": 16900
+    },
+    {
+     "m": "26-06",
+     "p": 16900
+    },
+    {
+     "m": "26-07",
+     "p": 16900
+    },
+    {
+     "m": "26-08",
+     "p": 18500
+    },
+    {
+     "m": "26-09",
+     "p": 18500
+    },
+    {
+     "m": "26-10",
+     "p": 19900
+    },
+    {
+     "m": "26-11",
+     "p": 19800
+    },
+    {
+     "m": "26-12",
+     "p": 19840
+    }
+   ],
+   "link": "https://link.coupang.com/a/jG3aXPqlbM",
+   "web": true
+  },
   {
    "uid": "6569553752",
    "mall": "롯데온",
@@ -10692,25 +10774,6 @@
     "value": 272
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4903865860",
-   "web": true
-  },
-  {
-   "uid": "6349916394",
-   "mall": "지마켓",
-   "title": "바세린 미니 립밤 7g 3개",
-   "price": 6500,
-   "image": "https://gdimg.gmarket.co.kr/4562580482/goodsimage",
-   "sentAt": "2026-11-19T09:48:41.190+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2167
-   },
-   "alt": {
-    "price": 8190,
-    "where": "48곳 중 최저",
-    "ship": 0
-   },
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4562580482",
    "web": true
   }
  ]
