@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-22T19:22:04.489+09:00",
+ "updated": "2026-12-22T20:02:10.306+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9683729571",
+   "mall": "롯데온",
+   "title": "뷰티레스트 스위트. 슈퍼싱글 매트리스",
+   "price": 770130,
+   "image": "https://contents.lotteon.com/itemimage/20260517092734/LO/10/00/94/50/04/_1/00/09/45/00/5/LO1000945004_1000945005_1.jpg",
+   "sentAt": "2026-12-22T20:02:09.495+09:00",
+   "link": "http://app.ac/V3MpffJ43"
+  },
   {
    "uid": "9626330843",
    "mall": "쿠팡",
@@ -1134,15 +1143,6 @@
     }
    ],
    "link": "http://app.ac/Dtngi2M23"
-  },
-  {
-   "uid": "5880385973",
-   "mall": "쿠팡",
-   "title": "사푸토 스트링 치즈 라이트, 23.6g, 12개입, 4개",
-   "price": 15100,
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/069c40dd-ddbb-41a3-8836-d3d6ca8ba4907869737643681245371.png",
-   "sentAt": "2026-12-18T20:33:28.321+09:00",
-   "link": "https://link.coupang.com/a/gY0KBLrfRA"
   }
  ]
 }
