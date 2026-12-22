@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-22T21:21:39.443+09:00",
+ "updated": "2026-12-23T07:41:56.385+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3932470989",
+   "mall": "토스쇼핑",
+   "title": "푸드앳홈 다진 마늘, 1kg, 2팩",
+   "price": 10592,
+   "image": "https://shopping.toss.im/live/taca/ai/YzkyYTZh/QU5MT3ZMYkR5UERITGJoRHo3NGNQMGhRUGZ3czYvQ1F0WWZqYjlSYUJoZ1k.png",
+   "sentAt": "2026-12-23T07:41:54.573+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 5296
+   },
+   "link": "https://toss.shopping/_m/LLMr3nq"
+  },
   {
    "uid": "3696173687",
    "mall": "롯데온",
@@ -1113,19 +1126,6 @@
     "value": 2272
    },
    "link": "https://link.coupang.com/a/gzov8rbAOG"
-  },
-  {
-   "uid": "7665939285",
-   "mall": "쿠팡",
-   "title": "카리노재팬 소스야끼소바 생면 2인분 320g, 2개",
-   "price": 3670,
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/9867/9454a17d81bded5e2043d705093f7d824daf7a41a64a853b7ca0b6829ae7.jpg",
-   "sentAt": "2026-12-19T07:16:37.454+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1835
-   },
-   "link": "https://link.coupang.com/a/iDZQXlkMnc"
   }
  ]
 }
