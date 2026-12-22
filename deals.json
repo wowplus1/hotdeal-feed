@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-22T11:01:08.135+09:00",
+ "updated": "2026-12-22T11:18:12.907+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9201853014",
+   "mall": "롯데온",
+   "title": "개별 포장 급냉 손질 오징어 900g",
+   "price": 14770,
+   "image": "https://contents.lotteon.com/itemimage/20260728150346/LO/24/56/64/27/21/_2/45/66/42/72/2/LO2456642721_2456642722_5.jpg",
+   "sentAt": "2026-12-22T11:18:12.075+09:00",
+   "saving": 31,
+   "baseline": 21460,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 1641
+   },
+   "check": {
+    "market": 21460,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 21460
+    }
+   ],
+   "link": "http://app.ac/NECq58S43"
+  },
   {
    "uid": "1711898308",
    "mall": "토스쇼핑",
@@ -1397,19 +1423,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jzAsPtoV6y"
-  },
-  {
-   "uid": "4606616034",
-   "mall": "토스쇼핑",
-   "title": "신라명과 골든쿠키세트, 6가지맛, 620g, 1박스",
-   "price": 7103,
-   "image": "https://shopping.toss.im/live/temp/2025-08-29/1fdf9617-c575-4289-be57-89528170d12b.jpeg",
-   "sentAt": "2026-12-18T12:04:30.156+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1146
-   },
-   "link": "https://toss.im/_m/35Oaab9n"
   }
  ]
 }
