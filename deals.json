@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-22T13:02:58.125+09:00",
+ "updated": "2026-12-22T14:12:06.404+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3395913186",
+   "mall": "롯데온",
+   "title": "1++등급 한우치마살 300g",
+   "price": 64510,
+   "image": "https://contents.lotteon.com/itemimage/20261207014051/LO/28/32/69/46/41/_2/83/26/94/64/2/LO2832694641_2832694642_1.png",
+   "sentAt": "2026-12-22T14:12:05.647+09:00",
+   "link": "http://app.ac/RqDuko283"
+  },
   {
    "uid": "7893870615",
    "mall": "쿠팡",
@@ -1333,19 +1342,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gJDOYu0shM"
-  },
-  {
-   "uid": "5348915726",
-   "mall": "쿠팡",
-   "title": "오리온 포카칩 어니언맛, 66g, 5개",
-   "price": 4450,
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7979557210513-573e637b-cdcb-41c0-9878-1551750e164c.jpg",
-   "sentAt": "2026-12-18T13:04:16.307+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 890
-   },
-   "link": "https://link.coupang.com/a/iTsVhnpAMS"
   }
  ]
 }
