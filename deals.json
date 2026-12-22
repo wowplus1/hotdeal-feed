@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-22T11:18:12.907+09:00",
+ "updated": "2026-12-22T12:06:55.325+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7607911165",
+   "mall": "토스쇼핑",
+   "title": "한입 삼겹살, 500g, 4개",
+   "price": 13900,
+   "image": "https://shopping.toss.im/live/taca/ai/MTc3YTRk/TXhtd2c4dHk0ZkFyYmNaRGpMWXpIalNUelRiQzFqVGpyUnp6blZYa1RKUT0.png",
+   "sentAt": "2026-12-22T12:06:54.574+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3475
+   },
+   "link": "https://toss.im/_m/RsGBMB9c"
+  },
   {
    "uid": "9201853014",
    "mall": "롯데온",
@@ -1346,83 +1359,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/rmAi3Gcy"
-  },
-  {
-   "uid": "9449136041",
-   "mall": "쿠팡",
-   "title": "AHC 마스터즈 에어리치 선스틱 SPF50+ 2개",
-   "price": 10760,
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/263475224592015-73b460cd-d352-45e5-b6f6-90e8db1086f7.jpg",
-   "sentAt": "2026-12-18T12:21:55.937+09:00",
-   "saving": 43,
-   "baseline": 18990,
-   "baselineNote": "533곳 중 최저",
-   "check": {
-    "market": 18990,
-    "malls": 533
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 19800
-   },
-   "comps": [
-    {
-     "name": "533곳 중 최저",
-     "price": 18990
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 22120
-    },
-    {
-     "m": "26-02",
-     "p": 25590
-    },
-    {
-     "m": "26-03",
-     "p": 22340
-    },
-    {
-     "m": "26-04",
-     "p": 23050
-    },
-    {
-     "m": "26-05",
-     "p": 20080
-    },
-    {
-     "m": "26-06",
-     "p": 21440
-    },
-    {
-     "m": "26-07",
-     "p": 19980
-    },
-    {
-     "m": "26-08",
-     "p": 20000
-    },
-    {
-     "m": "26-09",
-     "p": 19800
-    },
-    {
-     "m": "26-10",
-     "p": 20670
-    },
-    {
-     "m": "26-11",
-     "p": 20540
-    },
-    {
-     "m": "26-12",
-     "p": 20670
-    }
-   ],
-   "link": "https://link.coupang.com/a/jzAsPtoV6y"
   }
  ]
 }
