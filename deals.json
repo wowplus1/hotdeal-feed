@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-22T09:10:57.813+09:00",
+ "updated": "2026-12-22T10:20:44.884+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6670694470",
+   "mall": "쿠팡",
+   "title": "칸쵸 X 초코호빵 겨울간식",
+   "price": 9900,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/4b6f/4c6f8a8451afdef18345be401928f98e51929369410faabe09c6e6b54788.png",
+   "sentAt": "2026-12-22T10:20:44.028+09:00",
+   "link": "https://link.coupang.com/a/jn8Ni1ga2m"
+  },
   {
    "uid": "5986421451",
    "mall": "쿠팡",
@@ -1414,15 +1423,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4458072111"
-  },
-  {
-   "uid": "3351562973",
-   "mall": "롯데온",
-   "title": "투게더/요맘때컵/호두마루컵 3+2개 골라담기 /아이스크림",
-   "price": 20400,
-   "image": "https://contents.lotteon.com/itemimage/20261012150019/LO/23/54/85/29/16/bndl_img/LO2354852916_1.jpg",
-   "sentAt": "2026-12-18T11:01:37.280+09:00",
-   "link": "http://app.ac/qjpTdSa93"
   }
  ]
 }
