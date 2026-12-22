@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-22T16:02:22.355+09:00",
+ "updated": "2026-12-22T16:08:12.291+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7076986041",
+   "mall": "11번가",
+   "title": "코카콜라 제로, 190ml, 30개 + 스프라이트 제로, 190ml, 30개",
+   "price": 19170,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8131887174/B.webp?246685483",
+   "sentAt": "2026-12-22T16:08:11.710+09:00",
+   "saving": 31,
+   "baseline": 27900,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "check": {
+    "market": 27900,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 27900
+    }
+   ],
+   "link": "http://app.ac/kqneb0203"
+  },
   {
    "uid": "9061295466",
    "mall": "롯데온",
@@ -1189,19 +1211,6 @@
     "value": 395
    },
    "link": "https://toss.shopping/_m/tKRn2lv"
-  },
-  {
-   "uid": "7753181189",
-   "mall": "쿠팡",
-   "title": "만토바 230도 오일 스프레이, 200ml, 2개 14,980원",
-   "price": 14980,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/180513245823525-60c9873d-2cda-4f03-8bce-ab5a21b5f7cf.jpg",
-   "sentAt": "2026-12-18T16:03:58.603+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 7490
-   },
-   "link": "https://link.coupang.com/a/jzQkoAIX9M"
   }
  ]
 }
