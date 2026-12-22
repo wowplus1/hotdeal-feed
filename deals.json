@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-22T20:02:10.306+09:00",
+ "updated": "2026-12-22T21:21:39.443+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3696173687",
+   "mall": "롯데온",
+   "title": "산야로 국산 액출 강염 6480kal 원형,사각,팔각 호스버너 부탄 호환 버너 스토브 캠핑 취사",
+   "price": 31920,
+   "image": "https://contents.lotteon.com/itemimage/20261221095539/LO/28/34/74/65/66/_2/83/47/46/56/7/LO2834746566_2834746567_1.jpg",
+   "sentAt": "2026-12-22T21:21:38.592+09:00",
+   "link": "http://app.ac/aEwvYnS73"
+  },
   {
    "uid": "9683729571",
    "mall": "롯데온",
@@ -1117,32 +1126,6 @@
     "value": 1835
    },
    "link": "https://link.coupang.com/a/iDZQXlkMnc"
-  },
-  {
-   "uid": "9003061979",
-   "mall": "11번가",
-   "title": "광천김 3대째 달인 재래전장김 20g 10봉",
-   "price": 9300,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/2/8/6/8/0/2/ySaIs/9633286802_B.webp",
-   "sentAt": "2026-12-18T21:07:19.191+09:00",
-   "saving": 32,
-   "baseline": 13590,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 930
-   },
-   "check": {
-    "market": 13590,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 13590
-    }
-   ],
-   "link": "http://app.ac/Dtngi2M23"
   }
  ]
 }
