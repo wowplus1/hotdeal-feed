@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-22T12:06:55.325+09:00",
+ "updated": "2026-12-22T13:02:58.125+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7893870615",
+   "mall": "쿠팡",
+   "title": "캐나다드라이 진저에일 토닉 250ml 18개",
+   "price": 8910,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/325007785936381-9f447942-f565-4807-a73a-a785f8dc75e1.jpg",
+   "sentAt": "2026-12-22T13:02:57.408+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 495
+   },
+   "link": "https://link.coupang.com/a/jGg0rVc8bu"
+  },
   {
    "uid": "7607911165",
    "mall": "토스쇼핑",
@@ -1333,32 +1346,6 @@
     "value": 890
    },
    "link": "https://link.coupang.com/a/iTsVhnpAMS"
-  },
-  {
-   "uid": "7162040795",
-   "mall": "토스쇼핑",
-   "title": "최씨네 제주 레드향, 대과, 2kg, 1개",
-   "price": 19670,
-   "image": "https://shopping.toss.im/live/temp/2026-11-16/2bc103c7-d00d-4b25-8ded-c09811f4312f.png",
-   "sentAt": "2026-12-18T12:36:37.667+09:00",
-   "saving": 30,
-   "baseline": 28190,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 984
-   },
-   "check": {
-    "market": 28190,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 28190
-    }
-   ],
-   "link": "https://toss.shopping/_m/rmAi3Gcy"
   }
  ]
 }
