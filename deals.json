@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-21T16:01:35.387+09:00",
+ "updated": "2026-12-22T09:07:12.140+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4130949334",
+   "mall": "토스쇼핑",
+   "title": "경북 햇 부사 사과, 가정용, 중과, 3kg, 17과 내외, 1박스",
+   "price": 9600,
+   "image": "https://shopping.toss.im/live/temp/2026-11-27/42922625-c908-4c31-944e-a0c17fdfb5fc.png",
+   "sentAt": "2026-12-22T09:07:11.338+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 320
+   },
+   "link": "https://toss.shopping/_m/9Z2OMX2x"
+  },
   {
    "uid": "2143488032",
    "mall": "롯데온",
@@ -1410,19 +1423,6 @@
     "value": 8802
    },
    "link": "https://ad0981.kr/link/2463553347?gmarket2=4619094160"
-  },
-  {
-   "uid": "9548962524",
-   "mall": "토스쇼핑",
-   "title": "푸드앳홈 냉동 블루베리 실속형, 1kg, 1팩",
-   "price": 7730,
-   "image": "https://shopping.toss.im/live/temp/2026-04-28/665d6355-0bf8-462a-afb0-a8d58155e74f.jpeg",
-   "sentAt": "2026-12-18T09:02:04.455+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 773
-   },
-   "link": "https://toss.shopping/_m/5XJIactf"
   }
  ]
 }
