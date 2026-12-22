@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-22T17:01:03.059+09:00",
+ "updated": "2026-12-22T17:42:01.401+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9630269201",
+   "mall": "쿠팡",
+   "title": "고당도 타이벡 제주감귤 10kg",
+   "price": 13800,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/8b81/f12d68b8dfd98a8d277497d6b6e1d690f68cabc6bf7c21a7eeea4e4228fd.png",
+   "sentAt": "2026-12-22T17:42:00.463+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 138
+   },
+   "link": "https://link.coupang.com/a/jGAWFLQdCm"
+  },
   {
    "uid": "6213251220",
    "mall": "쿠팡",
@@ -1202,15 +1215,6 @@
     "value": 1133
    },
    "link": "https://link.coupang.com/a/jz23sDTgC4"
-  },
-  {
-   "uid": "9041024338",
-   "mall": "토스쇼핑",
-   "title": "액화방지 360도 회전 초고온 1300도 화력 부탄 가스 토치, 1개",
-   "price": 6900,
-   "image": "https://shopping.toss.im/live/temp/2026-12-18/59455c57-ffbe-40aa-b0ba-8c7b208105e9.webp",
-   "sentAt": "2026-12-18T18:00:58.510+09:00",
-   "link": "https://toss.shopping/_m/xzutL67a"
   }
  ]
 }
