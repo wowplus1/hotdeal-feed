@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-23T19:00:41.916+09:00",
+ "updated": "2026-12-23T20:19:20.968+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5005262855",
+   "mall": "롯데온",
+   "title": "모루이 PD PPS 65W 보조배터리 MT-65 20000mAh",
+   "price": 28910,
+   "image": "https://contents.lotteon.com/itemimage/20261221105212/LO/26/41/32/94/22/_2/64/13/29/42/3/LO2641329422_2641329423_2.png",
+   "sentAt": "2026-12-23T20:19:19.912+09:00",
+   "link": "http://app.ac/pqDO1r213"
+  },
   {
    "uid": "7485360797",
    "mall": "쿠팡",
@@ -1471,32 +1480,6 @@
    "image": "https://contents.lotteon.com/itemimage/20260918175726/LO/27/71/44/99/13/bndl_img/LO2771449913_1.jpg",
    "sentAt": "2026-12-20T14:01:05.344+09:00",
    "link": "http://app.ac/YjwR6ma43"
-  },
-  {
-   "uid": "3866385237",
-   "mall": "토스쇼핑",
-   "title": "동원 덴마크 인포켓치즈 오리지널, 20g, 30개",
-   "price": 11940,
-   "image": "https://shopping.toss.im/live/taca/ai/NjIzYjkx/QU50YTI2V05XTkt0WlZackpTV01wTTF6TFRWWktHeHViZG1rMHJYazBxMWE.png",
-   "sentAt": "2026-12-20T13:03:37.428+09:00",
-   "saving": 39,
-   "baseline": 19610,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 398
-   },
-   "check": {
-    "market": 19610,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 19610
-    }
-   ],
-   "link": "https://toss.im/_m/FWoLdVBn"
   }
  ]
 }
