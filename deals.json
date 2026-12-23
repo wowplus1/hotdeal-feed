@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T20:19:20.968+09:00",
+ "updated": "2026-12-23T21:14:00.064+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1292303870",
+   "mall": "토스쇼핑",
+   "title": "경북 부사사과, 13brix 내외, 5kg, 1박스",
+   "price": 8340,
+   "image": "https://shopping.toss.im/live/temp/2026-11-15/730315fc-b8d1-4ec4-8e57-47517a2df9a6.png",
+   "sentAt": "2026-12-23T21:13:59.458+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 167
+   },
+   "link": "https://toss.shopping/_m/RWxH0fPA"
+  },
   {
    "uid": "5005262855",
    "mall": "롯데온",
@@ -1471,15 +1484,6 @@
     "value": 198
    },
    "link": "https://toss.shopping/_m/pCPHHo1p"
-  },
-  {
-   "uid": "7964910356",
-   "mall": "롯데온",
-   "title": "치즈와퍼주니어+비프불고기버거+콜라R+콜라R+쉐이킹프라이 구운갈릭",
-   "price": 8970,
-   "image": "https://contents.lotteon.com/itemimage/20260918175726/LO/27/71/44/99/13/bndl_img/LO2771449913_1.jpg",
-   "sentAt": "2026-12-20T14:01:05.344+09:00",
-   "link": "http://app.ac/YjwR6ma43"
   }
  ]
 }
