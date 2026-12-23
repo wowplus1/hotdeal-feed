@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-23T11:21:55.432+09:00",
+ "updated": "2026-12-23T11:41:55.105+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5530155052",
+   "mall": "토스쇼핑",
+   "title": "동아오츠카 나랑드사이다 제로, 오리지널, 345ml, 24개",
+   "price": 7794,
+   "image": "https://shopping.toss.im/live/temp/2025-08-16/583742ce-0d94-4d21-b53f-341a22dc0bc6.jpeg",
+   "sentAt": "2026-12-23T11:41:53.851+09:00",
+   "saving": 21,
+   "baseline": 9910,
+   "baselineNote": "717곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 325
+   },
+   "check": {
+    "market": 9910,
+    "malls": 717
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9910
+   },
+   "comps": [
+    {
+     "name": "717곳 중 최저",
+     "price": 9910
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 11330
+    },
+    {
+     "m": "26-02",
+     "p": 11850
+    },
+    {
+     "m": "26-03",
+     "p": 11980
+    },
+    {
+     "m": "26-04",
+     "p": 12390
+    },
+    {
+     "m": "26-05",
+     "p": 11740
+    },
+    {
+     "m": "26-06",
+     "p": 12660
+    },
+    {
+     "m": "26-07",
+     "p": 11890
+    },
+    {
+     "m": "26-08",
+     "p": 11940
+    },
+    {
+     "m": "26-09",
+     "p": 10630
+    },
+    {
+     "m": "26-10",
+     "p": 9910
+    },
+    {
+     "m": "26-11",
+     "p": 9910
+    },
+    {
+     "m": "26-12",
+     "p": 9910
+    }
+   ],
+   "link": "https://toss.im/_m/Xhde2z7i"
+  },
   {
    "uid": "4519672501",
    "mall": "쿠팡",
@@ -1219,19 +1300,6 @@
     "value": 772
    },
    "link": "https://toss.shopping/_m/rHl6Zkop"
-  },
-  {
-   "uid": "8978314539",
-   "mall": "쿠팡",
-   "title": "종이나라 모아색종이 80색 1000매 3세트 24,380원",
-   "price": 24380,
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5c23fccb-2fca-4537-bb6b-613c49c1982a475011357623246518.png",
-   "sentAt": "2026-12-19T14:04:03.239+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 24
-   },
-   "link": "https://link.coupang.com/a/jBmEKMOjOm"
   }
  ]
 }
