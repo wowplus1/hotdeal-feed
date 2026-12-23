@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-23T23:06:48.495+09:00",
+ "updated": "2026-12-24T02:12:08.060+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "4441170541",
+   "mall": "쿠팡",
+   "title": "빅파이 딸기, 216g, 6개",
+   "price": 8800,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/734c/4db1e8a791b719ea34d5b739f057224adcef40d2161b7c936c28c3f657f1.jpg",
+   "sentAt": "2026-12-24T02:12:08.060+09:00",
+   "saving": 32,
+   "baseline": 12850,
+   "baselineNote": "68곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1467
+   },
+   "check": {
+    "market": 12850,
+    "malls": 68
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 12800
+   },
+   "comps": [
+    {
+     "name": "68곳 중 최저",
+     "price": 12850
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 16060
+    },
+    {
+     "m": "26-02",
+     "p": 16060
+    },
+    {
+     "m": "26-03",
+     "p": 13650
+    },
+    {
+     "m": "26-04",
+     "p": 14270
+    },
+    {
+     "m": "26-05",
+     "p": 12800
+    },
+    {
+     "m": "26-06",
+     "p": 12880
+    },
+    {
+     "m": "26-07",
+     "p": 13300
+    },
+    {
+     "m": "26-08",
+     "p": 12980
+    },
+    {
+     "m": "26-09",
+     "p": 13090
+    },
+    {
+     "m": "26-10",
+     "p": 13100
+    },
+    {
+     "m": "26-11",
+     "p": 12870
+    },
+    {
+     "m": "26-12",
+     "p": 12860
+    }
+   ],
+   "link": "https://link.coupang.com/a/gCEpDtmNsy",
+   "web": true
+  },
   {
    "uid": "2915055843",
    "mall": "쿠팡",
@@ -10819,25 +10901,6 @@
     }
    ],
    "link": "http://app.ac/r3M0k0J93",
-   "web": true
-  },
-  {
-   "uid": "5561902789",
-   "mall": "롯데온",
-   "title": "드리미 X50s Pro Ultra 올인원 로봇청소기 화이트",
-   "price": 599000,
-   "image": "https://contents.lotteon.com/itemimage/20260807180936/LO/26/20/16/78/27/_2/62/01/67/82/8/LO2620167827_2620167828_1.jpg",
-   "sentAt": "2026-11-19T17:07:27.792+09:00",
-   "saving": 23,
-   "baseline": 778860,
-   "baselineNote": "다른 곳 최저",
-   "comps": [
-    {
-     "name": "다른 곳 최저",
-     "price": 778860
-    }
-   ],
-   "link": "http://app.ac/23Mi8uJ03",
    "web": true
   }
  ]
