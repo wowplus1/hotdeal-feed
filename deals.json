@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T21:47:07.179+09:00",
+ "updated": "2026-12-24T08:07:51.020+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6112447738",
+   "mall": "쿠팡",
+   "title": "코카콜라 오리지널, 900ml 6개",
+   "price": 7560,
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/07/06/11/3/945ca35c-8ef0-4c9a-9256-b4c57ede68e8.jpg",
+   "sentAt": "2026-12-24T08:07:50.230+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1260
+   },
+   "link": "https://link.coupang.com/a/iANCORGFY4"
+  },
   {
    "uid": "2790871906",
    "mall": "쿠팡",
@@ -1475,15 +1488,6 @@
     "value": 6360
    },
    "link": "https://toss.shopping/_m/hmjh8W2j"
-  },
-  {
-   "uid": "3535994655",
-   "mall": "롯데온",
-   "title": "쟌슨빌 부대찌개 500g 3팩+김치볶음밥1팩+라면사리1봉",
-   "price": 13530,
-   "image": "https://contents.lotteon.com/itemimage/20261218095153/LO/24/44/97/06/79/_2/44/49/70/68/0/LO2444970679_2444970680_1.jpg",
-   "sentAt": "2026-12-20T16:07:08.493+09:00",
-   "link": "http://app.ac/jAVzWs593"
   }
  ]
 }
