@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T18:14:08.483+09:00",
+ "updated": "2026-12-23T19:00:41.916+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7485360797",
+   "mall": "쿠팡",
+   "title": "환타 파인애플 오리지널, 350ml, 24개",
+   "price": 13060,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/125068738929061-1de809b1-a9b8-4051-8c68-c18d12657386.jpg",
+   "sentAt": "2026-12-23T19:00:41.278+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 544
+   },
+   "link": "https://link.coupang.com/a/ikWYiSbb40"
+  },
   {
    "uid": "8149085931",
    "mall": "롯데온",
@@ -1484,15 +1497,6 @@
     }
    ],
    "link": "https://toss.im/_m/FWoLdVBn"
-  },
-  {
-   "uid": "9364874811",
-   "mall": "쿠팡",
-   "title": "하베브릭스 블루투스 피아노드럼 악기놀이완구 58,060원",
-   "price": 51710,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1158342164176883-8b053378-0574-4330-8d73-66b5eb790c75.png",
-   "sentAt": "2026-12-20T11:03:33.606+09:00",
-   "link": "https://link.coupang.com/a/ibga9GE4g8"
   }
  ]
 }
