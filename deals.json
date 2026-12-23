@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T15:36:39.906+09:00",
+ "updated": "2026-12-23T16:01:31.710+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8155444057",
+   "mall": "쿠팡",
+   "title": "가나 초코바 아몬드, 43g, 15개",
+   "price": 9270,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/103523709115381-8350735a-2ea0-4b17-aa45-562be7e6763c.png",
+   "sentAt": "2026-12-23T16:01:31.114+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 618
+   },
+   "link": "https://link.coupang.com/a/jH8HOjXU96"
+  },
   {
    "uid": "5690274801",
    "mall": "쿠팡",
@@ -1387,59 +1400,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jBRxf1fydE"
-  },
-  {
-   "uid": "7744918798",
-   "mall": "쿠팡",
-   "title": "쿠크다스 쵸코케이크, 202g, 2개",
-   "price": 6770,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4e62f94b-613c-4e9c-aa57-cbd6e978147f11262951870454488057.png",
-   "sentAt": "2026-12-19T21:03:49.302+09:00",
-   "saving": 25,
-   "baseline": 9070,
-   "baselineNote": "최근 한 달 시세 · 97곳",
-   "unit": {
-    "label": "개당",
-    "value": 3385
-   },
-   "check": {
-    "market": 9070,
-    "malls": 97
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 8860
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 97곳",
-     "price": 9070
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-08",
-     "p": 8970
-    },
-    {
-     "m": "26-09",
-     "p": 8980
-    },
-    {
-     "m": "26-10",
-     "p": 9070
-    },
-    {
-     "m": "26-11",
-     "p": 8860
-    },
-    {
-     "m": "26-12",
-     "p": 9070
-    }
-   ],
-   "link": "https://link.coupang.com/a/hC9RfXbtDg"
   }
  ]
 }
