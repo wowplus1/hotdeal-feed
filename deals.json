@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-23T17:43:31.702+09:00",
+ "updated": "2026-12-23T18:07:43.959+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3588046569",
+   "mall": "롯데온",
+   "title": "오리온 꼬북칩 얼얼한 샹궈맛 102g 5개 + 도도한나쵸 어니언 92g 5개 + 포카칩 오리지널 66g 5개",
+   "price": 14950,
+   "image": "https://contents.lotteon.com/itemimage/20261223112424/LO/28/41/84/89/96/_2/84/18/48/99/7/LO2841848996_2841848997_1.jpg",
+   "sentAt": "2026-12-23T18:07:43.351+09:00",
+   "link": "http://app.ac/OEwx2AS03"
+  },
   {
    "uid": "2783705535",
    "mall": "쿠팡",
@@ -1497,19 +1506,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hAvQV6gdVc"
-  },
-  {
-   "uid": "8872621541",
-   "mall": "11번가",
-   "title": "빙그레 요플레 플레인 화이트 900g 2개",
-   "price": 9890,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/7827491335/B.webp",
-   "sentAt": "2026-12-20T10:02:52.697+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4945
-   },
-   "link": "http://app.ac/nAGKCd563"
   }
  ]
 }
