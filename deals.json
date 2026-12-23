@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T12:00:48.061+09:00",
+ "updated": "2026-12-23T13:02:07.847+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9700395591",
+   "mall": "롯데온",
+   "title": "딜크릿 육즙가득한 쟌슨빌 빅 핫도그 115g 15팩",
+   "price": 21580,
+   "image": "https://contents.lotteon.com/itemimage/20261128095017/LO/26/00/98/69/57/_2/60/09/86/95/8/LO2600986957_2600986958_1.jpg",
+   "sentAt": "2026-12-23T13:02:07.083+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1439
+   },
+   "link": "http://app.ac/dAV6h7583"
+  },
   {
    "uid": "8482886879",
    "mall": "쿠팡",
@@ -1287,19 +1300,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261219170421/LE/12/20/74/69/80/_1/32/49/31/23/5/LE1220746980_1324931235_1.jpg",
    "sentAt": "2026-12-19T18:02:06.512+09:00",
    "link": "http://app.ac/LbGvz4l23"
-  },
-  {
-   "uid": "3559592280",
-   "mall": "토스쇼핑",
-   "title": "풀무원 매일아침 순생나또, 49.5g, 30개",
-   "price": 18900,
-   "image": "https://shopping.toss.im/live/taca/ai/ZTYzMmEz/QU5jL3h0azBtVDQ1emsyMmNYc1dTYVBCNHllT2JnYTJXZkxZMjNHSllXV08.png",
-   "sentAt": "2026-12-19T17:12:00.363+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 630
-   },
-   "link": "https://toss.shopping/_m/pg0HauGy"
   }
  ]
 }
