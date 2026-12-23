@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T11:41:55.105+09:00",
+ "updated": "2026-12-23T12:00:48.061+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8482886879",
+   "mall": "쿠팡",
+   "title": "오뚜기 가뿐한끼 닭가슴살 짜장 130G, 130g, 3개",
+   "price": 2850,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/9097779844332-e9eb440a-5a01-4662-84ea-249d00a615bc.jpg",
+   "sentAt": "2026-12-23T12:00:47.541+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 950
+   },
+   "link": "https://link.coupang.com/a/jHRuh7R3e0"
+  },
   {
    "uid": "5530155052",
    "mall": "토스쇼핑",
@@ -1287,19 +1300,6 @@
     "value": 630
    },
    "link": "https://toss.shopping/_m/pg0HauGy"
-  },
-  {
-   "uid": "5405502412",
-   "mall": "토스쇼핑",
-   "title": "오즈랜드 리얼 생감자 스틱, 20g, 18봉, 2박스",
-   "price": 13900,
-   "image": "https://shopping.toss.im/live/temp/2026-07-31/b0d16d16-39b3-4b77-876d-63264a53ce0a.jpeg",
-   "sentAt": "2026-12-19T15:06:59.403+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 772
-   },
-   "link": "https://toss.shopping/_m/rHl6Zkop"
   }
  ]
 }
