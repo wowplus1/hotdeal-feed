@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T13:02:07.847+09:00",
+ "updated": "2026-12-23T14:03:47.349+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3421563148",
+   "mall": "쿠팡",
+   "title": "하늘보리 유기농 차, 200ml, 24개",
+   "price": 12280,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/5bbd/1c9f1af1645431da7a4c64308f1e1ec9b74746dee8965880421d1065c0a4.jpg",
+   "sentAt": "2026-12-23T14:03:46.345+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 512
+   },
+   "link": "https://link.coupang.com/a/gREPNUExMG"
+  },
   {
    "uid": "9700395591",
    "mall": "롯데온",
@@ -1291,15 +1304,6 @@
    "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/07/10/2/38024430-70e1-4771-8323-32b76789d8aa.jpg",
    "sentAt": "2026-12-19T19:03:46.358+09:00",
    "link": "https://link.coupang.com/a/jBH5SmHiqi"
-  },
-  {
-   "uid": "1199864637",
-   "mall": "롯데온",
-   "title": "25년 겨울 남성 온트 후디 OMTFO4152-193",
-   "price": 30520,
-   "image": "https://contents.lotteon.com/itemimage/20261219170421/LE/12/20/74/69/80/_1/32/49/31/23/5/LE1220746980_1324931235_1.jpg",
-   "sentAt": "2026-12-19T18:02:06.512+09:00",
-   "link": "http://app.ac/LbGvz4l23"
   }
  ]
 }
