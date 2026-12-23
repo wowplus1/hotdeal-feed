@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T18:07:43.959+09:00",
+ "updated": "2026-12-23T18:14:08.483+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8149085931",
+   "mall": "롯데온",
+   "title": "한돈한우 육즙가득 직화 함박스테이크 1kg",
+   "price": 8940,
+   "image": "https://contents.lotteon.com/itemimage/20261217154424/LO/28/41/13/65/10/_2/84/11/36/51/1/LO2841136510_2841136511_1.jpg",
+   "sentAt": "2026-12-23T18:14:07.707+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 894
+   },
+   "link": "http://app.ac/Ptny9IM13"
+  },
   {
    "uid": "3588046569",
    "mall": "롯데온",
@@ -1480,32 +1493,6 @@
    "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1158342164176883-8b053378-0574-4330-8d73-66b5eb790c75.png",
    "sentAt": "2026-12-20T11:03:33.606+09:00",
    "link": "https://link.coupang.com/a/ibga9GE4g8"
-  },
-  {
-   "uid": "6743009664",
-   "mall": "쿠팡",
-   "title": "센소다인 멀티케어 치약, 100g, 5개",
-   "price": 15160,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/ecc8f0d5-d699-4083-99da-e1e06ea5eb8016645050704032082198.png",
-   "sentAt": "2026-12-20T10:47:42.862+09:00",
-   "saving": 28,
-   "baseline": 21060,
-   "baselineNote": "같은 상품 9곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 3032
-   },
-   "check": {
-    "market": 21060,
-    "malls": 9
-   },
-   "comps": [
-    {
-     "name": "같은 상품 9곳 중 최저",
-     "price": 21060
-    }
-   ],
-   "link": "https://link.coupang.com/a/hAvQV6gdVc"
   }
  ]
 }
