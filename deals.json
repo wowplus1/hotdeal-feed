@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-23T16:01:31.710+09:00",
+ "updated": "2026-12-23T17:08:57.177+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1618991402",
+   "mall": "쿠팡",
+   "title": "프롬유 샤워핸들 39,800원",
+   "price": 39800,
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/188813084682115-919f7214-ade0-49cb-980a-01030dc58101.jpg",
+   "sentAt": "2026-12-23T17:08:56.105+09:00",
+   "link": "https://link.coupang.com/a/jIdvAfbCGi"
+  },
   {
    "uid": "8155444057",
    "mall": "쿠팡",
@@ -1374,32 +1383,6 @@
    "image": "https://contents.lotteon.com/itemimage/20260907144627/LO/24/16/29/88/76/_2/41/62/98/87/7/LO2416298876_2416298877_1.jpg",
    "sentAt": "2026-12-20T09:07:38.598+09:00",
    "link": "http://app.ac/uAGGs0543"
-  },
-  {
-   "uid": "4655413126",
-   "mall": "쿠팡",
-   "title": "뿌셔뿌셔 불고기맛, 90g, 24개",
-   "price": 12920,
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/71263469739442-7c74727a-ca68-411e-a893-0d3a5c089982.jpg",
-   "sentAt": "2026-12-19T21:16:18.768+09:00",
-   "saving": 30,
-   "baseline": 18360,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 538
-   },
-   "check": {
-    "market": 18360,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 18360
-    }
-   ],
-   "link": "https://link.coupang.com/a/jBRxf1fydE"
   }
  ]
 }
