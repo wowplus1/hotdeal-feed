@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-23T11:11:49.180+09:00",
+ "updated": "2026-12-23T11:21:55.432+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4519672501",
+   "mall": "쿠팡",
+   "title": "펩시 콜라, 210ml, 30개",
+   "price": 9890,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3471720381546095-e1cbc0cf-0698-42f5-a426-e0cf33efd160.png",
+   "sentAt": "2026-12-23T11:21:54.478+09:00",
+   "saving": 33,
+   "baseline": 14660,
+   "baselineNote": "최근 한 달 시세 · 159곳",
+   "unit": {
+    "label": "개당",
+    "value": 330
+   },
+   "check": {
+    "market": 14660,
+    "malls": 159
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 13070
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 159곳",
+     "price": 14660
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 13520
+    },
+    {
+     "m": "26-02",
+     "p": 13490
+    },
+    {
+     "m": "26-03",
+     "p": 13850
+    },
+    {
+     "m": "26-04",
+     "p": 13240
+    },
+    {
+     "m": "26-05",
+     "p": 13330
+    },
+    {
+     "m": "26-06",
+     "p": 13220
+    },
+    {
+     "m": "26-07",
+     "p": 13070
+    },
+    {
+     "m": "26-08",
+     "p": 13220
+    },
+    {
+     "m": "26-09",
+     "p": 14490
+    },
+    {
+     "m": "26-10",
+     "p": 14660
+    },
+    {
+     "m": "26-11",
+     "p": 14320
+    },
+    {
+     "m": "26-12",
+     "p": 14660
+    }
+   ],
+   "link": "https://link.coupang.com/a/g3dOmiuiPs"
+  },
   {
    "uid": "4982963777",
    "mall": "토스쇼핑",
@@ -1151,15 +1232,6 @@
     "value": 24
    },
    "link": "https://link.coupang.com/a/jBmEKMOjOm"
-  },
-  {
-   "uid": "2891601260",
-   "mall": "쿠팡",
-   "title": "시티즌 에코드라이브 BM7620-83A 흰판 남자시계",
-   "price": 159990,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/3f79/ffd44f1253ee181c17e04b832f2196c2a9c09e314eb26e24f7c998f328e1.jpg",
-   "sentAt": "2026-12-19T13:26:41.895+09:00",
-   "link": "https://link.coupang.com/a/hNTSdvPzZA"
   }
  ]
 }
