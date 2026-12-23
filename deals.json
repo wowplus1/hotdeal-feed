@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-23T17:27:10.304+09:00",
+ "updated": "2026-12-23T17:43:31.702+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2783705535",
+   "mall": "쿠팡",
+   "title": "유한락스 후로랄, 1L, 3개",
+   "price": 6880,
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/71715429259323-db04ebf6-f966-49d6-ba49-a4eb333d0208.jpg",
+   "sentAt": "2026-12-23T17:43:30.908+09:00",
+   "saving": 24,
+   "baseline": 9110,
+   "baselineNote": "최근 한 달 시세 · 82곳",
+   "unit": {
+    "label": "개당",
+    "value": 2293
+   },
+   "check": {
+    "market": 9110,
+    "malls": 82
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 7770
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 82곳",
+     "price": 9110
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 8460
+    },
+    {
+     "m": "26-02",
+     "p": 8460
+    },
+    {
+     "m": "26-03",
+     "p": 8450
+    },
+    {
+     "m": "26-04",
+     "p": 8460
+    },
+    {
+     "m": "26-05",
+     "p": 8450
+    },
+    {
+     "m": "26-06",
+     "p": 8450
+    },
+    {
+     "m": "26-07",
+     "p": 7770
+    },
+    {
+     "m": "26-08",
+     "p": 7770
+    },
+    {
+     "m": "26-09",
+     "p": 8830
+    },
+    {
+     "m": "26-10",
+     "p": 8960
+    },
+    {
+     "m": "26-11",
+     "p": 8750
+    },
+    {
+     "m": "26-12",
+     "p": 8930
+    }
+   ],
+   "link": "https://link.coupang.com/a/jH4lJOWhJk"
+  },
   {
    "uid": "5608121286",
    "mall": "토스쇼핑",
@@ -1429,32 +1510,6 @@
     "value": 4945
    },
    "link": "http://app.ac/nAGKCd563"
-  },
-  {
-   "uid": "2699539564",
-   "mall": "쿠팡",
-   "title": "파워에이드 마운틴블라스트 무라벨, 355ml, 20개",
-   "price": 12750,
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3791012530342-62232d3f-aa6f-4929-98e6-09442c8e391d.jpg",
-   "sentAt": "2026-12-20T09:20:52.345+09:00",
-   "saving": 39,
-   "baseline": 20850,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 638
-   },
-   "check": {
-    "market": 20850,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 20850
-    }
-   ],
-   "link": "https://link.coupang.com/a/gnRAgAQf3k"
   }
  ]
 }
