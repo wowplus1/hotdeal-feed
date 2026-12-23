@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T09:03:59.308+09:00",
+ "updated": "2026-12-23T10:04:15.426+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6261044265",
+   "mall": "쿠팡",
+   "title": "상하목장 락토프리 멸균우유, 190ml, 24개 18,070원",
+   "price": 18070,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/67453710851836-b499acce-d816-4c87-ac72-0ce0bb6e8f6b.jpg",
+   "sentAt": "2026-12-23T10:04:14.566+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 753
+   },
+   "link": "https://link.coupang.com/a/jHI7rpaCqG"
+  },
   {
    "uid": "1934489348",
    "mall": "쿠팡",
@@ -1130,19 +1143,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261211020418/LE/12/22/16/54/17/_1/33/43/86/94/4/LE1222165417_1334386944_1.jpg",
    "sentAt": "2026-12-19T11:06:46.247+09:00",
    "link": "http://app.ac/8bGvnxl23"
-  },
-  {
-   "uid": "3911887545",
-   "mall": "쿠팡",
-   "title": "롯데웰푸드 빈츠 204g 1개",
-   "price": 3290,
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/93092816551447-4ca0b559-00a2-44da-9e07-ac17fecb69aa.jpg",
-   "sentAt": "2026-12-19T10:07:57.284+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1613
-   },
-   "link": "https://link.coupang.com/a/jA5MWAB6Iu"
   }
  ]
 }
