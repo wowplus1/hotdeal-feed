@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T08:36:13.424+09:00",
+ "updated": "2026-12-23T09:03:59.308+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1934489348",
+   "mall": "쿠팡",
+   "title": "삼양 짜르르 140g, 12개",
+   "price": 10930,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/4202/387a2fdc7072b6f8b3ce8b8b2380219599c3b5006a7a2f5bc80047b964a2.png",
+   "sentAt": "2026-12-23T09:03:58.512+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 911
+   },
+   "link": "https://link.coupang.com/a/hAUOb3tISy"
+  },
   {
    "uid": "6085239686",
    "mall": "쿠팡",
@@ -1130,15 +1143,6 @@
     "value": 1613
    },
    "link": "https://link.coupang.com/a/jA5MWAB6Iu"
-  },
-  {
-   "uid": "1997662812",
-   "mall": "쿠팡",
-   "title": "피지 모락셀라 냄새제거 세탁세제 코튼향 2.1L",
-   "price": 11680,
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/06/16/1/1b23d043-ce1e-46e9-b7af-f803a16c6132.jpg",
-   "sentAt": "2026-12-19T09:04:00.924+09:00",
-   "link": "https://link.coupang.com/a/hbAnJtyDUy"
   }
  ]
 }
