@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-23T14:03:47.349+09:00",
+ "updated": "2026-12-23T15:00:46.668+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3264061436",
+   "mall": "쿠팡",
+   "title": "웅진 애사비 오리지널, 500ml, 24개",
+   "price": 13960,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/07/11/3/6eef9d7e-f9fc-40ea-883b-60ffd2ececdd.jpg",
+   "sentAt": "2026-12-23T15:00:45.876+09:00",
+   "saving": 23,
+   "baseline": 18100,
+   "baselineNote": "최근 한 달 시세 · 172곳",
+   "unit": {
+    "label": "개당",
+    "value": 582
+   },
+   "check": {
+    "market": 18100,
+    "malls": 172
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 14000
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 172곳",
+     "price": 18100
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-02",
+     "p": 19900
+    },
+    {
+     "m": "26-03",
+     "p": 19900
+    },
+    {
+     "m": "26-04",
+     "p": 19140
+    },
+    {
+     "m": "26-05",
+     "p": 18920
+    },
+    {
+     "m": "26-06",
+     "p": 19460
+    },
+    {
+     "m": "26-07",
+     "p": 19900
+    },
+    {
+     "m": "26-08",
+     "p": 14000
+    },
+    {
+     "m": "26-09",
+     "p": 17580
+    },
+    {
+     "m": "26-10",
+     "p": 17700
+    },
+    {
+     "m": "26-11",
+     "p": 17900
+    },
+    {
+     "m": "26-12",
+     "p": 15470
+    }
+   ],
+   "link": "https://link.coupang.com/a/jH4mfeax1U"
+  },
   {
    "uid": "3421563148",
    "mall": "쿠팡",
@@ -1295,15 +1372,6 @@
     "value": 1053
    },
    "link": "https://link.coupang.com/a/jBMnKRPTm8"
-  },
-  {
-   "uid": "7724484305",
-   "mall": "쿠팡",
-   "title": "피지 모락셀라 실내건조 냄새제거 세탁세제 화이트머스크향 2.3L 12,900원",
-   "price": 12900,
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/07/10/2/38024430-70e1-4771-8323-32b76789d8aa.jpg",
-   "sentAt": "2026-12-19T19:03:46.358+09:00",
-   "link": "https://link.coupang.com/a/jBH5SmHiqi"
   }
  ]
 }
