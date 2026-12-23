@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23T21:14:00.064+09:00",
+ "updated": "2026-12-23T21:47:07.179+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2790871906",
+   "mall": "쿠팡",
+   "title": "고래밥 볶음양념맛, 46g, 4개",
+   "price": 2620,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/20d8/e8eb76cee82eafe2081ef6b89f80c18dff21f8dee1ad28997e0954e1fb41.jpg",
+   "sentAt": "2026-12-23T21:47:06.371+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 655
+   },
+   "link": "https://link.coupang.com/a/gukWJicvFA"
+  },
   {
    "uid": "1292303870",
    "mall": "토스쇼핑",
@@ -1471,19 +1484,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261218095153/LO/24/44/97/06/79/_2/44/49/70/68/0/LO2444970679_2444970680_1.jpg",
    "sentAt": "2026-12-20T16:07:08.493+09:00",
    "link": "http://app.ac/jAVzWs593"
-  },
-  {
-   "uid": "6022559730",
-   "mall": "토스쇼핑",
-   "title": "제주 서귀포 조생 감귤, 최대16brix, 5kg, 1박스",
-   "price": 9900,
-   "image": "https://shopping.toss.im/live/temp/2026-12-14/7f15409f-7fb3-4523-91c8-5d976b80663f.png",
-   "sentAt": "2026-12-20T15:08:41.170+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 198
-   },
-   "link": "https://toss.shopping/_m/pCPHHo1p"
   }
  ]
 }
