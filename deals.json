@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-24T17:46:50.130+09:00",
+ "updated": "2026-12-24T18:06:50.857+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4909279598",
+   "mall": "토스쇼핑",
+   "title": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커, A31x1, 블랙, 1개",
+   "price": 22010,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MTJhM2M4/QVBvZi9ZMXVEUjJEajBtMnM1cGx5OVBwWitZVGRvWDRXL2hjVmVrTDhDdDA.png",
+   "sentAt": "2026-12-24T18:06:50.061+09:00",
+   "link": "https://toss.shopping/_m/7aJ5IUHc"
+  },
   {
    "uid": "8898360262",
    "mall": "토스쇼핑",
@@ -1551,19 +1560,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jEMks4JyTs"
-  },
-  {
-   "uid": "9248027773",
-   "mall": "쿠팡",
-   "title": "메이지 갈보 알알이 으깬 딸기 파우치, 58g, 16개",
-   "price": 39200,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f9f7/6a51e811ca2d0b598b36c060513313beb4c962732005e269745be7517542.jpg",
-   "sentAt": "2026-12-21T15:15:49.529+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2450
-   },
-   "link": "https://link.coupang.com/a/jELDi7yY8a"
   }
  ]
 }
