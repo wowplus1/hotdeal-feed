@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T18:56:47.727+09:00",
+ "updated": "2026-12-24T19:01:40.263+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7071631243",
+   "mall": "쿠팡",
+   "title": "제목 고당도 타이벡 제주 감귤 5kg",
+   "price": 13700,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/3594/0a4317e4c92f5d3caa2458a6ae93a486c6193a806568243a62c62b1606fd.jpg",
+   "sentAt": "2026-12-24T19:01:39.682+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 274
+   },
+   "link": "https://link.coupang.com/a/i7HTG2HFEO"
+  },
   {
    "uid": "2999976479",
    "mall": "롯데온",
@@ -1475,32 +1488,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261221110855/LO/28/43/42/36/70/_2/84/34/23/67/1/LO2843423670_2843423671_2.jpg",
    "sentAt": "2026-12-21T16:01:34.808+09:00",
    "link": "http://app.ac/h3CTheJ63"
-  },
-  {
-   "uid": "6355600705",
-   "mall": "쿠팡",
-   "title": "초정탄산수 190ml 30개",
-   "price": 7630,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/84a7/0943035247310d127c1ca4b57300c5c8cbfb3a3b31863fa39e38e268e450.jpg",
-   "sentAt": "2026-12-21T15:52:29.347+09:00",
-   "saving": 30,
-   "baseline": 10880,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 254
-   },
-   "check": {
-    "market": 10880,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 10880
-    }
-   ],
-   "link": "https://link.coupang.com/a/jEOfRpccnt"
   }
  ]
 }
