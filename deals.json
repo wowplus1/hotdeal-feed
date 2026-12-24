@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-24T13:50:37.913+09:00",
+ "updated": "2026-12-24T13:55:55.055+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2804102336",
+   "mall": "쿠팡",
+   "title": "오뚜기 진비빔면 12개",
+   "price": 7500,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/161067141635739-f3eeba0f-35ae-456d-9fa3-19d1144fab97.jpg",
+   "sentAt": "2026-12-24T13:55:54.443+09:00",
+   "saving": 28,
+   "baseline": 10350,
+   "baselineNote": "최근 한 달 시세 · 21곳",
+   "unit": {
+    "label": "개당",
+    "value": 625
+   },
+   "check": {
+    "market": 10350,
+    "malls": 21
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 8800
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 21곳",
+     "price": 10350
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 11220
+    },
+    {
+     "m": "26-02",
+     "p": 11140
+    },
+    {
+     "m": "26-03",
+     "p": 9360
+    },
+    {
+     "m": "26-04",
+     "p": 9380
+    },
+    {
+     "m": "26-05",
+     "p": 9470
+    },
+    {
+     "m": "26-06",
+     "p": 8800
+    },
+    {
+     "m": "26-07",
+     "p": 9340
+    },
+    {
+     "m": "26-08",
+     "p": 9312
+    },
+    {
+     "m": "26-09",
+     "p": 9480
+    },
+    {
+     "m": "26-10",
+     "p": 9810
+    },
+    {
+     "m": "26-11",
+     "p": 10130
+    },
+    {
+     "m": "26-12",
+     "p": 10020
+    }
+   ],
+   "link": "https://link.coupang.com/a/jJEB4Vk68W"
+  },
   {
    "uid": "6129849508",
    "mall": "쿠팡",
@@ -1551,87 +1632,6 @@
    "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/10/22/15/0/b3da985c-df8a-4358-8bda-a76ffbdb4ebe.jpg",
    "sentAt": "2026-12-21T10:04:14.214+09:00",
    "link": "https://link.coupang.com/a/jEpjumeCSi"
-  },
-  {
-   "uid": "1498603198",
-   "mall": "쿠팡",
-   "title": "롯데제과 칙촉 오리지널, 168g, 4개",
-   "price": 9380,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/597802743635892-fdbffafc-b581-404a-b522-0beb2b0b406a.jpg",
-   "sentAt": "2026-12-21T09:02:00.724+09:00",
-   "saving": 31,
-   "baseline": 13600,
-   "baselineNote": "최근 한 달 시세 · 30곳",
-   "unit": {
-    "label": "개당",
-    "value": 2345
-   },
-   "check": {
-    "market": 13600,
-    "malls": 30
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 12960
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 30곳",
-     "price": 13600
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 12960
-    },
-    {
-     "m": "26-02",
-     "p": 12960
-    },
-    {
-     "m": "26-03",
-     "p": 12960
-    },
-    {
-     "m": "26-04",
-     "p": 13340
-    },
-    {
-     "m": "26-05",
-     "p": 13320
-    },
-    {
-     "m": "26-06",
-     "p": 13340
-    },
-    {
-     "m": "26-07",
-     "p": 13760
-    },
-    {
-     "m": "26-08",
-     "p": 13440
-    },
-    {
-     "m": "26-09",
-     "p": 13520
-    },
-    {
-     "m": "26-10",
-     "p": 13120
-    },
-    {
-     "m": "26-11",
-     "p": 12960
-    },
-    {
-     "m": "26-12",
-     "p": 13590
-    }
-   ],
-   "link": "https://link.coupang.com/a/gkKj7EvlF6"
   }
  ]
 }
