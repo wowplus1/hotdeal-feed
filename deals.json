@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T08:07:51.020+09:00",
+ "updated": "2026-12-24T09:30:56.866+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8313259477",
+   "mall": "쿠팡",
+   "title": "오리온 무뚝뚝 감자칩 통후추소금맛, 106g, 4개",
+   "price": 7380,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/187954619248532-615e5f1b-759b-4e86-ae92-d5f2bb40e762.jpg",
+   "sentAt": "2026-12-24T09:30:56.089+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1845
+   },
+   "link": "https://link.coupang.com/a/jJlFNZ80VE"
+  },
   {
    "uid": "6112447738",
    "mall": "쿠팡",
@@ -1475,19 +1488,6 @@
     "value": 1415
    },
    "link": "http://app.ac/V3CTWHJ23"
-  },
-  {
-   "uid": "7496641140",
-   "mall": "토스쇼핑",
-   "title": "국내산 제주흑돼지왕구이, 양념구이, 1kg, 2개",
-   "price": 12720,
-   "image": "https://shopping.toss.im/live/temp/2026-10-16/e4f2e22c-8c8d-4ded-831b-abcb347ab6f7.png",
-   "sentAt": "2026-12-20T17:16:53.562+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 6360
-   },
-   "link": "https://toss.shopping/_m/hmjh8W2j"
   }
  ]
 }
