@@ -1,7 +1,77 @@
 {
- "updated": "2026-12-24T02:12:08.060+09:00",
+ "updated": "2026-12-24T10:03:35.052+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "2287517526",
+   "mall": "쿠팡",
+   "title": "온더바디 코튼풋 발을 씻자 풋샴푸 리필팩 자몽민트향, 500ml, 3개 13,000원",
+   "price": 13000,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/d987/d1afe36277aa203ed0b5eb018d96f22a595a5c6475f7fabdd7776ad8eca6.jpg",
+   "sentAt": "2026-12-24T10:03:35.052+09:00",
+   "saving": 19,
+   "baseline": 16050,
+   "baselineNote": "101곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4333
+   },
+   "check": {
+    "market": 16050,
+    "malls": 101
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 13550
+   },
+   "comps": [
+    {
+     "name": "101곳 중 최저",
+     "price": 16050
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-04",
+     "p": 13550
+    },
+    {
+     "m": "26-05",
+     "p": 14941
+    },
+    {
+     "m": "26-06",
+     "p": 15610
+    },
+    {
+     "m": "26-07",
+     "p": 15710
+    },
+    {
+     "m": "26-08",
+     "p": 15690
+    },
+    {
+     "m": "26-09",
+     "p": 14640
+    },
+    {
+     "m": "26-10",
+     "p": 16040
+    },
+    {
+     "m": "26-11",
+     "p": 16050
+    },
+    {
+     "m": "26-12",
+     "p": 16050
+    }
+   ],
+   "link": "https://link.coupang.com/a/jJn1VYJGBo",
+   "web": true
+  },
   {
    "uid": "4441170541",
    "mall": "쿠팡",
@@ -10878,29 +10948,6 @@
     }
    ],
    "link": "http://app.ac/bAVXfm533",
-   "web": true
-  },
-  {
-   "uid": "7009779151",
-   "mall": "롯데온",
-   "title": "베키아에누보 치아바타 샌드위치 9입",
-   "price": 21900,
-   "image": "https://contents.lotteon.com/itemimage/20261007163342/LO/27/87/97/27/56/_2/78/79/72/75/7/LO2787972756_2787972757_1.jpg",
-   "sentAt": "2026-11-19T17:18:21.719+09:00",
-   "saving": 12,
-   "baseline": 24940,
-   "baselineNote": "다른 곳 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2433
-   },
-   "comps": [
-    {
-     "name": "다른 곳 최저",
-     "price": 24940
-    }
-   ],
-   "link": "http://app.ac/r3M0k0J93",
    "web": true
   }
  ]
