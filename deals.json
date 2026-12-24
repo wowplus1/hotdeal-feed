@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-24T13:55:55.055+09:00",
+ "updated": "2026-12-24T14:21:53.294+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9390264968",
+   "mall": "롯데온",
+   "title": "연세 뼈를 생각한 고칼슘 두유 진득찰 검은콩+호두아몬드180ml X 96팩",
+   "price": 29810,
+   "image": "https://contents.lotteon.com/itemimage/20260807105357/LO/26/96/64/45/70/_2/69/66/44/57/1/LO2696644570_2696644571_1.jpg",
+   "sentAt": "2026-12-24T14:21:52.551+09:00",
+   "link": "http://app.ac/cECXQVS63"
+  },
   {
    "uid": "2804102336",
    "mall": "쿠팡",
@@ -1623,15 +1632,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jEtBqWsOFU"
-  },
-  {
-   "uid": "3671404404",
-   "mall": "쿠팡",
-   "title": "캐치티니핑 프린세스 카 29,800원",
-   "price": 29800,
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/10/22/15/0/b3da985c-df8a-4358-8bda-a76ffbdb4ebe.jpg",
-   "sentAt": "2026-12-21T10:04:14.214+09:00",
-   "link": "https://link.coupang.com/a/jEpjumeCSi"
   }
  ]
 }
