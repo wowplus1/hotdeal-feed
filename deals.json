@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-24T13:22:35.053+09:00",
+ "updated": "2026-12-24T13:50:37.913+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6129849508",
+   "mall": "쿠팡",
+   "title": "농심 메밀소바 10개",
+   "price": 6530,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/0c2e/a8b9b961cf609982941db4b724d50460aeaa4772dbf07f20c6e403fbf7e3.jpg",
+   "sentAt": "2026-12-24T13:50:37.289+09:00",
+   "saving": 34,
+   "baseline": 9860,
+   "baselineNote": "180곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 653
+   },
+   "check": {
+    "market": 9860,
+    "malls": 180
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 7200
+   },
+   "comps": [
+    {
+     "name": "180곳 중 최저",
+     "price": 9860
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 10020
+    },
+    {
+     "m": "26-02",
+     "p": 9860
+    },
+    {
+     "m": "26-03",
+     "p": 10450
+    },
+    {
+     "m": "26-04",
+     "p": 10010
+    },
+    {
+     "m": "26-05",
+     "p": 7200
+    },
+    {
+     "m": "26-06",
+     "p": 7200
+    },
+    {
+     "m": "26-07",
+     "p": 7200
+    },
+    {
+     "m": "26-08",
+     "p": 10040
+    },
+    {
+     "m": "26-09",
+     "p": 10120
+    },
+    {
+     "m": "26-10",
+     "p": 10120
+    },
+    {
+     "m": "26-11",
+     "p": 10110
+    },
+    {
+     "m": "26-12",
+     "p": 9730
+    }
+   ],
+   "link": "https://link.coupang.com/a/jJEgdYxHPg"
+  },
   {
    "uid": "2424469142",
    "mall": "롯데온",
@@ -1551,19 +1632,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gkKj7EvlF6"
-  },
-  {
-   "uid": "6272456778",
-   "mall": "쿠팡",
-   "title": "만전김 캔 곱창김, 2개",
-   "price": 4970,
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1752bdd1-5c33-4e81-ac1b-4e808153ace410738281957888753977.png",
-   "sentAt": "2026-12-21T07:41:56.360+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2485
-   },
-   "link": "https://link.coupang.com/a/jEfayicm9A"
   }
  ]
 }
