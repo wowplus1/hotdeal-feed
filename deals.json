@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T15:04:10.191+09:00",
+ "updated": "2026-12-24T16:22:14.432+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6054363522",
+   "mall": "쿠팡",
+   "title": "양지사 금전출납부 2개",
+   "price": 1100,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/c5b648a1-ae35-4740-a7f8-14c9b1fdd07b7200679079058192048.png",
+   "sentAt": "2026-12-24T16:22:13.526+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 550
+   },
+   "link": "https://link.coupang.com/a/jJO2o4Q5DM"
+  },
   {
    "uid": "7667478403",
    "mall": "쿠팡",
@@ -1555,19 +1568,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jEEbTwqqnA"
-  },
-  {
-   "uid": "2108556760",
-   "mall": "쿠팡",
-   "title": "존쿡 델리미트 전g베이컨 200g 3개",
-   "price": 5480,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/39229407479927-bebe48f9-992e-4946-ac7c-186a96c1dafc.jpg",
-   "sentAt": "2026-12-21T12:02:53.950+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1827
-   },
-   "link": "https://link.coupang.com/a/jExPdou5wO"
   }
  ]
 }
