@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T07:07:35.776+09:00",
+ "updated": "2026-12-25T08:42:03.323+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2187457599",
+   "mall": "쿠팡",
+   "title": "오리온 비쵸비 비스켓, 125g, 8개",
+   "price": 16060,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/25745479454922-38876bff-80bb-4865-ba22-c4f25ef928ab.jpg",
+   "sentAt": "2026-12-25T08:42:02.532+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2008
+   },
+   "link": "https://link.coupang.com/a/iEhlMEqH8u"
+  },
   {
    "uid": "8948092434",
    "mall": "쿠팡",
@@ -1543,19 +1556,6 @@
     }
    ],
    "link": "http://app.ac/NECq58S43"
-  },
-  {
-   "uid": "1711898308",
-   "mall": "토스쇼핑",
-   "title": "해담별 제주 흑돼지 왕구이, 1.2kg, 1개",
-   "price": 4900,
-   "image": "https://shopping.toss.im/live/taca/ai/NzMxNWY2/QVBneVFOcVd6UDJVRkRTa2VwQ1NRVVZqc1JCdGdNM2dreisrYkg3d0NPdng.png",
-   "sentAt": "2026-12-22T11:01:07.529+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 408
-   },
-   "link": "https://toss.shopping/_m/dsOCBZo3"
   }
  ]
 }
