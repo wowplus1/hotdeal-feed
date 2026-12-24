@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-24T18:06:50.857+09:00",
+ "updated": "2026-12-24T18:56:47.727+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2999976479",
+   "mall": "롯데온",
+   "title": "ACG 라바 플로우 남성 써마 핏 ADV 재킷 IR2339-010",
+   "price": 157090,
+   "image": "https://contents.lotteon.com/itemimage/20261218180422/LE/12/23/06/08/75/_1/34/02/13/42/4/LE1223060875_1340213424_1.jpg",
+   "sentAt": "2026-12-24T18:56:46.948+09:00",
+   "saving": 37,
+   "baseline": 251090,
+   "baselineNote": "80곳 중 최저",
+   "check": {
+    "market": 251090,
+    "malls": 80
+   },
+   "comps": [
+    {
+     "name": "80곳 중 최저",
+     "price": 251090
+    }
+   ],
+   "link": "http://app.ac/ztnO6wM23"
+  },
   {
    "uid": "4909279598",
    "mall": "토스쇼핑",
@@ -1479,87 +1501,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jEOfRpccnt"
-  },
-  {
-   "uid": "3133082915",
-   "mall": "쿠팡",
-   "title": "몰티져스 밀크 초콜릿, 756g, 1개",
-   "price": 14530,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/e6a0/75d51c275bec9d06e16738c984bd92b5d6953ebf7a28d5527dc5d1f905e7.jpg",
-   "sentAt": "2026-12-21T15:25:38.765+09:00",
-   "saving": 37,
-   "baseline": 23240,
-   "baselineNote": "52곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 1922
-   },
-   "check": {
-    "market": 23240,
-    "malls": 52
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 16770
-   },
-   "comps": [
-    {
-     "name": "52곳 중 최저",
-     "price": 23240
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 20850
-    },
-    {
-     "m": "26-02",
-     "p": 20850
-    },
-    {
-     "m": "26-03",
-     "p": 16770
-    },
-    {
-     "m": "26-04",
-     "p": 20860
-    },
-    {
-     "m": "26-05",
-     "p": 21450
-    },
-    {
-     "m": "26-06",
-     "p": 21450
-    },
-    {
-     "m": "26-07",
-     "p": 21450
-    },
-    {
-     "m": "26-08",
-     "p": 21450
-    },
-    {
-     "m": "26-09",
-     "p": 22340
-    },
-    {
-     "m": "26-10",
-     "p": 23240
-    },
-    {
-     "m": "26-11",
-     "p": 20860
-    },
-    {
-     "m": "26-12",
-     "p": 22350
-    }
-   ],
-   "link": "https://link.coupang.com/a/jEMks4JyTs"
   }
  ]
 }
