@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T19:01:40.263+09:00",
+ "updated": "2026-12-24T20:02:10.658+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2686393292",
+   "mall": "11번가",
+   "title": "비트 스트롱세븐 액체세제 일반드럼겸용 리필 2.22L, 4개",
+   "price": 15150,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9395900027/B.jpg?585989698",
+   "sentAt": "2026-12-24T20:02:09.844+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3788
+   },
+   "link": "http://app.ac/iEC7InS73"
+  },
   {
    "uid": "7071631243",
    "mall": "쿠팡",
@@ -1479,15 +1492,6 @@
     "value": 320
    },
    "link": "https://toss.shopping/_m/9Z2OMX2x"
-  },
-  {
-   "uid": "2143488032",
-   "mall": "롯데온",
-   "title": "독일 식세기세제 미니 2개+주방세제 랜덤",
-   "price": 27900,
-   "image": "https://contents.lotteon.com/itemimage/20261221110855/LO/28/43/42/36/70/_2/84/34/23/67/1/LO2843423670_2843423671_2.jpg",
-   "sentAt": "2026-12-21T16:01:34.808+09:00",
-   "link": "http://app.ac/h3CTheJ63"
   }
  ]
 }
