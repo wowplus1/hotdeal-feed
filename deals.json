@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T14:21:53.294+09:00",
+ "updated": "2026-12-24T15:04:10.191+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7667478403",
+   "mall": "쿠팡",
+   "title": "질리맥스 리틀미이 복합베리 85g 5개 39,170원",
+   "price": 39170,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/6544/94fc3ee77b2b7487b456fe1cc2c878f339e105a06ce296689d9a03036c3d.jpg",
+   "sentAt": "2026-12-24T15:04:09.302+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 7834
+   },
+   "link": "https://link.coupang.com/a/jJJsKvpUGW"
+  },
   {
    "uid": "9390264968",
    "mall": "롯데온",
@@ -1555,83 +1568,6 @@
     "value": 1827
    },
    "link": "https://link.coupang.com/a/jExPdou5wO"
-  },
-  {
-   "uid": "9769981407",
-   "mall": "쿠팡",
-   "title": "넘버블럭스 11-20 수학완구 IN94477 35,390원",
-   "price": 35390,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/188383385485462-51d44dbd-bcaa-47ba-8b2a-b91d714aa123.jpg",
-   "sentAt": "2026-12-21T11:04:04.900+09:00",
-   "saving": 33,
-   "baseline": 52800,
-   "baselineNote": "55곳 중 최저",
-   "check": {
-    "market": 52800,
-    "malls": 55
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 52800
-   },
-   "comps": [
-    {
-     "name": "55곳 중 최저",
-     "price": 52800
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 53000
-    },
-    {
-     "m": "26-02",
-     "p": 55370
-    },
-    {
-     "m": "26-03",
-     "p": 53550
-    },
-    {
-     "m": "26-04",
-     "p": 54020
-    },
-    {
-     "m": "26-05",
-     "p": 55000
-    },
-    {
-     "m": "26-06",
-     "p": 56700
-    },
-    {
-     "m": "26-07",
-     "p": 55900
-    },
-    {
-     "m": "26-08",
-     "p": 58480
-    },
-    {
-     "m": "26-09",
-     "p": 58400
-    },
-    {
-     "m": "26-10",
-     "p": 56700
-    },
-    {
-     "m": "26-11",
-     "p": 56690
-    },
-    {
-     "m": "26-12",
-     "p": 52800
-    }
-   ],
-   "link": "https://link.coupang.com/a/jEtBqWsOFU"
   }
  ]
 }
