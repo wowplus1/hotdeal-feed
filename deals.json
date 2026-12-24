@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T09:30:56.866+09:00",
+ "updated": "2026-12-24T10:01:32.094+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3021519064",
+   "mall": "토스쇼핑",
+   "title": "에브리워터 무라벨, 500ml, 20개",
+   "price": 3650,
+   "image": "https://shopping.toss.im/live/temp/2026-11-25/e3a52c6d-fae6-4fb6-a4e5-303ac00c2f1d.jpeg",
+   "sentAt": "2026-12-24T10:01:31.485+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 183
+   },
+   "link": "https://toss.shopping/_m/rDqPAuJi"
+  },
   {
    "uid": "8313259477",
    "mall": "쿠팡",
@@ -1475,19 +1488,6 @@
     "value": 3780
    },
    "link": "http://app.ac/mtn1iNM53"
-  },
-  {
-   "uid": "9241634192",
-   "mall": "롯데온",
-   "title": "팥앙금과 프랑스버터가 가득한 굳지 않는 앙버터 절편 400g",
-   "price": 5660,
-   "image": "https://contents.lotteon.com/itemimage/20261201145200/LO/28/29/09/59/31/_2/82/90/95/93/2/LO2829095931_2829095932_1.jpg",
-   "sentAt": "2026-12-20T18:07:53.579+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1415
-   },
-   "link": "http://app.ac/V3CTWHJ23"
   }
  ]
 }
