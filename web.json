@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-24T10:16:52.834+09:00",
+ "updated": "2026-12-24T11:31:33.799+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "4805847705",
+   "mall": "쿠팡",
+   "title": "샤오미 미지아 s500 3헤드 전기면도기",
+   "price": 26390,
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c700/0bb1aabafc42c58738aacbd44dede86d35b6a90ab8eb62fb081d3d070832.jpg",
+   "sentAt": "2026-12-24T11:31:33.799+09:00",
+   "saving": 19,
+   "baseline": 32630,
+   "baselineNote": "43곳 중 최저",
+   "check": {
+    "market": 32630,
+    "malls": 43
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 22130
+   },
+   "comps": [
+    {
+     "name": "43곳 중 최저",
+     "price": 32630
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 22370
+    },
+    {
+     "m": "26-02",
+     "p": 22130
+    },
+    {
+     "m": "26-03",
+     "p": 24450
+    },
+    {
+     "m": "26-04",
+     "p": 24610
+    },
+    {
+     "m": "26-05",
+     "p": 24610
+    },
+    {
+     "m": "26-06",
+     "p": 32890
+    },
+    {
+     "m": "26-07",
+     "p": 35570
+    },
+    {
+     "m": "26-08",
+     "p": 32320
+    },
+    {
+     "m": "26-09",
+     "p": 29280
+    },
+    {
+     "m": "26-10",
+     "p": 29610
+    },
+    {
+     "m": "26-11",
+     "p": 30870
+    },
+    {
+     "m": "26-12",
+     "p": 30980
+    }
+   ],
+   "link": "https://link.coupang.com/a/jJujEYkS1Q",
+   "web": true
+  },
   {
    "uid": "1168236411",
    "mall": "쿠팡",
@@ -10747,135 +10825,6 @@
     }
    ],
    "link": "http://app.ac/Gtngr4M23",
-   "web": true
-  },
-  {
-   "uid": "3164089652",
-   "mall": "쿠팡",
-   "title": "오뚜기 델리 토마토 케찹, 800g, 1개",
-   "price": 2510,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/66872725367182-13f2ce28-4be4-4ee0-b264-c7be970a75e2.jpg",
-   "sentAt": "2026-11-19T18:32:12.328+09:00",
-   "saving": 10,
-   "baseline": 2780,
-   "baselineNote": "70곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 314
-   },
-   "check": {
-    "market": 2780,
-    "malls": 70
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 2640
-   },
-   "review": {
-    "score": 4.9,
-    "count": 1179,
-    "low": 0
-   },
-   "comps": [
-    {
-     "name": "70곳 중 최저",
-     "price": 2780
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-04",
-     "p": 2680
-    },
-    {
-     "m": "26-05",
-     "p": 2640
-    },
-    {
-     "m": "26-06",
-     "p": 2680
-    },
-    {
-     "m": "26-07",
-     "p": 2860
-    },
-    {
-     "m": "26-08",
-     "p": 2880
-    },
-    {
-     "m": "26-09",
-     "p": 2780
-    },
-    {
-     "m": "26-10",
-     "p": 2820
-    },
-    {
-     "m": "26-11",
-     "p": 2780
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "3529627038",
-     "price": 2780,
-     "ship": 3000
-    },
-    {
-     "mall": "G마켓",
-     "code": "EE128",
-     "id": "1625282121",
-     "price": 2790,
-     "ship": 3000
-    },
-    {
-     "mall": "옥션",
-     "code": "EE715",
-     "id": "B695169034",
-     "price": 2790,
-     "ship": 3000
-    },
-    {
-     "mall": "이마트몰",
-     "code": "EE311",
-     "id": "1000626521594",
-     "price": 4680,
-     "ship": 3000
-    },
-    {
-     "mall": "SSG.COM",
-     "code": "TN118",
-     "id": "1000626521594",
-     "price": 4680,
-     "ship": 3000
-    },
-    {
-     "mall": "롯데ON",
-     "code": "EE309",
-     "id": "LO2719346309",
-     "price": 7360,
-     "ship": 0
-    },
-    {
-     "mall": "롯데홈쇼핑",
-     "code": "ED903",
-     "id": "3364529109",
-     "price": 7790,
-     "ship": 0
-    },
-    {
-     "mall": "신세계몰",
-     "code": "ED901",
-     "id": "1000856716183",
-     "price": 7868,
-     "ship": 0
-    }
-   ],
-   "link": "https://link.coupang.com/a/iNSGT67wVF",
    "web": true
   }
  ]
