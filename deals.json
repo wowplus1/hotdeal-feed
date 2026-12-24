@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-24T17:06:38.403+09:00",
+ "updated": "2026-12-24T17:46:50.130+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8898360262",
+   "mall": "토스쇼핑",
+   "title": "웅진 하늘보리, 1L, 12개",
+   "price": 6240,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/NDgwZmMw/QVBlRGNqVWNlWTNHNjRVeld3WjczdWR3SmZIZGp4cUNSMzRoNGVhSjNQMng.png",
+   "sentAt": "2026-12-24T17:46:49.291+09:00",
+   "saving": 48,
+   "baseline": 11990,
+   "baselineNote": "최근 한 달 시세 · 298곳",
+   "unit": {
+    "label": "개당",
+    "value": 520
+   },
+   "check": {
+    "market": 11990,
+    "malls": 298
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9850
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 298곳",
+     "price": 11990
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 12040
+    },
+    {
+     "m": "26-02",
+     "p": 12040
+    },
+    {
+     "m": "26-03",
+     "p": 11900
+    },
+    {
+     "m": "26-04",
+     "p": 11560
+    },
+    {
+     "m": "26-05",
+     "p": 11860
+    },
+    {
+     "m": "26-06",
+     "p": 12250
+    },
+    {
+     "m": "26-07",
+     "p": 11519
+    },
+    {
+     "m": "26-08",
+     "p": 12120
+    },
+    {
+     "m": "26-09",
+     "p": 9850
+    },
+    {
+     "m": "26-10",
+     "p": 11400
+    },
+    {
+     "m": "26-11",
+     "p": 11250
+    },
+    {
+     "m": "26-12",
+     "p": 11400
+    }
+   ],
+   "link": "https://toss.shopping/_m/JKvjlPRm"
+  },
   {
    "uid": "8024283027",
    "mall": "롯데온",
@@ -1483,19 +1564,6 @@
     "value": 2450
    },
    "link": "https://link.coupang.com/a/jELDi7yY8a"
-  },
-  {
-   "uid": "4604945615",
-   "mall": "롯데온",
-   "title": "펩시콜라 제로슈거 라임/제로카페인355ml 48캔",
-   "price": 26840,
-   "image": "https://contents.lotteon.com/itemimage/20261016163014/LO/27/95/05/27/15/_2/79/50/52/71/6/LO2795052715_2795052716_1.jpg",
-   "sentAt": "2026-12-21T14:01:52.692+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 559
-   },
-   "link": "http://app.ac/2jwd7La13"
   }
  ]
 }
