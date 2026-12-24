@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T11:00:58.656+09:00",
+ "updated": "2026-12-24T12:01:28.763+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7461011310",
+   "mall": "토스쇼핑",
+   "title": "믈레코비타 아이러브밀크 3.5% 우유, 1L, 12개",
+   "price": 15696,
+   "image": "https://shopping.toss.im/live/temp/2025-08-29/dc11c172-4cb2-4934-9e16-cd13ce84054c.jpeg",
+   "sentAt": "2026-12-24T12:01:27.835+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1308
+   },
+   "link": "https://toss.shopping/_m/7bUT8Yc1"
+  },
   {
    "uid": "7757374896",
    "mall": "롯데온",
@@ -1547,15 +1560,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261218113639/LO/25/80/18/79/06/_2/58/01/87/90/7/LO2580187906_2580187907_1.jpg",
    "sentAt": "2026-12-20T21:02:30.302+09:00",
    "link": "http://app.ac/6qDH60243"
-  },
-  {
-   "uid": "5589000163",
-   "mall": "롯데온",
-   "title": "체코산글라스 와인/샴페인/하이볼/맥주잔 2P특가",
-   "price": 12260,
-   "image": "https://contents.lotteon.com/itemimage/20261218102816/LE/12/23/06/35/56/_1/34/02/28/23/8/LE1223063556_1340228238_1.jpg",
-   "sentAt": "2026-12-20T20:07:08.175+09:00",
-   "link": "http://app.ac/jjpvita13"
   }
  ]
 }
