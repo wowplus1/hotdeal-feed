@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-24T10:01:32.094+09:00",
+ "updated": "2026-12-24T10:47:20.280+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8983355457",
+   "mall": "롯데온",
+   "title": "콩앤콩 저당두유 마시는 하루견과 190ml x 24팩 /땅콩 호두 아몬드 마카다미아 캐슈넛 피스타치오 고칼슘",
+   "price": 10500,
+   "image": "https://contents.lotteon.com/itemimage/20261111190313/LO/28/14/11/25/99/_2/81/41/12/60/0/LO2814112599_2814112600_1.jpg",
+   "sentAt": "2026-12-24T10:47:18.824+09:00",
+   "saving": 30,
+   "baseline": 15050,
+   "baselineNote": "같은 상품 8곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 438
+   },
+   "check": {
+    "market": 15050,
+    "malls": 8
+   },
+   "comps": [
+    {
+     "name": "같은 상품 8곳 중 최저",
+     "price": 15050
+    }
+   ],
+   "link": "http://app.ac/2jp133a43"
+  },
   {
    "uid": "3021519064",
    "mall": "토스쇼핑",
@@ -1475,19 +1501,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/ic0APRB6dM"
-  },
-  {
-   "uid": "4763323014",
-   "mall": "롯데온",
-   "title": "갈비탕 600g x 5팩",
-   "price": 18900,
-   "image": "https://contents.lotteon.com/itemimage/20261219171449/LO/25/62/47/81/15/_2/56/24/78/11/6/LO2562478115_2562478116_1.jpg",
-   "sentAt": "2026-12-20T19:06:57.247+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3780
-   },
-   "link": "http://app.ac/mtn1iNM53"
   }
  ]
 }
