@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-25T08:42:03.323+09:00",
+ "updated": "2026-12-25T09:41:34.953+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1719528674",
+   "mall": "롯데온",
+   "title": "만석닭강정 뼈",
+   "price": 18000,
+   "image": "https://contents.lotteon.com/itemimage/20261223181019/LE/12/23/10/06/40/_1/34/04/43/72/5/LE1223100640_1340443725_1.jpg",
+   "sentAt": "2026-12-25T09:41:34.138+09:00",
+   "link": "http://app.ac/wEwzwDS73"
+  },
   {
    "uid": "2187457599",
    "mall": "쿠팡",
@@ -1530,32 +1539,6 @@
     "value": 3475
    },
    "link": "https://toss.im/_m/RsGBMB9c"
-  },
-  {
-   "uid": "9201853014",
-   "mall": "롯데온",
-   "title": "개별 포장 급냉 손질 오징어 900g",
-   "price": 14770,
-   "image": "https://contents.lotteon.com/itemimage/20260728150346/LO/24/56/64/27/21/_2/45/66/42/72/2/LO2456642721_2456642722_5.jpg",
-   "sentAt": "2026-12-22T11:18:12.075+09:00",
-   "saving": 31,
-   "baseline": 21460,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 1641
-   },
-   "check": {
-    "market": 21460,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 21460
-    }
-   ],
-   "link": "http://app.ac/NECq58S43"
   }
  ]
 }
