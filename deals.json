@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-25T14:02:08.229+09:00",
+ "updated": "2026-12-25T15:21:29.227+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2299461147",
+   "mall": "롯데온",
+   "title": "한샘 아임빅 수납침대SS 일반헤드형+노뜨 컴포트",
+   "price": 519890,
+   "image": "https://contents.lotteon.com/itemimage/20251114022301/LO/12/63/60/51/03/_1/26/36/05/10/4/LO1263605103_1263605104_1.jpg",
+   "sentAt": "2026-12-25T15:21:28.184+09:00",
+   "link": "http://app.ac/rqDJuH293"
+  },
   {
    "uid": "8686587273",
    "mall": "쿠팡",
@@ -1585,19 +1594,6 @@
     "value": 138
    },
    "link": "https://link.coupang.com/a/jGAWFLQdCm"
-  },
-  {
-   "uid": "6213251220",
-   "mall": "쿠팡",
-   "title": "롯데웰푸드 빼빼로 초코, 55g, 3개",
-   "price": 3020,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/65110918596992-d1399118-cf21-4d2a-9431-aa8a8fe4d5c5.png",
-   "sentAt": "2026-12-22T17:01:02.460+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1007
-   },
-   "link": "https://link.coupang.com/a/jGx1BdQPT2"
   }
  ]
 }
