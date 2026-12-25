@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-25T01:16:56.839+09:00",
+ "updated": "2026-12-25T09:46:45.523+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "7946081781",
+   "mall": "쿠팡",
+   "title": "자로우 포뮬러스 도피러스 EPS 유산균 100억 CFU, 120정, 1개",
+   "price": 26860,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/9afe/7202ea038e9bc409de29ce94082105b0b226d065ea61a96af69f0a21b554.jpg",
+   "sentAt": "2026-12-25T09:46:45.523+09:00",
+   "saving": 19,
+   "baseline": 33330,
+   "baselineNote": "62곳 중 최저",
+   "check": {
+    "market": 33330,
+    "malls": 62
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 26900
+   },
+   "comps": [
+    {
+     "name": "62곳 중 최저",
+     "price": 33330
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 29400
+    },
+    {
+     "m": "26-02",
+     "p": 29400
+    },
+    {
+     "m": "26-03",
+     "p": 30660
+    },
+    {
+     "m": "26-04",
+     "p": 35620
+    },
+    {
+     "m": "26-05",
+     "p": 26900
+    },
+    {
+     "m": "26-06",
+     "p": 29500
+    },
+    {
+     "m": "26-07",
+     "p": 33500
+    },
+    {
+     "m": "26-08",
+     "p": 36040
+    },
+    {
+     "m": "26-09",
+     "p": 36240
+    },
+    {
+     "m": "26-10",
+     "p": 35104
+    },
+    {
+     "m": "26-11",
+     "p": 34200
+    },
+    {
+     "m": "26-12",
+     "p": 32140
+    }
+   ],
+   "link": "https://link.coupang.com/a/gFYMZYurLM",
+   "web": true
+  },
   {
    "uid": "7083809470",
    "mall": "쿠팡",
@@ -10793,29 +10871,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iOg3Db4Jem",
-   "web": true
-  },
-  {
-   "uid": "6999122554",
-   "mall": "쿠팡",
-   "title": "일리 클래식 로스트 클라시코 룽고 캡슐커피 21개입",
-   "price": 10300,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/2482/c31055fa92caf86ed1d46367efb68ab14a90edf2e7031de782414a31c22a.jpg",
-   "sentAt": "2026-11-19T22:03:49.481+09:00",
-   "saving": 52,
-   "baseline": 21620,
-   "baselineNote": "판매글 7곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 490
-   },
-   "comps": [
-    {
-     "name": "판매글 7곳 최저가",
-     "price": 21620
-    }
-   ],
-   "link": "https://link.coupang.com/a/ihGRxqKkmW",
    "web": true
   }
  ]
