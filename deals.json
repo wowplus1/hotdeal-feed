@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-25T12:02:43.208+09:00",
+ "updated": "2026-12-25T12:51:25.321+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3974176721",
+   "mall": "쿠팡",
+   "title": "포스트 콘푸라이트 시리얼, 1.1kg, 2개",
+   "price": 9130,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/36083635219408-b140f857-eb98-455d-962b-820759305f84.jpg",
+   "sentAt": "2026-12-25T12:51:24.577+09:00",
+   "saving": 40,
+   "baseline": 15240,
+   "baselineNote": "최근 한 달 시세 · 631곳",
+   "unit": {
+    "label": "개당",
+    "value": 4565
+   },
+   "check": {
+    "market": 15240,
+    "malls": 631
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 12970
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 631곳",
+     "price": 15240
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 14970
+    },
+    {
+     "m": "26-02",
+     "p": 12970
+    },
+    {
+     "m": "26-03",
+     "p": 14620
+    },
+    {
+     "m": "26-04",
+     "p": 14970
+    },
+    {
+     "m": "26-05",
+     "p": 15130
+    },
+    {
+     "m": "26-06",
+     "p": 15900
+    },
+    {
+     "m": "26-07",
+     "p": 15560
+    },
+    {
+     "m": "26-08",
+     "p": 15070
+    },
+    {
+     "m": "26-09",
+     "p": 13700
+    },
+    {
+     "m": "26-10",
+     "p": 15240
+    },
+    {
+     "m": "26-11",
+     "p": 15070
+    },
+    {
+     "m": "26-12",
+     "p": 15240
+    }
+   ],
+   "link": "https://link.coupang.com/a/jLeV2hk3iu"
+  },
   {
    "uid": "5168528094",
    "mall": "11번가",
@@ -1526,19 +1607,6 @@
    "image": "https://contents.lotteon.com/itemimage/20251231113319/LO/25/92/35/96/36/_2/59/23/59/63/7/LO2592359636_2592359637_1.png",
    "sentAt": "2026-12-22T16:02:21.386+09:00",
    "link": "http://app.ac/1tnHxZM13"
-  },
-  {
-   "uid": "1759125925",
-   "mall": "쿠팡",
-   "title": "롯데웰푸드 스카치캔디 세가지맛, 157g, 3개",
-   "price": 3450,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/387584786075036-cc15515b-f5d3-4c98-9edf-88b6bc4a13c3.jpg",
-   "sentAt": "2026-12-22T15:06:25.586+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1150
-   },
-   "link": "https://link.coupang.com/a/jGpOf0sqnk"
   }
  ]
 }
