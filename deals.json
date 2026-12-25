@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T08:07:33.002+09:00",
+ "updated": "2026-12-26T08:11:01.212+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1977677262",
+   "mall": "쿠팡",
+   "title": "코카콜라 제로 제로 무라벨, 370ml, 18개",
+   "price": 13860,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/763923949485522-786b0053-fb3b-4733-a8ae-e446ac716c29.jpg",
+   "sentAt": "2026-12-26T08:11:00.622+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 770
+   },
+   "link": "https://link.coupang.com/a/gkKwVf9qSq"
+  },
   {
    "uid": "6763400626",
    "mall": "쿠팡",
@@ -1703,19 +1716,6 @@
     "value": 7275
    },
    "link": "http://app.ac/u3Cv8LJ63"
-  },
-  {
-   "uid": "6261044265",
-   "mall": "쿠팡",
-   "title": "상하목장 락토프리 멸균우유, 190ml, 24개 18,070원",
-   "price": 18070,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/67453710851836-b499acce-d816-4c87-ac72-0ce0bb6e8f6b.jpg",
-   "sentAt": "2026-12-23T10:04:14.566+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 753
-   },
-   "link": "https://link.coupang.com/a/jHI7rpaCqG"
   }
  ]
 }
