@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-26T08:05:49.424+09:00",
+ "updated": "2026-12-26T08:07:33.002+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6763400626",
+   "mall": "쿠팡",
+   "title": "해태htb 갈배사이다 제로, 355ml, 24개",
+   "price": 9690,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/image_audit/prod/ddb78509-3d3c-4de5-9cbd-a2d3c9aec24a_composition_base_0.png",
+   "sentAt": "2026-12-26T08:07:32.354+09:00",
+   "saving": 27,
+   "baseline": 13200,
+   "baselineNote": "279곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 404
+   },
+   "check": {
+    "market": 13200,
+    "malls": 279
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 10855
+   },
+   "comps": [
+    {
+     "name": "279곳 중 최저",
+     "price": 13200
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 12400
+    },
+    {
+     "m": "26-02",
+     "p": 11770
+    },
+    {
+     "m": "26-03",
+     "p": 10855
+    },
+    {
+     "m": "26-04",
+     "p": 12840
+    },
+    {
+     "m": "26-05",
+     "p": 12900
+    },
+    {
+     "m": "26-06",
+     "p": 12900
+    },
+    {
+     "m": "26-07",
+     "p": 13030
+    },
+    {
+     "m": "26-08",
+     "p": 12700
+    },
+    {
+     "m": "26-09",
+     "p": 12020
+    },
+    {
+     "m": "26-10",
+     "p": 12310
+    },
+    {
+     "m": "26-11",
+     "p": 12680
+    },
+    {
+     "m": "26-12",
+     "p": 13200
+    }
+   ],
+   "link": "https://link.coupang.com/a/gdKXMXeYx2"
+  },
   {
    "uid": "6128627480",
    "mall": "쿠팡",
@@ -1635,19 +1716,6 @@
     "value": 753
    },
    "link": "https://link.coupang.com/a/jHI7rpaCqG"
-  },
-  {
-   "uid": "1934489348",
-   "mall": "쿠팡",
-   "title": "삼양 짜르르 140g, 12개",
-   "price": 10930,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/4202/387a2fdc7072b6f8b3ce8b8b2380219599c3b5006a7a2f5bc80047b964a2.png",
-   "sentAt": "2026-12-23T09:03:58.512+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 911
-   },
-   "link": "https://link.coupang.com/a/hAUOb3tISy"
   }
  ]
 }
