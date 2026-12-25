@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T10:07:05.210+09:00",
+ "updated": "2026-12-25T11:02:32.214+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4045158198",
+   "mall": "쿠팡",
+   "title": "스프라이트 사이다, 300ml, 24개",
+   "price": 13380,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2535373235138395-ef3aae31-8011-499d-9cda-e4cdebd02201.jpg",
+   "sentAt": "2026-12-25T11:02:31.362+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 558
+   },
+   "link": "https://link.coupang.com/a/jb2v2VaL92"
+  },
   {
    "uid": "7575149030",
    "mall": "롯데온",
@@ -1522,19 +1535,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261207014051/LO/28/32/69/46/41/_2/83/26/94/64/2/LO2832694641_2832694642_1.png",
    "sentAt": "2026-12-22T14:12:05.647+09:00",
    "link": "http://app.ac/RqDuko283"
-  },
-  {
-   "uid": "7893870615",
-   "mall": "쿠팡",
-   "title": "캐나다드라이 진저에일 토닉 250ml 18개",
-   "price": 8910,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/325007785936381-9f447942-f565-4807-a73a-a785f8dc75e1.jpg",
-   "sentAt": "2026-12-22T13:02:57.408+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 495
-   },
-   "link": "https://link.coupang.com/a/jGg0rVc8bu"
   }
  ]
 }
