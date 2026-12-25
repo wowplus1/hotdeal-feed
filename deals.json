@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T20:57:19.621+09:00",
+ "updated": "2026-12-26T07:16:31.264+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7335204286",
+   "mall": "쿠팡",
+   "title": "아미노바이탈 퍼펙트 에너지 아미노산 5000mg 18개",
+   "price": 26380,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/640e/59917f733aa91b241e1d6651ba41bad76005a639c7dd93060261e54e997b.jpg",
+   "sentAt": "2026-12-26T07:16:30.518+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1466
+   },
+   "link": "https://link.coupang.com/a/jMvTLa5ctg"
+  },
   {
    "uid": "1333932716",
    "mall": "롯데온",
@@ -1648,19 +1661,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gaxA0Ll6xo"
-  },
-  {
-   "uid": "4621561817",
-   "mall": "쿠팡",
-   "title": "KitKat F1 초콜릿 3p, 36g, 3개",
-   "price": 6800,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/43977781-93dc-41b3-ba16-050ecbec39eb14082933304488015757.png",
-   "sentAt": "2026-12-23T08:06:22.298+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 2267
-   },
-   "link": "https://link.coupang.com/a/jg3FJYHA0j"
   }
  ]
 }
