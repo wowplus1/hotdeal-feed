@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T19:00:54.871+09:00",
+ "updated": "2026-12-25T20:57:19.621+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1333932716",
+   "mall": "롯데온",
+   "title": "케라시스 퍼퓸 샴푸/린스 1L*3개 골라담기",
+   "price": 11320,
+   "image": "https://contents.lotteon.com/itemimage/20261221161011/LO/26/88/96/00/08/bndl_img/LO2688960008_1.png",
+   "sentAt": "2026-12-25T20:57:18.852+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3773
+   },
+   "link": "http://app.ac/1jp1Dma33"
+  },
   {
    "uid": "2461771492",
    "mall": "쿠팡",
@@ -1648,32 +1661,6 @@
     "value": 2267
    },
    "link": "https://link.coupang.com/a/jg3FJYHA0j"
-  },
-  {
-   "uid": "2720534836",
-   "mall": "쿠팡",
-   "title": "가나 초콜렛 드링크 190ml 24개",
-   "price": 11120,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/883569564034578-5af7ead2-add7-45ab-bee8-8b681546888d.jpg",
-   "sentAt": "2026-12-23T07:47:02.428+09:00",
-   "saving": 34,
-   "baseline": 16830,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 463
-   },
-   "check": {
-    "market": 16830,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 16830
-    }
-   ],
-   "link": "https://link.coupang.com/a/hgDApQfP0S"
   }
  ]
 }
