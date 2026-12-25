@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T17:04:03.488+09:00",
+ "updated": "2026-12-25T18:11:53.401+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4208119029",
+   "mall": "쿠팡",
+   "title": "투키 USB A-C타입 고속충전케이블 2m 3개입",
+   "price": 6990,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/7ed6/c0872f467baea545289f42a7bd0f305708e9d9cba5914d9a275b0d990d97.jpg",
+   "sentAt": "2026-12-25T18:11:52.632+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 2330
+   },
+   "link": "https://link.coupang.com/a/jLBNWntxYq"
+  },
   {
    "uid": "1006046129",
    "mall": "쿠팡",
@@ -1657,15 +1670,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261221095539/LO/28/34/74/65/66/_2/83/47/46/56/7/LO2834746566_2834746567_1.jpg",
    "sentAt": "2026-12-22T21:21:38.592+09:00",
    "link": "http://app.ac/aEwvYnS73"
-  },
-  {
-   "uid": "9683729571",
-   "mall": "롯데온",
-   "title": "뷰티레스트 스위트. 슈퍼싱글 매트리스",
-   "price": 770130,
-   "image": "https://contents.lotteon.com/itemimage/20260517092734/LO/10/00/94/50/04/_1/00/09/45/00/5/LO1000945004_1000945005_1.jpg",
-   "sentAt": "2026-12-22T20:02:09.495+09:00",
-   "link": "http://app.ac/V3MpffJ43"
   }
  ]
 }
