@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T18:11:53.401+09:00",
+ "updated": "2026-12-25T18:43:00.991+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3547520100",
+   "mall": "토스쇼핑",
+   "title": "임성근의 특 토종순대국, 600g, 7팩",
+   "price": 8900,
+   "image": "https://shopping.toss.im/3b9/live/product/622923719/3b9c53e5-a2d6-44b3-9045-6d9755f87bb8.png",
+   "sentAt": "2026-12-25T18:43:00.399+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1271
+   },
+   "link": "https://toss.shopping/_m/h7QnHVx6"
+  },
   {
    "uid": "4208119029",
    "mall": "쿠팡",
@@ -1661,15 +1674,6 @@
     "value": 5296
    },
    "link": "https://toss.shopping/_m/LLMr3nq"
-  },
-  {
-   "uid": "3696173687",
-   "mall": "롯데온",
-   "title": "산야로 국산 액출 강염 6480kal 원형,사각,팔각 호스버너 부탄 호환 버너 스토브 캠핑 취사",
-   "price": 31920,
-   "image": "https://contents.lotteon.com/itemimage/20261221095539/LO/28/34/74/65/66/_2/83/47/46/56/7/LO2834746566_2834746567_1.jpg",
-   "sentAt": "2026-12-22T21:21:38.592+09:00",
-   "link": "http://app.ac/aEwvYnS73"
   }
  ]
 }
