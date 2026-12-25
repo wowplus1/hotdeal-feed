@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-25T22:57:05.808+09:00",
+ "updated": "2026-12-26T07:31:26.494+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "3947537715",
+   "mall": "쿠팡",
+   "title": "롯데 BIG 크런키 82g 8개",
+   "price": 13600,
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/product/image/vendoritem/2018/10/26/3077880219/6a04248e-84ed-4f81-8498-959b359f788f.jpg",
+   "sentAt": "2026-12-26T07:31:26.494+09:00",
+   "saving": 19,
+   "baseline": 16850,
+   "baselineNote": "최근 한 달 시세 · 200곳",
+   "unit": {
+    "label": "개당",
+    "value": 1700
+   },
+   "check": {
+    "market": 16850,
+    "malls": 200
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 13520
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 200곳",
+     "price": 16850
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 13520
+    },
+    {
+     "m": "26-02",
+     "p": 16250
+    },
+    {
+     "m": "26-03",
+     "p": 15420
+    },
+    {
+     "m": "26-04",
+     "p": 16060
+    },
+    {
+     "m": "26-05",
+     "p": 15530
+    },
+    {
+     "m": "26-06",
+     "p": 16060
+    },
+    {
+     "m": "26-07",
+     "p": 16330
+    },
+    {
+     "m": "26-08",
+     "p": 15330
+    },
+    {
+     "m": "26-09",
+     "p": 16850
+    },
+    {
+     "m": "26-10",
+     "p": 16850
+    },
+    {
+     "m": "26-11",
+     "p": 16850
+    },
+    {
+     "m": "26-12",
+     "p": 16740
+    }
+   ],
+   "link": "https://link.coupang.com/a/jMwYosYkJo",
+   "web": true
+  },
   {
    "uid": "1057903441",
    "mall": "쿠팡",
@@ -10843,25 +10925,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iOtuB1P1mC",
-   "web": true
-  },
-  {
-   "uid": "1723999922",
-   "mall": "지마켓",
-   "title": "루테인지아잔틴 아스타잔틴 미니 30캡슐 3박스",
-   "price": 18900,
-   "image": "https://gdimg.gmarket.co.kr/3704953070/goodsimage",
-   "sentAt": "2026-11-20T00:19:15.638+09:00",
-   "saving": 14,
-   "baseline": 21900,
-   "baselineNote": "다른 곳 최저",
-   "comps": [
-    {
-     "name": "다른 곳 최저",
-     "price": 21900
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=3704953070",
    "web": true
   }
  ]
