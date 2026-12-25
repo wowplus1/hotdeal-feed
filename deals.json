@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T07:16:31.264+09:00",
+ "updated": "2026-12-26T08:05:49.424+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6128627480",
+   "mall": "쿠팡",
+   "title": "너구리 얼큰한맛 120g, 15개",
+   "price": 11310,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/822813285108-2a286a8a-1da8-458a-8419-bad1d3c2d235.png",
+   "sentAt": "2026-12-26T08:05:48.757+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 754
+   },
+   "link": "https://link.coupang.com/a/giNXIF8inQ"
+  },
   {
    "uid": "7335204286",
    "mall": "쿠팡",
@@ -1635,32 +1648,6 @@
     "value": 911
    },
    "link": "https://link.coupang.com/a/hAUOb3tISy"
-  },
-  {
-   "uid": "6085239686",
-   "mall": "쿠팡",
-   "title": "클룹 애사비소다 오리지널, 500ml, 24개",
-   "price": 20610,
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/24599535340050-cb0e951e-5cc4-46ba-94d2-ddfc455ce91b.png",
-   "sentAt": "2026-12-23T08:36:12.815+09:00",
-   "saving": 22,
-   "baseline": 26280,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 859
-   },
-   "check": {
-    "market": 26280,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 26280
-    }
-   ],
-   "link": "https://link.coupang.com/a/gaxA0Ll6xo"
   }
  ]
 }
