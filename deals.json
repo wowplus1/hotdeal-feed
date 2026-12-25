@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T11:02:32.214+09:00",
+ "updated": "2026-12-25T12:02:43.208+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5168528094",
+   "mall": "11번가",
+   "title": "김시월 광천 재래 도시락김 4g, 32봉",
+   "price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8861270840/B.webp?857839546",
+   "sentAt": "2026-12-25T12:02:42.380+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 309
+   },
+   "link": "http://app.ac/OAVX7i513"
+  },
   {
    "uid": "4045158198",
    "mall": "쿠팡",
@@ -1526,15 +1539,6 @@
     "value": 1150
    },
    "link": "https://link.coupang.com/a/jGpOf0sqnk"
-  },
-  {
-   "uid": "3395913186",
-   "mall": "롯데온",
-   "title": "1++등급 한우치마살 300g",
-   "price": 64510,
-   "image": "https://contents.lotteon.com/itemimage/20261207014051/LO/28/32/69/46/41/_2/83/26/94/64/2/LO2832694641_2832694642_1.png",
-   "sentAt": "2026-12-22T14:12:05.647+09:00",
-   "link": "http://app.ac/RqDuko283"
   }
  ]
 }
