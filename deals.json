@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T16:02:39.210+09:00",
+ "updated": "2026-12-25T17:00:37.636+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2228010030",
+   "mall": "쿠팡",
+   "title": "빼빼로 아몬드, 132g, 1개",
+   "price": 3770,
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/344467681487377-1a8f49cc-7029-4c54-9535-53ae261704b2.jpg",
+   "sentAt": "2026-12-25T17:00:31.236+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 2856
+   },
+   "link": "https://link.coupang.com/a/jLwJzpuNb2"
+  },
   {
    "uid": "1930238860",
    "mall": "쿠팡",
@@ -1581,19 +1594,6 @@
    "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/12/08/16/2/a2fe3701-5983-4f26-a720-0be1d35170f5.jpg",
    "sentAt": "2026-12-22T19:22:03.661+09:00",
    "link": "https://link.coupang.com/a/jGH5PCxxyT"
-  },
-  {
-   "uid": "7021709735",
-   "mall": "롯데온",
-   "title": "신세계푸드 올반 바짝 오리 고추장 불고기 2kg 대용량 가성비",
-   "price": 15900,
-   "image": "https://contents.lotteon.com/itemimage/20261211170229/LO/28/36/89/30/81/_2/83/68/93/08/2/LO2836893081_2836893082_1.jpg",
-   "sentAt": "2026-12-22T18:06:43.135+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 795
-   },
-   "link": "http://app.ac/dqDTi2283"
   }
  ]
 }
