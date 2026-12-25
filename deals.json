@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-25T12:51:25.321+09:00",
+ "updated": "2026-12-25T13:45:40.001+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7761065385",
+   "mall": "쿠팡",
+   "title": "차량용 에어락 스냅 360 무한진공흡착 핸드폰 거치대",
+   "price": 5800,
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/50c2/418b8b4efbb7e0a2c879240a70f1d4bb33635e68abd0edcfb43d9b1fb910.png",
+   "sentAt": "2026-12-25T13:45:39.213+09:00",
+   "link": "https://link.coupang.com/a/jLiNFddoWW"
+  },
   {
    "uid": "3974176721",
    "mall": "쿠팡",
@@ -1598,15 +1607,6 @@
     }
    ],
    "link": "http://app.ac/kqneb0203"
-  },
-  {
-   "uid": "9061295466",
-   "mall": "롯데온",
-   "title": "퓨어 핑크솔트 치약 핑크마일드민트향 120g*12개 + 미니잇몸치약 50g 증정",
-   "price": 10800,
-   "image": "https://contents.lotteon.com/itemimage/20251231113319/LO/25/92/35/96/36/_2/59/23/59/63/7/LO2592359636_2592359637_1.png",
-   "sentAt": "2026-12-22T16:02:21.386+09:00",
-   "link": "http://app.ac/1tnHxZM13"
   }
  ]
 }
