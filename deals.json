@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T15:21:29.227+09:00",
+ "updated": "2026-12-25T16:02:39.210+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1930238860",
+   "mall": "쿠팡",
+   "title": "씨그램 레몬 무라벨, 350ml, 24개",
+   "price": 10010,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/33455254882561-69061bdf-a29e-415b-84ca-43765250d974.jpg",
+   "sentAt": "2026-12-25T16:02:38.597+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 417
+   },
+   "link": "https://link.coupang.com/a/hgURMD1Aom"
+  },
   {
    "uid": "2299461147",
    "mall": "롯데온",
@@ -1581,19 +1594,6 @@
     "value": 795
    },
    "link": "http://app.ac/dqDTi2283"
-  },
-  {
-   "uid": "9630269201",
-   "mall": "쿠팡",
-   "title": "고당도 타이벡 제주감귤 10kg",
-   "price": 13800,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/8b81/f12d68b8dfd98a8d277497d6b6e1d690f68cabc6bf7c21a7eeea4e4228fd.png",
-   "sentAt": "2026-12-22T17:42:00.463+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 138
-   },
-   "link": "https://link.coupang.com/a/jGAWFLQdCm"
   }
  ]
 }
