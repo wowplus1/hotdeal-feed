@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T13:45:40.001+09:00",
+ "updated": "2026-12-25T14:02:08.229+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8686587273",
+   "mall": "쿠팡",
+   "title": "코카콜라 제로, 300ml, 24개",
+   "price": 15680,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/product/image/vendoritem/2019/06/03/3000416704/818c5e56-e17a-4e86-a1ab-e2e0c266b76a.jpg",
+   "sentAt": "2026-12-25T14:02:07.634+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 653
+   },
+   "link": "https://link.coupang.com/a/gv1vNp8Btk"
+  },
   {
    "uid": "7761065385",
    "mall": "쿠팡",
@@ -1585,28 +1598,6 @@
     "value": 1007
    },
    "link": "https://link.coupang.com/a/jGx1BdQPT2"
-  },
-  {
-   "uid": "7076986041",
-   "mall": "11번가",
-   "title": "코카콜라 제로, 190ml, 30개 + 스프라이트 제로, 190ml, 30개",
-   "price": 19170,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8131887174/B.webp?246685483",
-   "sentAt": "2026-12-22T16:08:11.710+09:00",
-   "saving": 31,
-   "baseline": 27900,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "check": {
-    "market": 27900,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 27900
-    }
-   ],
-   "link": "http://app.ac/kqneb0203"
   }
  ]
 }
