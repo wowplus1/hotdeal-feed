@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T09:46:45.523+09:00",
+ "updated": "2026-12-25T22:57:05.808+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "1057903441",
+   "mall": "쿠팡",
+   "title": "초코송이 말차맛, 144g, 3개",
+   "price": 3750,
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1657fedb-c8b2-45d2-8337-eb56f2121d5910136297069402521658.png",
+   "sentAt": "2026-12-25T22:57:05.808+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1250
+   },
+   "link": "https://link.coupang.com/a/jLWa7T2sCW",
+   "web": true
+  },
   {
    "uid": "7946081781",
    "mall": "쿠팡",
@@ -10848,29 +10862,6 @@
     }
    ],
    "link": "https://ad0981.kr/link/2463553347?gmarket2=3704953070",
-   "web": true
-  },
-  {
-   "uid": "8931638765",
-   "mall": "쿠팡",
-   "title": "하인즈 리듀스드 슈가 토마토 케찹 369g 1개",
-   "price": 3130,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/a337/bc12eb77a94ef4aff632c19e7605ae4b00b78226b33b248af61aa77ee2fa.jpg",
-   "sentAt": "2026-11-20T00:13:49.839+09:00",
-   "saving": 30,
-   "baseline": 4450,
-   "baselineNote": "판매글 6곳 최저가",
-   "unit": {
-    "label": "100g당",
-    "value": 848
-   },
-   "comps": [
-    {
-     "name": "판매글 6곳 최저가",
-     "price": 4450
-    }
-   ],
-   "link": "https://link.coupang.com/a/iOg3Db4Jem",
    "web": true
   }
  ]
