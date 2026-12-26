@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T17:08:30.214+09:00",
+ "updated": "2026-12-26T17:52:17.722+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5347677116",
+   "mall": "쿠팡",
+   "title": "롯데웰푸드 야채 크래커 과자 83g 6개",
+   "price": 4910,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/32012835851761-fd022697-1d80-43db-8f04-51663229ee77.jpg",
+   "sentAt": "2026-12-26T17:52:16.801+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 818
+   },
+   "link": "https://link.coupang.com/a/jNfhvQrVoO"
+  },
   {
    "uid": "3341079352",
    "mall": "롯데온",
@@ -1351,87 +1364,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261223112424/LO/28/41/84/89/96/_2/84/18/48/99/7/LO2841848996_2841848997_1.jpg",
    "sentAt": "2026-12-23T18:07:43.351+09:00",
    "link": "http://app.ac/OEwx2AS03"
-  },
-  {
-   "uid": "2783705535",
-   "mall": "쿠팡",
-   "title": "유한락스 후로랄, 1L, 3개",
-   "price": 6880,
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/71715429259323-db04ebf6-f966-49d6-ba49-a4eb333d0208.jpg",
-   "sentAt": "2026-12-23T17:43:30.908+09:00",
-   "saving": 24,
-   "baseline": 9110,
-   "baselineNote": "최근 한 달 시세 · 82곳",
-   "unit": {
-    "label": "개당",
-    "value": 2293
-   },
-   "check": {
-    "market": 9110,
-    "malls": 82
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 7770
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 82곳",
-     "price": 9110
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 8460
-    },
-    {
-     "m": "26-02",
-     "p": 8460
-    },
-    {
-     "m": "26-03",
-     "p": 8450
-    },
-    {
-     "m": "26-04",
-     "p": 8460
-    },
-    {
-     "m": "26-05",
-     "p": 8450
-    },
-    {
-     "m": "26-06",
-     "p": 8450
-    },
-    {
-     "m": "26-07",
-     "p": 7770
-    },
-    {
-     "m": "26-08",
-     "p": 7770
-    },
-    {
-     "m": "26-09",
-     "p": 8830
-    },
-    {
-     "m": "26-10",
-     "p": 8960
-    },
-    {
-     "m": "26-11",
-     "p": 8750
-    },
-    {
-     "m": "26-12",
-     "p": 8930
-    }
-   ],
-   "link": "https://link.coupang.com/a/jH4lJOWhJk"
   }
  ]
 }
