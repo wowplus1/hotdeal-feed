@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-26T10:17:44.830+09:00",
+ "updated": "2026-12-26T22:05:39.398+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "2755926702",
+   "mall": "11번가",
+   "title": "송병장 핫팩 150G 30개",
+   "price": 11900,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/6/8/3/2/8/9/aFdpd/9779683289_B.webp",
+   "sentAt": "2026-12-26T22:05:39.398+09:00",
+   "saving": 31,
+   "baseline": 17200,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 397
+   },
+   "check": {
+    "market": 17200,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 17200
+    }
+   ],
+   "link": "http://app.ac/ljp6P4a23",
+   "web": true
+  },
   {
    "uid": "4973269101",
    "mall": "11번가",
@@ -5648,33 +5675,6 @@
     }
    ],
    "link": "https://item.gmarket.co.kr/Item?goodscode=4578310196",
-   "web": true
-  },
-  {
-   "uid": "2755926702",
-   "mall": "11번가",
-   "title": "송병장 핫팩 150G 30개",
-   "price": 12900,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/6/8/3/2/8/9/aFdpd/9779683289_B.webp",
-   "sentAt": "2026-11-30T22:31:40.016+09:00",
-   "saving": 32,
-   "baseline": 18900,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 430
-   },
-   "check": {
-    "market": 18900,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 18900
-    }
-   ],
-   "link": "http://app.ac/ljp6P4a23",
    "web": true
   },
   {
