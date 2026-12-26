@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T15:11:46.079+09:00",
+ "updated": "2026-12-26T15:21:03.510+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6757040873",
+   "mall": "쿠팡",
+   "title": "클룹 스프린트 에반게리온 에너지드링크 레몬부스트 제로, 500ml, 24개",
+   "price": 18610,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/09/23/17/1/53d4ca62-7b16-4c27-8c55-4d252b0ce2ff.png",
+   "sentAt": "2026-12-26T15:21:02.935+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 775
+   },
+   "link": "https://link.coupang.com/a/jM4vsn8B0m"
+  },
   {
    "uid": "9357836279",
    "mall": "쿠팡",
@@ -1487,19 +1500,6 @@
    "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/188813084682115-919f7214-ade0-49cb-980a-01030dc58101.jpg",
    "sentAt": "2026-12-23T17:08:56.105+09:00",
    "link": "https://link.coupang.com/a/jIdvAfbCGi"
-  },
-  {
-   "uid": "8155444057",
-   "mall": "쿠팡",
-   "title": "가나 초코바 아몬드, 43g, 15개",
-   "price": 9270,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/103523709115381-8350735a-2ea0-4b17-aa45-562be7e6763c.png",
-   "sentAt": "2026-12-23T16:01:31.114+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 618
-   },
-   "link": "https://link.coupang.com/a/jH8HOjXU96"
   }
  ]
 }
