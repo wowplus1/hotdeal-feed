@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T12:03:41.704+09:00",
+ "updated": "2026-12-26T13:03:46.646+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6592800471",
+   "mall": "쿠팡",
+   "title": "이금기 저당굴소스 290g 3,640원",
+   "price": 3640,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/23776213472868-e4d69bb2-e62d-4501-b6d4-8c82943a014f.jpg",
+   "sentAt": "2026-12-26T13:03:45.888+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1255
+   },
+   "link": "https://link.coupang.com/a/jMUG6aY55E"
+  },
   {
    "uid": "5019738075",
    "mall": "쿠팡",
@@ -1614,19 +1627,6 @@
     "value": 512
    },
    "link": "https://link.coupang.com/a/gREPNUExMG"
-  },
-  {
-   "uid": "9700395591",
-   "mall": "롯데온",
-   "title": "딜크릿 육즙가득한 쟌슨빌 빅 핫도그 115g 15팩",
-   "price": 21580,
-   "image": "https://contents.lotteon.com/itemimage/20261128095017/LO/26/00/98/69/57/_2/60/09/86/95/8/LO2600986957_2600986958_1.jpg",
-   "sentAt": "2026-12-23T13:02:07.083+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1439
-   },
-   "link": "http://app.ac/dAV6h7583"
   }
  ]
 }
