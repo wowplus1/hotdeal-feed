@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-26T14:07:17.475+09:00",
+ "updated": "2026-12-26T15:03:29.508+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6475325901",
+   "mall": "쿠팡",
+   "title": "서울우유 치즈 치즈큐빅 플레인, 5.8g, 15개입, 2개 5,380원",
+   "price": 5380,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/75096034-d08b-4aeb-b3b8-87fd81104a92151609571324712633.png",
+   "sentAt": "2026-12-26T15:03:28.787+09:00",
+   "link": "https://link.coupang.com/a/jM3gORTNeK"
+  },
   {
    "uid": "8710469500",
    "mall": "쿠팡",
@@ -1559,83 +1568,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jH6VmCvfJA"
-  },
-  {
-   "uid": "3264061436",
-   "mall": "쿠팡",
-   "title": "웅진 애사비 오리지널, 500ml, 24개",
-   "price": 13960,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/07/11/3/6eef9d7e-f9fc-40ea-883b-60ffd2ececdd.jpg",
-   "sentAt": "2026-12-23T15:00:45.876+09:00",
-   "saving": 23,
-   "baseline": 18100,
-   "baselineNote": "최근 한 달 시세 · 172곳",
-   "unit": {
-    "label": "개당",
-    "value": 582
-   },
-   "check": {
-    "market": 18100,
-    "malls": 172
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 14000
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 172곳",
-     "price": 18100
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-02",
-     "p": 19900
-    },
-    {
-     "m": "26-03",
-     "p": 19900
-    },
-    {
-     "m": "26-04",
-     "p": 19140
-    },
-    {
-     "m": "26-05",
-     "p": 18920
-    },
-    {
-     "m": "26-06",
-     "p": 19460
-    },
-    {
-     "m": "26-07",
-     "p": 19900
-    },
-    {
-     "m": "26-08",
-     "p": 14000
-    },
-    {
-     "m": "26-09",
-     "p": 17580
-    },
-    {
-     "m": "26-10",
-     "p": 17700
-    },
-    {
-     "m": "26-11",
-     "p": 17900
-    },
-    {
-     "m": "26-12",
-     "p": 15470
-    }
-   ],
-   "link": "https://link.coupang.com/a/jH4mfeax1U"
   }
  ]
 }
