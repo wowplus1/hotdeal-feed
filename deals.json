@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-27T07:56:05.998+09:00",
+ "updated": "2026-12-27T08:07:11.000+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8000262050",
+   "mall": "쿠팡",
+   "title": "헤드앤숄더 오일 컨트롤 샴푸 400ml 2개 33,890원",
+   "price": 33890,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/cc5a/671157e3d168b949c89dd997c386c2379cb6272ce0881dc8230abec04e15.jpg",
+   "sentAt": "2026-12-27T08:07:10.405+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 16945
+   },
+   "link": "https://link.coupang.com/a/jOenkBm500"
+  },
   {
    "uid": "4762211083",
    "mall": "쿠팡",
@@ -1591,19 +1604,6 @@
     "value": 183
    },
    "link": "https://toss.shopping/_m/rDqPAuJi"
-  },
-  {
-   "uid": "8313259477",
-   "mall": "쿠팡",
-   "title": "오리온 무뚝뚝 감자칩 통후추소금맛, 106g, 4개",
-   "price": 7380,
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/187954619248532-615e5f1b-759b-4e86-ae92-d5f2bb40e762.jpg",
-   "sentAt": "2026-12-24T09:30:56.089+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1845
-   },
-   "link": "https://link.coupang.com/a/jJlFNZ80VE"
   }
  ]
 }
