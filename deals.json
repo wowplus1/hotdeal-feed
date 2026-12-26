@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T15:03:29.508+09:00",
+ "updated": "2026-12-26T15:11:46.079+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9357836279",
+   "mall": "쿠팡",
+   "title": "부르봉 알포트 미니 초코 리치 밀크 55g, 10개",
+   "price": 13790,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/6260/0cad177731d2615f50d97537f3ce226aebfb1aec6891ba96266740eb7b69.jpg",
+   "sentAt": "2026-12-26T15:11:45.391+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1379
+   },
+   "link": "https://link.coupang.com/a/jM3Rf3gwhw"
+  },
   {
    "uid": "6475325901",
    "mall": "쿠팡",
@@ -1487,87 +1500,6 @@
     "value": 618
    },
    "link": "https://link.coupang.com/a/jH8HOjXU96"
-  },
-  {
-   "uid": "5690274801",
-   "mall": "쿠팡",
-   "title": "헤드앤숄더 쿨 멘솔 샴푸 대용량, 1.2L, 2개",
-   "price": 16170,
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/168510587914510-9764639c-2502-4489-974f-dbec72d9a40b.jpg",
-   "sentAt": "2026-12-23T15:36:38.991+09:00",
-   "saving": 44,
-   "baseline": 29100,
-   "baselineNote": "22곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 8085
-   },
-   "check": {
-    "market": 29100,
-    "malls": 22
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 23090
-   },
-   "comps": [
-    {
-     "name": "22곳 중 최저",
-     "price": 29100
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 29250
-    },
-    {
-     "m": "26-02",
-     "p": 32460
-    },
-    {
-     "m": "26-03",
-     "p": 31150
-    },
-    {
-     "m": "26-04",
-     "p": 27930
-    },
-    {
-     "m": "26-05",
-     "p": 28990
-    },
-    {
-     "m": "26-06",
-     "p": 30500
-    },
-    {
-     "m": "26-07",
-     "p": 27360
-    },
-    {
-     "m": "26-08",
-     "p": 28800
-    },
-    {
-     "m": "26-09",
-     "p": 23090
-    },
-    {
-     "m": "26-10",
-     "p": 28590
-    },
-    {
-     "m": "26-11",
-     "p": 26880
-    },
-    {
-     "m": "26-12",
-     "p": 28260
-    }
-   ],
-   "link": "https://link.coupang.com/a/jH6VmCvfJA"
   }
  ]
 }
