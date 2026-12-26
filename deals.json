@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-26T17:56:26.670+09:00",
+ "updated": "2026-12-26T18:03:37.928+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9320009548",
+   "mall": "토스쇼핑",
+   "title": "쉐푸드 등심통돈까스, 300g, 2개",
+   "price": 7950,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/ZjJiZmZk/TG5admpabnQxS3Z0RVRaa0pqMzFEK2pVd0thcFFXNE5sYlJRcmVvR0sxST0.png",
+   "sentAt": "2026-12-26T18:03:37.325+09:00",
+   "saving": 50,
+   "baseline": 16050,
+   "baselineNote": "최근 한 달 시세 · 68곳",
+   "unit": {
+    "label": "개당",
+    "value": 3975
+   },
+   "check": {
+    "market": 16050,
+    "malls": 68
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 15420
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 68곳",
+     "price": 16050
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 15560
+    },
+    {
+     "m": "26-02",
+     "p": 15420
+    },
+    {
+     "m": "26-03",
+     "p": 15420
+    },
+    {
+     "m": "26-04",
+     "p": 15420
+    },
+    {
+     "m": "26-05",
+     "p": 15520
+    },
+    {
+     "m": "26-06",
+     "p": 15520
+    },
+    {
+     "m": "26-07",
+     "p": 16430
+    },
+    {
+     "m": "26-08",
+     "p": 16620
+    },
+    {
+     "m": "26-09",
+     "p": 20410
+    },
+    {
+     "m": "26-10",
+     "p": 19450
+    },
+    {
+     "m": "26-11",
+     "p": 15690
+    },
+    {
+     "m": "26-12",
+     "p": 16050
+    }
+   ],
+   "link": "https://toss.shopping/_m/pPR8FSYB"
+  },
   {
    "uid": "2162550686",
    "mall": "토스쇼핑",
@@ -1423,19 +1504,6 @@
     "value": 544
    },
    "link": "https://link.coupang.com/a/ikWYiSbb40"
-  },
-  {
-   "uid": "8149085931",
-   "mall": "롯데온",
-   "title": "한돈한우 육즙가득 직화 함박스테이크 1kg",
-   "price": 8940,
-   "image": "https://contents.lotteon.com/itemimage/20261217154424/LO/28/41/13/65/10/_2/84/11/36/51/1/LO2841136510_2841136511_1.jpg",
-   "sentAt": "2026-12-23T18:14:07.707+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 894
-   },
-   "link": "http://app.ac/Ptny9IM13"
   }
  ]
 }
