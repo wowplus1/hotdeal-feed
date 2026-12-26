@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-26T11:08:00.041+09:00",
+ "updated": "2026-12-26T12:03:41.704+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5019738075",
+   "mall": "쿠팡",
+   "title": "산리오캐릭터즈 케이스 문구세트 단체선물 8,500원",
+   "price": 8500,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/f0888f12-44e1-4770-a46f-8b4fd7f0f3e42591653052919399528.png",
+   "sentAt": "2026-12-26T12:03:40.789+09:00",
+   "link": "https://link.coupang.com/a/jMQpCXDCUe"
+  },
   {
    "uid": "3096413281",
    "mall": "토스쇼핑",
@@ -1618,19 +1627,6 @@
     "value": 1439
    },
    "link": "http://app.ac/dAV6h7583"
-  },
-  {
-   "uid": "8482886879",
-   "mall": "쿠팡",
-   "title": "오뚜기 가뿐한끼 닭가슴살 짜장 130G, 130g, 3개",
-   "price": 2850,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/9097779844332-e9eb440a-5a01-4662-84ea-249d00a615bc.jpg",
-   "sentAt": "2026-12-23T12:00:47.541+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 950
-   },
-   "link": "https://link.coupang.com/a/jHRuh7R3e0"
   }
  ]
 }
