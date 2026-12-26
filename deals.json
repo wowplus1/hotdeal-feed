@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T21:04:06.820+09:00",
+ "updated": "2026-12-27T07:56:05.998+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4762211083",
+   "mall": "쿠팡",
+   "title": "트윅스 미니스 초코바, 990g, 1개",
+   "price": 12170,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/db5c/2ec808d0b533e260ac33f57790282845a32ecb674d3f073f1d3bf08397c0.jpg",
+   "sentAt": "2026-12-27T07:56:05.123+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1229
+   },
+   "link": "https://link.coupang.com/a/gum8lEw6QC"
+  },
   {
    "uid": "3641525827",
    "mall": "토스쇼핑",
@@ -1591,19 +1604,6 @@
     "value": 1845
    },
    "link": "https://link.coupang.com/a/jJlFNZ80VE"
-  },
-  {
-   "uid": "6112447738",
-   "mall": "쿠팡",
-   "title": "코카콜라 오리지널, 900ml 6개",
-   "price": 7560,
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/07/06/11/3/945ca35c-8ef0-4c9a-9256-b4c57ede68e8.jpg",
-   "sentAt": "2026-12-24T08:07:50.230+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1260
-   },
-   "link": "https://link.coupang.com/a/iANCORGFY4"
   }
  ]
 }
