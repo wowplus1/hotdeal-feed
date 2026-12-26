@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-26T13:03:46.646+09:00",
+ "updated": "2026-12-26T14:07:17.475+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8710469500",
+   "mall": "쿠팡",
+   "title": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
+   "price": 12850,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/06/17/7/b75be1ba-0722-4d0c-8e54-107726b2b39a.png",
+   "sentAt": "2026-12-26T14:07:16.723+09:00",
+   "saving": 33,
+   "baseline": 19260,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 19260,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 19260
+    }
+   ],
+   "link": "https://link.coupang.com/a/jMZcWjkTeu"
+  },
   {
    "uid": "6592800471",
    "mall": "쿠팡",
@@ -1614,19 +1636,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jH4mfeax1U"
-  },
-  {
-   "uid": "3421563148",
-   "mall": "쿠팡",
-   "title": "하늘보리 유기농 차, 200ml, 24개",
-   "price": 12280,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/5bbd/1c9f1af1645431da7a4c64308f1e1ec9b74746dee8965880421d1065c0a4.jpg",
-   "sentAt": "2026-12-23T14:03:46.345+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 512
-   },
-   "link": "https://link.coupang.com/a/gREPNUExMG"
   }
  ]
 }
