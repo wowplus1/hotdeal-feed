@@ -1,7 +1,80 @@
 {
- "updated": "2026-12-26T20:03:40.799+09:00",
+ "updated": "2026-12-26T20:22:29.382+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1040104258",
+   "mall": "토스쇼핑",
+   "title": "용궁에서 온 붕어빵, 팥앙금, 1050g",
+   "price": 6940,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/NzQzNTdi/QUxwczRNT01GN0U0TjBma1RNMXptWnJIWTNac2hjbnFHN0l6WnMwWWpNMlI.png",
+   "sentAt": "2026-12-26T20:22:28.651+09:00",
+   "saving": 44,
+   "baseline": 12500,
+   "baselineNote": "66곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 661
+   },
+   "check": {
+    "market": 12500,
+    "malls": 66
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 7690
+   },
+   "comps": [
+    {
+     "name": "66곳 중 최저",
+     "price": 12500
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-03",
+     "p": 7690
+    },
+    {
+     "m": "26-04",
+     "p": 8190
+    },
+    {
+     "m": "26-05",
+     "p": 7920
+    },
+    {
+     "m": "26-06",
+     "p": 8410
+    },
+    {
+     "m": "26-07",
+     "p": 7920
+    },
+    {
+     "m": "26-08",
+     "p": 7920
+    },
+    {
+     "m": "26-09",
+     "p": 11170
+    },
+    {
+     "m": "26-10",
+     "p": 10140
+    },
+    {
+     "m": "26-11",
+     "p": 11040
+    },
+    {
+     "m": "26-12",
+     "p": 12150
+    }
+   ],
+   "link": "https://toss.shopping/_m/Nxt9B80d"
+  },
   {
    "uid": "2003942666",
    "mall": "롯데온",
@@ -1487,19 +1560,6 @@
     "value": 655
    },
    "link": "https://link.coupang.com/a/gukWJicvFA"
-  },
-  {
-   "uid": "1292303870",
-   "mall": "토스쇼핑",
-   "title": "경북 부사사과, 13brix 내외, 5kg, 1박스",
-   "price": 8340,
-   "image": "https://shopping.toss.im/live/temp/2026-11-15/730315fc-b8d1-4ec4-8e57-47517a2df9a6.png",
-   "sentAt": "2026-12-23T21:13:59.458+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 167
-   },
-   "link": "https://toss.shopping/_m/RWxH0fPA"
   }
  ]
 }
