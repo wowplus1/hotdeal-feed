@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T09:01:52.124+09:00",
+ "updated": "2026-12-26T10:01:26.308+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6386560166",
+   "mall": "롯데온",
+   "title": "원양산 통오징어 손질오징어 급냉 2미 270g x5팩",
+   "price": 18940,
+   "image": "https://contents.lotteon.com/itemimage/20261129224544/LO/26/35/36/46/27/_2/63/53/64/63/2/LO2635364627_2635364632_1.png",
+   "sentAt": "2026-12-26T10:01:25.483+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3788
+   },
+   "link": "http://app.ac/T3CIv2J63"
+  },
   {
    "uid": "7019954155",
    "mall": "토스쇼핑",
@@ -1686,32 +1699,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/g3dOmiuiPs"
-  },
-  {
-   "uid": "4982963777",
-   "mall": "토스쇼핑",
-   "title": "최씨네 소고기 모듬 한판세트, 1.1kg, 1세트",
-   "price": 24890,
-   "image": "https://shopping.toss.im/live/temp/2026-11-19/84c9e8c1-d325-40ef-af3e-507171cfc100.png",
-   "sentAt": "2026-12-23T11:11:48.403+09:00",
-   "saving": 22,
-   "baseline": 31780,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 2263
-   },
-   "check": {
-    "market": 31780,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 31780
-    }
-   ],
-   "link": "https://toss.shopping/_m/7Qwnazig"
   }
  ]
 }
