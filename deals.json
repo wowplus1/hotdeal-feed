@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-26T19:02:09.540+09:00",
+ "updated": "2026-12-26T20:03:40.799+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2003942666",
+   "mall": "롯데온",
+   "title": "26F/W 신상 남여 가볍고 따뜻한 하이로프트 플리스 자켓 7M76164 7M86164 : 롯데백화점",
+   "price": 34650,
+   "image": "https://contents.lotteon.com/itemimage/20261215130421/LE/12/22/95/51/03/_1/33/96/13/20/9/LE1222955103_1339613209_1.jpg",
+   "sentAt": "2026-12-26T20:03:40.022+09:00",
+   "link": "http://app.ac/hqDJyx273"
+  },
   {
    "uid": "1700712219",
    "mall": "롯데온",
@@ -1491,15 +1500,6 @@
     "value": 167
    },
    "link": "https://toss.shopping/_m/RWxH0fPA"
-  },
-  {
-   "uid": "5005262855",
-   "mall": "롯데온",
-   "title": "모루이 PD PPS 65W 보조배터리 MT-65 20000mAh",
-   "price": 28910,
-   "image": "https://contents.lotteon.com/itemimage/20261221105212/LO/26/41/32/94/22/_2/64/13/29/42/3/LO2641329422_2641329423_2.png",
-   "sentAt": "2026-12-23T20:19:19.912+09:00",
-   "link": "http://app.ac/pqDO1r213"
   }
  ]
 }
