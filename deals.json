@@ -1,7 +1,64 @@
 {
- "updated": "2026-12-26T20:22:29.382+09:00",
+ "updated": "2026-12-26T21:04:06.820+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3641525827",
+   "mall": "토스쇼핑",
+   "title": "오마뎅 진짜 부산떡볶이, 352g, 5개",
+   "price": 11000,
+   "image": "https://shopping.toss.im/live/temp/2026-12-03/8f5e7182-f838-4d9a-842f-c68960ef326b.jpeg",
+   "sentAt": "2026-12-26T21:04:06.036+09:00",
+   "saving": 31,
+   "baseline": 15910,
+   "baselineNote": "195곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2200
+   },
+   "check": {
+    "market": 15910,
+    "malls": 195
+   },
+   "hist": {
+    "months": 3,
+    "cheaper": true,
+    "low": 15010
+   },
+   "comps": [
+    {
+     "name": "195곳 중 최저",
+     "price": 15910
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-07",
+     "p": 16260
+    },
+    {
+     "m": "26-08",
+     "p": 15530
+    },
+    {
+     "m": "26-09",
+     "p": 15530
+    },
+    {
+     "m": "26-10",
+     "p": 15190
+    },
+    {
+     "m": "26-11",
+     "p": 15010
+    },
+    {
+     "m": "26-12",
+     "p": 15190
+    }
+   ],
+   "link": "https://toss.shopping/_m/fuaUpdsk"
+  },
   {
    "uid": "1040104258",
    "mall": "토스쇼핑",
@@ -1547,19 +1604,6 @@
     "value": 1260
    },
    "link": "https://link.coupang.com/a/iANCORGFY4"
-  },
-  {
-   "uid": "2790871906",
-   "mall": "쿠팡",
-   "title": "고래밥 볶음양념맛, 46g, 4개",
-   "price": 2620,
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/20d8/e8eb76cee82eafe2081ef6b89f80c18dff21f8dee1ad28997e0954e1fb41.jpg",
-   "sentAt": "2026-12-23T21:47:06.371+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 655
-   },
-   "link": "https://link.coupang.com/a/gukWJicvFA"
   }
  ]
 }
