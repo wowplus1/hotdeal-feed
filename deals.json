@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-26T18:03:37.928+09:00",
+ "updated": "2026-12-26T19:02:09.540+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1700712219",
+   "mall": "롯데온",
+   "title": "Black Loose Fit Cotton Setup Pants C9PAW25621BKX",
+   "price": 48980,
+   "image": "https://contents.lotteon.com/itemimage/20251110104518/LO/25/53/50/51/28/_2/55/35/05/12/9/LO2553505128_2553505129_1.jpg",
+   "sentAt": "2026-12-26T19:02:08.836+09:00",
+   "link": "http://app.ac/9EwzNUS73"
+  },
   {
    "uid": "9320009548",
    "mall": "토스쇼핑",
@@ -1491,19 +1500,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261221105212/LO/26/41/32/94/22/_2/64/13/29/42/3/LO2641329422_2641329423_2.png",
    "sentAt": "2026-12-23T20:19:19.912+09:00",
    "link": "http://app.ac/pqDO1r213"
-  },
-  {
-   "uid": "7485360797",
-   "mall": "쿠팡",
-   "title": "환타 파인애플 오리지널, 350ml, 24개",
-   "price": 13060,
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/125068738929061-1de809b1-a9b8-4051-8c68-c18d12657386.jpg",
-   "sentAt": "2026-12-23T19:00:41.278+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 544
-   },
-   "link": "https://link.coupang.com/a/ikWYiSbb40"
   }
  ]
 }
