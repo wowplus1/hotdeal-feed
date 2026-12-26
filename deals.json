@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T15:21:03.510+09:00",
+ "updated": "2026-12-26T16:12:10.311+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5582319710",
+   "mall": "토스쇼핑",
+   "title": "잔망루피 미니약과도넛 황치즈, 400g, 1개",
+   "price": 10800,
+   "image": "https://shopping.toss.im/live/temp/2026-09-16/7871ff85-6459-40dc-88e2-57244ae45947.jpeg",
+   "sentAt": "2026-12-26T16:12:09.534+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 2700
+   },
+   "link": "https://toss.shopping/_m/fUIv2vIe"
+  },
   {
    "uid": "6757040873",
    "mall": "쿠팡",
@@ -1491,15 +1504,6 @@
     }
    ],
    "link": "https://toss.im/_m/HTIN3uQt"
-  },
-  {
-   "uid": "1618991402",
-   "mall": "쿠팡",
-   "title": "프롬유 샤워핸들 39,800원",
-   "price": 39800,
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/188813084682115-919f7214-ade0-49cb-980a-01030dc58101.jpg",
-   "sentAt": "2026-12-23T17:08:56.105+09:00",
-   "link": "https://link.coupang.com/a/jIdvAfbCGi"
   }
  ]
 }
