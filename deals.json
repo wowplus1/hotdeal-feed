@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-26T08:11:01.212+09:00",
+ "updated": "2026-12-26T09:01:52.124+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7019954155",
+   "mall": "토스쇼핑",
+   "title": "블라우풍트 아동 청력보호 LED 블루투스 6.0 키즈 헤드폰, BLP-BH551, 아이보리, 1개",
+   "price": 18140,
+   "image": "https://shopping.toss.im/live/taca/ai/MDg4NGVk/VFFmK1d5NlgyMm4wV3ZlbDRLMnUwd0RZMVdxLzRmdTArZ1ovOWdGZXYwaz0.png",
+   "sentAt": "2026-12-26T09:01:51.041+09:00",
+   "link": "https://toss.shopping/_m/dcLQQQEm"
+  },
   {
    "uid": "1977677262",
    "mall": "쿠팡",
@@ -1703,19 +1712,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/7Qwnazig"
-  },
-  {
-   "uid": "3444182849",
-   "mall": "롯데온",
-   "title": "1등급 한돈 찌개용 모듬 고기 냉장 1kg x 2팩",
-   "price": 14550,
-   "image": "https://contents.lotteon.com/itemimage/20261222173913/LO/24/41/76/23/43/_2/44/17/62/34/5/LO2441762343_2441762345_2.jpg",
-   "sentAt": "2026-12-23T11:02:20.672+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 7275
-   },
-   "link": "http://app.ac/u3Cv8LJ63"
   }
  ]
 }
