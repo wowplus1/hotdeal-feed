@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-27T21:23:45.145+09:00",
+ "updated": "2026-12-28T07:13:04.769+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3411758459",
+   "mall": "쿠팡",
+   "title": "나랑드사이다 제로 파인애플, 245ml, 30개",
+   "price": 10950,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/114987458150827-8083bb1e-fe8f-4872-9211-05523085061e.jpg",
+   "sentAt": "2026-12-28T07:13:03.994+09:00",
+   "saving": 24,
+   "baseline": 14420,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 365
+   },
+   "check": {
+    "market": 14420,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 14420
+    }
+   ],
+   "link": "https://link.coupang.com/a/ghbC8coQxw"
+  },
   {
    "uid": "6929094328",
    "mall": "롯데온",
@@ -1364,87 +1390,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261217123417/LE/12/23/07/17/43/_1/34/02/73/80/7/LE1223071743_1340273807_1.jpg",
    "sentAt": "2026-12-24T21:56:50.593+09:00",
    "link": "http://app.ac/T3Cxr4J43"
-  },
-  {
-   "uid": "5926034357",
-   "mall": "쿠팡",
-   "title": "오뚜기 오즈키친 참치마요 주먹밥 , 500g, 2개 9,980원",
-   "price": 9980,
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/21319371343900-a35f7b50-fd0f-4630-93f0-d5533141b97f.jpg",
-   "sentAt": "2026-12-24T20:09:06.994+09:00",
-   "saving": 36,
-   "baseline": 15590,
-   "baselineNote": "최근 한 달 시세 · 119곳",
-   "unit": {
-    "label": "개당",
-    "value": 4990
-   },
-   "check": {
-    "market": 15590,
-    "malls": 119
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 15590
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 119곳",
-     "price": 15590
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 21190
-    },
-    {
-     "m": "26-02",
-     "p": 22210
-    },
-    {
-     "m": "26-03",
-     "p": 20100
-    },
-    {
-     "m": "26-04",
-     "p": 22280
-    },
-    {
-     "m": "26-05",
-     "p": 20450
-    },
-    {
-     "m": "26-06",
-     "p": 20960
-    },
-    {
-     "m": "26-07",
-     "p": 19380
-    },
-    {
-     "m": "26-08",
-     "p": 19470
-    },
-    {
-     "m": "26-09",
-     "p": 19760
-    },
-    {
-     "m": "26-10",
-     "p": 18770
-    },
-    {
-     "m": "26-11",
-     "p": 15590
-    },
-    {
-     "m": "26-12",
-     "p": 15590
-    }
-   ],
-   "link": "https://link.coupang.com/a/jJ5gaFq5JY"
   }
  ]
 }
