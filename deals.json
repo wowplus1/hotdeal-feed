@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-27T09:13:19.330+09:00",
+ "updated": "2026-12-27T10:11:01.994+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7493188237",
+   "mall": "토스쇼핑",
+   "title": "가쯔 쿡스 전자레인지 찜기, 다크그레이, 1L, 2개",
+   "price": 6600,
+   "image": "https://shopping.toss.im/live/taca/ai/NzA5ZTg4/RTIydFFxelpHYVNUWm5KYk1tbXBKcG1Na25sTFZwenZiM2hVTDVld2FGMD0.png",
+   "sentAt": "2026-12-27T10:11:01.359+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3300
+   },
+   "link": "https://toss.im/_m/lQoRnB9l"
+  },
   {
    "uid": "2080005831",
    "mall": "토스쇼핑",
@@ -1574,32 +1587,6 @@
     }
    ],
    "link": "http://app.ac/fjpRB0a83"
-  },
-  {
-   "uid": "8983355457",
-   "mall": "롯데온",
-   "title": "콩앤콩 저당두유 마시는 하루견과 190ml x 24팩 /땅콩 호두 아몬드 마카다미아 캐슈넛 피스타치오 고칼슘",
-   "price": 10500,
-   "image": "https://contents.lotteon.com/itemimage/20261111190313/LO/28/14/11/25/99/_2/81/41/12/60/0/LO2814112599_2814112600_1.jpg",
-   "sentAt": "2026-12-24T10:47:18.824+09:00",
-   "saving": 30,
-   "baseline": 15050,
-   "baselineNote": "같은 상품 8곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 438
-   },
-   "check": {
-    "market": 15050,
-    "malls": 8
-   },
-   "comps": [
-    {
-     "name": "같은 상품 8곳 중 최저",
-     "price": 15050
-    }
-   ],
-   "link": "http://app.ac/2jp133a43"
   }
  ]
 }
