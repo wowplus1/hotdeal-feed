@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-27T20:32:43.680+09:00",
+ "updated": "2026-12-27T21:05:42.996+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9661729721",
+   "mall": "롯데온",
+   "title": "199,000원으로 떠나는 빛나는 제주 4일",
+   "price": 199000,
+   "image": "https://contents.lotteon.com/itemimage/20261202094738/LO/27/88/84/93/12/_2/78/88/49/31/3/LO2788849312_2788849313_1.jpg",
+   "sentAt": "2026-12-27T21:05:42.202+09:00",
+   "link": "http://app.ac/gAVyYs573"
+  },
   {
    "uid": "3238679624",
    "mall": "롯데온",
@@ -1427,19 +1436,6 @@
     "value": 3788
    },
    "link": "http://app.ac/iEC7InS73"
-  },
-  {
-   "uid": "7071631243",
-   "mall": "쿠팡",
-   "title": "제목 고당도 타이벡 제주 감귤 5kg",
-   "price": 13700,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/3594/0a4317e4c92f5d3caa2458a6ae93a486c6193a806568243a62c62b1606fd.jpg",
-   "sentAt": "2026-12-24T19:01:39.682+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 274
-   },
-   "link": "https://link.coupang.com/a/i7HTG2HFEO"
   }
  ]
 }
