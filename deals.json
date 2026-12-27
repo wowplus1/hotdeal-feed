@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-28T07:13:04.769+09:00",
+ "updated": "2026-12-28T07:47:46.559+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4768686061",
+   "mall": "쿠팡",
+   "title": "홍대쭈꾸미 약간매운맛 300g 6개",
+   "price": 28330,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/205519049051921-9ea312de-6185-4436-8e8d-a78a449c53af.jpg",
+   "sentAt": "2026-12-28T07:47:45.956+09:00",
+   "saving": 34,
+   "baseline": 43010,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 4722
+   },
+   "check": {
+    "market": 43010,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 43010
+    }
+   ],
+   "link": "https://link.coupang.com/a/jPRUYICyo8"
+  },
   {
    "uid": "3411758459",
    "mall": "쿠팡",
@@ -1381,15 +1407,6 @@
    "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/23/11/5/c0342796-cfaa-4566-85a4-463250384fff.jpg",
    "sentAt": "2026-12-25T07:07:35.019+09:00",
    "link": "https://link.coupang.com/a/jKQlKXVoXs"
-  },
-  {
-   "uid": "9170735592",
-   "mall": "롯데온",
-   "title": "런 디파이 IX4842-100",
-   "price": 49560,
-   "image": "https://contents.lotteon.com/itemimage/20261217123417/LE/12/23/07/17/43/_1/34/02/73/80/7/LE1223071743_1340273807_1.jpg",
-   "sentAt": "2026-12-24T21:56:50.593+09:00",
-   "link": "http://app.ac/T3Cxr4J43"
   }
  ]
 }
