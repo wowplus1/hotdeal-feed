@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-27T21:05:42.996+09:00",
+ "updated": "2026-12-27T21:23:45.145+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6929094328",
+   "mall": "롯데온",
+   "title": "26F/W 신상 여성 한겨울 캐주얼 퍼 사파리 허리스트링 롱 다운자켓 7M82087",
+   "price": 150150,
+   "image": "https://contents.lotteon.com/itemimage/20261224220117/LE/12/23/09/70/11/_1/34/04/22/45/1/LE1223097011_1340422451_1.jpg",
+   "sentAt": "2026-12-27T21:23:44.584+09:00",
+   "saving": 26,
+   "baseline": 202180,
+   "baselineNote": "최근 한 달 시세 · 27곳",
+   "check": {
+    "market": 202180,
+    "malls": 27
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 27곳",
+     "price": 202180
+    }
+   ],
+   "link": "http://app.ac/ijp1h3a63"
+  },
   {
    "uid": "9661729721",
    "mall": "롯데온",
@@ -1423,19 +1445,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jJ5gaFq5JY"
-  },
-  {
-   "uid": "2686393292",
-   "mall": "11번가",
-   "title": "비트 스트롱세븐 액체세제 일반드럼겸용 리필 2.22L, 4개",
-   "price": 15150,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9395900027/B.jpg?585989698",
-   "sentAt": "2026-12-24T20:02:09.844+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3788
-   },
-   "link": "http://app.ac/iEC7InS73"
   }
  ]
 }
