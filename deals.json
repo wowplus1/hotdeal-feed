@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-27T14:02:35.323+09:00",
+ "updated": "2026-12-27T15:06:54.925+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6775282785",
+   "mall": "11번가",
+   "title": "제주 아삭하고 신선한 가정용 세척 월동무 9kg",
+   "price": 6660,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/5/1/0/1/8/3/MWEhy/8943510183_244443463.webp",
+   "sentAt": "2026-12-27T15:06:54.125+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 74
+   },
+   "link": "http://app.ac/5jpPIva83"
+  },
   {
    "uid": "5834251095",
    "mall": "쿠팡",
@@ -1392,19 +1405,6 @@
     "value": 550
    },
    "link": "https://link.coupang.com/a/jJO2o4Q5DM"
-  },
-  {
-   "uid": "7667478403",
-   "mall": "쿠팡",
-   "title": "질리맥스 리틀미이 복합베리 85g 5개 39,170원",
-   "price": 39170,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/6544/94fc3ee77b2b7487b456fe1cc2c878f339e105a06ce296689d9a03036c3d.jpg",
-   "sentAt": "2026-12-24T15:04:09.302+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 7834
-   },
-   "link": "https://link.coupang.com/a/jJJsKvpUGW"
   }
  ]
 }
