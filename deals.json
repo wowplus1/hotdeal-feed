@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-27T08:07:11.000+09:00",
+ "updated": "2026-12-27T09:13:19.330+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2080005831",
+   "mall": "토스쇼핑",
+   "title": "탱글우드 듀얼코일 차량용 고속 무선 충전 거치대, TW-DCC, 블랙, 1개",
+   "price": 7590,
+   "image": "https://shopping.toss.im/live/temp/2026-10-22/6311143c-96b8-46a6-bfd1-6e0e791704a7.png",
+   "sentAt": "2026-12-27T09:13:18.495+09:00",
+   "link": "https://toss.shopping/_m/r0LlD7iz"
+  },
   {
    "uid": "8000262050",
    "mall": "쿠팡",
@@ -1591,19 +1600,6 @@
     }
    ],
    "link": "http://app.ac/2jp133a43"
-  },
-  {
-   "uid": "3021519064",
-   "mall": "토스쇼핑",
-   "title": "에브리워터 무라벨, 500ml, 20개",
-   "price": 3650,
-   "image": "https://shopping.toss.im/live/temp/2026-11-25/e3a52c6d-fae6-4fb6-a4e5-303ac00c2f1d.jpeg",
-   "sentAt": "2026-12-24T10:01:31.485+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 183
-   },
-   "link": "https://toss.shopping/_m/rDqPAuJi"
   }
  ]
 }
