@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-28T07:47:46.559+09:00",
+ "updated": "2026-12-28T07:57:26.160+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6416727608",
+   "mall": "쿠팡",
+   "title": "포카칩 오리온 황치즈 60g 10개",
+   "price": 10260,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5982287418683-353a13c3-e3a2-46bf-9b4a-7ef879e9eb7c.jpg",
+   "sentAt": "2026-12-28T07:57:25.425+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1026
+   },
+   "link": "https://link.coupang.com/a/jPSDj2BWcC"
+  },
   {
    "uid": "4768686061",
    "mall": "쿠팡",
@@ -1398,15 +1411,6 @@
     "value": 2008
    },
    "link": "https://link.coupang.com/a/iEhlMEqH8u"
-  },
-  {
-   "uid": "8948092434",
-   "mall": "쿠팡",
-   "title": "샤오미 xiaomi 레드미 스마트워치 6",
-   "price": 103800,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/23/11/5/c0342796-cfaa-4566-85a4-463250384fff.jpg",
-   "sentAt": "2026-12-25T07:07:35.019+09:00",
-   "link": "https://link.coupang.com/a/jKQlKXVoXs"
   }
  ]
 }
