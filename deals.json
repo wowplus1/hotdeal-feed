@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-27T11:06:35.830+09:00",
+ "updated": "2026-12-27T12:01:05.812+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5427735896",
+   "mall": "롯데온",
+   "title": "075915 경량 퀼팅 베스트",
+   "price": 27540,
+   "image": "https://contents.lotteon.com/itemimage/20261013170349/LO/25/50/55/06/18/_2/55/05/50/61/9/LO2550550618_2550550619_1.jpg",
+   "sentAt": "2026-12-27T12:01:05.200+09:00",
+   "link": "http://app.ac/63CAxoJ43"
+  },
   {
    "uid": "8025576537",
    "mall": "롯데온",
@@ -1506,19 +1515,6 @@
     "value": 1590
    },
    "link": "http://app.ac/otngxNM93"
-  },
-  {
-   "uid": "7461011310",
-   "mall": "토스쇼핑",
-   "title": "믈레코비타 아이러브밀크 3.5% 우유, 1L, 12개",
-   "price": 15696,
-   "image": "https://shopping.toss.im/live/temp/2025-08-29/dc11c172-4cb2-4934-9e16-cd13ce84054c.jpeg",
-   "sentAt": "2026-12-24T12:01:27.835+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1308
-   },
-   "link": "https://toss.shopping/_m/7bUT8Yc1"
   }
  ]
 }
