@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-27T12:01:05.812+09:00",
+ "updated": "2026-12-27T13:07:02.302+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6684942158",
+   "mall": "롯데온",
+   "title": "26F/W 신상 가볍고 따듯한 이준호 안유진 공용 에센셜 헤비 롱다운 7MF2086",
+   "price": 128190,
+   "image": "https://contents.lotteon.com/itemimage/20261023140752/LE/12/20/27/19/07/_1/32/18/96/83/4/LE1220271907_1321896834_1.jpg",
+   "sentAt": "2026-12-27T13:07:01.532+09:00",
+   "saving": 37,
+   "baseline": 202180,
+   "baselineNote": "최근 한 달 시세 · 27곳",
+   "check": {
+    "market": 202180,
+    "malls": 27
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 27곳",
+     "price": 202180
+    }
+   ],
+   "link": "http://app.ac/YAGQgH533"
+  },
   {
    "uid": "5427735896",
    "mall": "롯데온",
@@ -1502,19 +1524,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jJEgdYxHPg"
-  },
-  {
-   "uid": "2424469142",
-   "mall": "롯데온",
-   "title": "국내산 1등급 한돈 냉장 목살 1kg 외",
-   "price": 15900,
-   "image": "https://contents.lotteon.com/itemimage/20261120095107/LO/28/20/87/36/41/_2/82/08/73/64/2/LO2820873641_2820873642_1.jpg",
-   "sentAt": "2026-12-24T13:22:34.251+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1590
-   },
-   "link": "http://app.ac/otngxNM93"
   }
  ]
 }
