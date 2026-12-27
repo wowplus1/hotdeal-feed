@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-27T14:01:22.665+09:00",
+ "updated": "2026-12-27T14:02:35.323+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5834251095",
+   "mall": "쿠팡",
+   "title": "코카콜라 오리지널, 300ml, 24개",
+   "price": 15410,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/product/image/vendoritem/2019/02/27/3000333188/e9f052e6-5ae6-45e6-a2b0-e60fe3dbe7ac.jpg",
+   "sentAt": "2026-12-27T14:02:34.604+09:00",
+   "saving": 33,
+   "baseline": 22940,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 642
+   },
+   "check": {
+    "market": 22940,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 22940
+    }
+   ],
+   "link": "https://link.coupang.com/a/giK9GtXE4q"
+  },
   {
    "uid": "8136871961",
    "mall": "11번가",
@@ -1379,15 +1405,6 @@
     "value": 7834
    },
    "link": "https://link.coupang.com/a/jJJsKvpUGW"
-  },
-  {
-   "uid": "9390264968",
-   "mall": "롯데온",
-   "title": "연세 뼈를 생각한 고칼슘 두유 진득찰 검은콩+호두아몬드180ml X 96팩",
-   "price": 29810,
-   "image": "https://contents.lotteon.com/itemimage/20260807105357/LO/26/96/64/45/70/_2/69/66/44/57/1/LO2696644570_2696644571_1.jpg",
-   "sentAt": "2026-12-24T14:21:52.551+09:00",
-   "link": "http://app.ac/cECXQVS63"
   }
  ]
 }
