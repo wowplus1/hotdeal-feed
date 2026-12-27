@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-27T17:03:38.499+09:00",
+ "updated": "2026-12-27T18:03:52.974+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1725899970",
+   "mall": "토스쇼핑",
+   "title": "핑크퐁 아기상어 아이비타CD+아연, 250정, 1개",
+   "price": 9360,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MzFkNmM3/T016aU82ekR0STYzSk04TWF6SFphMnl5UExhRnlmZGpjc1ZpWnZzbGpaaz0.png",
+   "sentAt": "2026-12-27T18:03:52.198+09:00",
+   "link": "https://toss.shopping/_m/jWeKmWsB"
+  },
   {
    "uid": "9859979979",
    "mall": "토스쇼핑",
@@ -1392,87 +1401,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/v2/MTJhM2M4/QVBvZi9ZMXVEUjJEajBtMnM1cGx5OVBwWitZVGRvWDRXL2hjVmVrTDhDdDA.png",
    "sentAt": "2026-12-24T18:06:50.061+09:00",
    "link": "https://toss.shopping/_m/7aJ5IUHc"
-  },
-  {
-   "uid": "8898360262",
-   "mall": "토스쇼핑",
-   "title": "웅진 하늘보리, 1L, 12개",
-   "price": 6240,
-   "image": "https://shopping.toss.im/live/taca/ai/v2/NDgwZmMw/QVBlRGNqVWNlWTNHNjRVeld3WjczdWR3SmZIZGp4cUNSMzRoNGVhSjNQMng.png",
-   "sentAt": "2026-12-24T17:46:49.291+09:00",
-   "saving": 48,
-   "baseline": 11990,
-   "baselineNote": "최근 한 달 시세 · 298곳",
-   "unit": {
-    "label": "개당",
-    "value": 520
-   },
-   "check": {
-    "market": 11990,
-    "malls": 298
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 9850
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 298곳",
-     "price": 11990
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 12040
-    },
-    {
-     "m": "26-02",
-     "p": 12040
-    },
-    {
-     "m": "26-03",
-     "p": 11900
-    },
-    {
-     "m": "26-04",
-     "p": 11560
-    },
-    {
-     "m": "26-05",
-     "p": 11860
-    },
-    {
-     "m": "26-06",
-     "p": 12250
-    },
-    {
-     "m": "26-07",
-     "p": 11519
-    },
-    {
-     "m": "26-08",
-     "p": 12120
-    },
-    {
-     "m": "26-09",
-     "p": 9850
-    },
-    {
-     "m": "26-10",
-     "p": 11400
-    },
-    {
-     "m": "26-11",
-     "p": 11250
-    },
-    {
-     "m": "26-12",
-     "p": 11400
-    }
-   ],
-   "link": "https://toss.shopping/_m/JKvjlPRm"
   }
  ]
 }
