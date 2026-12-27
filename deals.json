@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-27T15:06:54.925+09:00",
+ "updated": "2026-12-27T16:03:46.481+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2378004490",
+   "mall": "쿠팡",
+   "title": "키즈팡팡 물이 나오는 싱크대 주방놀이 장난감 16,500원",
+   "price": 16500,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/06/05/14/3/8b82533b-2ff0-4794-b696-0b95e1c9234b.jpg",
+   "sentAt": "2026-12-27T16:03:45.874+09:00",
+   "link": "https://link.coupang.com/a/jOMsBAmpMW"
+  },
   {
    "uid": "6775282785",
    "mall": "11번가",
@@ -1392,19 +1401,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261223105101/LO/28/35/82/62/20/_2/83/58/26/22/1/LO2835826220_2835826221_1.jpg",
    "sentAt": "2026-12-24T17:06:37.766+09:00",
    "link": "http://app.ac/iEwzfgS13"
-  },
-  {
-   "uid": "6054363522",
-   "mall": "쿠팡",
-   "title": "양지사 금전출납부 2개",
-   "price": 1100,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/c5b648a1-ae35-4740-a7f8-14c9b1fdd07b7200679079058192048.png",
-   "sentAt": "2026-12-24T16:22:13.526+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 550
-   },
-   "link": "https://link.coupang.com/a/jJO2o4Q5DM"
   }
  ]
 }
