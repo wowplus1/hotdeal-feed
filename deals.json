@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-27T19:45:31.754+09:00",
+ "updated": "2026-12-27T20:32:43.680+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3238679624",
+   "mall": "롯데온",
+   "title": "1++등급 투뿔 국내산 한우 채끝 200g/400g",
+   "price": 38370,
+   "image": "https://contents.lotteon.com/itemimage/20261125162019/LO/28/24/69/74/12/_2/82/46/97/41/3/LO2824697412_2824697413_2.jpg",
+   "sentAt": "2026-12-27T20:32:43.043+09:00",
+   "link": "http://app.ac/n3CXA8J33"
+  },
   {
    "uid": "5948596974",
    "mall": "쿠팡",
@@ -1431,28 +1440,6 @@
     "value": 274
    },
    "link": "https://link.coupang.com/a/i7HTG2HFEO"
-  },
-  {
-   "uid": "2999976479",
-   "mall": "롯데온",
-   "title": "ACG 라바 플로우 남성 써마 핏 ADV 재킷 IR2339-010",
-   "price": 157090,
-   "image": "https://contents.lotteon.com/itemimage/20261218180422/LE/12/23/06/08/75/_1/34/02/13/42/4/LE1223060875_1340213424_1.jpg",
-   "sentAt": "2026-12-24T18:56:46.948+09:00",
-   "saving": 37,
-   "baseline": 251090,
-   "baselineNote": "80곳 중 최저",
-   "check": {
-    "market": 251090,
-    "malls": 80
-   },
-   "comps": [
-    {
-     "name": "80곳 중 최저",
-     "price": 251090
-    }
-   ],
-   "link": "http://app.ac/ztnO6wM23"
   }
  ]
 }
