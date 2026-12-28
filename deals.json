@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-28T17:15:52.949+09:00",
+ "updated": "2026-12-28T18:01:15.731+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7434141833",
+   "mall": "쿠팡",
+   "title": "폴라도레 1+1 인체공학 경추베개",
+   "price": 18900,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/21c8/b27d18ae9ab8da01a70f83634986b17dba19542f2310ef036154d6319cd4.jpg",
+   "sentAt": "2026-12-28T18:01:14.876+09:00",
+   "link": "https://link.coupang.com/a/i9dmXXOcpM"
+  },
   {
    "uid": "3377914903",
    "mall": "롯데온",
@@ -1587,19 +1596,6 @@
     "value": 1466
    },
    "link": "https://link.coupang.com/a/jMvTLa5ctg"
-  },
-  {
-   "uid": "1333932716",
-   "mall": "롯데온",
-   "title": "케라시스 퍼퓸 샴푸/린스 1L*3개 골라담기",
-   "price": 11320,
-   "image": "https://contents.lotteon.com/itemimage/20261221161011/LO/26/88/96/00/08/bndl_img/LO2688960008_1.png",
-   "sentAt": "2026-12-25T20:57:18.852+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3773
-   },
-   "link": "http://app.ac/1jp1Dma33"
   }
  ]
 }
