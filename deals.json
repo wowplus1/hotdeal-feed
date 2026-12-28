@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-28T18:01:15.731+09:00",
+ "updated": "2026-12-28T19:08:59.333+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9685126336",
+   "mall": "쿠팡",
+   "title": "조인 동물복지 백색 유정란 30구 7,100원",
+   "price": 7100,
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2022/11/18/15/9/4050c2a6-c50e-4fc7-a31c-421bb0840c15.jpg",
+   "sentAt": "2026-12-28T19:08:58.439+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 237
+   },
+   "link": "https://link.coupang.com/a/jQEA0QjsU8"
+  },
   {
    "uid": "7434141833",
    "mall": "쿠팡",
@@ -1583,19 +1596,6 @@
     "value": 754
    },
    "link": "https://link.coupang.com/a/giNXIF8inQ"
-  },
-  {
-   "uid": "7335204286",
-   "mall": "쿠팡",
-   "title": "아미노바이탈 퍼펙트 에너지 아미노산 5000mg 18개",
-   "price": 26380,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/640e/59917f733aa91b241e1d6651ba41bad76005a639c7dd93060261e54e997b.jpg",
-   "sentAt": "2026-12-26T07:16:30.518+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1466
-   },
-   "link": "https://link.coupang.com/a/jMvTLa5ctg"
   }
  ]
 }
