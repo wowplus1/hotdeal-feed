@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-28T14:12:51.502+09:00",
+ "updated": "2026-12-28T14:43:43.623+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6025064931",
+   "mall": "토스쇼핑",
+   "title": "동아오츠카 포카리스웨트, 340ml, 24개",
+   "price": 7950,
+   "image": "https://shopping.toss.im/50a/live/product/844552485/50ad4af3-f5cf-46e3-b30d-d43a0dd19ffc.jpg",
+   "sentAt": "2026-12-28T14:43:42.810+09:00",
+   "saving": 41,
+   "baseline": 13570,
+   "baselineNote": "최근 한 달 시세 · 2327곳",
+   "unit": {
+    "label": "개당",
+    "value": 331
+   },
+   "check": {
+    "market": 13570,
+    "malls": 2327
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 9640
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 2327곳",
+     "price": 13570
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 11200
+    },
+    {
+     "m": "26-02",
+     "p": 13210
+    },
+    {
+     "m": "26-03",
+     "p": 9640
+    },
+    {
+     "m": "26-04",
+     "p": 12420
+    },
+    {
+     "m": "26-05",
+     "p": 12390
+    },
+    {
+     "m": "26-06",
+     "p": 12400
+    },
+    {
+     "m": "26-07",
+     "p": 13650
+    },
+    {
+     "m": "26-08",
+     "p": 12980
+    },
+    {
+     "m": "26-09",
+     "p": 12960
+    },
+    {
+     "m": "26-10",
+     "p": 13340
+    },
+    {
+     "m": "26-11",
+     "p": 13250
+    },
+    {
+     "m": "26-12",
+     "p": 10960
+    }
+   ],
+   "link": "https://toss.shopping/_m/bsQ2V8Qg"
+  },
   {
    "uid": "4624343866",
    "mall": "쿠팡",
@@ -1459,19 +1540,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gPV5Hom0TQ"
-  },
-  {
-   "uid": "2228010030",
-   "mall": "쿠팡",
-   "title": "빼빼로 아몬드, 132g, 1개",
-   "price": 3770,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/344467681487377-1a8f49cc-7029-4c54-9535-53ae261704b2.jpg",
-   "sentAt": "2026-12-25T17:00:31.236+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 2856
-   },
-   "link": "https://link.coupang.com/a/jLwJzpuNb2"
   }
  ]
 }
