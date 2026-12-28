@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-28T19:08:59.333+09:00",
+ "updated": "2026-12-28T20:23:52.188+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8025488751",
+   "mall": "롯데온",
+   "title": "돼지갈비 맛 양념 왕십리 칼집 돼지 왕구이 1kg + 1kg",
+   "price": 16470,
+   "image": "https://contents.lotteon.com/itemimage/20261223112646/LO/28/30/60/40/75/_2/83/06/04/07/6/LO2830604075_2830604076_1.jpg",
+   "sentAt": "2026-12-28T20:23:51.375+09:00",
+   "link": "http://app.ac/ltnOEKM73"
+  },
   {
    "uid": "9685126336",
    "mall": "쿠팡",
@@ -1583,19 +1592,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gdKXMXeYx2"
-  },
-  {
-   "uid": "6128627480",
-   "mall": "쿠팡",
-   "title": "너구리 얼큰한맛 120g, 15개",
-   "price": 11310,
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/822813285108-2a286a8a-1da8-458a-8419-bad1d3c2d235.png",
-   "sentAt": "2026-12-26T08:05:48.757+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 754
-   },
-   "link": "https://link.coupang.com/a/giNXIF8inQ"
   }
  ]
 }
