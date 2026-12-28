@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-28T12:35:38.177+09:00",
+ "updated": "2026-12-28T13:09:08.832+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8241459443",
+   "mall": "쿠팡",
+   "title": "시티즌 사각시계 FRA592431",
+   "price": 130320,
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/80f9/9e62fca1a91142cf6597dd28b52b126706fb240658433b9e58b1629754d5.jpg",
+   "sentAt": "2026-12-28T13:09:08.231+09:00",
+   "link": "https://link.coupang.com/a/jQeRlbpupw"
+  },
   {
    "uid": "6224715855",
    "mall": "쿠팡",
@@ -1399,19 +1408,6 @@
    "image": "https://contents.lotteon.com/itemimage/20251114022301/LO/12/63/60/51/03/_1/26/36/05/10/4/LO1263605103_1263605104_1.jpg",
    "sentAt": "2026-12-25T15:21:28.184+09:00",
    "link": "http://app.ac/rqDJuH293"
-  },
-  {
-   "uid": "8686587273",
-   "mall": "쿠팡",
-   "title": "코카콜라 제로, 300ml, 24개",
-   "price": 15680,
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/product/image/vendoritem/2019/06/03/3000416704/818c5e56-e17a-4e86-a1ab-e2e0c266b76a.jpg",
-   "sentAt": "2026-12-25T14:02:07.634+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 653
-   },
-   "link": "https://link.coupang.com/a/gv1vNp8Btk"
   }
  ]
 }
