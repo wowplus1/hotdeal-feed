@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-28T08:35:38.609+09:00",
+ "updated": "2026-12-28T09:02:24.276+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3003511862",
+   "mall": "쿠팡",
+   "title": "파워에이드 제로, 600ml, 20개",
+   "price": 14890,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5393230486688-34423626-75ea-47f7-b83c-bd0f3ca24d99.jpg",
+   "sentAt": "2026-12-28T09:02:23.554+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 745
+   },
+   "link": "https://link.coupang.com/a/f9zlPT8PnM"
+  },
   {
    "uid": "5228210793",
    "mall": "토스쇼핑",
@@ -1402,15 +1415,6 @@
    "image": "https://contents.lotteon.com/itemimage/20260812165735/LO/25/88/74/53/25/_2/58/87/45/32/6/LO2588745325_2588745326_1.jpg",
    "sentAt": "2026-12-25T10:07:04.518+09:00",
    "link": "http://app.ac/mtVL7cM43"
-  },
-  {
-   "uid": "1719528674",
-   "mall": "롯데온",
-   "title": "만석닭강정 뼈",
-   "price": 18000,
-   "image": "https://contents.lotteon.com/itemimage/20261223181019/LE/12/23/10/06/40/_1/34/04/43/72/5/LE1223100640_1340443725_1.jpg",
-   "sentAt": "2026-12-25T09:41:34.138+09:00",
-   "link": "http://app.ac/wEwzwDS73"
   }
  ]
 }
