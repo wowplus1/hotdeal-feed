@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-28T11:02:58.910+09:00",
+ "updated": "2026-12-28T12:35:38.177+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6224715855",
+   "mall": "쿠팡",
+   "title": "농심 메밀소바 5개",
+   "price": 3860,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/ad42/0a7b5f902d045b6f86f8388591b20aee4a1130f68514b51a983873f00cf5.png",
+   "sentAt": "2026-12-28T12:35:37.339+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 772
+   },
+   "link": "https://link.coupang.com/a/jQcvCbRE16"
+  },
   {
    "uid": "5932271983",
    "mall": "쿠팡",
@@ -1399,15 +1412,6 @@
     "value": 653
    },
    "link": "https://link.coupang.com/a/gv1vNp8Btk"
-  },
-  {
-   "uid": "7761065385",
-   "mall": "쿠팡",
-   "title": "차량용 에어락 스냅 360 무한진공흡착 핸드폰 거치대",
-   "price": 5800,
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/50c2/418b8b4efbb7e0a2c879240a70f1d4bb33635e68abd0edcfb43d9b1fb910.png",
-   "sentAt": "2026-12-25T13:45:39.213+09:00",
-   "link": "https://link.coupang.com/a/jLiNFddoWW"
   }
  ]
 }
