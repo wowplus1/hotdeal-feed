@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-28T21:03:32.149+09:00",
+ "updated": "2026-12-29T07:12:41.533+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3414586183",
+   "mall": "쿠팡",
+   "title": "암바사 제로 by 환타, 345ml, 24개",
+   "price": 13050,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/4b05/d9668a8b1de2086150ff6ae00c44b82a99062a00ef6edca525d82d1adf21.jpg",
+   "sentAt": "2026-12-29T07:12:40.743+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 544
+   },
+   "link": "https://link.coupang.com/a/gJDOYu0shM"
+  },
   {
    "uid": "3188553070",
    "mall": "쿠팡",
@@ -1507,19 +1520,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MDg4NGVk/VFFmK1d5NlgyMm4wV3ZlbDRLMnUwd0RZMVdxLzRmdTArZ1ovOWdGZXYwaz0.png",
    "sentAt": "2026-12-26T09:01:51.041+09:00",
    "link": "https://toss.shopping/_m/dcLQQQEm"
-  },
-  {
-   "uid": "1977677262",
-   "mall": "쿠팡",
-   "title": "코카콜라 제로 제로 무라벨, 370ml, 18개",
-   "price": 13860,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/763923949485522-786b0053-fb3b-4733-a8ae-e446ac716c29.jpg",
-   "sentAt": "2026-12-26T08:11:00.622+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 770
-   },
-   "link": "https://link.coupang.com/a/gkKwVf9qSq"
   }
  ]
 }
