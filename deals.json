@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-28T16:03:53.071+09:00",
+ "updated": "2026-12-28T16:37:22.489+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1648658776",
+   "mall": "쿠팡",
+   "title": "매일바이오 락토프리 그릭요거트 무가당 플레인 400g 3개",
+   "price": 8910,
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/504456982263919-4711e26e-7803-4761-96cb-894a17abe832.jpg",
+   "sentAt": "2026-12-28T16:37:21.260+09:00",
+   "saving": 27,
+   "baseline": 12280,
+   "baselineNote": "최근 한 달 시세 · 119곳",
+   "unit": {
+    "label": "개당",
+    "value": 2970
+   },
+   "check": {
+    "market": 12280,
+    "malls": 119
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 11450
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 119곳",
+     "price": 12280
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 13900
+    },
+    {
+     "m": "26-02",
+     "p": 13520
+    },
+    {
+     "m": "26-03",
+     "p": 12490
+    },
+    {
+     "m": "26-04",
+     "p": 12340
+    },
+    {
+     "m": "26-05",
+     "p": 11450
+    },
+    {
+     "m": "26-06",
+     "p": 13063
+    },
+    {
+     "m": "26-07",
+     "p": 14050
+    },
+    {
+     "m": "26-08",
+     "p": 12280
+    },
+    {
+     "m": "26-09",
+     "p": 12150
+    },
+    {
+     "m": "26-10",
+     "p": 12280
+    },
+    {
+     "m": "26-11",
+     "p": 12280
+    },
+    {
+     "m": "26-12",
+     "p": 12280
+    }
+   ],
+   "link": "https://link.coupang.com/a/jQtNnJHOcC"
+  },
   {
    "uid": "7871607160",
    "mall": "토스쇼핑",
@@ -1523,19 +1604,6 @@
     "value": 623
    },
    "link": "https://link.coupang.com/a/jLFjDtjJIW"
-  },
-  {
-   "uid": "3547520100",
-   "mall": "토스쇼핑",
-   "title": "임성근의 특 토종순대국, 600g, 7팩",
-   "price": 8900,
-   "image": "https://shopping.toss.im/3b9/live/product/622923719/3b9c53e5-a2d6-44b3-9045-6d9755f87bb8.png",
-   "sentAt": "2026-12-25T18:43:00.399+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1271
-   },
-   "link": "https://toss.shopping/_m/h7QnHVx6"
   }
  ]
 }
