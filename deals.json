@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-28T09:52:50.987+09:00",
+ "updated": "2026-12-28T10:03:30.347+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4629337931",
+   "mall": "쿠팡",
+   "title": "일리 디카페이나토 캡슐커피 30개입 10,000원",
+   "price": 10000,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/09/25/16/4/3af29d80-1eb5-40d5-b658-04144a25b595.jpg",
+   "sentAt": "2026-12-28T10:03:29.753+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 333
+   },
+   "link": "https://link.coupang.com/a/jP1DMDEGxo"
+  },
   {
    "uid": "1215229069",
    "mall": "쿠팡",
@@ -1467,19 +1480,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jLeV2hk3iu"
-  },
-  {
-   "uid": "5168528094",
-   "mall": "11번가",
-   "title": "김시월 광천 재래 도시락김 4g, 32봉",
-   "price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8861270840/B.webp?857839546",
-   "sentAt": "2026-12-25T12:02:42.380+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 309
-   },
-   "link": "http://app.ac/OAVX7i513"
   }
  ]
 }
