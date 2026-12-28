@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-28T13:09:08.832+09:00",
+ "updated": "2026-12-28T14:04:03.963+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8665726533",
+   "mall": "쿠팡",
+   "title": "부케가르니 딥 클린 초고농축 캡슐세제 100개입 2개 14,920원",
+   "price": 14920,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/02/28/9/4/b9f70179-f789-420c-9d9b-5d94ddbbf55b.jpg",
+   "sentAt": "2026-12-28T14:04:03.088+09:00",
+   "link": "https://link.coupang.com/a/jQiM04DbbM"
+  },
   {
    "uid": "8241459443",
    "mall": "쿠팡",
@@ -1399,15 +1408,6 @@
     "value": 417
    },
    "link": "https://link.coupang.com/a/hgURMD1Aom"
-  },
-  {
-   "uid": "2299461147",
-   "mall": "롯데온",
-   "title": "한샘 아임빅 수납침대SS 일반헤드형+노뜨 컴포트",
-   "price": 519890,
-   "image": "https://contents.lotteon.com/itemimage/20251114022301/LO/12/63/60/51/03/_1/26/36/05/10/4/LO1263605103_1263605104_1.jpg",
-   "sentAt": "2026-12-25T15:21:28.184+09:00",
-   "link": "http://app.ac/rqDJuH293"
   }
  ]
 }
