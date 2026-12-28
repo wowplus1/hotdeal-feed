@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-27T23:35:30.571+09:00",
+ "updated": "2026-12-28T22:03:54.763+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "6213058703",
+   "mall": "쿠팡",
+   "title": "유한락스 멀티액션 락스와세제 고농축 다목적세정용 755ml 2,420원",
+   "price": 2420,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/n5vop5ez/f6f9380e6bdc4e309986205d6488ce80.jpg",
+   "sentAt": "2026-12-28T22:03:54.763+09:00",
+   "saving": 25,
+   "baseline": 3230,
+   "baselineNote": "441곳 중 최저",
+   "check": {
+    "market": 3230,
+    "malls": 441
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 2450
+   },
+   "comps": [
+    {
+     "name": "441곳 중 최저",
+     "price": 3230
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 2450
+    },
+    {
+     "m": "26-02",
+     "p": 3220
+    },
+    {
+     "m": "26-03",
+     "p": 3220
+    },
+    {
+     "m": "26-04",
+     "p": 3000
+    },
+    {
+     "m": "26-05",
+     "p": 3220
+    },
+    {
+     "m": "26-06",
+     "p": 3220
+    },
+    {
+     "m": "26-07",
+     "p": 3320
+    },
+    {
+     "m": "26-08",
+     "p": 3320
+    },
+    {
+     "m": "26-09",
+     "p": 3320
+    },
+    {
+     "m": "26-10",
+     "p": 3350
+    },
+    {
+     "m": "26-11",
+     "p": 3320
+    },
+    {
+     "m": "26-12",
+     "p": 3230
+    }
+   ],
+   "link": "https://link.coupang.com/a/jQQ5FTGvgi",
+   "web": true
+  },
   {
    "uid": "4040144647",
    "mall": "쿠팡",
@@ -10755,20 +10833,6 @@
     }
    ],
    "link": "http://app.ac/CqDIxj283",
-   "web": true
-  },
-  {
-   "uid": "5283587820",
-   "mall": "쿠팡",
-   "title": "쿠라콘 시오콘부 염장 다시마, 47g, 3개",
-   "price": 11730,
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/27a1/8b56bc9aab7f69e169a2da90af950adec713bcc56b68cae2533bfe385ed8.jpg",
-   "sentAt": "2026-11-20T08:03:31.834+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3910
-   },
-   "link": "https://link.coupang.com/a/iAdD0nYhbM",
    "web": true
   }
  ]
