@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-29T07:12:41.533+09:00",
+ "updated": "2026-12-29T08:23:22.995+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5937271550",
+   "mall": "토스쇼핑",
+   "title": "꿀이구마 말랑 초코 오란다, 16g, 30개",
+   "price": 9856,
+   "image": "https://shopping.toss.im/live/taca/ai/MDZiNWRk/QUxsY1JEQ1BKZTFHYURET3h4MXluNEZDNHpsWWpjWUh1OXk4QWhsdnpBRm4.png",
+   "sentAt": "2026-12-29T08:23:22.185+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 329
+   },
+   "link": "https://toss.shopping/_m/lM2POILq"
+  },
   {
    "uid": "3414586183",
    "mall": "쿠팡",
@@ -1511,15 +1524,6 @@
     "value": 3788
    },
    "link": "http://app.ac/T3CIv2J63"
-  },
-  {
-   "uid": "7019954155",
-   "mall": "토스쇼핑",
-   "title": "블라우풍트 아동 청력보호 LED 블루투스 6.0 키즈 헤드폰, BLP-BH551, 아이보리, 1개",
-   "price": 18140,
-   "image": "https://shopping.toss.im/live/taca/ai/MDg4NGVk/VFFmK1d5NlgyMm4wV3ZlbDRLMnUwd0RZMVdxLzRmdTArZ1ovOWdGZXYwaz0.png",
-   "sentAt": "2026-12-26T09:01:51.041+09:00",
-   "link": "https://toss.shopping/_m/dcLQQQEm"
   }
  ]
 }
