@@ -1,7 +1,110 @@
 {
- "updated": "2026-12-29T21:00:46.845+09:00",
+ "updated": "2026-12-30T07:18:26.401+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6254327135",
+   "mall": "쿠팡",
+   "title": "스탠리 퀜처 H2.0 플로우스테이트 텀블러 1.18L*1개",
+   "price": 23040,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2849633657372996-bcd9b1ee-ad66-43c3-9682-ce568d3cd3b4.jpg",
+   "sentAt": "2026-12-30T07:18:25.581+09:00",
+   "saving": 47,
+   "baseline": 43850,
+   "baselineNote": "180곳 중 최저",
+   "check": {
+    "market": 43850,
+    "malls": 180
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 34420
+   },
+   "comps": [
+    {
+     "name": "180곳 중 최저",
+     "price": 43850
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 34420
+    },
+    {
+     "m": "26-02",
+     "p": 42240
+    },
+    {
+     "m": "26-03",
+     "p": 39750
+    },
+    {
+     "m": "26-04",
+     "p": 39750
+    },
+    {
+     "m": "26-05",
+     "p": 42060
+    },
+    {
+     "m": "26-06",
+     "p": 55620
+    },
+    {
+     "m": "26-07",
+     "p": 52480
+    },
+    {
+     "m": "26-08",
+     "p": 44000
+    },
+    {
+     "m": "26-09",
+     "p": 46000
+    },
+    {
+     "m": "26-10",
+     "p": 45000
+    },
+    {
+     "m": "26-11",
+     "p": 45000
+    },
+    {
+     "m": "26-12",
+     "p": 38760
+    }
+   ],
+   "link": "https://link.coupang.com/a/hR0Mxt7duK"
+  },
+  {
+   "uid": "9525578239",
+   "mall": "쿠팡",
+   "title": "티즐 제로 오미자 히비스커스, 500ml, 20개",
+   "price": 12870,
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/02/11/15/5/cd00a6d4-5773-4daf-b29e-44a4f184ac2a.jpg",
+   "sentAt": "2026-12-30T07:18:25.581+09:00",
+   "saving": 24,
+   "baseline": 16910,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 644
+   },
+   "check": {
+    "market": 16910,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 16910
+    }
+   ],
+   "link": "https://link.coupang.com/a/iyeczggHCK"
+  },
   {
    "uid": "6317511775",
    "mall": "쿠팡",
@@ -1616,28 +1719,6 @@
     }
    ],
    "link": "http://app.ac/YAGQgH533"
-  },
-  {
-   "uid": "5427735896",
-   "mall": "롯데온",
-   "title": "075915 경량 퀼팅 베스트",
-   "price": 27540,
-   "image": "https://contents.lotteon.com/itemimage/20261013170349/LO/25/50/55/06/18/_2/55/05/50/61/9/LO2550550618_2550550619_1.jpg",
-   "sentAt": "2026-12-27T12:01:05.200+09:00",
-   "link": "http://app.ac/63CAxoJ43"
-  },
-  {
-   "uid": "8025576537",
-   "mall": "롯데온",
-   "title": "맛보장 신대장떡볶이 230g 총 10팩",
-   "price": 13600,
-   "image": "https://contents.lotteon.com/itemimage/20261222141530/LO/26/63/55/83/47/_2/66/35/58/34/8/LO2663558347_2663558348_1.jpg",
-   "sentAt": "2026-12-27T11:06:35.004+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1360
-   },
-   "link": "http://app.ac/kAVy0G583"
   }
  ]
 }
