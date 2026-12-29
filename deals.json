@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-29T09:26:09.750+09:00",
+ "updated": "2026-12-29T10:07:47.535+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2011581570",
+   "mall": "11번가",
+   "title": "맥널티 병커피 50g 3개 골라담기",
+   "price": 11900,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/1/4/4/0/2/1/TGgDY/8835144021_240917592.webp",
+   "sentAt": "2026-12-29T10:07:46.859+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3967
+   },
+   "link": "http://app.ac/A3MJ8JJ33"
+  },
   {
    "uid": "8650706799",
    "mall": "쿠팡",
@@ -1579,15 +1592,6 @@
     "value": 1255
    },
    "link": "https://link.coupang.com/a/jMUG6aY55E"
-  },
-  {
-   "uid": "5019738075",
-   "mall": "쿠팡",
-   "title": "산리오캐릭터즈 케이스 문구세트 단체선물 8,500원",
-   "price": 8500,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/f0888f12-44e1-4770-a46f-8b4fd7f0f3e42591653052919399528.png",
-   "sentAt": "2026-12-26T12:03:40.789+09:00",
-   "link": "https://link.coupang.com/a/jMQpCXDCUe"
   }
  ]
 }
