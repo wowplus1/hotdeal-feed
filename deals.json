@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-29T11:43:55.301+09:00",
+ "updated": "2026-12-29T12:03:34.547+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6524075971",
+   "mall": "롯데온",
+   "title": "매일 앱솔루트 명작 1~3단계 6캔",
+   "price": 94692,
+   "image": "https://contents.lotteon.com/itemimage/20261229111923/LO/28/41/11/04/98/_2/84/11/10/49/9/LO2841110498_2841110499_1.jpg",
+   "sentAt": "2026-12-29T12:03:33.997+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 15782
+   },
+   "link": "http://app.ac/ojpHbma53"
+  },
   {
    "uid": "8033216271",
    "mall": "토스쇼핑",
@@ -1775,19 +1788,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261217135645/LO/28/40/37/31/87/_2/84/03/73/18/8/LO2840373187_2840373188_1.png",
    "sentAt": "2026-12-26T17:08:29.626+09:00",
    "link": "http://app.ac/wAVyzL503"
-  },
-  {
-   "uid": "5582319710",
-   "mall": "토스쇼핑",
-   "title": "잔망루피 미니약과도넛 황치즈, 400g, 1개",
-   "price": 10800,
-   "image": "https://shopping.toss.im/live/temp/2026-09-16/7871ff85-6459-40dc-88e2-57244ae45947.jpeg",
-   "sentAt": "2026-12-26T16:12:09.534+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 2700
-   },
-   "link": "https://toss.shopping/_m/fUIv2vIe"
   }
  ]
 }
