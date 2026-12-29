@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-29T19:33:02.694+09:00",
+ "updated": "2026-12-29T22:23:20.973+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "7555245038",
+   "mall": "롯데온",
+   "title": "클린노트 퓨어코튼 바디로션 500ml*2개",
+   "price": 10800,
+   "image": "https://contents.lotteon.com/itemimage/20261207170952/LO/28/33/18/56/77/_2/83/31/85/67/8/LO2833185677_2833185678_1.jpg",
+   "sentAt": "2026-12-29T22:23:20.973+09:00",
+   "saving": 27,
+   "baseline": 14740,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 5400
+   },
+   "check": {
+    "market": 14740,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 14740
+    }
+   ],
+   "link": "http://app.ac/3jpH8Ta63",
+   "web": true
+  },
   {
    "uid": "7013106430",
    "mall": "11번가",
@@ -10810,29 +10837,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iPlNRPpdG8",
-   "web": true
-  },
-  {
-   "uid": "4077703188",
-   "mall": "쿠팡",
-   "title": "스프라이트 사이다 300ml 12개",
-   "price": 10370,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/09/10/15/3/0a6c8288-2807-4b41-b88d-c93c1cb76ce5.jpg",
-   "sentAt": "2026-11-20T15:12:29.916+09:00",
-   "saving": 31,
-   "baseline": 15120,
-   "baselineNote": "판매글 9곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 864
-   },
-   "comps": [
-    {
-     "name": "판매글 9곳 최저가",
-     "price": 15120
-    }
-   ],
-   "link": "https://link.coupang.com/a/iPjiYliZNs",
    "web": true
   }
  ]
