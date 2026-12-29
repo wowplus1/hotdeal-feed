@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-29T11:03:09.276+09:00",
+ "updated": "2026-12-29T11:13:18.220+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8234139829",
+   "mall": "토스쇼핑",
+   "title": "크런키 빼빼로, 39g, 10개",
+   "price": 7950,
+   "image": "https://shopping.toss.im/live/taca/ai/OGEwODk1/V3BITWpLWmVNM0Z4cTYzYUR0SFVyVzRFS2xUeDY3bWpIanRXRE9zRXVmRT0.png",
+   "sentAt": "2026-12-29T11:13:17.667+09:00",
+   "saving": 43,
+   "baseline": 13900,
+   "baselineNote": "최근 한 달 시세 · 337곳",
+   "unit": {
+    "label": "개당",
+    "value": 795
+   },
+   "check": {
+    "market": 13900,
+    "malls": 337
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 10970
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 337곳",
+     "price": 13900
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 12870
+    },
+    {
+     "m": "26-02",
+     "p": 12870
+    },
+    {
+     "m": "26-03",
+     "p": 12870
+    },
+    {
+     "m": "26-04",
+     "p": 12970
+    },
+    {
+     "m": "26-05",
+     "p": 11140
+    },
+    {
+     "m": "26-06",
+     "p": 12810
+    },
+    {
+     "m": "26-07",
+     "p": 13430
+    },
+    {
+     "m": "26-08",
+     "p": 12640
+    },
+    {
+     "m": "26-09",
+     "p": 12550
+    },
+    {
+     "m": "26-10",
+     "p": 10970
+    },
+    {
+     "m": "26-11",
+     "p": 12910
+    },
+    {
+     "m": "26-12",
+     "p": 13050
+    }
+   ],
+   "link": "https://toss.shopping/_m/ffVcHif"
+  },
   {
    "uid": "1942722947",
    "mall": "쿠팡",
@@ -1587,15 +1668,6 @@
     "value": 1379
    },
    "link": "https://link.coupang.com/a/jM3Rf3gwhw"
-  },
-  {
-   "uid": "6475325901",
-   "mall": "쿠팡",
-   "title": "서울우유 치즈 치즈큐빅 플레인, 5.8g, 15개입, 2개 5,380원",
-   "price": 5380,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/75096034-d08b-4aeb-b3b8-87fd81104a92151609571324712633.png",
-   "sentAt": "2026-12-26T15:03:28.787+09:00",
-   "link": "https://link.coupang.com/a/jM3gORTNeK"
   }
  ]
 }
