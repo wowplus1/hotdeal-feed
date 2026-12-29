@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-29T17:08:52.480+09:00",
+ "updated": "2026-12-29T18:03:44.252+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2463644035",
+   "mall": "롯데온",
+   "title": "멍석말이 돈구이 370g X 4팩",
+   "price": 18900,
+   "image": "https://contents.lotteon.com/itemimage/20261221170427/LO/28/30/38/88/10/_2/83/03/88/81/1/LO2830388810_2830388811_1.jpg",
+   "sentAt": "2026-12-29T18:03:43.389+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4725
+   },
+   "link": "http://app.ac/kjpHlza43"
+  },
   {
    "uid": "5494515943",
    "mall": "롯데온",
@@ -1565,63 +1578,6 @@
     "value": 1229
    },
    "link": "https://link.coupang.com/a/gum8lEw6QC"
-  },
-  {
-   "uid": "3641525827",
-   "mall": "토스쇼핑",
-   "title": "오마뎅 진짜 부산떡볶이, 352g, 5개",
-   "price": 11000,
-   "image": "https://shopping.toss.im/live/temp/2026-12-03/8f5e7182-f838-4d9a-842f-c68960ef326b.jpeg",
-   "sentAt": "2026-12-26T21:04:06.036+09:00",
-   "saving": 31,
-   "baseline": 15910,
-   "baselineNote": "195곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2200
-   },
-   "check": {
-    "market": 15910,
-    "malls": 195
-   },
-   "hist": {
-    "months": 3,
-    "cheaper": true,
-    "low": 15010
-   },
-   "comps": [
-    {
-     "name": "195곳 중 최저",
-     "price": 15910
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-07",
-     "p": 16260
-    },
-    {
-     "m": "26-08",
-     "p": 15530
-    },
-    {
-     "m": "26-09",
-     "p": 15530
-    },
-    {
-     "m": "26-10",
-     "p": 15190
-    },
-    {
-     "m": "26-11",
-     "p": 15010
-    },
-    {
-     "m": "26-12",
-     "p": 15190
-    }
-   ],
-   "link": "https://toss.shopping/_m/fuaUpdsk"
   }
  ]
 }
