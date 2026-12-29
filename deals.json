@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-29T15:03:05.833+09:00",
+ "updated": "2026-12-29T15:33:42.517+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4449166729",
+   "mall": "쿠팡",
+   "title": "델몬트 피에스타 트로피칼 후르츠 칵테일, 850g, 3개",
+   "price": 11650,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1057114088253384-6c599f58-468f-46f3-be4e-90b1eb1f0c3b.jpg",
+   "sentAt": "2026-12-29T15:33:41.900+09:00",
+   "saving": 36,
+   "baseline": 18160,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 3883
+   },
+   "check": {
+    "market": 18160,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 18160
+    }
+   ],
+   "link": "https://link.coupang.com/a/jR194yxWlo"
+  },
   {
    "uid": "9688187861",
    "mall": "롯데온",
@@ -1656,15 +1682,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261215130421/LE/12/22/95/51/03/_1/33/96/13/20/9/LE1222955103_1339613209_1.jpg",
    "sentAt": "2026-12-26T20:03:40.022+09:00",
    "link": "http://app.ac/hqDJyx273"
-  },
-  {
-   "uid": "1700712219",
-   "mall": "롯데온",
-   "title": "Black Loose Fit Cotton Setup Pants C9PAW25621BKX",
-   "price": 48980,
-   "image": "https://contents.lotteon.com/itemimage/20251110104518/LO/25/53/50/51/28/_2/55/35/05/12/9/LO2553505128_2553505129_1.jpg",
-   "sentAt": "2026-12-26T19:02:08.836+09:00",
-   "link": "http://app.ac/9EwzNUS73"
   }
  ]
 }
