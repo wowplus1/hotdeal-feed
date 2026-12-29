@@ -1,7 +1,80 @@
 {
- "updated": "2026-12-29T18:03:44.252+09:00",
+ "updated": "2026-12-29T19:15:53.374+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4634778996",
+   "mall": "롯데온",
+   "title": "휩드 무화버터 비건 휘핑 버블 세럼 92ml",
+   "price": 7900,
+   "image": "https://contents.lotteon.com/itemimage/20261222164353/LO/28/26/26/31/97/_2/82/62/63/19/8/LO2826263197_2826263198_1.png",
+   "sentAt": "2026-12-29T19:15:52.589+09:00",
+   "saving": 36,
+   "baseline": 12300,
+   "baselineNote": "122곳 중 최저",
+   "check": {
+    "market": 12300,
+    "malls": 122
+   },
+   "hist": {
+    "months": 6,
+    "cheaper": true,
+    "low": 21790
+   },
+   "comps": [
+    {
+     "name": "122곳 중 최저",
+     "price": 12300
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-02",
+     "p": 29920
+    },
+    {
+     "m": "26-03",
+     "p": 24490
+    },
+    {
+     "m": "26-04",
+     "p": 26300
+    },
+    {
+     "m": "26-05",
+     "p": 26600
+    },
+    {
+     "m": "26-06",
+     "p": 26600
+    },
+    {
+     "m": "26-07",
+     "p": 27640
+    },
+    {
+     "m": "26-08",
+     "p": 23540
+    },
+    {
+     "m": "26-09",
+     "p": 22810
+    },
+    {
+     "m": "26-10",
+     "p": 26420
+    },
+    {
+     "m": "26-11",
+     "p": 21790
+    },
+    {
+     "m": "26-12",
+     "p": 21790
+    }
+   ],
+   "link": "http://app.ac/XjpHK5a33"
+  },
   {
    "uid": "2463644035",
    "mall": "롯데온",
@@ -1565,19 +1638,6 @@
     "value": 16945
    },
    "link": "https://link.coupang.com/a/jOenkBm500"
-  },
-  {
-   "uid": "4762211083",
-   "mall": "쿠팡",
-   "title": "트윅스 미니스 초코바, 990g, 1개",
-   "price": 12170,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/db5c/2ec808d0b533e260ac33f57790282845a32ecb674d3f073f1d3bf08397c0.jpg",
-   "sentAt": "2026-12-27T07:56:05.123+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1229
-   },
-   "link": "https://link.coupang.com/a/gum8lEw6QC"
   }
  ]
 }
