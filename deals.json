@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-29T20:04:12.321+09:00",
+ "updated": "2026-12-29T21:00:46.845+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6317511775",
+   "mall": "쿠팡",
+   "title": "팔도 비락식혜 제로, 238ml, 36개",
+   "price": 15480,
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5616342645606580-a37352ee-35b4-432f-bec1-edc56a9a4da6.jpg",
+   "sentAt": "2026-12-29T21:00:46.057+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 430
+   },
+   "link": "https://link.coupang.com/a/jSrwlgd4YC"
+  },
   {
    "uid": "3689523811",
    "mall": "토스쇼핑",
@@ -1625,19 +1638,6 @@
     "value": 1360
    },
    "link": "http://app.ac/kAVy0G583"
-  },
-  {
-   "uid": "7493188237",
-   "mall": "토스쇼핑",
-   "title": "가쯔 쿡스 전자레인지 찜기, 다크그레이, 1L, 2개",
-   "price": 6600,
-   "image": "https://shopping.toss.im/live/taca/ai/NzA5ZTg4/RTIydFFxelpHYVNUWm5KYk1tbXBKcG1Na25sTFZwenZiM2hVTDVld2FGMD0.png",
-   "sentAt": "2026-12-27T10:11:01.359+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3300
-   },
-   "link": "https://toss.im/_m/lQoRnB9l"
   }
  ]
 }
