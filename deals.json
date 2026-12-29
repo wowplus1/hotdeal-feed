@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-30T08:37:50.169+09:00",
+ "updated": "2026-12-30T08:57:49.723+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4380214517",
+   "mall": "쿠팡",
+   "title": "미닛메이드 자몽에이드 탄산 355ml 48개",
+   "price": 20670,
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/6630/8ee297c5a65814ce8fae1c2751bf29ff4478b5746c071629e300d4e5c141.jpg",
+   "sentAt": "2026-12-30T08:57:49.181+09:00",
+   "saving": 25,
+   "baseline": 27510,
+   "baselineNote": "최근 한 달 시세 · 219곳",
+   "unit": {
+    "label": "개당",
+    "value": 431
+   },
+   "check": {
+    "market": 27510,
+    "malls": 219
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 20860
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 219곳",
+     "price": 27510
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 25670
+    },
+    {
+     "m": "26-02",
+     "p": 25830
+    },
+    {
+     "m": "26-03",
+     "p": 25520
+    },
+    {
+     "m": "26-04",
+     "p": 25830
+    },
+    {
+     "m": "26-05",
+     "p": 25830
+    },
+    {
+     "m": "26-06",
+     "p": 26320
+    },
+    {
+     "m": "26-07",
+     "p": 27770
+    },
+    {
+     "m": "26-08",
+     "p": 27450
+    },
+    {
+     "m": "26-09",
+     "p": 20860
+    },
+    {
+     "m": "26-10",
+     "p": 27280
+    },
+    {
+     "m": "26-11",
+     "p": 26870
+    },
+    {
+     "m": "26-12",
+     "p": 27510
+    }
+   ],
+   "link": "https://link.coupang.com/a/jTgJmZGlfU"
+  },
   {
    "uid": "7076986041",
    "mall": "11번가",
@@ -1774,19 +1855,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/giK9GtXE4q"
-  },
-  {
-   "uid": "8136871961",
-   "mall": "11번가",
-   "title": "소문난 진가네 알찬 재래김 54봉",
-   "price": 13930,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/6/9/0/6/7/9/KVziI/9521690679_241686897.webp",
-   "sentAt": "2026-12-27T14:01:21.991+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 258
-   },
-   "link": "http://app.ac/CtV507M33"
   }
  ]
 }
