@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-29T19:15:53.374+09:00",
+ "updated": "2026-12-29T19:53:33.802+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8396977145",
+   "mall": "쿠팡",
+   "title": "하인즈 핫도그 렐리쉬, 375ml, 1개",
+   "price": 3230,
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/876c/7617919b3ec27590fe91db85922cb231697c2be70eabb3a7782009a47a8d.jpg",
+   "sentAt": "2026-12-29T19:53:33.205+09:00",
+   "link": "https://link.coupang.com/a/jSjje3BQA0"
+  },
   {
    "uid": "4634778996",
    "mall": "롯데온",
@@ -1625,19 +1634,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-22/6311143c-96b8-46a6-bfd1-6e0e791704a7.png",
    "sentAt": "2026-12-27T09:13:18.495+09:00",
    "link": "https://toss.shopping/_m/r0LlD7iz"
-  },
-  {
-   "uid": "8000262050",
-   "mall": "쿠팡",
-   "title": "헤드앤숄더 오일 컨트롤 샴푸 400ml 2개 33,890원",
-   "price": 33890,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/cc5a/671157e3d168b949c89dd997c386c2379cb6272ce0881dc8230abec04e15.jpg",
-   "sentAt": "2026-12-27T08:07:10.405+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 16945
-   },
-   "link": "https://link.coupang.com/a/jOenkBm500"
   }
  ]
 }
