@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-29T11:33:33.264+09:00",
+ "updated": "2026-12-29T11:43:55.301+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8033216271",
+   "mall": "토스쇼핑",
+   "title": "CJ제일제당 백설 찰기가득 쌀밥 햇반, 200g, 12개",
+   "price": 8500,
+   "image": "https://shopping.toss.im/live/temp/2026-10-12/d7a78bb2-daa5-48c2-a03f-f5fbb3853748.jpeg",
+   "sentAt": "2026-12-29T11:43:54.710+09:00",
+   "saving": 30,
+   "baseline": 12070,
+   "baselineNote": "최근 한 달 시세 · 92곳",
+   "unit": {
+    "label": "개당",
+    "value": 708
+   },
+   "check": {
+    "market": 12070,
+    "malls": 92
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 10510
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 92곳",
+     "price": 12070
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 10600
+    },
+    {
+     "m": "26-02",
+     "p": 10510
+    },
+    {
+     "m": "26-03",
+     "p": 10660
+    },
+    {
+     "m": "26-04",
+     "p": 10660
+    },
+    {
+     "m": "26-05",
+     "p": 10660
+    },
+    {
+     "m": "26-06",
+     "p": 11110
+    },
+    {
+     "m": "26-07",
+     "p": 10980
+    },
+    {
+     "m": "26-08",
+     "p": 12460
+    },
+    {
+     "m": "26-09",
+     "p": 12470
+    },
+    {
+     "m": "26-10",
+     "p": 11990
+    },
+    {
+     "m": "26-11",
+     "p": 11970
+    },
+    {
+     "m": "26-12",
+     "p": 12070
+    }
+   ],
+   "link": "https://toss.shopping/_m/BStJPmey"
+  },
   {
    "uid": "2830824677",
    "mall": "쿠팡",
@@ -1707,19 +1788,6 @@
     "value": 2700
    },
    "link": "https://toss.shopping/_m/fUIv2vIe"
-  },
-  {
-   "uid": "6757040873",
-   "mall": "쿠팡",
-   "title": "클룹 스프린트 에반게리온 에너지드링크 레몬부스트 제로, 500ml, 24개",
-   "price": 18610,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/09/23/17/1/53d4ca62-7b16-4c27-8c55-4d252b0ce2ff.png",
-   "sentAt": "2026-12-26T15:21:02.935+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 775
-   },
-   "link": "https://link.coupang.com/a/jM4vsn8B0m"
   }
  ]
 }
