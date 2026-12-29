@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-30T08:28:02.643+09:00",
+ "updated": "2026-12-30T08:37:50.169+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7076986041",
+   "mall": "11번가",
+   "title": "코카콜라 제로, 190ml, 30개 + 스프라이트 제로, 190ml, 30개",
+   "price": 21880,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8131887174/B.webp?246685483",
+   "sentAt": "2026-12-30T08:37:49.631+09:00",
+   "saving": 22,
+   "baseline": 27900,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "check": {
+    "market": 27900,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 27900
+    }
+   ],
+   "link": "http://app.ac/kqneb0203"
+  },
   {
    "uid": "9698023652",
    "mall": "쿠팡",
@@ -1765,19 +1787,6 @@
     "value": 258
    },
    "link": "http://app.ac/CtV507M33"
-  },
-  {
-   "uid": "2060412446",
-   "mall": "쿠팡",
-   "title": "천하장사 오리지날 간식 소시지 990g 1개",
-   "price": 8130,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/538583756834322-4de649eb-f78f-40c4-bdf2-502fe0e60c14.jpg",
-   "sentAt": "2026-12-27T13:42:11.362+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 821
-   },
-   "link": "https://link.coupang.com/a/iDcGRWC6IC"
   }
  ]
 }
