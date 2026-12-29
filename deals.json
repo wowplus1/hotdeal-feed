@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-29T16:18:34.043+09:00",
+ "updated": "2026-12-29T17:08:52.480+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5494515943",
+   "mall": "롯데온",
+   "title": "국내산 현미찹쌀 1kg/3kg/5kg 미곡",
+   "price": 15120,
+   "image": "https://contents.lotteon.com/itemimage/20261229145916/LO/24/92/15/89/97/_2/49/21/59/00/4/LO2492158997_2492159004_1.jpg",
+   "sentAt": "2026-12-29T17:08:51.871+09:00",
+   "link": "http://app.ac/8tnJ8AM33"
+  },
   {
    "uid": "2687322575",
    "mall": "롯데온",
@@ -1613,79 +1622,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/fuaUpdsk"
-  },
-  {
-   "uid": "1040104258",
-   "mall": "토스쇼핑",
-   "title": "용궁에서 온 붕어빵, 팥앙금, 1050g",
-   "price": 6940,
-   "image": "https://shopping.toss.im/live/taca/ai/v2/NzQzNTdi/QUxwczRNT01GN0U0TjBma1RNMXptWnJIWTNac2hjbnFHN0l6WnMwWWpNMlI.png",
-   "sentAt": "2026-12-26T20:22:28.651+09:00",
-   "saving": 44,
-   "baseline": 12500,
-   "baselineNote": "66곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 661
-   },
-   "check": {
-    "market": 12500,
-    "malls": 66
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 7690
-   },
-   "comps": [
-    {
-     "name": "66곳 중 최저",
-     "price": 12500
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-03",
-     "p": 7690
-    },
-    {
-     "m": "26-04",
-     "p": 8190
-    },
-    {
-     "m": "26-05",
-     "p": 7920
-    },
-    {
-     "m": "26-06",
-     "p": 8410
-    },
-    {
-     "m": "26-07",
-     "p": 7920
-    },
-    {
-     "m": "26-08",
-     "p": 7920
-    },
-    {
-     "m": "26-09",
-     "p": 11170
-    },
-    {
-     "m": "26-10",
-     "p": 10140
-    },
-    {
-     "m": "26-11",
-     "p": 11040
-    },
-    {
-     "m": "26-12",
-     "p": 12150
-    }
-   ],
-   "link": "https://toss.shopping/_m/Nxt9B80d"
   }
  ]
 }
