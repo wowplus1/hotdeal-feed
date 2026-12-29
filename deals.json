@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-29T10:07:47.535+09:00",
+ "updated": "2026-12-29T10:32:53.666+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6778951553",
+   "mall": "쿠팡",
+   "title": "벡셀 베이직 알카라인 aa건전지 48개입",
+   "price": 12940,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/64d6/ed517060fc889fb20591c3fa66c3bdd189c9eeb05429dab3d0c18481eba9.jpg",
+   "sentAt": "2026-12-29T10:32:52.868+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 270
+   },
+   "link": "https://link.coupang.com/a/jRICkIpGTY"
+  },
   {
    "uid": "2011581570",
    "mall": "11번가",
@@ -1579,19 +1592,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jMZcWjkTeu"
-  },
-  {
-   "uid": "6592800471",
-   "mall": "쿠팡",
-   "title": "이금기 저당굴소스 290g 3,640원",
-   "price": 3640,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/23776213472868-e4d69bb2-e62d-4501-b6d4-8c82943a014f.jpg",
-   "sentAt": "2026-12-26T13:03:45.888+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1255
-   },
-   "link": "https://link.coupang.com/a/jMUG6aY55E"
   }
  ]
 }
