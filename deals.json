@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-29T10:32:53.666+09:00",
+ "updated": "2026-12-29T11:03:09.276+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1942722947",
+   "mall": "쿠팡",
+   "title": "평창수 무라벨 생수 2l 30개",
+   "price": 17050,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/459561827003040-e09a7ece-767d-4064-9224-05e985d05a34.jpg",
+   "sentAt": "2026-12-29T11:03:08.657+09:00",
+   "saving": 31,
+   "baseline": 24660,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 568
+   },
+   "check": {
+    "market": 24660,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 24660
+    }
+   ],
+   "link": "https://link.coupang.com/a/jRKK5PL9B6"
+  },
   {
    "uid": "6778951553",
    "mall": "쿠팡",
@@ -1570,28 +1596,6 @@
    "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/75096034-d08b-4aeb-b3b8-87fd81104a92151609571324712633.png",
    "sentAt": "2026-12-26T15:03:28.787+09:00",
    "link": "https://link.coupang.com/a/jM3gORTNeK"
-  },
-  {
-   "uid": "8710469500",
-   "mall": "쿠팡",
-   "title": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
-   "price": 12850,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/06/17/7/b75be1ba-0722-4d0c-8e54-107726b2b39a.png",
-   "sentAt": "2026-12-26T14:07:16.723+09:00",
-   "saving": 33,
-   "baseline": 19260,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "check": {
-    "market": 19260,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 19260
-    }
-   ],
-   "link": "https://link.coupang.com/a/jMZcWjkTeu"
   }
  ]
 }
