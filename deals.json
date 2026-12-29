@@ -1,7 +1,72 @@
 {
- "updated": "2026-12-29T11:13:18.220+09:00",
+ "updated": "2026-12-29T11:33:33.264+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2830824677",
+   "mall": "쿠팡",
+   "title": "CASIO 카시오 MTP 1183E 7A 남자시계",
+   "price": 22270,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/7c57/355d55a8dd338b413b555a8c66dd42febd3205df2e025d797294044cbced.jpg",
+   "sentAt": "2026-12-29T11:33:32.438+09:00",
+   "saving": 23,
+   "baseline": 28960,
+   "baselineNote": "최근 한 달 시세 · 273곳",
+   "check": {
+    "market": 28960,
+    "malls": 273
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 21990
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 273곳",
+     "price": 28960
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-04",
+     "p": 21990
+    },
+    {
+     "m": "26-05",
+     "p": 27200
+    },
+    {
+     "m": "26-06",
+     "p": 28960
+    },
+    {
+     "m": "26-07",
+     "p": 33650
+    },
+    {
+     "m": "26-08",
+     "p": 33920
+    },
+    {
+     "m": "26-09",
+     "p": 28960
+    },
+    {
+     "m": "26-10",
+     "p": 28960
+    },
+    {
+     "m": "26-11",
+     "p": 28960
+    },
+    {
+     "m": "26-12",
+     "p": 28960
+    }
+   ],
+   "link": "https://link.coupang.com/a/hOCxAldYLQ"
+  },
   {
    "uid": "8234139829",
    "mall": "토스쇼핑",
@@ -1655,19 +1720,6 @@
     "value": 775
    },
    "link": "https://link.coupang.com/a/jM4vsn8B0m"
-  },
-  {
-   "uid": "9357836279",
-   "mall": "쿠팡",
-   "title": "부르봉 알포트 미니 초코 리치 밀크 55g, 10개",
-   "price": 13790,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/6260/0cad177731d2615f50d97537f3ce226aebfb1aec6891ba96266740eb7b69.jpg",
-   "sentAt": "2026-12-26T15:11:45.391+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1379
-   },
-   "link": "https://link.coupang.com/a/jM3Rf3gwhw"
   }
  ]
 }
