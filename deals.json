@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-29T19:53:33.802+09:00",
+ "updated": "2026-12-29T20:04:12.321+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3689523811",
+   "mall": "토스쇼핑",
+   "title": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
+   "price": 20000,
+   "image": "https://shopping.toss.im/live/temp/2025-08-27/9649e8fe-d02e-41bf-a1b6-731c2c8becbd.jpeg",
+   "sentAt": "2026-12-29T20:04:11.650+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4000
+   },
+   "link": "https://toss.shopping/_m/5pllhmtl"
+  },
   {
    "uid": "8396977145",
    "mall": "쿠팡",
@@ -1625,15 +1638,6 @@
     "value": 3300
    },
    "link": "https://toss.im/_m/lQoRnB9l"
-  },
-  {
-   "uid": "2080005831",
-   "mall": "토스쇼핑",
-   "title": "탱글우드 듀얼코일 차량용 고속 무선 충전 거치대, TW-DCC, 블랙, 1개",
-   "price": 7590,
-   "image": "https://shopping.toss.im/live/temp/2026-10-22/6311143c-96b8-46a6-bfd1-6e0e791704a7.png",
-   "sentAt": "2026-12-27T09:13:18.495+09:00",
-   "link": "https://toss.shopping/_m/r0LlD7iz"
   }
  ]
 }
