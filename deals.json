@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-30T12:36:01.422+09:00",
+ "updated": "2026-12-30T13:23:27.158+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4735452973",
+   "mall": "쿠팡",
+   "title": "카시오 수능시계 MW-240- 1BJH",
+   "price": 16590,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/a839/6fadd64aa91a9bc61e90065eadfcffa029abcf24f946c2e5a955600658a7.jpg",
+   "sentAt": "2026-12-30T13:23:26.606+09:00",
+   "link": "https://link.coupang.com/a/jTzJWSLX7A"
+  },
   {
    "uid": "8139745174",
    "mall": "쿠팡",
@@ -1807,15 +1816,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261202094738/LO/27/88/84/93/12/_2/78/88/49/31/3/LO2788849312_2788849313_1.jpg",
    "sentAt": "2026-12-27T21:05:42.202+09:00",
    "link": "http://app.ac/gAVyYs573"
-  },
-  {
-   "uid": "3238679624",
-   "mall": "롯데온",
-   "title": "1++등급 투뿔 국내산 한우 채끝 200g/400g",
-   "price": 38370,
-   "image": "https://contents.lotteon.com/itemimage/20261125162019/LO/28/24/69/74/12/_2/82/46/97/41/3/LO2824697412_2824697413_2.jpg",
-   "sentAt": "2026-12-27T20:32:43.043+09:00",
-   "link": "http://app.ac/n3CXA8J33"
   }
  ]
 }
