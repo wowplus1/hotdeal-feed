@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-30T18:03:49.011+09:00",
+ "updated": "2026-12-30T18:31:11.686+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7096122210",
+   "mall": "쿠팡",
+   "title": "블랙 트러플 하몽 크래커, 1.06kg, 1개",
+   "price": 9630,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/343471252838020-97cae1ad-fde3-42be-94a9-553a4d787898.jpg",
+   "sentAt": "2026-12-30T18:31:11.160+09:00",
+   "saving": 37,
+   "baseline": 15270,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 908
+   },
+   "check": {
+    "market": 15270,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 15270
+    }
+   ],
+   "link": "https://link.coupang.com/a/jTVGtRKfQq"
+  },
   {
    "uid": "1833486876",
    "mall": "쿠팡",
@@ -1852,67 +1878,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jhRkxB4Tfg"
-  },
-  {
-   "uid": "1798825059",
-   "mall": "쿠팡",
-   "title": "스프라이트 제로 사이다 with TEA 350ml 24개",
-   "price": 11810,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/05/19/18/1/b5de012e-d332-49ab-9be4-5e6b00896427.jpg",
-   "sentAt": "2026-12-28T09:33:14.268+09:00",
-   "saving": 29,
-   "baseline": 16540,
-   "baselineNote": "32곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 492
-   },
-   "check": {
-    "market": 16540,
-    "malls": 32
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 13110
-   },
-   "comps": [
-    {
-     "name": "32곳 중 최저",
-     "price": 16540
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-06",
-     "p": 17840
-    },
-    {
-     "m": "26-07",
-     "p": 13720
-    },
-    {
-     "m": "26-08",
-     "p": 18770
-    },
-    {
-     "m": "26-09",
-     "p": 18770
-    },
-    {
-     "m": "26-10",
-     "p": 13110
-    },
-    {
-     "m": "26-11",
-     "p": 15810
-    },
-    {
-     "m": "26-12",
-     "p": 15640
-    }
-   ],
-   "link": "https://link.coupang.com/a/guskJedX5M"
   }
  ]
 }
