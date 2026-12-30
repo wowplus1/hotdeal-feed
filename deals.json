@@ -1,7 +1,169 @@
 {
- "updated": "2026-12-31T08:02:41.900+09:00",
+ "updated": "2026-12-31T08:13:02.619+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6275736444",
+   "mall": "쿠팡",
+   "title": "백설 초코칩 쿠키믹스, 290g, 2개",
+   "price": 2980,
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/eaaa/282b674e12d0cd165c2686bb7890f6653fa796fd605e21d9ab9fd4b34e8f.jpg",
+   "sentAt": "2026-12-31T08:13:01.886+09:00",
+   "saving": 50,
+   "baseline": 6000,
+   "baselineNote": "94곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1490
+   },
+   "check": {
+    "market": 6000,
+    "malls": 94
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 5060
+   },
+   "comps": [
+    {
+     "name": "94곳 중 최저",
+     "price": 6000
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 5520
+    },
+    {
+     "m": "26-02",
+     "p": 5600
+    },
+    {
+     "m": "26-03",
+     "p": 5060
+    },
+    {
+     "m": "26-04",
+     "p": 5340
+    },
+    {
+     "m": "26-05",
+     "p": 5240
+    },
+    {
+     "m": "26-06",
+     "p": 5400
+    },
+    {
+     "m": "26-07",
+     "p": 5400
+    },
+    {
+     "m": "26-08",
+     "p": 5280
+    },
+    {
+     "m": "26-09",
+     "p": 5280
+    },
+    {
+     "m": "26-10",
+     "p": 5700
+    },
+    {
+     "m": "26-11",
+     "p": 5440
+    },
+    {
+     "m": "26-12",
+     "p": 6000
+    }
+   ],
+   "link": "https://link.coupang.com/a/ijBQIsptUO"
+  },
+  {
+   "uid": "6482405207",
+   "mall": "쿠팡",
+   "title": "백설 찹쌀호떡믹스 400G, 2개",
+   "price": 3980,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/481afd58-e852-452e-bf6a-6872c1b4bddc8057746059000714559.png",
+   "sentAt": "2026-12-31T08:13:01.886+09:00",
+   "saving": 28,
+   "baseline": 5520,
+   "baselineNote": "99곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1990
+   },
+   "check": {
+    "market": 5520,
+    "malls": 99
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 4800
+   },
+   "comps": [
+    {
+     "name": "99곳 중 최저",
+     "price": 5520
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 4800
+    },
+    {
+     "m": "26-02",
+     "p": 5610
+    },
+    {
+     "m": "26-03",
+     "p": 5230
+    },
+    {
+     "m": "26-04",
+     "p": 5490
+    },
+    {
+     "m": "26-05",
+     "p": 5440
+    },
+    {
+     "m": "26-06",
+     "p": 5460
+    },
+    {
+     "m": "26-07",
+     "p": 5670
+    },
+    {
+     "m": "26-08",
+     "p": 5660
+    },
+    {
+     "m": "26-09",
+     "p": 5580
+    },
+    {
+     "m": "26-10",
+     "p": 5640
+    },
+    {
+     "m": "26-11",
+     "p": 5520
+    },
+    {
+     "m": "26-12",
+     "p": 5520
+    }
+   ],
+   "link": "https://link.coupang.com/a/jUSrwSFC20"
+  },
   {
    "uid": "5059803854",
    "mall": "쿠팡",
@@ -1872,96 +2034,6 @@
    "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/21c8/b27d18ae9ab8da01a70f83634986b17dba19542f2310ef036154d6319cd4.jpg",
    "sentAt": "2026-12-28T18:01:14.876+09:00",
    "link": "https://link.coupang.com/a/i9dmXXOcpM"
-  },
-  {
-   "uid": "3377914903",
-   "mall": "롯데온",
-   "title": "푸주 한돈으로 만든 고추장 불고기 4팩 + 간장맛 순한 돼지불고기 4팩 외",
-   "price": 20720,
-   "image": "https://contents.lotteon.com/itemimage/20260810150327/LO/26/89/63/15/64/_2/68/96/31/56/5/LO2689631564_2689631565_1.jpg",
-   "sentAt": "2026-12-28T17:15:52.327+09:00",
-   "link": "http://app.ac/YECqGqS23"
-  },
-  {
-   "uid": "1648658776",
-   "mall": "쿠팡",
-   "title": "매일바이오 락토프리 그릭요거트 무가당 플레인 400g 3개",
-   "price": 8910,
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/504456982263919-4711e26e-7803-4761-96cb-894a17abe832.jpg",
-   "sentAt": "2026-12-28T16:37:21.260+09:00",
-   "saving": 27,
-   "baseline": 12280,
-   "baselineNote": "최근 한 달 시세 · 119곳",
-   "unit": {
-    "label": "개당",
-    "value": 2970
-   },
-   "check": {
-    "market": 12280,
-    "malls": 119
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 11450
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 119곳",
-     "price": 12280
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 13900
-    },
-    {
-     "m": "26-02",
-     "p": 13520
-    },
-    {
-     "m": "26-03",
-     "p": 12490
-    },
-    {
-     "m": "26-04",
-     "p": 12340
-    },
-    {
-     "m": "26-05",
-     "p": 11450
-    },
-    {
-     "m": "26-06",
-     "p": 13063
-    },
-    {
-     "m": "26-07",
-     "p": 14050
-    },
-    {
-     "m": "26-08",
-     "p": 12280
-    },
-    {
-     "m": "26-09",
-     "p": 12150
-    },
-    {
-     "m": "26-10",
-     "p": 12280
-    },
-    {
-     "m": "26-11",
-     "p": 12280
-    },
-    {
-     "m": "26-12",
-     "p": 12280
-    }
-   ],
-   "link": "https://link.coupang.com/a/jQtNnJHOcC"
   }
  ]
 }
