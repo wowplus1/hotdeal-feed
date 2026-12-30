@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-30T08:57:49.723+09:00",
+ "updated": "2026-12-30T09:06:44.506+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6305990565",
+   "mall": "쿠팡",
+   "title": "코카콜라 제로 무라벨, 370ml, 24개",
+   "price": 17750,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/885a/5275afb0998711fbbbcf6aaf2e50daf49885f10e5c34208ec34c8e09e053.jpg",
+   "sentAt": "2026-12-30T09:06:43.863+09:00",
+   "saving": 24,
+   "baseline": 23480,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 740
+   },
+   "check": {
+    "market": 23480,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 23480
+    }
+   ],
+   "link": "https://link.coupang.com/a/gcfie4gWuy"
+  },
   {
    "uid": "4380214517",
    "mall": "쿠팡",
@@ -1829,32 +1855,6 @@
     "value": 74
    },
    "link": "http://app.ac/5jpPIva83"
-  },
-  {
-   "uid": "5834251095",
-   "mall": "쿠팡",
-   "title": "코카콜라 오리지널, 300ml, 24개",
-   "price": 15410,
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/product/image/vendoritem/2019/02/27/3000333188/e9f052e6-5ae6-45e6-a2b0-e60fe3dbe7ac.jpg",
-   "sentAt": "2026-12-27T14:02:34.604+09:00",
-   "saving": 33,
-   "baseline": 22940,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 642
-   },
-   "check": {
-    "market": 22940,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 22940
-    }
-   ],
-   "link": "https://link.coupang.com/a/giK9GtXE4q"
   }
  ]
 }
