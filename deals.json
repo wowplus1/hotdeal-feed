@@ -1,7 +1,101 @@
 {
- "updated": "2026-12-30T21:03:36.319+09:00",
+ "updated": "2026-12-31T07:06:13.786+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9896252618",
+   "mall": "쿠팡",
+   "title": "토레타 제로 이온음료, 900ml, 12개",
+   "price": 11600,
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/253636244574475-0d946864-3bb6-47d9-b262-a293b2978990.jpg",
+   "sentAt": "2026-12-31T07:06:12.976+09:00",
+   "saving": 23,
+   "baseline": 15120,
+   "baselineNote": "최근 한 달 시세 · 202곳",
+   "unit": {
+    "label": "개당",
+    "value": 967
+   },
+   "check": {
+    "market": 15120,
+    "malls": 202
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 11090
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 202곳",
+     "price": 15120
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 12218
+    },
+    {
+     "m": "26-02",
+     "p": 13540
+    },
+    {
+     "m": "26-03",
+     "p": 11090
+    },
+    {
+     "m": "26-04",
+     "p": 13280
+    },
+    {
+     "m": "26-05",
+     "p": 13540
+    },
+    {
+     "m": "26-06",
+     "p": 13620
+    },
+    {
+     "m": "26-07",
+     "p": 13180
+    },
+    {
+     "m": "26-08",
+     "p": 14070
+    },
+    {
+     "m": "26-09",
+     "p": 12470
+    },
+    {
+     "m": "26-10",
+     "p": 14130
+    },
+    {
+     "m": "26-11",
+     "p": 15120
+    },
+    {
+     "m": "26-12",
+     "p": 15120
+    }
+   ],
+   "link": "https://link.coupang.com/a/gfCacNMpdk"
+  },
+  {
+   "uid": "5439019128",
+   "mall": "쿠팡",
+   "title": "쿠쉘 고메 프렌치 버터쿠키, 700g, 1개",
+   "price": 9870,
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/326859575073018-24e63c35-369c-4200-9391-d4569ff5ba44.jpg",
+   "sentAt": "2026-12-31T07:06:12.976+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 1410
+   },
+   "link": "https://link.coupang.com/a/jUNEyHycpg"
+  },
   {
    "uid": "1433389695",
    "mall": "쿠팡",
@@ -1928,24 +2022,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iypL2dUEhw"
-  },
-  {
-   "uid": "8665726533",
-   "mall": "쿠팡",
-   "title": "부케가르니 딥 클린 초고농축 캡슐세제 100개입 2개 14,920원",
-   "price": 14920,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/02/28/9/4/b9f70179-f789-420c-9d9b-5d94ddbbf55b.jpg",
-   "sentAt": "2026-12-28T14:04:03.088+09:00",
-   "link": "https://link.coupang.com/a/jQiM04DbbM"
-  },
-  {
-   "uid": "8241459443",
-   "mall": "쿠팡",
-   "title": "시티즌 사각시계 FRA592431",
-   "price": 130320,
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/80f9/9e62fca1a91142cf6597dd28b52b126706fb240658433b9e58b1629754d5.jpg",
-   "sentAt": "2026-12-28T13:09:08.231+09:00",
-   "link": "https://link.coupang.com/a/jQeRlbpupw"
   }
  ]
 }
