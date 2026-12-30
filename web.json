@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T13:23:22.714+09:00",
+ "updated": "2026-12-31T01:07:47.375+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "3689664897",
+   "mall": "쿠팡",
+   "title": "다향 1등급 훈제 오리 슬라이스, 600g, 2개",
+   "price": 11780,
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5458851699897-3ce4e405-5f06-408a-952b-e424a0a534a1.jpg",
+   "sentAt": "2026-12-31T01:07:47.375+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 5890
+   },
+   "link": "https://link.coupang.com/a/igE8FHwHC0",
+   "web": true
+  },
   {
    "uid": "4735452973",
    "mall": "쿠팡",
@@ -10725,102 +10739,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iPRb5T9bb2",
-   "web": true
-  },
-  {
-   "uid": "1875436126",
-   "mall": "쿠팡",
-   "title": "켈로그 코코팝스 시리얼, 460g, 1개",
-   "price": 4650,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1442939194703034-0152ada2-08d0-4e33-91f2-16d45739ceab.jpg",
-   "sentAt": "2026-11-20T23:06:44.004+09:00",
-   "saving": 23,
-   "baseline": 6040,
-   "baselineNote": "6곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 1011
-   },
-   "check": {
-    "market": 6040,
-    "malls": 6
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 5720
-   },
-   "comps": [
-    {
-     "name": "6곳 중 최저",
-     "price": 6040
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-04",
-     "p": 6300
-    },
-    {
-     "m": "26-05",
-     "p": 6300
-    },
-    {
-     "m": "26-06",
-     "p": 6040
-    },
-    {
-     "m": "26-07",
-     "p": 5880
-    },
-    {
-     "m": "26-08",
-     "p": 5830
-    },
-    {
-     "m": "26-09",
-     "p": 5720
-    },
-    {
-     "m": "26-10",
-     "p": 6040
-    },
-    {
-     "m": "26-11",
-     "p": 6250
-    }
-   ],
-   "sellers": [
-    {
-     "mall": "G마켓",
-     "code": "EE128",
-     "id": "4359858629",
-     "price": 6040,
-     "ship": 3000
-    },
-    {
-     "mall": "11번가",
-     "code": "TH201",
-     "id": "7580781768",
-     "price": 8290,
-     "ship": 0
-    },
-    {
-     "mall": "롯데마트몰",
-     "code": "TU14D",
-     "id": "OS8801083011462",
-     "price": 8580,
-     "ship": 3000
-    },
-    {
-     "mall": "CJ온스타일",
-     "code": "ED909",
-     "id": "2081059364",
-     "price": 9900,
-     "ship": 0
-    }
-   ],
-   "link": "https://link.coupang.com/a/iPRddBM9g4",
    "web": true
   }
  ]
