@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-30T15:27:20.191+09:00",
+ "updated": "2026-12-30T16:16:02.397+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2828478889",
+   "mall": "쿠팡",
+   "title": "닛신 미니즈 컵 5종 세트, 1개",
+   "price": 6600,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/24e7/f566e3e9f5aa29d29e8d5233281c897c1d6338c123b34e9d2fb5c9a6a38c.jpg",
+   "sentAt": "2026-12-30T16:16:01.783+09:00",
+   "link": "https://link.coupang.com/a/jTL3cLUxxY"
+  },
   {
    "uid": "8705989247",
    "mall": "쿠팡",
@@ -1840,32 +1849,6 @@
     "value": 1026
    },
    "link": "https://link.coupang.com/a/jPSDj2BWcC"
-  },
-  {
-   "uid": "4768686061",
-   "mall": "쿠팡",
-   "title": "홍대쭈꾸미 약간매운맛 300g 6개",
-   "price": 28330,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/205519049051921-9ea312de-6185-4436-8e8d-a78a449c53af.jpg",
-   "sentAt": "2026-12-28T07:47:45.956+09:00",
-   "saving": 34,
-   "baseline": 43010,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 4722
-   },
-   "check": {
-    "market": 43010,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 43010
-    }
-   ],
-   "link": "https://link.coupang.com/a/jPRUYICyo8"
   }
  ]
 }
