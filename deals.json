@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-30T20:12:34.408+09:00",
+ "updated": "2026-12-30T21:03:36.319+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1433389695",
+   "mall": "쿠팡",
+   "title": "해태제과 버터링 딥초코, 155g, 4개 10,500원",
+   "price": 10500,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/61574504759896-8a51bc78-1118-471a-95b7-f0a821c2796a.jpg",
+   "sentAt": "2026-12-30T21:03:35.570+09:00",
+   "saving": 23,
+   "baseline": 13570,
+   "baselineNote": "190곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2625
+   },
+   "check": {
+    "market": 13570,
+    "malls": 190
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 9480
+   },
+   "comps": [
+    {
+     "name": "190곳 중 최저",
+     "price": 13570
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 13380
+    },
+    {
+     "m": "26-02",
+     "p": 13380
+    },
+    {
+     "m": "26-03",
+     "p": 9480
+    },
+    {
+     "m": "26-04",
+     "p": 12420
+    },
+    {
+     "m": "26-05",
+     "p": 12140
+    },
+    {
+     "m": "26-06",
+     "p": 12420
+    },
+    {
+     "m": "26-07",
+     "p": 13020
+    },
+    {
+     "m": "26-08",
+     "p": 13390
+    },
+    {
+     "m": "26-09",
+     "p": 13390
+    },
+    {
+     "m": "26-10",
+     "p": 13390
+    },
+    {
+     "m": "26-11",
+     "p": 13390
+    },
+    {
+     "m": "26-12",
+     "p": 13570
+    }
+   ],
+   "link": "https://link.coupang.com/a/jT6B0LTVaC"
+  },
   {
    "uid": "5886473222",
    "mall": "쿠팡",
@@ -1865,19 +1946,6 @@
    "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/80f9/9e62fca1a91142cf6597dd28b52b126706fb240658433b9e58b1629754d5.jpg",
    "sentAt": "2026-12-28T13:09:08.231+09:00",
    "link": "https://link.coupang.com/a/jQeRlbpupw"
-  },
-  {
-   "uid": "6224715855",
-   "mall": "쿠팡",
-   "title": "농심 메밀소바 5개",
-   "price": 3860,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/ad42/0a7b5f902d045b6f86f8388591b20aee4a1130f68514b51a983873f00cf5.png",
-   "sentAt": "2026-12-28T12:35:37.339+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 772
-   },
-   "link": "https://link.coupang.com/a/jQcvCbRE16"
   }
  ]
 }
