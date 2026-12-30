@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-30T11:03:32.601+09:00",
+ "updated": "2026-12-30T12:30:45.672+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4535467023",
+   "mall": "쿠팡",
+   "title": "이금기 팬더 굴소스 510g 2개",
+   "price": 6560,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/212972307982875-ccf37e34-fd56-480f-81b0-fd1feefed5c6.jpg",
+   "sentAt": "2026-12-30T12:30:44.675+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3280
+   },
+   "link": "https://link.coupang.com/a/jTvXC2hnVc"
+  },
   {
    "uid": "4059704542",
    "mall": "쿠팡",
@@ -1855,15 +1868,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jO2kBMU2q4"
-  },
-  {
-   "uid": "1725899970",
-   "mall": "토스쇼핑",
-   "title": "핑크퐁 아기상어 아이비타CD+아연, 250정, 1개",
-   "price": 9360,
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MzFkNmM3/T016aU82ekR0STYzSk04TWF6SFphMnl5UExhRnlmZGpjc1ZpWnZzbGpaaz0.png",
-   "sentAt": "2026-12-27T18:03:52.198+09:00",
-   "link": "https://toss.shopping/_m/jWeKmWsB"
   }
  ]
 }
