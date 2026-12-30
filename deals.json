@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-30T17:00:39.875+09:00",
+ "updated": "2026-12-30T17:52:31.169+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6912049259",
+   "mall": "쿠팡",
+   "title": "풀무원 얇은피 꽉찬속 김치만두 400g 2개",
+   "price": 6230,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/386352635708980-963c9798-4527-4c59-99f8-ec2eccf94ed4.jpg",
+   "sentAt": "2026-12-30T17:52:30.492+09:00",
+   "saving": 28,
+   "baseline": 8710,
+   "baselineNote": "최근 한 달 시세 · 179곳",
+   "unit": {
+    "label": "개당",
+    "value": 3115
+   },
+   "check": {
+    "market": 8710,
+    "malls": 179
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 6780
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 179곳",
+     "price": 8710
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 9790
+    },
+    {
+     "m": "26-02",
+     "p": 9790
+    },
+    {
+     "m": "26-03",
+     "p": 6780
+    },
+    {
+     "m": "26-04",
+     "p": 8190
+    },
+    {
+     "m": "26-05",
+     "p": 8190
+    },
+    {
+     "m": "26-06",
+     "p": 7910
+    },
+    {
+     "m": "26-07",
+     "p": 6986
+    },
+    {
+     "m": "26-08",
+     "p": 7920
+    },
+    {
+     "m": "26-09",
+     "p": 8190
+    },
+    {
+     "m": "26-10",
+     "p": 8280
+    },
+    {
+     "m": "26-11",
+     "p": 8310
+    },
+    {
+     "m": "26-12",
+     "p": 8410
+    }
+   ],
+   "link": "https://link.coupang.com/a/jTSYblL9aK"
+  },
   {
    "uid": "3145110008",
    "mall": "롯데온",
@@ -1832,19 +1913,6 @@
     "value": 745
    },
    "link": "https://link.coupang.com/a/f9zlPT8PnM"
-  },
-  {
-   "uid": "5228210793",
-   "mall": "토스쇼핑",
-   "title": "산과들에 윤서의달밤, 30g, 20봉",
-   "price": 9900,
-   "image": "https://shopping.toss.im/live/temp/2026-08-07/d3842a8f-f17f-4c65-abcf-1abbd9080a7a.jpeg",
-   "sentAt": "2026-12-28T08:35:37.685+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 495
-   },
-   "link": "https://toss.shopping/_m/Hp5wWE7h"
   }
  ]
 }
