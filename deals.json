@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-30T09:06:44.506+09:00",
+ "updated": "2026-12-30T10:03:27.339+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4818384033",
+   "mall": "쿠팡",
+   "title": "피지 모락셀라 실내건조 냄새제거 세탁세제 화이트머스크향 본품",
+   "price": 12850,
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/07/11/0/7fb0e825-fcba-4725-b9e1-56d1ae6cb2d2.jpg",
+   "sentAt": "2026-12-30T10:03:26.482+09:00",
+   "link": "https://link.coupang.com/a/gxTI2Y1wCO"
+  },
   {
    "uid": "6305990565",
    "mall": "쿠팡",
@@ -1842,19 +1851,6 @@
    "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/06/05/14/3/8b82533b-2ff0-4794-b696-0b95e1c9234b.jpg",
    "sentAt": "2026-12-27T16:03:45.874+09:00",
    "link": "https://link.coupang.com/a/jOMsBAmpMW"
-  },
-  {
-   "uid": "6775282785",
-   "mall": "11번가",
-   "title": "제주 아삭하고 신선한 가정용 세척 월동무 9kg",
-   "price": 6660,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/5/1/0/1/8/3/MWEhy/8943510183_244443463.webp",
-   "sentAt": "2026-12-27T15:06:54.125+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 74
-   },
-   "link": "http://app.ac/5jpPIva83"
   }
  ]
 }
