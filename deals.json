@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-30T14:05:50.506+09:00",
+ "updated": "2026-12-30T15:03:26.362+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7157300475",
+   "mall": "쿠팡",
+   "title": "베비언스 핑크퐁 베이비 섬유유연제 2.2L 3개 13,630원",
+   "price": 13630,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1759794372454852-65cfee54-96e6-4e05-8320-0cb60b53e8a3.jpg",
+   "sentAt": "2026-12-30T15:03:25.747+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 4543
+   },
+   "link": "https://link.coupang.com/a/jTGS2B2yAu"
+  },
   {
    "uid": "3228392560",
    "mall": "롯데온",
@@ -1798,28 +1811,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/ghbC8coQxw"
-  },
-  {
-   "uid": "6929094328",
-   "mall": "롯데온",
-   "title": "26F/W 신상 여성 한겨울 캐주얼 퍼 사파리 허리스트링 롱 다운자켓 7M82087",
-   "price": 150150,
-   "image": "https://contents.lotteon.com/itemimage/20261224220117/LE/12/23/09/70/11/_1/34/04/22/45/1/LE1223097011_1340422451_1.jpg",
-   "sentAt": "2026-12-27T21:23:44.584+09:00",
-   "saving": 26,
-   "baseline": 202180,
-   "baselineNote": "최근 한 달 시세 · 27곳",
-   "check": {
-    "market": 202180,
-    "malls": 27
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 27곳",
-     "price": 202180
-    }
-   ],
-   "link": "http://app.ac/ijp1h3a63"
   }
  ]
 }
