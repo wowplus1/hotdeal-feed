@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-30T20:03:23.057+09:00",
+ "updated": "2026-12-30T20:12:34.408+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5886473222",
+   "mall": "쿠팡",
+   "title": "롯데카스타드 오리지널, 230g, 3개",
+   "price": 8050,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/838e/35edaa4490646ac7dffb0ec91d93939d5c98bcb5f537e255d10ab1cadd1f.jpg",
+   "sentAt": "2026-12-30T20:12:33.898+09:00",
+   "saving": 38,
+   "baseline": 12960,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2683
+   },
+   "check": {
+    "market": 12960,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 12960
+    }
+   ],
+   "link": "https://link.coupang.com/a/gl3TghMKrs"
+  },
   {
    "uid": "1086313092",
    "mall": "쿠팡",
@@ -1852,15 +1878,6 @@
     "value": 772
    },
    "link": "https://link.coupang.com/a/jQcvCbRE16"
-  },
-  {
-   "uid": "5932271983",
-   "mall": "쿠팡",
-   "title": "조지아 라떼 커피",
-   "price": 19910,
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/509276133640625-f33155e8-d19a-4b20-9059-50d0db25e076.jpg",
-   "sentAt": "2026-12-28T11:02:58.143+09:00",
-   "link": "https://link.coupang.com/a/f9ArOx4CBw"
   }
  ]
 }
