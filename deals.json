@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-31T08:52:43.720+09:00",
+ "updated": "2026-12-31T08:57:41.453+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5841141040",
+   "mall": "쿠팡",
+   "title": "쉐푸드 등심 통 돈까스 , 300g, 4개",
+   "price": 18960,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/9492a714-ef07-4975-bdc6-1c7038603ccb8734954492473717274.png",
+   "sentAt": "2026-12-31T08:57:40.939+09:00",
+   "saving": 28,
+   "baseline": 26490,
+   "baselineNote": "최근 한 달 시세 · 86곳",
+   "unit": {
+    "label": "개당",
+    "value": 4740
+   },
+   "check": {
+    "market": 26490,
+    "malls": 86
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 22900
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 86곳",
+     "price": 26490
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 26420
+    },
+    {
+     "m": "26-02",
+     "p": 26420
+    },
+    {
+     "m": "26-03",
+     "p": 25130
+    },
+    {
+     "m": "26-04",
+     "p": 25740
+    },
+    {
+     "m": "26-05",
+     "p": 23740
+    },
+    {
+     "m": "26-06",
+     "p": 27090
+    },
+    {
+     "m": "26-07",
+     "p": 27060
+    },
+    {
+     "m": "26-08",
+     "p": 25840
+    },
+    {
+     "m": "26-09",
+     "p": 26050
+    },
+    {
+     "m": "26-10",
+     "p": 22900
+    },
+    {
+     "m": "26-11",
+     "p": 25930
+    },
+    {
+     "m": "26-12",
+     "p": 26200
+    }
+   ],
+   "link": "https://link.coupang.com/a/hycWbAZ1jw"
+  },
   {
    "uid": "9596783763",
    "mall": "롯데온",
@@ -2089,19 +2170,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261223112646/LO/28/30/60/40/75/_2/83/06/04/07/6/LO2830604075_2830604076_1.jpg",
    "sentAt": "2026-12-28T20:23:51.375+09:00",
    "link": "http://app.ac/ltnOEKM73"
-  },
-  {
-   "uid": "9685126336",
-   "mall": "쿠팡",
-   "title": "조인 동물복지 백색 유정란 30구 7,100원",
-   "price": 7100,
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2022/11/18/15/9/4050c2a6-c50e-4fc7-a31c-421bb0840c15.jpg",
-   "sentAt": "2026-12-28T19:08:58.439+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 237
-   },
-   "link": "https://link.coupang.com/a/jQEA0QjsU8"
   }
  ]
 }
