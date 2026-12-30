@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-29T23:50:38.227+09:00",
+ "updated": "2026-12-30T13:23:22.714+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "4735452973",
+   "mall": "쿠팡",
+   "title": "카시오 수능시계 MW-240- 1BJH",
+   "price": 16590,
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/a839/6fadd64aa91a9bc61e90065eadfcffa029abcf24f946c2e5a955600658a7.jpg",
+   "sentAt": "2026-12-30T13:23:22.714+09:00",
+   "saving": 19,
+   "baseline": 20380,
+   "baselineNote": "최근 한 달 시세 · 169곳",
+   "check": {
+    "market": 20380,
+    "malls": 169
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": false,
+    "low": 15600
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 169곳",
+     "price": 20380
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 16350
+    },
+    {
+     "m": "26-02",
+     "p": 16430
+    },
+    {
+     "m": "26-03",
+     "p": 16370
+    },
+    {
+     "m": "26-04",
+     "p": 16520
+    },
+    {
+     "m": "26-05",
+     "p": 16570
+    },
+    {
+     "m": "26-06",
+     "p": 15600
+    },
+    {
+     "m": "26-07",
+     "p": 18030
+    },
+    {
+     "m": "26-08",
+     "p": 18030
+    },
+    {
+     "m": "26-09",
+     "p": 18030
+    },
+    {
+     "m": "26-10",
+     "p": 18710
+    },
+    {
+     "m": "26-11",
+     "p": 19990
+    },
+    {
+     "m": "26-12",
+     "p": 19350
+    }
+   ],
+   "link": "https://link.coupang.com/a/jTzJWSLX7A",
+   "web": true
+  },
   {
    "uid": "5768083768",
    "mall": "쿠팡",
@@ -10743,25 +10821,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iPRddBM9g4",
-   "web": true
-  },
-  {
-   "uid": "7974815380",
-   "mall": "지마켓",
-   "title": "칠성사이다 오리지널 350ml 48캔 + 짐색 증정",
-   "price": 29900,
-   "image": "https://gdimg.gmarket.co.kr/4553648588/goodsimage",
-   "sentAt": "2026-11-20T19:07:48.910+09:00",
-   "saving": 12,
-   "baseline": 33900,
-   "baselineNote": "판매글 17곳 최저가",
-   "comps": [
-    {
-     "name": "판매글 17곳 최저가",
-     "price": 33900
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=4553648588",
    "web": true
   }
  ]
