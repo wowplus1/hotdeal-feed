@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-30T18:31:11.686+09:00",
+ "updated": "2026-12-30T19:23:20.446+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7719815305",
+   "mall": "롯데온",
+   "title": "최고의 간식 모음 다모아 종합과자세트 35종",
+   "price": 29590,
+   "image": "https://contents.lotteon.com/itemimage/20261223170020/LO/26/64/47/83/13/_2/66/44/78/31/4/LO2664478313_2664478314_1.jpg",
+   "sentAt": "2026-12-30T19:23:19.655+09:00",
+   "link": "http://app.ac/TAVOw0583"
+  },
   {
    "uid": "7096122210",
    "mall": "쿠팡",
@@ -1852,32 +1861,6 @@
     "value": 333
    },
    "link": "https://link.coupang.com/a/jP1DMDEGxo"
-  },
-  {
-   "uid": "1215229069",
-   "mall": "쿠팡",
-   "title": "오리온 초코칩쿠키, 256g, 2개",
-   "price": 4800,
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/8d553645-6128-4f12-9d4c-efe5e34805ad6351506944400578914.png",
-   "sentAt": "2026-12-28T09:52:50.195+09:00",
-   "saving": 39,
-   "baseline": 7830,
-   "baselineNote": "같은 상품 7곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2400
-   },
-   "check": {
-    "market": 7830,
-    "malls": 7
-   },
-   "comps": [
-    {
-     "name": "같은 상품 7곳 중 최저",
-     "price": 7830
-    }
-   ],
-   "link": "https://link.coupang.com/a/jhRkxB4Tfg"
   }
  ]
 }
