@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-30T10:52:25.062+09:00",
+ "updated": "2026-12-30T11:03:32.601+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4059704542",
+   "mall": "쿠팡",
+   "title": "스너글 섬유유연제 햇빛건조향 허거블 선샤인 본품, 4L, 1개",
+   "price": 12900,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/31b1/a6acc5b1eac9586409e02d0c0df6485e5e6017b55dafae750a72d66bf300.jpg",
+   "sentAt": "2026-12-30T11:03:31.870+09:00",
+   "saving": 24,
+   "baseline": 16900,
+   "baselineNote": "54곳 중 최저",
+   "check": {
+    "market": 16900,
+    "malls": 54
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 14800
+   },
+   "comps": [
+    {
+     "name": "54곳 중 최저",
+     "price": 16900
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 14800
+    },
+    {
+     "m": "26-02",
+     "p": 16500
+    },
+    {
+     "m": "26-03",
+     "p": 16400
+    },
+    {
+     "m": "26-04",
+     "p": 16500
+    },
+    {
+     "m": "26-05",
+     "p": 16600
+    },
+    {
+     "m": "26-06",
+     "p": 16700
+    },
+    {
+     "m": "26-07",
+     "p": 16900
+    },
+    {
+     "m": "26-08",
+     "p": 16900
+    },
+    {
+     "m": "26-09",
+     "p": 16900
+    },
+    {
+     "m": "26-10",
+     "p": 16900
+    },
+    {
+     "m": "26-11",
+     "p": 16900
+    },
+    {
+     "m": "26-12",
+     "p": 16900
+    }
+   ],
+   "link": "https://link.coupang.com/a/gPX0yHsMEK"
+  },
   {
    "uid": "8049472059",
    "mall": "롯데온",
@@ -1787,87 +1864,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/v2/MzFkNmM3/T016aU82ekR0STYzSk04TWF6SFphMnl5UExhRnlmZGpjc1ZpWnZzbGpaaz0.png",
    "sentAt": "2026-12-27T18:03:52.198+09:00",
    "link": "https://toss.shopping/_m/jWeKmWsB"
-  },
-  {
-   "uid": "9859979979",
-   "mall": "토스쇼핑",
-   "title": "농심 육개장 사발면, 12개",
-   "price": 7200,
-   "image": "https://shopping.toss.im/588/live/product/858338441/588ef87a-fddb-479e-915d-d0db0c2f1205.jpg",
-   "sentAt": "2026-12-27T17:03:37.726+09:00",
-   "saving": 27,
-   "baseline": 9910,
-   "baselineNote": "최근 한 달 시세 · 809곳",
-   "unit": {
-    "label": "개당",
-    "value": 600
-   },
-   "check": {
-    "market": 9910,
-    "malls": 809
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 7550
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 809곳",
-     "price": 9910
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 10250
-    },
-    {
-     "m": "26-02",
-     "p": 10250
-    },
-    {
-     "m": "26-03",
-     "p": 9740
-    },
-    {
-     "m": "26-04",
-     "p": 9790
-    },
-    {
-     "m": "26-05",
-     "p": 9800
-    },
-    {
-     "m": "26-06",
-     "p": 9860
-    },
-    {
-     "m": "26-07",
-     "p": 7550
-    },
-    {
-     "m": "26-08",
-     "p": 9660
-    },
-    {
-     "m": "26-09",
-     "p": 9710
-    },
-    {
-     "m": "26-10",
-     "p": 9770
-    },
-    {
-     "m": "26-11",
-     "p": 9650
-    },
-    {
-     "m": "26-12",
-     "p": 9810
-    }
-   ],
-   "link": "https://toss.shopping/_m/XkOCDpjl"
   }
  ]
 }
