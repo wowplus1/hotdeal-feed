@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-30T19:23:20.446+09:00",
+ "updated": "2026-12-30T20:03:23.057+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1086313092",
+   "mall": "쿠팡",
+   "title": "뷰카 트윙클 초미세모 스텝2 유아 칫솔, 혼합색상, 12개입, 2세트 14,620원",
+   "price": 14620,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/e087b3dd-9a4c-4e74-8577-3b5b124ba25815922991623478299730.png",
+   "sentAt": "2026-12-30T20:03:22.529+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1218
+   },
+   "link": "https://link.coupang.com/a/jT2kdu9we4"
+  },
   {
    "uid": "7719815305",
    "mall": "롯데온",
@@ -1848,19 +1861,6 @@
    "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/509276133640625-f33155e8-d19a-4b20-9059-50d0db25e076.jpg",
    "sentAt": "2026-12-28T11:02:58.143+09:00",
    "link": "https://link.coupang.com/a/f9ArOx4CBw"
-  },
-  {
-   "uid": "4629337931",
-   "mall": "쿠팡",
-   "title": "일리 디카페이나토 캡슐커피 30개입 10,000원",
-   "price": 10000,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/09/25/16/4/3af29d80-1eb5-40d5-b658-04144a25b595.jpg",
-   "sentAt": "2026-12-28T10:03:29.753+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 333
-   },
-   "link": "https://link.coupang.com/a/jP1DMDEGxo"
   }
  ]
 }
