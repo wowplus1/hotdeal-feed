@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-30T12:30:45.672+09:00",
+ "updated": "2026-12-30T12:36:01.422+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8139745174",
+   "mall": "쿠팡",
+   "title": "하인즈 치킨소스 295ml",
+   "price": 3530,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/13/11/0/0f03b1c0-4d20-43f3-8151-6007d74c6260.png",
+   "sentAt": "2026-12-30T12:36:00.804+09:00",
+   "link": "https://link.coupang.com/a/jTwkq6KCZ2"
+  },
   {
    "uid": "4535467023",
    "mall": "쿠팡",
@@ -1807,67 +1816,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261125162019/LO/28/24/69/74/12/_2/82/46/97/41/3/LO2824697412_2824697413_2.jpg",
    "sentAt": "2026-12-27T20:32:43.043+09:00",
    "link": "http://app.ac/n3CXA8J33"
-  },
-  {
-   "uid": "5948596974",
-   "mall": "쿠팡",
-   "title": "삼양1963 큰컵 우지 파개장 라면 115g, 6개",
-   "price": 6940,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/354270603803557-2fc10b6e-b5ad-4df0-b3d0-784685c71db0.jpg",
-   "sentAt": "2026-12-27T19:45:30.945+09:00",
-   "saving": 21,
-   "baseline": 8820,
-   "baselineNote": "최근 한 달 시세 · 23곳",
-   "unit": {
-    "label": "개당",
-    "value": 1157
-   },
-   "check": {
-    "market": 8820,
-    "malls": 23
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 8410
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 23곳",
-     "price": 8820
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-06",
-     "p": 18650
-    },
-    {
-     "m": "26-07",
-     "p": 12010
-    },
-    {
-     "m": "26-08",
-     "p": 13240
-    },
-    {
-     "m": "26-09",
-     "p": 8410
-    },
-    {
-     "m": "26-10",
-     "p": 8500
-    },
-    {
-     "m": "26-11",
-     "p": 8610
-    },
-    {
-     "m": "26-12",
-     "p": 8610
-    }
-   ],
-   "link": "https://link.coupang.com/a/jO2kBMU2q4"
   }
  ]
 }
