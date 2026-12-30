@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-30T10:03:27.339+09:00",
+ "updated": "2026-12-30T10:52:25.062+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8049472059",
+   "mall": "롯데온",
+   "title": "본죽 대용량 부추 꼬막무침 500g 2팩",
+   "price": 22900,
+   "image": "https://contents.lotteon.com/itemimage/20260709140851/LO/26/02/63/28/21/_2/60/26/32/82/7/LO2602632821_2602632827_1.jpg",
+   "sentAt": "2026-12-30T10:52:24.018+09:00",
+   "saving": 23,
+   "baseline": 29900,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 11450
+   },
+   "check": {
+    "market": 29900,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 29900
+    }
+   ],
+   "link": "http://app.ac/z3MeksJ53"
+  },
   {
    "uid": "4818384033",
    "mall": "쿠팡",
@@ -1842,15 +1868,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/XkOCDpjl"
-  },
-  {
-   "uid": "2378004490",
-   "mall": "쿠팡",
-   "title": "키즈팡팡 물이 나오는 싱크대 주방놀이 장난감 16,500원",
-   "price": 16500,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/06/05/14/3/8b82533b-2ff0-4794-b696-0b95e1c9234b.jpg",
-   "sentAt": "2026-12-27T16:03:45.874+09:00",
-   "link": "https://link.coupang.com/a/jOMsBAmpMW"
   }
  ]
 }
