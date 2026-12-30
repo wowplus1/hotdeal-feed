@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-30T15:03:26.362+09:00",
+ "updated": "2026-12-30T15:27:20.191+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8705989247",
+   "mall": "쿠팡",
+   "title": "대천김 살짝 구운 곱창김 14g 10개",
+   "price": 14660,
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/581777260493767-5046761a-d138-40ff-b9ff-93851fb71b9c.jpg",
+   "sentAt": "2026-12-30T15:27:19.465+09:00",
+   "saving": 25,
+   "baseline": 19610,
+   "baselineNote": "47곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1466
+   },
+   "check": {
+    "market": 19610,
+    "malls": 47
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 15310
+   },
+   "comps": [
+    {
+     "name": "47곳 중 최저",
+     "price": 19610
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 19310
+    },
+    {
+     "m": "26-02",
+     "p": 17200
+    },
+    {
+     "m": "26-03",
+     "p": 17200
+    },
+    {
+     "m": "26-04",
+     "p": 17200
+    },
+    {
+     "m": "26-05",
+     "p": 17260
+    },
+    {
+     "m": "26-06",
+     "p": 18910
+    },
+    {
+     "m": "26-07",
+     "p": 18500
+    },
+    {
+     "m": "26-08",
+     "p": 15310
+    },
+    {
+     "m": "26-09",
+     "p": 19250
+    },
+    {
+     "m": "26-10",
+     "p": 18970
+    },
+    {
+     "m": "26-11",
+     "p": 19420
+    },
+    {
+     "m": "26-12",
+     "p": 18360
+    }
+   ],
+   "link": "https://link.coupang.com/a/jTIBisR2tg"
+  },
   {
    "uid": "7157300475",
    "mall": "쿠팡",
@@ -1785,32 +1866,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jPRUYICyo8"
-  },
-  {
-   "uid": "3411758459",
-   "mall": "쿠팡",
-   "title": "나랑드사이다 제로 파인애플, 245ml, 30개",
-   "price": 10950,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/114987458150827-8083bb1e-fe8f-4872-9211-05523085061e.jpg",
-   "sentAt": "2026-12-28T07:13:03.994+09:00",
-   "saving": 24,
-   "baseline": 14420,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 365
-   },
-   "check": {
-    "market": 14420,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 14420
-    }
-   ],
-   "link": "https://link.coupang.com/a/ghbC8coQxw"
   }
  ]
 }
