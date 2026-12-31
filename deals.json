@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-31T13:07:33.051+09:00",
+ "updated": "2026-12-31T13:48:11.971+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8886566352",
+   "mall": "쿠팡",
+   "title": "오뚜기 매콤달콤 비빔장 500g 2개",
+   "price": 5280,
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/60399861873652-c6fc3253-97de-43a3-aa20-bcca6146637f.jpg",
+   "sentAt": "2026-12-31T13:48:11.047+09:00",
+   "saving": 52,
+   "baseline": 10930,
+   "baselineNote": "최근 한 달 시세 · 117곳",
+   "unit": {
+    "label": "개당",
+    "value": 2640
+   },
+   "check": {
+    "market": 10930,
+    "malls": 117
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 8372
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 117곳",
+     "price": 10930
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 11060
+    },
+    {
+     "m": "26-02",
+     "p": 10520
+    },
+    {
+     "m": "26-03",
+     "p": 10440
+    },
+    {
+     "m": "26-04",
+     "p": 8372
+    },
+    {
+     "m": "26-05",
+     "p": 10810
+    },
+    {
+     "m": "26-06",
+     "p": 10940
+    },
+    {
+     "m": "26-07",
+     "p": 10940
+    },
+    {
+     "m": "26-08",
+     "p": 11070
+    },
+    {
+     "m": "26-09",
+     "p": 11150
+    },
+    {
+     "m": "26-10",
+     "p": 10640
+    },
+    {
+     "m": "26-11",
+     "p": 10640
+    },
+    {
+     "m": "26-12",
+     "p": 10790
+    }
+   ],
+   "link": "https://link.coupang.com/a/jVgm5LywQm"
+  },
   {
    "uid": "8570793257",
    "mall": "쿠팡",
@@ -2064,87 +2145,6 @@
    "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/9539/2f39ab13915a3cabe4bb6aea2644fa11506ff7a1a5ec2ee3f0b0057b4cf3.jpg",
    "sentAt": "2026-12-29T09:26:08.855+09:00",
    "link": "https://link.coupang.com/a/jRDPOC8OpE"
-  },
-  {
-   "uid": "8156012802",
-   "mall": "쿠팡",
-   "title": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 3개",
-   "price": 6280,
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/images/2019/03/13/19/4/a024ff8e-436e-4f6c-b31c-01fb97d55ae9.jpg",
-   "sentAt": "2026-12-29T08:37:55.876+09:00",
-   "saving": 44,
-   "baseline": 11170,
-   "baselineNote": "최근 한 달 시세 · 25곳",
-   "unit": {
-    "label": "개당",
-    "value": 2093
-   },
-   "check": {
-    "market": 11170,
-    "malls": 25
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 10920
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 25곳",
-     "price": 11170
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 12420
-    },
-    {
-     "m": "26-02",
-     "p": 12220
-    },
-    {
-     "m": "26-03",
-     "p": 11690
-    },
-    {
-     "m": "26-04",
-     "p": 11750
-    },
-    {
-     "m": "26-05",
-     "p": 11750
-    },
-    {
-     "m": "26-06",
-     "p": 11880
-    },
-    {
-     "m": "26-07",
-     "p": 11310
-    },
-    {
-     "m": "26-08",
-     "p": 11130
-    },
-    {
-     "m": "26-09",
-     "p": 11252
-    },
-    {
-     "m": "26-10",
-     "p": 10950
-    },
-    {
-     "m": "26-11",
-     "p": 10920
-    },
-    {
-     "m": "26-12",
-     "p": 11120
-    }
-   ],
-   "link": "https://link.coupang.com/a/f9z6eXt36G"
   }
  ]
 }
