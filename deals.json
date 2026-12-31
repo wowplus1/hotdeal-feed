@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-31T16:33:02.428+09:00",
+ "updated": "2026-12-31T17:07:30.242+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6361694329",
+   "mall": "쿠팡",
+   "title": "짜파게티 만능소스, 280g, 1개",
+   "price": 4040,
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c2d9/02f7a74af9f277d1c2d9a39cf290e7fc35f3171eb50b427d1b726eb000ca.jpg",
+   "sentAt": "2026-12-31T17:07:29.382+09:00",
+   "saving": 38,
+   "baseline": 6490,
+   "baselineNote": "같은 상품 4곳 중 최저",
+   "unit": {
+    "label": "100g당",
+    "value": 1443
+   },
+   "check": {
+    "market": 6490,
+    "malls": 4
+   },
+   "comps": [
+    {
+     "name": "같은 상품 4곳 중 최저",
+     "price": 6490
+    }
+   ],
+   "link": "https://link.coupang.com/a/jVuEVfCsxw"
+  },
   {
    "uid": "2236963324",
    "mall": "쿠팡",
@@ -2183,32 +2209,6 @@
     }
    ],
    "link": "https://toss.shopping/_m/ffVcHif"
-  },
-  {
-   "uid": "1942722947",
-   "mall": "쿠팡",
-   "title": "평창수 무라벨 생수 2l 30개",
-   "price": 17050,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/459561827003040-e09a7ece-767d-4064-9224-05e985d05a34.jpg",
-   "sentAt": "2026-12-29T11:03:08.657+09:00",
-   "saving": 31,
-   "baseline": 24660,
-   "baselineNote": "같은 상품 3곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 568
-   },
-   "check": {
-    "market": 24660,
-    "malls": 3
-   },
-   "comps": [
-    {
-     "name": "같은 상품 3곳 중 최저",
-     "price": 24660
-    }
-   ],
-   "link": "https://link.coupang.com/a/jRKK5PL9B6"
   }
  ]
 }
