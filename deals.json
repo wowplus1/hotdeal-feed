@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-31T17:07:30.242+09:00",
+ "updated": "2026-12-31T18:30:34.294+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3098046175",
+   "mall": "롯데온",
+   "title": "해피콜 치약 100G * 4개 세트",
+   "price": 63180,
+   "image": "https://contents.lotteon.com/itemimage/20261221091713/LO/28/41/89/36/16/bndl_img/LO2841893616_1.png",
+   "sentAt": "2026-12-31T18:30:33.506+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 15795
+   },
+   "link": "http://app.ac/uAVOT1593"
+  },
   {
    "uid": "6361694329",
    "mall": "쿠팡",
@@ -2128,87 +2141,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hOCxAldYLQ"
-  },
-  {
-   "uid": "8234139829",
-   "mall": "토스쇼핑",
-   "title": "크런키 빼빼로, 39g, 10개",
-   "price": 7950,
-   "image": "https://shopping.toss.im/live/taca/ai/OGEwODk1/V3BITWpLWmVNM0Z4cTYzYUR0SFVyVzRFS2xUeDY3bWpIanRXRE9zRXVmRT0.png",
-   "sentAt": "2026-12-29T11:13:17.667+09:00",
-   "saving": 43,
-   "baseline": 13900,
-   "baselineNote": "최근 한 달 시세 · 337곳",
-   "unit": {
-    "label": "개당",
-    "value": 795
-   },
-   "check": {
-    "market": 13900,
-    "malls": 337
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 10970
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 337곳",
-     "price": 13900
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 12870
-    },
-    {
-     "m": "26-02",
-     "p": 12870
-    },
-    {
-     "m": "26-03",
-     "p": 12870
-    },
-    {
-     "m": "26-04",
-     "p": 12970
-    },
-    {
-     "m": "26-05",
-     "p": 11140
-    },
-    {
-     "m": "26-06",
-     "p": 12810
-    },
-    {
-     "m": "26-07",
-     "p": 13430
-    },
-    {
-     "m": "26-08",
-     "p": 12640
-    },
-    {
-     "m": "26-09",
-     "p": 12550
-    },
-    {
-     "m": "26-10",
-     "p": 10970
-    },
-    {
-     "m": "26-11",
-     "p": 12910
-    },
-    {
-     "m": "26-12",
-     "p": 13050
-    }
-   ],
-   "link": "https://toss.shopping/_m/ffVcHif"
   }
  ]
 }
