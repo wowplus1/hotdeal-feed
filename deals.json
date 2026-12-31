@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-31T20:08:14.228+09:00",
+ "updated": "2026-12-31T21:37:48.774+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8642308894",
+   "mall": "롯데온",
+   "title": "1++ 한우 육회 300g*3팩/200g*4팩 외",
+   "price": 45700,
+   "image": "https://contents.lotteon.com/itemimage/20261229103707/LO/28/43/66/33/46/_2/84/36/63/35/2/LO2843663346_2843663352_1.jpg",
+   "sentAt": "2026-12-31T21:37:47.862+09:00",
+   "link": "http://app.ac/8bGyTxl93"
+  },
   {
    "uid": "6881814220",
    "mall": "롯데온",
@@ -2017,19 +2026,6 @@
     "value": 1863
    },
    "link": "https://link.coupang.com/a/jRU7zalr7Q"
-  },
-  {
-   "uid": "1172299611",
-   "mall": "토스쇼핑",
-   "title": "살레농수산 하이아미 쌀, 특등급, 2026년산, 5kg, 1개",
-   "price": 17600,
-   "image": "https://shopping.toss.im/live/taca/ai/v2/ZWNkNGQ1/Vk5UTWU3Y3pxKzVxNzF4UmczQzNCdlVHU1BtZitmOEg2bzhBVUJWUS8rOD0.png",
-   "sentAt": "2026-12-29T13:08:50.894+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 352
-   },
-   "link": "https://toss.shopping/_m/hboT2jN7"
   }
  ]
 }
