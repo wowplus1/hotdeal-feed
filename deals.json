@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-31T18:31:36.917+09:00",
+ "updated": "2026-12-31T19:21:12.143+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8092745806",
+   "mall": "토스쇼핑",
+   "title": "남양유업 초코에몽, 190ml, 24팩",
+   "price": 16790,
+   "image": "https://shopping.toss.im/live/taca/ai/v2/YmNmOTIw/ZE5pV2pQVzVUelplYkZETTE5TjVsaWVaUXZOTWxobkJHTTV0ak8yejF5WT0.png",
+   "sentAt": "2026-12-31T19:21:11.540+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 700
+   },
+   "link": "https://toss.shopping/_m/7Mcqtgf"
+  },
   {
    "uid": "7968941011",
    "mall": "11번가",
@@ -2021,87 +2034,6 @@
     "value": 15782
    },
    "link": "http://app.ac/ojpHbma53"
-  },
-  {
-   "uid": "8033216271",
-   "mall": "토스쇼핑",
-   "title": "CJ제일제당 백설 찰기가득 쌀밥 햇반, 200g, 12개",
-   "price": 8500,
-   "image": "https://shopping.toss.im/live/temp/2026-10-12/d7a78bb2-daa5-48c2-a03f-f5fbb3853748.jpeg",
-   "sentAt": "2026-12-29T11:43:54.710+09:00",
-   "saving": 30,
-   "baseline": 12070,
-   "baselineNote": "최근 한 달 시세 · 92곳",
-   "unit": {
-    "label": "개당",
-    "value": 708
-   },
-   "check": {
-    "market": 12070,
-    "malls": 92
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 10510
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 92곳",
-     "price": 12070
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 10600
-    },
-    {
-     "m": "26-02",
-     "p": 10510
-    },
-    {
-     "m": "26-03",
-     "p": 10660
-    },
-    {
-     "m": "26-04",
-     "p": 10660
-    },
-    {
-     "m": "26-05",
-     "p": 10660
-    },
-    {
-     "m": "26-06",
-     "p": 11110
-    },
-    {
-     "m": "26-07",
-     "p": 10980
-    },
-    {
-     "m": "26-08",
-     "p": 12460
-    },
-    {
-     "m": "26-09",
-     "p": 12470
-    },
-    {
-     "m": "26-10",
-     "p": 11990
-    },
-    {
-     "m": "26-11",
-     "p": 11970
-    },
-    {
-     "m": "26-12",
-     "p": 12070
-    }
-   ],
-   "link": "https://toss.shopping/_m/BStJPmey"
   }
  ]
 }
