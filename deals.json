@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-31T19:21:12.143+09:00",
+ "updated": "2026-12-31T20:08:14.228+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6881814220",
+   "mall": "롯데온",
+   "title": "농협 침향 22% 생력침향환 100환",
+   "price": 42900,
+   "image": "https://contents.lotteon.com/itemimage/20250826132939/LO/25/37/04/02/95/_2/53/70/40/29/6/LO2537040295_2537040296_4.jpg",
+   "sentAt": "2026-12-31T20:08:13.476+09:00",
+   "link": "http://app.ac/6AVONL513"
+  },
   {
    "uid": "8092745806",
    "mall": "토스쇼핑",
@@ -2021,19 +2030,6 @@
     "value": 352
    },
    "link": "https://toss.shopping/_m/hboT2jN7"
-  },
-  {
-   "uid": "6524075971",
-   "mall": "롯데온",
-   "title": "매일 앱솔루트 명작 1~3단계 6캔",
-   "price": 94692,
-   "image": "https://contents.lotteon.com/itemimage/20261229111923/LO/28/41/11/04/98/_2/84/11/10/49/9/LO2841110498_2841110499_1.jpg",
-   "sentAt": "2026-12-29T12:03:33.997+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 15782
-   },
-   "link": "http://app.ac/ojpHbma53"
   }
  ]
 }
