@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-31T12:12:46.880+09:00",
+ "updated": "2026-12-31T13:07:33.051+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "8570793257",
+   "mall": "쿠팡",
+   "title": "조지아 블랙 무라벨 커피, 370ml, 20개",
+   "price": 15670,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/129299413373747-329dd76d-4db8-417c-b8ac-4b62ff55c1d1.jpg",
+   "sentAt": "2026-12-31T13:07:32.440+09:00",
+   "saving": 35,
+   "baseline": 24220,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 784
+   },
+   "check": {
+    "market": 24220,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 24220
+    }
+   ],
+   "link": "https://link.coupang.com/a/gwhWYW2f3k"
+  },
   {
    "uid": "7809913295",
    "mall": "쿠팡",
@@ -2119,87 +2145,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/f9z6eXt36G"
-  },
-  {
-   "uid": "9514054273",
-   "mall": "쿠팡",
-   "title": "코카콜라 환타 오렌지, 300ml, 24개",
-   "price": 13440,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/224415856329632-293e81e9-95fe-4cbc-96e3-a7f3deb8d994.jpg",
-   "sentAt": "2026-12-29T08:32:32.902+09:00",
-   "saving": 20,
-   "baseline": 16900,
-   "baselineNote": "515곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 560
-   },
-   "check": {
-    "market": 16900,
-    "malls": 515
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 13720
-   },
-   "comps": [
-    {
-     "name": "515곳 중 최저",
-     "price": 16900
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 15525
-    },
-    {
-     "m": "26-02",
-     "p": 16760
-    },
-    {
-     "m": "26-03",
-     "p": 14950
-    },
-    {
-     "m": "26-04",
-     "p": 16870
-    },
-    {
-     "m": "26-05",
-     "p": 16980
-    },
-    {
-     "m": "26-06",
-     "p": 16980
-    },
-    {
-     "m": "26-07",
-     "p": 13720
-    },
-    {
-     "m": "26-08",
-     "p": 17360
-    },
-    {
-     "m": "26-09",
-     "p": 15050
-    },
-    {
-     "m": "26-10",
-     "p": 15530
-    },
-    {
-     "m": "26-11",
-     "p": 16000
-    },
-    {
-     "m": "26-12",
-     "p": 16900
-    }
-   ],
-   "link": "https://link.coupang.com/a/gPW4pzcB5M"
   }
  ]
 }
