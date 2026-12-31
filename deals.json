@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-31T11:12:20.951+09:00",
+ "updated": "2026-12-31T11:27:01.191+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7924050686",
+   "mall": "토스쇼핑",
+   "title": "리르 글루타치온 리포좀 14 앰플, 50ml, 1개",
+   "price": 7120,
+   "image": "https://shopping.toss.im/live/taca/ai/ZGYwNGVk/QU5tOE1FV21OaG00MWxkcVBsblVRZ1B5L0ZuZG9xcFZmUW1LNW5SVitJS3I.png",
+   "sentAt": "2026-12-31T11:27:00.642+09:00",
+   "saving": 39,
+   "baseline": 11720,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "check": {
+    "market": 11720,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 11720
+    }
+   ],
+   "link": "https://toss.shopping/_m/jE8HZNwf"
+  },
   {
    "uid": "7158865470",
    "mall": "11번가",
@@ -2178,19 +2200,6 @@
     "value": 329
    },
    "link": "https://toss.shopping/_m/lM2POILq"
-  },
-  {
-   "uid": "3414586183",
-   "mall": "쿠팡",
-   "title": "암바사 제로 by 환타, 345ml, 24개",
-   "price": 13050,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/4b05/d9668a8b1de2086150ff6ae00c44b82a99062a00ef6edca525d82d1adf21.jpg",
-   "sentAt": "2026-12-29T07:12:40.743+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 544
-   },
-   "link": "https://link.coupang.com/a/gJDOYu0shM"
   }
  ]
 }
