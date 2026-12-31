@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-31T14:05:51.624+09:00",
+ "updated": "2026-12-31T15:47:14.843+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3082662100",
+   "mall": "롯데온",
+   "title": "달팽이영양 딥클렌징폼 100ml",
+   "price": 9900,
+   "image": "https://contents.lotteon.com/itemimage/20251115223926/LO/25/70/57/99/38/_2/57/05/79/93/9/LO2570579938_2570579939_1.jpg",
+   "sentAt": "2026-12-31T15:47:13.671+09:00",
+   "link": "http://app.ac/AqD0Nr203"
+  },
   {
    "uid": "3468224653",
    "mall": "토스쇼핑",
@@ -2132,19 +2141,6 @@
     "value": 270
    },
    "link": "https://link.coupang.com/a/jRICkIpGTY"
-  },
-  {
-   "uid": "2011581570",
-   "mall": "11번가",
-   "title": "맥널티 병커피 50g 3개 골라담기",
-   "price": 11900,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/1/4/4/0/2/1/TGgDY/8835144021_240917592.webp",
-   "sentAt": "2026-12-29T10:07:46.859+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3967
-   },
-   "link": "http://app.ac/A3MJ8JJ33"
   }
  ]
 }
