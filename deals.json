@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-31T15:47:14.843+09:00",
+ "updated": "2026-12-31T16:33:02.428+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2236963324",
+   "mall": "쿠팡",
+   "title": "청정원 스위트콘 마요소스 300g 2개",
+   "price": 3980,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/30783953860145-bf975584-3626-4fb2-b67b-67bb48e18faf.png",
+   "sentAt": "2026-12-31T16:33:01.799+09:00",
+   "saving": 56,
+   "baseline": 9090,
+   "baselineNote": "77곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1990
+   },
+   "check": {
+    "market": 9090,
+    "malls": 77
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 6470
+   },
+   "comps": [
+    {
+     "name": "77곳 중 최저",
+     "price": 9090
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 6470
+    },
+    {
+     "m": "26-02",
+     "p": 8000
+    },
+    {
+     "m": "26-03",
+     "p": 6800
+    },
+    {
+     "m": "26-04",
+     "p": 8000
+    },
+    {
+     "m": "26-05",
+     "p": 7200
+    },
+    {
+     "m": "26-06",
+     "p": 7200
+    },
+    {
+     "m": "26-07",
+     "p": 9190
+    },
+    {
+     "m": "26-08",
+     "p": 9190
+    },
+    {
+     "m": "26-09",
+     "p": 9090
+    },
+    {
+     "m": "26-10",
+     "p": 9090
+    },
+    {
+     "m": "26-11",
+     "p": 9090
+    },
+    {
+     "m": "26-12",
+     "p": 8780
+    }
+   ],
+   "link": "https://link.coupang.com/a/jVr9hmO148"
+  },
   {
    "uid": "3082662100",
    "mall": "롯데온",
@@ -2128,19 +2209,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jRKK5PL9B6"
-  },
-  {
-   "uid": "6778951553",
-   "mall": "쿠팡",
-   "title": "벡셀 베이직 알카라인 aa건전지 48개입",
-   "price": 12940,
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/64d6/ed517060fc889fb20591c3fa66c3bdd189c9eeb05429dab3d0c18481eba9.jpg",
-   "sentAt": "2026-12-29T10:32:52.868+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 270
-   },
-   "link": "https://link.coupang.com/a/jRICkIpGTY"
   }
  ]
 }
