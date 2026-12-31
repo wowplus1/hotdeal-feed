@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-31T11:27:01.191+09:00",
+ "updated": "2026-12-31T12:12:46.880+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7809913295",
+   "mall": "쿠팡",
+   "title": "청정원 직화짜장 분말 80g 4개",
+   "price": 4400,
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/85336777932672-3ca64f13-112e-4a15-848a-189e67831f3b.png",
+   "sentAt": "2026-12-31T12:12:46.113+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1100
+   },
+   "link": "https://link.coupang.com/a/jU9zvyGSxE"
+  },
   {
    "uid": "7924050686",
    "mall": "토스쇼핑",
@@ -2187,19 +2200,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gPW4pzcB5M"
-  },
-  {
-   "uid": "5937271550",
-   "mall": "토스쇼핑",
-   "title": "꿀이구마 말랑 초코 오란다, 16g, 30개",
-   "price": 9856,
-   "image": "https://shopping.toss.im/live/taca/ai/MDZiNWRk/QUxsY1JEQ1BKZTFHYURET3h4MXluNEZDNHpsWWpjWUh1OXk4QWhsdnpBRm4.png",
-   "sentAt": "2026-12-29T08:23:22.185+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 329
-   },
-   "link": "https://toss.shopping/_m/lM2POILq"
   }
  ]
 }
