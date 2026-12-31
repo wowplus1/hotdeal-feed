@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-31T10:07:57.225+09:00",
+ "updated": "2026-12-31T11:12:20.951+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7158865470",
+   "mall": "11번가",
+   "title": "옥이네 쫄볶이 순한맛 2팩",
+   "price": 6400,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/3/3/6/8/9/9/SdUMW/3496336899_239542235.webp",
+   "sentAt": "2026-12-31T11:12:20.111+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 3200
+   },
+   "link": "http://app.ac/f3MvOCJ13"
+  },
   {
    "uid": "6815934889",
    "mall": "쿠팡",
@@ -2178,15 +2191,6 @@
     "value": 544
    },
    "link": "https://link.coupang.com/a/gJDOYu0shM"
-  },
-  {
-   "uid": "3188553070",
-   "mall": "쿠팡",
-   "title": "테팔 주방조리도구 뒤집개 5,450원",
-   "price": 5450,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/577109530254780-2b002d04-50e9-44b9-985b-6e013cb9a745.jpg",
-   "sentAt": "2026-12-28T21:03:31.450+09:00",
-   "link": "https://link.coupang.com/a/jQMN5UHiEK"
   }
  ]
 }
