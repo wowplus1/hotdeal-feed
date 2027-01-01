@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-31T21:37:48.774+09:00",
+ "updated": "2027-01-01T09:22:27.048+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5483818266",
+   "mall": "쿠팡",
+   "title": "허브앤리빙 대용량 홈 디퓨저 선물 520ml 2개",
+   "price": 10550,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3970298929458-d5b09615-ae8b-4ca3-9cf8-3525610c1a54.jpg",
+   "sentAt": "2027-01-01T09:22:26.195+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 5275
+   },
+   "link": "https://link.coupang.com/a/jWCkaZbYcu"
+  },
   {
    "uid": "8642308894",
    "mall": "롯데온",
@@ -2013,19 +2026,6 @@
     }
    ],
    "link": "http://app.ac/bjpHABa63"
-  },
-  {
-   "uid": "9628888252",
-   "mall": "쿠팡",
-   "title": "바세린 립 테라피 립밤 코코아버터 7g 3개",
-   "price": 5590,
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/6010384493618626-5470cebf-d390-490b-b1a3-d8842344e1d0.jpg",
-   "sentAt": "2026-12-29T13:27:20.241+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1863
-   },
-   "link": "https://link.coupang.com/a/jRU7zalr7Q"
   }
  ]
 }
