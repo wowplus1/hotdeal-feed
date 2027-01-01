@@ -1,7 +1,33 @@
 {
- "updated": "2027-01-01T14:12:25.657+09:00",
+ "updated": "2027-01-01T15:02:57.713+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9444075229",
+   "mall": "쿠팡",
+   "title": "환타 제로 오렌지 탄산음료, 190ml, 30개",
+   "price": 11280,
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/16/16/9/8c5a99f8-f51e-4970-88c8-cca7be94af3b.jpg",
+   "sentAt": "2027-01-01T15:02:57.095+09:00",
+   "saving": 26,
+   "baseline": 15150,
+   "baselineNote": "같은 상품 5곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 376
+   },
+   "check": {
+    "market": 15150,
+    "malls": 5
+   },
+   "comps": [
+    {
+     "name": "같은 상품 5곳 중 최저",
+     "price": 15150
+    }
+   ],
+   "link": "https://link.coupang.com/a/iEOegRaWjI"
+  },
   {
    "uid": "7173052940",
    "mall": "쿠팡",
@@ -1945,19 +1971,6 @@
     "value": 430
    },
    "link": "https://link.coupang.com/a/jSrwlgd4YC"
-  },
-  {
-   "uid": "3689523811",
-   "mall": "토스쇼핑",
-   "title": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
-   "price": 20000,
-   "image": "https://shopping.toss.im/live/temp/2025-08-27/9649e8fe-d02e-41bf-a1b6-731c2c8becbd.jpeg",
-   "sentAt": "2026-12-29T20:04:11.650+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4000
-   },
-   "link": "https://toss.shopping/_m/5pllhmtl"
   }
  ]
 }
