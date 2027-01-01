@@ -1,7 +1,88 @@
 {
- "updated": "2027-01-01T21:43:32.159+09:00",
+ "updated": "2027-01-02T07:22:54.923+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "7954318722",
+   "mall": "쿠팡",
+   "title": "비비고 왕교자 , 1.05kg, 2개",
+   "price": 10060,
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/8579619932143-f35ae60d-f380-4b32-83a5-3e96a095d632.jpg",
+   "sentAt": "2027-01-02T07:22:54.138+09:00",
+   "saving": 48,
+   "baseline": 19250,
+   "baselineNote": "222곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 5030
+   },
+   "check": {
+    "market": 19250,
+    "malls": 222
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 18250
+   },
+   "comps": [
+    {
+     "name": "222곳 중 최저",
+     "price": 19250
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-02",
+     "p": 21170
+    },
+    {
+     "m": "26-03",
+     "p": 20010
+    },
+    {
+     "m": "26-04",
+     "p": 21550
+    },
+    {
+     "m": "26-05",
+     "p": 21190
+    },
+    {
+     "m": "26-06",
+     "p": 21550
+    },
+    {
+     "m": "26-07",
+     "p": 18900
+    },
+    {
+     "m": "26-08",
+     "p": 20490
+    },
+    {
+     "m": "26-09",
+     "p": 20430
+    },
+    {
+     "m": "26-10",
+     "p": 19250
+    },
+    {
+     "m": "26-11",
+     "p": 19250
+    },
+    {
+     "m": "26-12",
+     "p": 18250
+    },
+    {
+     "m": "27-01",
+     "p": 19250
+    }
+   ],
+   "link": "https://link.coupang.com/a/f9zaHBFGoe"
+  },
   {
    "uid": "6467707049",
    "mall": "11번가",
@@ -1787,32 +1868,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gPX0yHsMEK"
-  },
-  {
-   "uid": "8049472059",
-   "mall": "롯데온",
-   "title": "본죽 대용량 부추 꼬막무침 500g 2팩",
-   "price": 22900,
-   "image": "https://contents.lotteon.com/itemimage/20260709140851/LO/26/02/63/28/21/_2/60/26/32/82/7/LO2602632821_2602632827_1.jpg",
-   "sentAt": "2026-12-30T10:52:24.018+09:00",
-   "saving": 23,
-   "baseline": 29900,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 11450
-   },
-   "check": {
-    "market": 29900,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 29900
-    }
-   ],
-   "link": "http://app.ac/z3MeksJ53"
   }
  ]
 }
