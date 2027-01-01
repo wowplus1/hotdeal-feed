@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-01T10:21:12.157+09:00",
+ "updated": "2027-01-01T11:00:50.489+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9278158236",
+   "mall": "토스쇼핑",
+   "title": "100% 국내산 전라도식 배추김치 프리미엄, 10kg, 1박스",
+   "price": 28650,
+   "image": "https://shopping.toss.im/live/taca/ai/MmJlZDNl/ZERQbFkvUmV0TmUzV29KcEUreENESC84RFZYLzZLNzEvNkEvb0FBQWJnST0.png",
+   "sentAt": "2027-01-01T11:00:49.667+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 287
+   },
+   "link": "https://toss.im/_m/xlf9hXg8"
+  },
   {
    "uid": "3007669961",
    "mall": "롯데온",
@@ -2000,15 +2013,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jR194yxWlo"
-  },
-  {
-   "uid": "9688187861",
-   "mall": "롯데온",
-   "title": "밀카 초코 비스킷,초콜릿 골라담기",
-   "price": 14000,
-   "image": "https://contents.lotteon.com/itemimage/20260810144621/LO/26/42/98/96/65/_2/64/29/89/66/6/LO2642989665_2642989666_1.jpg",
-   "sentAt": "2026-12-29T15:03:05.240+09:00",
-   "link": "http://app.ac/8tV8n5M63"
   }
  ]
 }
