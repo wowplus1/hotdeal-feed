@@ -1,7 +1,33 @@
 {
- "updated": "2027-01-01T11:00:50.489+09:00",
+ "updated": "2027-01-01T11:02:48.901+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6735911050",
+   "mall": "쿠팡",
+   "title": "코카콜라 오리지널, 190ml, 30개",
+   "price": 13440,
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/89720961368927-a2bc7a57-cb63-4376-b222-56cce7c5c2fd.jpg",
+   "sentAt": "2027-01-01T11:02:48.203+09:00",
+   "saving": 32,
+   "baseline": 19730,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 448
+   },
+   "check": {
+    "market": 19730,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 19730
+    }
+   ],
+   "link": "https://link.coupang.com/a/gfBAmA2fkq"
+  },
   {
    "uid": "9278158236",
    "mall": "토스쇼핑",
@@ -1987,32 +2013,6 @@
     "value": 158
    },
    "link": "http://app.ac/X3Mve7J83"
-  },
-  {
-   "uid": "4449166729",
-   "mall": "쿠팡",
-   "title": "델몬트 피에스타 트로피칼 후르츠 칵테일, 850g, 3개",
-   "price": 11650,
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1057114088253384-6c599f58-468f-46f3-be4e-90b1eb1f0c3b.jpg",
-   "sentAt": "2026-12-29T15:33:41.900+09:00",
-   "saving": 36,
-   "baseline": 18160,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 3883
-   },
-   "check": {
-    "market": 18160,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 18160
-    }
-   ],
-   "link": "https://link.coupang.com/a/jR194yxWlo"
   }
  ]
 }
