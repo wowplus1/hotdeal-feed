@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-02T07:52:36.452+09:00",
+ "updated": "2027-01-02T07:53:36.487+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2962398601",
+   "mall": "토스쇼핑",
+   "title": "스파클 스파클링 탄산수 플레인, 500ml, 20병",
+   "price": 4450,
+   "image": "https://shopping.toss.im/live/temp/2026-03-11/b44645d6-cb95-4ef3-acd7-0ab3f018227f.png",
+   "sentAt": "2027-01-02T07:53:35.957+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 223
+   },
+   "link": "https://toss.shopping/_m/Zk9tL328"
+  },
   {
    "uid": "1753560403",
    "mall": "쿠팡",
@@ -1859,19 +1872,6 @@
    "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/13/11/0/0f03b1c0-4d20-43f3-8151-6007d74c6260.png",
    "sentAt": "2026-12-30T12:36:00.804+09:00",
    "link": "https://link.coupang.com/a/jTwkq6KCZ2"
-  },
-  {
-   "uid": "4535467023",
-   "mall": "쿠팡",
-   "title": "이금기 팬더 굴소스 510g 2개",
-   "price": 6560,
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/212972307982875-ccf37e34-fd56-480f-81b0-fd1feefed5c6.jpg",
-   "sentAt": "2026-12-30T12:30:44.675+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3280
-   },
-   "link": "https://link.coupang.com/a/jTvXC2hnVc"
   }
  ]
 }
