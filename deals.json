@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-01T12:06:04.705+09:00",
+ "updated": "2027-01-01T13:05:27.766+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9250820123",
+   "mall": "롯데온",
+   "title": "C 로고 숏 푸퍼 Black",
+   "price": 76500,
+   "image": "https://contents.lotteon.com/itemimage/20261030145027/LO/25/63/87/27/49/_2/56/38/72/75/0/LO2563872749_2563872750_1.jpg",
+   "sentAt": "2027-01-01T13:05:26.973+09:00",
+   "link": "http://app.ac/X3CEvcJ03"
+  },
   {
    "uid": "9309644402",
    "mall": "롯데온",
@@ -2009,19 +2018,6 @@
     }
    ],
    "link": "http://app.ac/XjpHK5a33"
-  },
-  {
-   "uid": "2463644035",
-   "mall": "롯데온",
-   "title": "멍석말이 돈구이 370g X 4팩",
-   "price": 18900,
-   "image": "https://contents.lotteon.com/itemimage/20261221170427/LO/28/30/38/88/10/_2/83/03/88/81/1/LO2830388810_2830388811_1.jpg",
-   "sentAt": "2026-12-29T18:03:43.389+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4725
-   },
-   "link": "http://app.ac/kjpHlza43"
   }
  ]
 }
