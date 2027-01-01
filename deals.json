@@ -1,7 +1,33 @@
 {
- "updated": "2027-01-01T21:12:43.284+09:00",
+ "updated": "2027-01-01T21:43:32.159+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6467707049",
+   "mall": "11번가",
+   "title": "바르온 도가니탕 500g x 5팩",
+   "price": 11400,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/pd/v2/9/8/9/9/5/3/wkBWe/8462989953_B.webp",
+   "sentAt": "2027-01-01T21:43:31.001+09:00",
+   "saving": 31,
+   "baseline": 16470,
+   "baselineNote": "같은 상품 3곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 2280
+   },
+   "check": {
+    "market": 16470,
+    "malls": 3
+   },
+   "comps": [
+    {
+     "name": "같은 상품 3곳 중 최저",
+     "price": 16470
+    }
+   ],
+   "link": "http://app.ac/vtnnlxM23"
+  },
   {
    "uid": "4586720525",
    "mall": "쿠팡",
@@ -1787,15 +1813,6 @@
     }
    ],
    "link": "http://app.ac/z3MeksJ53"
-  },
-  {
-   "uid": "4818384033",
-   "mall": "쿠팡",
-   "title": "피지 모락셀라 실내건조 냄새제거 세탁세제 화이트머스크향 본품",
-   "price": 12850,
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/07/11/0/7fb0e825-fcba-4725-b9e1-56d1ae6cb2d2.jpg",
-   "sentAt": "2026-12-30T10:03:26.482+09:00",
-   "link": "https://link.coupang.com/a/gxTI2Y1wCO"
   }
  ]
 }
