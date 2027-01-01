@@ -1,7 +1,114 @@
 {
- "updated": "2027-01-02T07:53:36.487+09:00",
+ "updated": "2027-01-02T08:35:50.545+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5640942735",
+   "mall": "쿠팡",
+   "title": "코카콜라 오리지널, 490ml, 24개",
+   "price": 21990,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2918734753703087-096f0cda-b353-4cae-b267-5146a90df5ba.jpg",
+   "sentAt": "2027-01-02T08:35:49.758+09:00",
+   "saving": 26,
+   "baseline": 29910,
+   "baselineNote": "같은 상품 7곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 916
+   },
+   "check": {
+    "market": 29910,
+    "malls": 7
+   },
+   "comps": [
+    {
+     "name": "같은 상품 7곳 중 최저",
+     "price": 29910
+    }
+   ],
+   "link": "https://link.coupang.com/a/iLsyrVzII0"
+  },
+  {
+   "uid": "1365925506",
+   "mall": "쿠팡",
+   "title": "미닛메이드 레몬에이드 탄산음료, 355ml, 24개",
+   "price": 9910,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/03/20/10/8/ff0ae358-aeaa-47bd-9ecf-d984bc25fac7.jpg",
+   "sentAt": "2027-01-02T08:35:49.758+09:00",
+   "saving": 26,
+   "baseline": 13410,
+   "baselineNote": "최근 한 달 시세 · 189곳",
+   "unit": {
+    "label": "개당",
+    "value": 413
+   },
+   "check": {
+    "market": 13410,
+    "malls": 189
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 11115
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 189곳",
+     "price": 13410
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-02",
+     "p": 13580
+    },
+    {
+     "m": "26-03",
+     "p": 11115
+    },
+    {
+     "m": "26-04",
+     "p": 13010
+    },
+    {
+     "m": "26-05",
+     "p": 13410
+    },
+    {
+     "m": "26-06",
+     "p": 13500
+    },
+    {
+     "m": "26-07",
+     "p": 13500
+    },
+    {
+     "m": "26-08",
+     "p": 13510
+    },
+    {
+     "m": "26-09",
+     "p": 13030
+    },
+    {
+     "m": "26-10",
+     "p": 13110
+    },
+    {
+     "m": "26-11",
+     "p": 12810
+    },
+    {
+     "m": "26-12",
+     "p": 12830
+    },
+    {
+     "m": "27-01",
+     "p": 13680
+    }
+   ],
+   "link": "https://link.coupang.com/a/gnMUBIQLoy"
+  },
   {
    "uid": "2962398601",
    "mall": "토스쇼핑",
@@ -1854,24 +1961,6 @@
     "value": 584
    },
    "link": "http://app.ac/x3MM4qJ63"
-  },
-  {
-   "uid": "4735452973",
-   "mall": "쿠팡",
-   "title": "카시오 수능시계 MW-240- 1BJH",
-   "price": 16590,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/a839/6fadd64aa91a9bc61e90065eadfcffa029abcf24f946c2e5a955600658a7.jpg",
-   "sentAt": "2026-12-30T13:23:26.606+09:00",
-   "link": "https://link.coupang.com/a/jTzJWSLX7A"
-  },
-  {
-   "uid": "8139745174",
-   "mall": "쿠팡",
-   "title": "하인즈 치킨소스 295ml",
-   "price": 3530,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/13/11/0/0f03b1c0-4d20-43f3-8151-6007d74c6260.png",
-   "sentAt": "2026-12-30T12:36:00.804+09:00",
-   "link": "https://link.coupang.com/a/jTwkq6KCZ2"
   }
  ]
 }
