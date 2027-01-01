@@ -1,7 +1,89 @@
 {
- "updated": "2027-01-02T01:32:17.204+09:00",
+ "updated": "2027-01-02T03:02:33.444+09:00",
  "count": 200,
  "items": [
+  {
+   "uid": "8274110166",
+   "mall": "쿠팡",
+   "title": "매일우유 초콜릿 200ml 24개",
+   "price": 10870,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/dc5e/573ef9d6c6281919434e87e934d86aa9fd5f8ec88613507031bbfaf8209a.jpg",
+   "sentAt": "2027-01-02T03:02:33.444+09:00",
+   "saving": 30,
+   "baseline": 15500,
+   "baselineNote": "최근 한 달 시세 · 93곳",
+   "unit": {
+    "label": "개당",
+    "value": 453
+   },
+   "check": {
+    "market": 15500,
+    "malls": 93
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 14500
+   },
+   "comps": [
+    {
+     "name": "최근 한 달 시세 · 93곳",
+     "price": 15500
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-01",
+     "p": 14870
+    },
+    {
+     "m": "26-02",
+     "p": 14810
+    },
+    {
+     "m": "26-03",
+     "p": 14880
+    },
+    {
+     "m": "26-04",
+     "p": 14900
+    },
+    {
+     "m": "26-05",
+     "p": 14800
+    },
+    {
+     "m": "26-06",
+     "p": 14670
+    },
+    {
+     "m": "26-07",
+     "p": 14500
+    },
+    {
+     "m": "26-08",
+     "p": 15260
+    },
+    {
+     "m": "26-09",
+     "p": 14900
+    },
+    {
+     "m": "26-10",
+     "p": 14900
+    },
+    {
+     "m": "26-11",
+     "p": 15050
+    },
+    {
+     "m": "26-12",
+     "p": 15100
+    }
+   ],
+   "link": "https://link.coupang.com/a/jXP4EEjLTU",
+   "web": true
+  },
   {
    "uid": "9967344130",
    "mall": "쿠팡",
@@ -10671,29 +10753,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iPXgWvcatM",
-   "web": true
-  },
-  {
-   "uid": "6594922083",
-   "mall": "지마켓",
-   "title": "안흥 할매 쌀 찐빵 30개",
-   "price": 10970,
-   "image": "https://gdimg.gmarket.co.kr/197096950/goodsimage",
-   "sentAt": "2026-11-21T00:32:01.879+09:00",
-   "saving": 21,
-   "baseline": 13811,
-   "baselineNote": "판매글 10곳 최저가",
-   "unit": {
-    "label": "개당",
-    "value": 366
-   },
-   "comps": [
-    {
-     "name": "판매글 10곳 최저가",
-     "price": 13811
-    }
-   ],
-   "link": "https://ad0981.kr/link/2463553347?gmarket2=197096950",
    "web": true
   }
  ]
