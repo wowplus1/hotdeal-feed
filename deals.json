@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-01T15:02:57.713+09:00",
+ "updated": "2027-01-01T16:30:38.450+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5497933545",
+   "mall": "쿠팡",
+   "title": "풋패드 각질제거 케어보습 힐링양말",
+   "price": 4400,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/2709/60815a7bd94cbe31c06892bc30a82676ce02f04f31b89c04adaa38663e7c.png",
+   "sentAt": "2027-01-01T16:30:37.268+09:00",
+   "link": "https://link.coupang.com/a/jGDAtPbC7F"
+  },
   {
    "uid": "9444075229",
    "mall": "쿠팡",
@@ -1958,19 +1967,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/iyeczggHCK"
-  },
-  {
-   "uid": "6317511775",
-   "mall": "쿠팡",
-   "title": "팔도 비락식혜 제로, 238ml, 36개",
-   "price": 15480,
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5616342645606580-a37352ee-35b4-432f-bec1-edc56a9a4da6.jpg",
-   "sentAt": "2026-12-29T21:00:46.057+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 430
-   },
-   "link": "https://link.coupang.com/a/jSrwlgd4YC"
   }
  ]
 }
