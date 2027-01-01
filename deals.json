@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-01T17:31:58.385+09:00",
+ "updated": "2027-01-01T18:03:23.645+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5424062791",
+   "mall": "토스쇼핑",
+   "title": "햅쌀 백진주쌀, 10kg, 1박스",
+   "price": 28900,
+   "image": "https://shopping.toss.im/live/temp/2026-10-12/d2bc461e-fef5-4be3-95f1-c27949b12a62.jpeg",
+   "sentAt": "2027-01-01T18:03:23.061+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 289
+   },
+   "link": "https://toss.shopping/_m/ljlW3WGy"
+  },
   {
    "uid": "6353405023",
    "mall": "토스쇼핑",
@@ -1873,83 +1886,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gkpdMEIUXA"
-  },
-  {
-   "uid": "6254327135",
-   "mall": "쿠팡",
-   "title": "스탠리 퀜처 H2.0 플로우스테이트 텀블러 1.18L*1개",
-   "price": 23040,
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2849633657372996-bcd9b1ee-ad66-43c3-9682-ce568d3cd3b4.jpg",
-   "sentAt": "2026-12-30T07:18:25.581+09:00",
-   "saving": 47,
-   "baseline": 43850,
-   "baselineNote": "180곳 중 최저",
-   "check": {
-    "market": 43850,
-    "malls": 180
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 34420
-   },
-   "comps": [
-    {
-     "name": "180곳 중 최저",
-     "price": 43850
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 34420
-    },
-    {
-     "m": "26-02",
-     "p": 42240
-    },
-    {
-     "m": "26-03",
-     "p": 39750
-    },
-    {
-     "m": "26-04",
-     "p": 39750
-    },
-    {
-     "m": "26-05",
-     "p": 42060
-    },
-    {
-     "m": "26-06",
-     "p": 55620
-    },
-    {
-     "m": "26-07",
-     "p": 52480
-    },
-    {
-     "m": "26-08",
-     "p": 44000
-    },
-    {
-     "m": "26-09",
-     "p": 46000
-    },
-    {
-     "m": "26-10",
-     "p": 45000
-    },
-    {
-     "m": "26-11",
-     "p": 45000
-    },
-    {
-     "m": "26-12",
-     "p": 38760
-    }
-   ],
-   "link": "https://link.coupang.com/a/hR0Mxt7duK"
   }
  ]
 }
