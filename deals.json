@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-01T20:33:46.153+09:00",
+ "updated": "2027-01-01T21:12:43.284+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4586720525",
+   "mall": "쿠팡",
+   "title": "크라운 밤양갱 4p 팥양갱 4p 400g 10세트",
+   "price": 21150,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/d3c58b55-2b55-472f-9642-377ce1ce93b53079485925481628441.png",
+   "sentAt": "2027-01-01T21:12:42.438+09:00",
+   "unit": {
+    "label": "100g당",
+    "value": 5288
+   },
+   "link": "https://link.coupang.com/a/jXq3NQRqgK"
+  },
   {
    "uid": "3619628313",
    "mall": "11번가",
@@ -1783,32 +1796,6 @@
    "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/07/11/0/7fb0e825-fcba-4725-b9e1-56d1ae6cb2d2.jpg",
    "sentAt": "2026-12-30T10:03:26.482+09:00",
    "link": "https://link.coupang.com/a/gxTI2Y1wCO"
-  },
-  {
-   "uid": "6305990565",
-   "mall": "쿠팡",
-   "title": "코카콜라 제로 무라벨, 370ml, 24개",
-   "price": 17750,
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/885a/5275afb0998711fbbbcf6aaf2e50daf49885f10e5c34208ec34c8e09e053.jpg",
-   "sentAt": "2026-12-30T09:06:43.863+09:00",
-   "saving": 24,
-   "baseline": 23480,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 740
-   },
-   "check": {
-    "market": 23480,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 23480
-    }
-   ],
-   "link": "https://link.coupang.com/a/gcfie4gWuy"
   }
  ]
 }
