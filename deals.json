@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-01T16:30:38.450+09:00",
+ "updated": "2027-01-01T17:31:58.385+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "6353405023",
+   "mall": "토스쇼핑",
+   "title": "클리어 미용티슈, 2겹, 300매, 6개",
+   "price": 7370,
+   "image": "https://shopping.toss.im/live/temp/2026-04-30/346efa4b-0a91-4c9b-836e-49337dfc4eee.jpeg",
+   "sentAt": "2027-01-01T17:31:57.617+09:00",
+   "link": "https://toss.im/_m/1y8QhHjn"
+  },
   {
    "uid": "5497933545",
    "mall": "쿠팡",
@@ -1941,32 +1950,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/hR0Mxt7duK"
-  },
-  {
-   "uid": "9525578239",
-   "mall": "쿠팡",
-   "title": "티즐 제로 오미자 히비스커스, 500ml, 20개",
-   "price": 12870,
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/02/11/15/5/cd00a6d4-5773-4daf-b29e-44a4f184ac2a.jpg",
-   "sentAt": "2026-12-30T07:18:25.581+09:00",
-   "saving": 24,
-   "baseline": 16910,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 644
-   },
-   "check": {
-    "market": 16910,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 16910
-    }
-   ],
-   "link": "https://link.coupang.com/a/iyeczggHCK"
   }
  ]
 }
