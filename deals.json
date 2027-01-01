@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-01T13:05:27.766+09:00",
+ "updated": "2027-01-01T13:27:24.370+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5954340989",
+   "mall": "11번가",
+   "title": "피죤 섬유유연제 용기 핑크로즈 4.21L, 2개 + 리필 2.3L, 2개",
+   "price": 12610,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/5920079350/B.jpg?39513000",
+   "sentAt": "2027-01-01T13:27:23.699+09:00",
+   "link": "http://app.ac/H3C3mhJ73"
+  },
   {
    "uid": "9250820123",
    "mall": "롯데온",
@@ -1945,79 +1954,6 @@
    "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/876c/7617919b3ec27590fe91db85922cb231697c2be70eabb3a7782009a47a8d.jpg",
    "sentAt": "2026-12-29T19:53:33.205+09:00",
    "link": "https://link.coupang.com/a/jSjje3BQA0"
-  },
-  {
-   "uid": "4634778996",
-   "mall": "롯데온",
-   "title": "휩드 무화버터 비건 휘핑 버블 세럼 92ml",
-   "price": 7900,
-   "image": "https://contents.lotteon.com/itemimage/20261222164353/LO/28/26/26/31/97/_2/82/62/63/19/8/LO2826263197_2826263198_1.png",
-   "sentAt": "2026-12-29T19:15:52.589+09:00",
-   "saving": 36,
-   "baseline": 12300,
-   "baselineNote": "122곳 중 최저",
-   "check": {
-    "market": 12300,
-    "malls": 122
-   },
-   "hist": {
-    "months": 6,
-    "cheaper": true,
-    "low": 21790
-   },
-   "comps": [
-    {
-     "name": "122곳 중 최저",
-     "price": 12300
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-02",
-     "p": 29920
-    },
-    {
-     "m": "26-03",
-     "p": 24490
-    },
-    {
-     "m": "26-04",
-     "p": 26300
-    },
-    {
-     "m": "26-05",
-     "p": 26600
-    },
-    {
-     "m": "26-06",
-     "p": 26600
-    },
-    {
-     "m": "26-07",
-     "p": 27640
-    },
-    {
-     "m": "26-08",
-     "p": 23540
-    },
-    {
-     "m": "26-09",
-     "p": 22810
-    },
-    {
-     "m": "26-10",
-     "p": 26420
-    },
-    {
-     "m": "26-11",
-     "p": 21790
-    },
-    {
-     "m": "26-12",
-     "p": 21790
-    }
-   ],
-   "link": "http://app.ac/XjpHK5a33"
   }
  ]
 }
