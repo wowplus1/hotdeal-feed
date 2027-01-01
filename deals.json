@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-01T09:22:27.048+09:00",
+ "updated": "2027-01-01T10:21:12.157+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3007669961",
+   "mall": "롯데온",
+   "title": "아이콘 코트 밴딩 라이트 스니커즈 T52G0ARS100MT1",
+   "price": 69230,
+   "image": "https://contents.lotteon.com/itemimage/20261217145046/LO/28/41/02/97/81/_2/84/10/29/78/2/LO2841029781_2841029782_1.jpg",
+   "sentAt": "2027-01-01T10:21:11.553+09:00",
+   "link": "http://app.ac/cbGy1Al73"
+  },
   {
    "uid": "5483818266",
    "mall": "쿠팡",
@@ -2000,32 +2009,6 @@
    "image": "https://contents.lotteon.com/itemimage/20260810144621/LO/26/42/98/96/65/_2/64/29/89/66/6/LO2642989665_2642989666_1.jpg",
    "sentAt": "2026-12-29T15:03:05.240+09:00",
    "link": "http://app.ac/8tV8n5M63"
-  },
-  {
-   "uid": "2096381853",
-   "mall": "롯데온",
-   "title": "커클랜드 시그니춰 먹는샘물 무라벨 2L X 12병",
-   "price": 5980,
-   "image": "https://contents.lotteon.com/itemimage/20261224194242/LO/24/71/61/16/39/_2/47/16/11/64/0/LO2471611639_2471611640_1.jpg",
-   "sentAt": "2026-12-29T14:57:39.562+09:00",
-   "saving": 22,
-   "baseline": 7670,
-   "baselineNote": "같은 상품 5곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 498
-   },
-   "check": {
-    "market": 7670,
-    "malls": 5
-   },
-   "comps": [
-    {
-     "name": "같은 상품 5곳 중 최저",
-     "price": 7670
-    }
-   ],
-   "link": "http://app.ac/bjpHABa63"
   }
  ]
 }
