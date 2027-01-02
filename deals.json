@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-02T15:02:36.485+09:00",
+ "updated": "2027-01-02T16:33:31.660+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2701460487",
+   "mall": "토스쇼핑",
+   "title": "참프레 허브치즈스틱, 400g, 2봉",
+   "price": 10200,
+   "image": "https://shopping.toss.im/live/temp/2026-10-21/d9873429-0143-44f3-88cb-1227b83d8dd2.jpeg",
+   "sentAt": "2027-01-02T16:33:30.872+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 5100
+   },
+   "link": "https://toss.shopping/_m/F2cf5tHo"
+  },
   {
    "uid": "1474942474",
    "mall": "쿠팡",
@@ -1817,32 +1830,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261223170020/LO/26/64/47/83/13/_2/66/44/78/31/4/LO2664478313_2664478314_1.jpg",
    "sentAt": "2026-12-30T19:23:19.655+09:00",
    "link": "http://app.ac/TAVOw0583"
-  },
-  {
-   "uid": "7096122210",
-   "mall": "쿠팡",
-   "title": "블랙 트러플 하몽 크래커, 1.06kg, 1개",
-   "price": 9630,
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/343471252838020-97cae1ad-fde3-42be-94a9-553a4d787898.jpg",
-   "sentAt": "2026-12-30T18:31:11.160+09:00",
-   "saving": 37,
-   "baseline": 15270,
-   "baselineNote": "같은 상품 6곳 중 최저",
-   "unit": {
-    "label": "100g당",
-    "value": 908
-   },
-   "check": {
-    "market": 15270,
-    "malls": 6
-   },
-   "comps": [
-    {
-     "name": "같은 상품 6곳 중 최저",
-     "price": 15270
-    }
-   ],
-   "link": "https://link.coupang.com/a/jTVGtRKfQq"
   }
  ]
 }
