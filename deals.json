@@ -1,7 +1,88 @@
 {
- "updated": "2027-01-02T19:03:42.458+09:00",
+ "updated": "2027-01-02T20:32:32.750+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1464844579",
+   "mall": "쿠팡",
+   "title": "양반 썰은김치 160g 12개",
+   "price": 10330,
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/babb1fdb-e2c2-46d2-8f07-2f3d7a48c9da8976793669013610928.png",
+   "sentAt": "2027-01-02T20:32:31.964+09:00",
+   "saving": 44,
+   "baseline": 18480,
+   "baselineNote": "47곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 861
+   },
+   "check": {
+    "market": 18480,
+    "malls": 47
+   },
+   "hist": {
+    "months": 12,
+    "cheaper": true,
+    "low": 17600
+   },
+   "comps": [
+    {
+     "name": "47곳 중 최저",
+     "price": 18480
+    }
+   ],
+   "trend": [
+    {
+     "m": "26-02",
+     "p": 24700
+    },
+    {
+     "m": "26-03",
+     "p": 17850
+    },
+    {
+     "m": "26-04",
+     "p": 23600
+    },
+    {
+     "m": "26-05",
+     "p": 24520
+    },
+    {
+     "m": "26-06",
+     "p": 24700
+    },
+    {
+     "m": "26-07",
+     "p": 25670
+    },
+    {
+     "m": "26-08",
+     "p": 25060
+    },
+    {
+     "m": "26-09",
+     "p": 24930
+    },
+    {
+     "m": "26-10",
+     "p": 17660
+    },
+    {
+     "m": "26-11",
+     "p": 18600
+    },
+    {
+     "m": "26-12",
+     "p": 18270
+    },
+    {
+     "m": "27-01",
+     "p": 17600
+    }
+   ],
+   "link": "https://link.coupang.com/a/jY26I2VqNM"
+  },
   {
    "uid": "1080914996",
    "mall": "쿠팡",
@@ -1800,19 +1881,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gfCacNMpdk"
-  },
-  {
-   "uid": "5439019128",
-   "mall": "쿠팡",
-   "title": "쿠쉘 고메 프렌치 버터쿠키, 700g, 1개",
-   "price": 9870,
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/326859575073018-24e63c35-369c-4200-9391-d4569ff5ba44.jpg",
-   "sentAt": "2026-12-31T07:06:12.976+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 1410
-   },
-   "link": "https://link.coupang.com/a/jUNEyHycpg"
   }
  ]
 }
