@@ -1,7 +1,33 @@
 {
- "updated": "2027-01-02T12:01:09.615+09:00",
+ "updated": "2027-01-02T13:01:04.472+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4824423483",
+   "mall": "쿠팡",
+   "title": "친수 칠리소스, 500g, 2개",
+   "price": 3960,
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1145321758283261-64e8f9ec-3f13-4064-b625-5c4407d46d10.jpg",
+   "sentAt": "2027-01-02T13:01:03.678+09:00",
+   "saving": 39,
+   "baseline": 6440,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 1980
+   },
+   "check": {
+    "market": 6440,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 6440
+    }
+   ],
+   "link": "https://link.coupang.com/a/gU5mAAWpfU"
+  },
   {
    "uid": "1077411586",
    "mall": "롯데온",
@@ -1893,15 +1919,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jTSYblL9aK"
-  },
-  {
-   "uid": "3145110008",
-   "mall": "롯데온",
-   "title": "제주직송 제철 한라봉 2kg/3kg/5kg 가정용/정품 박스포함무게",
-   "price": 13930,
-   "image": "https://contents.lotteon.com/itemimage/20261230103800/LO/25/97/87/10/81/_2/59/78/71/09/1/LO2597871081_2597871091_1.jpg",
-   "sentAt": "2026-12-30T17:00:38.934+09:00",
-   "link": "http://app.ac/OjpHrXa33"
   }
  ]
 }
