@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-02T10:03:57.987+09:00",
+ "updated": "2027-01-02T11:04:18.880+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5953941341",
+   "mall": "쿠팡",
+   "title": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 본품, 4L, 1개",
+   "price": 12890,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2880720212916693-651639b0-11c5-4c0d-9de4-42b19ad80ecc.jpg",
+   "sentAt": "2027-01-02T11:04:18.104+09:00",
+   "link": "https://link.coupang.com/a/gGaOB3vJiC"
+  },
   {
    "uid": "5295297703",
    "mall": "쿠팡",
@@ -1876,87 +1885,6 @@
    "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/24e7/f566e3e9f5aa29d29e8d5233281c897c1d6338c123b34e9d2fb5c9a6a38c.jpg",
    "sentAt": "2026-12-30T16:16:01.783+09:00",
    "link": "https://link.coupang.com/a/jTL3cLUxxY"
-  },
-  {
-   "uid": "8705989247",
-   "mall": "쿠팡",
-   "title": "대천김 살짝 구운 곱창김 14g 10개",
-   "price": 14660,
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/581777260493767-5046761a-d138-40ff-b9ff-93851fb71b9c.jpg",
-   "sentAt": "2026-12-30T15:27:19.465+09:00",
-   "saving": 25,
-   "baseline": 19610,
-   "baselineNote": "47곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 1466
-   },
-   "check": {
-    "market": 19610,
-    "malls": 47
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 15310
-   },
-   "comps": [
-    {
-     "name": "47곳 중 최저",
-     "price": 19610
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 19310
-    },
-    {
-     "m": "26-02",
-     "p": 17200
-    },
-    {
-     "m": "26-03",
-     "p": 17200
-    },
-    {
-     "m": "26-04",
-     "p": 17200
-    },
-    {
-     "m": "26-05",
-     "p": 17260
-    },
-    {
-     "m": "26-06",
-     "p": 18910
-    },
-    {
-     "m": "26-07",
-     "p": 18500
-    },
-    {
-     "m": "26-08",
-     "p": 15310
-    },
-    {
-     "m": "26-09",
-     "p": 19250
-    },
-    {
-     "m": "26-10",
-     "p": 18970
-    },
-    {
-     "m": "26-11",
-     "p": 19420
-    },
-    {
-     "m": "26-12",
-     "p": 18360
-    }
-   ],
-   "link": "https://link.coupang.com/a/jTIBisR2tg"
   }
  ]
 }
