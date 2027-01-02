@@ -1,7 +1,33 @@
 {
- "updated": "2027-01-02T11:04:18.880+09:00",
+ "updated": "2027-01-02T12:01:09.615+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1077411586",
+   "mall": "롯데온",
+   "title": "대천김 들기름 캔김 30g x 5캔",
+   "price": 15590,
+   "image": "https://contents.lotteon.com/itemimage/20260812104700/LO/27/44/75/33/24/_2/74/47/53/32/5/LO2744753324_2744753325_1.jpg",
+   "sentAt": "2027-01-02T12:01:09.016+09:00",
+   "saving": 20,
+   "baseline": 19600,
+   "baselineNote": "같은 상품 6곳 중 최저",
+   "unit": {
+    "label": "개당",
+    "value": 3118
+   },
+   "check": {
+    "market": 19600,
+    "malls": 6
+   },
+   "comps": [
+    {
+     "name": "같은 상품 6곳 중 최저",
+     "price": 19600
+    }
+   ],
+   "link": "http://app.ac/mqnLO9213"
+  },
   {
    "uid": "5953941341",
    "mall": "쿠팡",
@@ -1876,15 +1902,6 @@
    "image": "https://contents.lotteon.com/itemimage/20261230103800/LO/25/97/87/10/81/_2/59/78/71/09/1/LO2597871081_2597871091_1.jpg",
    "sentAt": "2026-12-30T17:00:38.934+09:00",
    "link": "http://app.ac/OjpHrXa33"
-  },
-  {
-   "uid": "2828478889",
-   "mall": "쿠팡",
-   "title": "닛신 미니즈 컵 5종 세트, 1개",
-   "price": 6600,
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/24e7/f566e3e9f5aa29d29e8d5233281c897c1d6338c123b34e9d2fb5c9a6a38c.jpg",
-   "sentAt": "2026-12-30T16:16:01.783+09:00",
-   "link": "https://link.coupang.com/a/jTL3cLUxxY"
   }
  ]
 }
