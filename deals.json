@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-02T09:02:19.204+09:00",
+ "updated": "2027-01-02T10:03:57.987+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5295297703",
+   "mall": "쿠팡",
+   "title": "티젠 콤부차 블루베리, 5g, 30개입, 6,900원",
+   "price": 6900,
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/19/11/4/5538210a-bb7a-433f-829a-1b7af91fc81f.jpg",
+   "sentAt": "2027-01-02T10:03:57.243+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 230
+   },
+   "link": "https://link.coupang.com/a/jYkahRVR5U"
+  },
   {
    "uid": "2824629393",
    "mall": "롯데온",
@@ -1944,19 +1957,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jTIBisR2tg"
-  },
-  {
-   "uid": "7157300475",
-   "mall": "쿠팡",
-   "title": "베비언스 핑크퐁 베이비 섬유유연제 2.2L 3개 13,630원",
-   "price": 13630,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1759794372454852-65cfee54-96e6-4e05-8320-0cb60b53e8a3.jpg",
-   "sentAt": "2026-12-30T15:03:25.747+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 4543
-   },
-   "link": "https://link.coupang.com/a/jTGS2B2yAu"
   }
  ]
 }
