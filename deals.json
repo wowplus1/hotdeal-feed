@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-02T17:03:36.920+09:00",
+ "updated": "2027-01-02T18:02:34.989+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "4364817768",
+   "mall": "11번가",
+   "title": "밀카/호올스 외 인기 간식 모음",
+   "price": 10920,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/6848784431/B.webp",
+   "sentAt": "2027-01-02T18:02:34.034+09:00",
+   "link": "http://app.ac/Ljwl6Va13"
+  },
   {
    "uid": "5792614355",
    "mall": "롯데온",
@@ -1817,19 +1826,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/gl3TghMKrs"
-  },
-  {
-   "uid": "1086313092",
-   "mall": "쿠팡",
-   "title": "뷰카 트윙클 초미세모 스텝2 유아 칫솔, 혼합색상, 12개입, 2세트 14,620원",
-   "price": 14620,
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/e087b3dd-9a4c-4e74-8577-3b5b124ba25815922991623478299730.png",
-   "sentAt": "2026-12-30T20:03:22.529+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 1218
-   },
-   "link": "https://link.coupang.com/a/jT2kdu9we4"
   }
  ]
 }
