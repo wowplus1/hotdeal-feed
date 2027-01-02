@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-02T14:08:52.621+09:00",
+ "updated": "2027-01-02T15:02:36.485+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "1474942474",
+   "mall": "쿠팡",
+   "title": "잘풀리는집 맥스 클린 화장지 30m 30롤",
+   "price": 12830,
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/08/28/17/6/f008a62f-d0de-47f6-82b7-0bfa939c5bbe.jpg",
+   "sentAt": "2027-01-02T15:02:35.886+09:00",
+   "link": "https://link.coupang.com/a/jYFwBaui5s"
+  },
   {
    "uid": "3490357832",
    "mall": "11번가",
@@ -1834,19 +1843,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jTVGtRKfQq"
-  },
-  {
-   "uid": "1833486876",
-   "mall": "쿠팡",
-   "title": "풀무원 얇은피 꽉찬속 고기만두 , 400g, 4개",
-   "price": 12470,
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/614f9d24-576a-46ed-9b00-b42f269730708193859861431431785.png",
-   "sentAt": "2026-12-30T18:03:48.237+09:00",
-   "unit": {
-    "label": "개당",
-    "value": 3118
-   },
-   "link": "https://link.coupang.com/a/gkKwzpWJJQ"
   }
  ]
 }
