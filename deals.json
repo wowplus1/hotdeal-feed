@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-02T18:02:34.989+09:00",
+ "updated": "2027-01-02T18:31:12.568+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "9669219498",
+   "mall": "쿠팡",
+   "title": "라이트앤조이 당을줄인 핫케이크 믹스, 400g, 2개",
+   "price": 3980,
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/e3745a0d-0c71-4712-9578-fc63d146948a7988004601881257295.png",
+   "sentAt": "2027-01-02T18:31:11.933+09:00",
+   "unit": {
+    "label": "개당",
+    "value": 1990
+   },
+   "link": "https://link.coupang.com/a/jYUo7eap3s"
+  },
   {
    "uid": "4364817768",
    "mall": "11번가",
@@ -1800,32 +1813,6 @@
     }
    ],
    "link": "https://link.coupang.com/a/jT6B0LTVaC"
-  },
-  {
-   "uid": "5886473222",
-   "mall": "쿠팡",
-   "title": "롯데카스타드 오리지널, 230g, 3개",
-   "price": 8050,
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/838e/35edaa4490646ac7dffb0ec91d93939d5c98bcb5f537e255d10ab1cadd1f.jpg",
-   "sentAt": "2026-12-30T20:12:33.898+09:00",
-   "saving": 38,
-   "baseline": 12960,
-   "baselineNote": "같은 상품 4곳 중 최저",
-   "unit": {
-    "label": "개당",
-    "value": 2683
-   },
-   "check": {
-    "market": 12960,
-    "malls": 4
-   },
-   "comps": [
-    {
-     "name": "같은 상품 4곳 중 최저",
-     "price": 12960
-    }
-   ],
-   "link": "https://link.coupang.com/a/gl3TghMKrs"
   }
  ]
 }
