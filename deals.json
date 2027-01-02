@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-02T16:33:31.660+09:00",
+ "updated": "2027-01-02T17:03:36.920+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "5792614355",
+   "mall": "롯데온",
+   "title": "르무통 포레스트 발 편한 메리노울 운동화",
+   "price": 109910,
+   "image": "https://contents.lotteon.com/itemimage/20261014085821/LO/20/37/28/33/77/bndl_img/LO2037283377_1.jpg",
+   "sentAt": "2027-01-02T17:03:35.642+09:00",
+   "link": "http://app.ac/6tVSOFM53"
+  },
   {
    "uid": "2701460487",
    "mall": "토스쇼핑",
@@ -1821,15 +1830,6 @@
     "value": 1218
    },
    "link": "https://link.coupang.com/a/jT2kdu9we4"
-  },
-  {
-   "uid": "7719815305",
-   "mall": "롯데온",
-   "title": "최고의 간식 모음 다모아 종합과자세트 35종",
-   "price": 29590,
-   "image": "https://contents.lotteon.com/itemimage/20261223170020/LO/26/64/47/83/13/_2/66/44/78/31/4/LO2664478313_2664478314_1.jpg",
-   "sentAt": "2026-12-30T19:23:19.655+09:00",
-   "link": "http://app.ac/TAVOw0583"
   }
  ]
 }
