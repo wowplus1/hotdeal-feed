@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-02T08:35:50.545+09:00",
+ "updated": "2027-01-02T09:02:19.204+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "2824629393",
+   "mall": "롯데온",
+   "title": "아메리카노",
+   "price": 1600,
+   "image": "https://contents.lotteon.com/itemimage/20261230105617/LO/28/48/03/93/43/_2/84/80/39/34/4/LO2848039343_2848039344_1.jpg",
+   "sentAt": "2027-01-02T09:02:18.677+09:00",
+   "link": "http://app.ac/53Cz78J03"
+  },
   {
    "uid": "5640942735",
    "mall": "쿠팡",
@@ -1948,19 +1957,6 @@
     "value": 4543
    },
    "link": "https://link.coupang.com/a/jTGS2B2yAu"
-  },
-  {
-   "uid": "3228392560",
-   "mall": "롯데온",
-   "title": "농부마음 GAP인증 샐러드용 채소 모음 1kg",
-   "price": 5840,
-   "image": "https://contents.lotteon.com/itemimage/20260908134037/LO/26/47/90/82/01/_2/64/79/08/20/3/LO2647908201_2647908203_1.jpg",
-   "sentAt": "2026-12-30T14:05:49.711+09:00",
-   "unit": {
-    "label": "100g당",
-    "value": 584
-   },
-   "link": "http://app.ac/x3MM4qJ63"
   }
  ]
 }
