@@ -1,7 +1,16 @@
 {
- "updated": "2027-01-02T13:01:04.472+09:00",
+ "updated": "2027-01-02T14:08:52.621+09:00",
  "count": 60,
  "items": [
+  {
+   "uid": "3490357832",
+   "mall": "11번가",
+   "title": "풋볼 FW 겨울 OPEN 단독혜택 패딩/아우터/자켓/맨투맨/후드/팬츠/가방 외",
+   "price": 8330,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/8/2/3/7/9/IPPrx/9780282379_244632514.webp",
+   "sentAt": "2027-01-02T14:08:51.778+09:00",
+   "link": "http://app.ac/OAVMJP593"
+  },
   {
    "uid": "4824423483",
    "mall": "쿠팡",
@@ -1838,87 +1847,6 @@
     "value": 3118
    },
    "link": "https://link.coupang.com/a/gkKwzpWJJQ"
-  },
-  {
-   "uid": "6912049259",
-   "mall": "쿠팡",
-   "title": "풀무원 얇은피 꽉찬속 김치만두 400g 2개",
-   "price": 6230,
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/386352635708980-963c9798-4527-4c59-99f8-ec2eccf94ed4.jpg",
-   "sentAt": "2026-12-30T17:52:30.492+09:00",
-   "saving": 28,
-   "baseline": 8710,
-   "baselineNote": "최근 한 달 시세 · 179곳",
-   "unit": {
-    "label": "개당",
-    "value": 3115
-   },
-   "check": {
-    "market": 8710,
-    "malls": 179
-   },
-   "hist": {
-    "months": 12,
-    "cheaper": true,
-    "low": 6780
-   },
-   "comps": [
-    {
-     "name": "최근 한 달 시세 · 179곳",
-     "price": 8710
-    }
-   ],
-   "trend": [
-    {
-     "m": "26-01",
-     "p": 9790
-    },
-    {
-     "m": "26-02",
-     "p": 9790
-    },
-    {
-     "m": "26-03",
-     "p": 6780
-    },
-    {
-     "m": "26-04",
-     "p": 8190
-    },
-    {
-     "m": "26-05",
-     "p": 8190
-    },
-    {
-     "m": "26-06",
-     "p": 7910
-    },
-    {
-     "m": "26-07",
-     "p": 6986
-    },
-    {
-     "m": "26-08",
-     "p": 7920
-    },
-    {
-     "m": "26-09",
-     "p": 8190
-    },
-    {
-     "m": "26-10",
-     "p": 8280
-    },
-    {
-     "m": "26-11",
-     "p": 8310
-    },
-    {
-     "m": "26-12",
-     "p": 8410
-    }
-   ],
-   "link": "https://link.coupang.com/a/jTSYblL9aK"
   }
  ]
 }
